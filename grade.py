@@ -45,8 +45,8 @@ def show(name, path, table):
         print("%-32s not legal: %s" % (name, note), flush=True)
         table.append((name, "", simple, TESTS[name]["unit"], note))
     else:
-        gain = "same as the simple answer" if value == simple else "%.2f%% %s the simple answer" % (100 * abs(value / simple - 1), "below" if value < simple else "above")
-        print("%-32s %s   %s   (%s)" % (name, format(value, ","), gain, note), flush=True)
+        gain = "same as the simple answer" if abs(value - simple) <= 1e-6 * max(1, abs(simple)) else "%.2f%% %s the simple answer" % (100 * abs(value / simple - 1), "below" if value < simple else "above")
+        print("%-32s %s   %s   (%s)" % (name, "{:,.10g}".format(value), gain, note), flush=True)
         table.append((name, value, simple, TESTS[name]["unit"], note))
     return value
 
