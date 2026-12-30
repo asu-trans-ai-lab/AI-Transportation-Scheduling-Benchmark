@@ -1,0 +1,13 @@
+How few gates? United at San Francisco, 1 day
+Copyright 2026 Transportation+AI Lab, Arizona State University
+
+This test (text, tables, rules and judge) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and change it, also for commercial use, if you give credit,
+link to the license and say what you changed.
+
+The flight records come from the Airline On-Time Statistics of the Bureau of
+Transportation Statistics, United States Department of Transportation.
+The license claims no right in those records.

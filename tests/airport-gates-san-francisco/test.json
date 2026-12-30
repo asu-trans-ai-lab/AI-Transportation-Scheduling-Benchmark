@@ -1,0 +1,8 @@
+{
+ "question": "How few gates for 1 airline and 1 day?",
+ "mode": "air",
+ "place": "San Francisco International Airport",
+ "size": "260 flights, 180 stays at a gate",
+ "unit": "1000 for a gate, 1 for a minute moved",
+ "simple": 31000
+}
