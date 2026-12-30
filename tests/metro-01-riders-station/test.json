@@ -1,0 +1,9 @@
+{
+ "question": "How bad does the queue on a platform get, on 99 days?",
+ "mode": "metro",
+ "place": "San Francisco Bay Area",
+ "cell": "riders x station",
+ "size": "99 days, 1,881 hours",
+ "unit": "share of the 297 numbers that are wrong, in %",
+ "simple": 58.585859
+}
