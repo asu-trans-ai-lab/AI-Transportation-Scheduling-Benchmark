@@ -1,0 +1,9 @@
+{
+ "question": "Which train goes first into the tunnel?",
+ "mode": "metro",
+ "place": "San Francisco Bay Area",
+ "cell": "timetable x station",
+ "size": "259 trains",
+ "unit": "riders on board x minutes behind the timetable, summed",
+ "simple": 142350.6
+}
