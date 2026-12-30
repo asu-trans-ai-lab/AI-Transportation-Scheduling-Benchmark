@@ -1,0 +1,56 @@
+arrival_id,yard,minute,line,cars
+A1,Concord,1379,Yellow,8
+A2,Concord,1390,Yellow,8
+A3,Concord,1410,Yellow,8
+A4,Concord,1430,Yellow,8
+A5,Concord,1450,Yellow,8
+A6,Concord,1470,Yellow,8
+A7,Concord,1490,Yellow,8
+A8,Concord,1510,Yellow,8
+A9,Concord,1526,Yellow,8
+A10,Daly City,1191,Green,6
+A11,Daly City,1211,Green,6
+A12,Daly City,1250,Red,6
+A13,Daly City,1285,Yellow,8
+A14,Daly City,1311,Yellow,8
+A15,Daly City,1331,Yellow,8
+A16,Daly City,1351,Yellow,8
+A17,Daly City,1458,Yellow,8
+A18,Daly City,1458,Yellow,8
+A19,Daly City,1466,Blue,6
+A20,Daly City,1478,Yellow,8
+A21,Daly City,1486,Blue,6
+A22,Daly City,1498,Yellow,8
+A23,Daly City,1506,Blue,6
+A24,Daly City,1518,Yellow,8
+A25,Daly City,1540,Yellow,8
+A26,Hayward,1139,Green,6
+A27,Hayward,1159,Green,6
+A28,Hayward,1179,Green,6
+A29,Hayward,1199,Green,6
+A30,Hayward,1219,Green,6
+A31,Hayward,1239,Green,6
+A32,Hayward,1258,Green,6
+A33,Hayward,1425,Orange,6
+A34,Hayward,1445,Orange,6
+A35,Hayward,1458,Blue,6
+A36,Hayward,1465,Orange,6
+A37,Hayward,1477,Blue,6
+A38,Hayward,1485,Orange,6
+A39,Hayward,1497,Blue,6
+A40,Hayward,1505,Orange,6
+A41,Hayward,1519,Blue,6
+A42,Hayward,1525,Orange,6
+A43,Hayward,1532,Blue,6
+A44,Hayward,1551,Orange,6
+A45,Richmond,1186,Red,6
+A46,Richmond,1206,Red,6
+A47,Richmond,1226,Red,6
+A48,Richmond,1244,Red,6
+A49,Richmond,1264,Red,6
+A50,Richmond,1284,Red,6
+A51,Richmond,1304,Red,6
+A52,Richmond,1324,Red,6
+A53,Richmond,1473,Orange,6
+A54,Richmond,1493,Orange,6
+A55,Richmond,1510,Orange,6

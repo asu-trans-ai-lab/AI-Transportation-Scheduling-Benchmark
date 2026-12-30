@@ -1,0 +1,9 @@
+{
+ "question": "Which train sleeps on which track of 4 yards?",
+ "mode": "metro",
+ "place": "San Francisco Bay Area",
+ "cell": "track x station",
+ "size": "55 trains, 66 tracks",
+ "unit": "tracks used + 100 for each train without a track",
+ "simple": 946
+}
