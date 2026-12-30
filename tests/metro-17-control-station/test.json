@@ -1,0 +1,9 @@
+{
+ "question": "How long to hold each train to even out the gaps?",
+ "mode": "metro",
+ "place": "San Francisco Bay Area",
+ "cell": "control x station",
+ "size": "108 trains",
+ "unit": "minutes lost by all riders",
+ "simple": 83623.5585
+}
