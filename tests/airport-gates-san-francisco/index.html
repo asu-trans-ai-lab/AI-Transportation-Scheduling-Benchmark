@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>San Francisco gates test</title>
-<meta name="claude:search" content="A small public planning test: assign one airline's planes to as few airport gates as possible for one real day at San Francisco. The page draws every plane on its gate as a timeline, and grades an answer that a person pastes or opens as a CSV file. Orange and teal, like a gate board or Gantt chart. Also: gate assignment benchmark, interval scheduling puzzle.">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#101a1d);--ink:light-dark(#14211f,#eef3f2);--soft:light-dark(#edf2f1,#1a282c);--rule:light-dark(#cbd6d4,#34474c);--or:light-dark(#b8351c,#b8351c);--or2:light-dark(#b8351c,#ff8a6e);--bay:light-dark(#14596a,#5fb3c4);--mid:light-dark(#55676a,#a3b5b8)}
@@ -46,7 +45,7 @@ ul{padding-left:1.1em;margin:0}li{margin:0 0 .55em;max-width:68ch}
 <li>This is a test for planning methods, not a study of United or of the airport. Neither they nor the Bureau took part in it.</li></ul></div></div></div></section>
 <style>footer{background:var(--or);color:#fff}footer a{color:#fff}footer p{margin:0}</style>
 <footer class="band"><div class="in"><p>Transportation+AI Lab, Arizona State University, 2026. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use it, change it, and give credit. The license claims no right in the flight records.</p></div></footer>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(!/^[cr]|-o|file/.test(e.type))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){e.value=b;for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script>
+<script type="module">const h=undefined,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(!/^[cr]|-o|file/.test(e.type))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){e.value=b;for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script>
 <script>
 {
 const DATA = {stay: `stay,plane,landing,departure,arrival_minute,departure_minute
