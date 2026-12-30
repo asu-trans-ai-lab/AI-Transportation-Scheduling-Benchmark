@@ -1,0 +1,9 @@
+{
+ "question": "Which van picks up which rider?",
+ "mode": "metro",
+ "place": "San Francisco Bay Area",
+ "cell": "vehicle x station",
+ "size": "3 trains, 108 riders",
+ "unit": "minutes of all vans",
+ "simple": 2323
+}
