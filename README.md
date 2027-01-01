@@ -85,10 +85,12 @@ This is an intermediate version. Please check it with us: [REVIEW.md](REVIEW.md)
 
 ## More than the gap
 
-A gap says how good a plan is. It does not say whether a test is a good test. We follow the example of [MIPLIB 2017](https://doi.org/10.1007/s12532-020-00194-3), which records much more than that, and give every test with a model a **passport**: [results/passport.csv](results/passport.csv), measured by `python tools/passport.py`. It holds the kinds of variables and constraints, the range of the numbers, the blocks that come apart, what the linear program leaves open, and the search of one solver in one minute.
+**The gap** here is always (best plan - best lower bound) / best plan. It needs no perfect solution: it says how far the plan can be from the best possible value at most. **The linear gap** takes the value of the linear program as the lower bound; it is never smaller than the gap. Without a lower bound there is no gap, and we say so.
+
+A gap says how good a plan is. It does not say whether a test is a good test. We follow the example of [MIPLIB 2017](https://doi.org/10.1007/s12532-020-00194-3), which records much more than that, and give every test with a model a **passport**: [results/passport.csv](results/passport.csv), measured by `python tools/passport.py`. It holds the kinds of variables and constraints, the range of the numbers, the blocks that come apart, the linear gap, and the search of one solver in one minute.
 
 - **Blocks.** Take out the constraints on the shared track, and the model of [trains on one long line](tests/freight-06-time-waynoka) falls into 32 blocks, one for each of its 32 trains. The [tunnel](tests/metro-05-time-station) falls into 259, one for each train. This is where prices and columns begin.
-- **The linear program alone** leaves nothing open for the gates, the buses and the tunnel, about a quarter for the three rail lines, and nearly everything for the traffic lights.
+- **The linear gap** is 0% for the gates, the buses and the tunnel, 19% to 27% for the three rail lines, and more than 97% for two of the three traffic lights. For the largest light the linear program alone takes more than ten minutes.
 - **A first look at the MIPLIB rules** for a set that compares solvers (one solver finishes, the middle one needs more than 10 seconds), with our one-minute runs: 4 of the 19 tests pass, 5 are too easy, 9 need a longer run, and the forecast of riders is no such model. The easy ones stay, for students and new programs.
 
 ## The number of a test

@@ -139,7 +139,7 @@ def passport(name, path):
             "largest_ratio_in_a_row": round(float((largest / smallest).max()), 1), "largest_ratio_in_the_goal": round(float(cost.max() / cost.min()), 1) if len(cost) else 1,
             "blocks": blocks[1], "linking_constraints": blocks[2], "block_score": round(blocks[0], 3),
             "linear_program": "" if linear is None else round(linear, 4), "linear_seconds": round(seconds, 1),
-            "left_open_by_linear_program_percent": "" if linear is None or not best else max(0, round(100 * (best - linear) / best, 1)),
+            "linear_gap_percent": "" if linear is None or not best else max(0, round(100 * (best - linear) / best, 1)),
             "search_nodes_one_minute": max(0, int(search.getInfo().mip_node_count)), "ended": {"kOptimal": "closed", "kTimeLimit": "time limit"}.get(str(search.getModelStatus()).split(".")[-1], "other")}
 
 

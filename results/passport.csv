@@ -1,4 +1,4 @@
-test,rows,columns,entries,binary,whole,continuous,constraints,largest_ratio_in_a_row,largest_ratio_in_the_goal,blocks,linking_constraints,block_score,linear_program,linear_seconds,left_open_by_linear_program_percent,search_nodes_one_minute,ended
+test,rows,columns,entries,binary,whole,continuous,constraints,largest_ratio_in_a_row,largest_ratio_in_the_goal,blocks,linking_constraints,block_score,linear_program,linear_seconds,linear_gap_percent,search_nodes_one_minute,ended
 airport-gates-san-francisco,1109,2861,20851,2860,1,0,integer knapsack 67%; set partitioning 23%; knapsack 7%; precedence 1%; singleton 1%,5.0,1000.0,165,738,0.329,29019.0,0.0,0,1,closed
 bus-15-vehicle-phoenix,14679,130784,254128,123566,0,7218,mixed binary 50%; set packing 47%; variable bound 1%; singleton 1%; aggregation 1%,1.0,1000.0,205,6918,0.524,591462.0,7.4,0,1,closed
 freight-03-blocks-ras2026,1314,4228,56224,4228,0,0,knapsack 81%; precedence 13%; set partitioning 3%; invariant knapsack 2%; variable bound 1%; aggregation 1%,110.6,27436.4,10,1105,0.15,4713019.816,0.1,38.7,116,closed
