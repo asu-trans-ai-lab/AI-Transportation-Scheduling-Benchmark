@@ -4,11 +4,30 @@ Scheduling questions from real timetables, streets, railways and airports, and a
 
 ![Four best plans, drawn from the data here: trains on one line, crews and their day, a traffic light, freight cars through the yards](pictures/banner.png)
 
-**[Tests](#the-tests)** · **[One structure](#one-structure-behind-them)** · **[How far solved](#how-far-is-each-test-solved)** · **[World map](#where-the-data-are)** · **[Try it](#try-it-in-a-minute)** · **[Take part](#take-part)** · **[Guide](GUIDE.md)**
+**[Goals](#what-we-are-after)** · **[Names](#how-a-test-is-named)** · **[Tests](#the-tests)** · **[One structure](#one-structure-behind-them)** · **[Lower bounds](#how-high-do-the-lower-bounds-reach)** · **[World map](#where-the-data-are)** · **[Try it](#try-it-in-a-minute)** · **[Take part](#take-part)** · **[Guide](GUIDE.md)**
 
-A test is one folder: the question on one page, small tables, and a simple plan to beat. You hand in a plan. The judge checks every rule, says what happens minute by minute, counts the value, and says how far the plan can be from the best one. It needs Python and nothing else.
+## What we are after
+
+[ImageNet](https://doi.org/10.1109/CVPR.2009.5206848) gave computer vision one shared set of pictures, sorted in a hierarchy of names, and with it one way to compare. Transportation scheduling has good data sets, too, but each has its own form, and most papers compare on their own data. This is a small effort in the same direction. The goal is a long-term one:
+
+1. **One shared set, sorted in a hierarchy.** Real networks, named by place, mode and decision, so that a method made for one city can be tried in another.
+2. **Two sides for every question.** A plan, and a lower bound that says how good any plan can be. We give our best effort on both, and what is open stays marked as open.
+3. **One ground for all methods.** Solvers, dynamic programming, reinforcement learning and language models hand in under the same rules, and a program checks every answer.
+
+A test is one folder: the question on one page, small tables, and an example that shows the form of an answer. The judge checks every rule, says what happens minute by minute, counts the value, and works out what a lower bound proves. It needs Python and nothing else.
 
 *An open world model for transportation scheduling*: the rules are exact and written by hand, so a learned model can be tested against them.
+
+## How a test is named
+
+![The number 4001013-T05-5-01 taken apart: the place as a square inside a square inside a square, then mode and decision, size, and count](pictures/names.png)
+
+The place follows [Google's S2 squares](https://s2geometry.io): a square is cut into four, each of them into four again. Two numbers that begin alike are near each other, so `find 4001` shows everything around San Francisco and `find 403` everything from Arizona to Oklahoma. The category says who moves (ten modes) and what is decided (six decisions), each at one place, on a line, in a network or in a region. A number is given once and never changes.
+
+```bash
+python grade.py find 4001      # everything around San Francisco
+python grade.py find F         # everything about freight rail
+```
 
 ## The tests
 
@@ -52,7 +71,7 @@ Every picture is drawn by a program from the tables of the test and its best sto
 </table>
 <!-- end -->
 
-The same in one table, with simple answers and numbers: [TESTS.md](TESTS.md).
+The same in one table, with all numbers: [TESTS.md](TESTS.md).
 
 ## One structure behind them
 
@@ -74,13 +93,15 @@ The other tests are built in the same way: many pieces that are easy alone, and 
 
 This is also the question for a language model or a neural network: does it see the structure, or only the numbers? A plan or a set of prices may come from any method. The judge treats them alike. [learning](learning) has a small network that sets the prices of the tunnel in 2 milliseconds: on 50 new days its plans are 0.17% above the best value and its lower bounds 0.14% below.
 
-## How far is each test solved?
+## How high do the lower bounds reach?
 
-![For each test the simple plan, the best known plan and the lower bound; only the light at Rural Road and Southern Avenue has a gap, 46.6%](pictures/gaps.png)
+![For each test the lower bound from the linear program, from general solvers in one minute, and from our best effort, as a share of the best known plan](pictures/bounds.png)
 
-**Gap** = (best plan − best lower bound) / best plan. It needs no perfect solution: it says how far the plan can be from the best possible value at most. Blue is what a plan really costs. If the lower bound meets it, the test is solved.
+A plan is a claim: "this is possible". A lower bound is the other half: "nothing better than this is possible". Papers often give only the first. The picture shows the second, with three levels of effort: the linear program, where every solver starts; the best of five general solvers after one minute; and the best that we could do with programs made for the structure.
 
-One traffic light with eight phases is open. Most of the others are closed, but not by everybody: in one minute, general solvers close 8 of these 18. The others need more time, or a program that uses the structure.
+**Gap** = (best plan − best lower bound) / best plan. It needs no perfect solution: it says how far the plan can be from the best possible value at most. For the traffic lights the linear program reaches only 3% of the value, so nearly all the work is in the bound. One light with eight phases is still open: 46.6%.
+
+The same effort on the side of the plans, ten open programs with one minute each:
 
 ![Eighteen tests, ten open programs, one minute each: who closes a test, who finds a plan, who finds none](results/open_programs.png)
 
@@ -90,14 +111,37 @@ More: [all runs](results/OPEN_PROGRAMS.md), [four levels of difficulty](LEVELS.m
 
 ![World map: 19 tests in the United States, the cities whose timetables we solved with the same program, and more than two thousand public timetables in the same form](pictures/world.png)
 
-The 19 tests come from the United States. The form does not: 2,665 active public timetables with a known place are listed in the [Mobility Database](https://mobilitydatabase.org) (1 January 2027), and one line turns any of them into a test and solves it.
+The 19 tests come from the United States. The form does not stop there: 2,665 active public timetables with a known place are listed in the [Mobility Database](https://mobilitydatabase.org) (1 January 2027), and one line turns any of them into a test and solves it.
 
 ```bash
 python grade.py city my_feed.zip my-city
 ```
 
-<!-- cities -->
-<!-- end cities -->
+<!-- cities: written by grade.py build -->
+We have done it for 64 timetables in 16 places, 139,168 trips in all. Each time the question is: how few vehicles can run this day? Each time the program finds the fewest and proves it. The largest bus timetable of each place:
+
+| Place | Operator | Day | Trips | Without empty runs | Fewest buses, proven |
+| --- | --- | --- | --- | --- | --- |
+| Tokyo | Toei | 2027-01-13 | 15,043 | 1,043 | **878** |
+| Barcelona | AMB | 2027-01-13 | 12,637 | 1,959 | **608** |
+| Seattle | King County Metro | 2023-12-06 | 11,218 | 1,455 | **700** |
+| Toulouse | Tisséo | 2027-01-13 | 9,360 | 618 | **515** |
+| Vilnius | Vilnius Transport | 2027-01-13 | 9,027 | 516 | **392** |
+| Atlanta | MARTA | 2021-10-13 | 8,216 | 423 | **372** |
+| San Francisco Bay Area | SFMTA | 2024-01-17 | 8,006 | 533 | **422** |
+| Tallinn | TLT | 2027-01-13 | 7,535 | 545 | **372** |
+| Nantes | Naolib | 2027-01-13 | 7,269 | 501 | **416** |
+| Lille | ilévia | 2027-01-13 | 6,663 | 873 | **477** |
+| Krakow | ZTP | 2027-01-06 | 5,375 | 243 | **212** |
+| Honolulu | TheBus | 2027-01-13 | 5,044 | 477 | **324** |
+| Strasbourg | CTS | 2027-01-13 | 4,355 | 276 | **236** |
+| Wellington | Metlink | 2027-01-13 | 3,731 | 507 | **297** |
+| Washington DC | Annapolis | 2020-01-29 | 250 | 12 | **11** |
+
+![Trips and fewest vehicles of all timetables, on a log scale](pictures/cities.png)
+
+The rules are simple: a bus may change lines and drive empty between terminals, and it knows no depot, no charging and no break. So these numbers are a floor and no advice, and they do not say how many buses an operator has. All of them: [results/cities.csv](results/cities.csv). The timetables stay with their owners.
+<!-- end of cities -->
 
 ## Nine modes, six decisions
 
@@ -112,7 +156,7 @@ Which of these questions do researchers ask, and how do they solve them? [TransM
 ```bash
 git clone https://github.com/asu-trans-ai-lab/SchedulingNet.git
 cd SchedulingNet
-python grade.py simple                                       # grades the simple plan of every test
+python grade.py simple                                       # does it work here? grades the example answers
 python grade.py metro-05-time-station my_answer.csv          # grades your plan
 python grade.py replay metro-05-time-station my_answer.csv   # what happens in it, event by event
 python replicate.py --quick                                  # grades all stored plans and proofs again, about a minute

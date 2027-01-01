@@ -84,7 +84,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
 <header class="top wrap">
   <h1>SchedulingNet</h1>
   <p>Scheduling questions from real timetables, streets, railways and airports, and a judge that counts every answer again.</p>
-  <nav aria-label="On this page"><a href="#tests">Tests</a><a href="#structure">One structure</a><a href="#solved">How far solved</a><a href="#world">World map</a><a href="#grid">Modes and decisions</a><a href="#part">Take part</a><a href="https://github.com/asu-trans-ai-lab/SchedulingNet">GitHub</a></nav>
+  <nav aria-label="On this page"><a href="#goals">Goals</a><a href="#names">Names</a><a href="#tests">Tests</a><a href="#structure">One structure</a><a href="#solved">Lower bounds</a><a href="#world">World map</a><a href="#grid">Modes and decisions</a><a href="#part">Take part</a><a href="https://github.com/asu-trans-ai-lab/SchedulingNet">GitHub</a></nav>
 </header>
 
 <main>
@@ -92,7 +92,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
   <div class="replay" aria-label="Replay of a plan">
     <div class="bar">
       <h3 style="flex:1 1 260px">32 trains share one line of 238 miles</h3>
-      <div class="seg" role="group" aria-label="Which plan"><button id="p-simple" aria-pressed="false">Simple plan</button><button id="p-best" aria-pressed="true">Best plan</button></div>
+      <div class="seg" role="group" aria-label="Which plan"><button id="p-simple" aria-pressed="false">One minute of search</button><button id="p-best" aria-pressed="true">Best plan, proven</button></div>
     </div>
     <div class="read"><div><b id="r-time">0:00</b><span>hours</span></div><div><b id="r-on">0</b><span>trains on the line</span></div><div><b id="r-wait">0</b><span>minutes waited</span></div></div>
     <canvas id="line" role="img" aria-label="Space-time picture of all trains; orange marks show where a train waits for another one"></canvas>
@@ -101,9 +101,25 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
   <p class="lead" style="color:var(--soft);font-size:16px;padding-bottom:40px">The line runs near Clovis, New Mexico. Its tracks and passing places are real, the trains and their times are made up. A train going up and a train going down can pass only where there is a second track. Orange: one waits for another.</p>
 </div>
 
+<section id="goals"><div class="wrap">
+  <h2>What we are after</h2>
+  <p><a href="https://doi.org/10.1109/CVPR.2009.5206848">ImageNet</a> gave computer vision one shared set of pictures, sorted in a hierarchy of names, and with it one way to compare. This is a small effort in the same direction, with a long-term goal.</p>
+  <div class="two">
+    <div><h3>1. One shared set, sorted in a hierarchy</h3><p>Real networks, named by place, mode and decision, so that a method made for one city can be tried in another.</p></div>
+    <div><h3>2. Two sides for every question</h3><p>A plan, and a lower bound that says how good any plan can be. What is open stays marked as open.</p></div>
+    <div><h3>3. One ground for all methods</h3><p>Solvers, dynamic programming, reinforcement learning and language models hand in under the same rules.</p></div>
+  </div>
+</div></section>
+
+<section id="names"><div class="wrap">
+  <h2>How a test is named</h2>
+  <p>The place follows Google's S2 squares: a square is cut into four, each of them into four again. Then come the mode and the decision, the size, and a count.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/names.png" alt="The number 4001013-T05-5-01 taken apart"></div></figure>
+</div></section>
+
 <section id="tests"><div class="wrap">
-  <h2>19 tests, drawn from their best plans</h2>
-  <p>A test is one folder: the question on one page, small tables, and a simple plan to beat. Every picture comes from the real tables. Choose one to see its numbers.</p>
+  <h2><span id="count"></span> tests, drawn from their best plans</h2>
+  <p>A test is one folder: the question on one page, small tables, and an example of an answer. Every picture comes from the real tables. Choose one to see its numbers.</p>
   <div class="chips" id="chips" role="group" aria-label="Filter"></div>
   <div class="cards" id="cards"></div>
 </div></section>
@@ -124,9 +140,10 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
 </div></section>
 
 <section id="solved"><div class="wrap">
-  <h2>How far is each test solved?</h2>
-  <p>Gap = (best plan − best lower bound) / best plan. It says how far the plan can be from the best possible value at most. If the lower bound meets the plan, the test is solved. One traffic light is open.</p>
-  <figure><div class="scroll"><img class="wide" src="pictures/gaps.png" alt="Simple plan, best known plan and lower bound of 18 tests"></div></figure>
+  <h2>How high do the lower bounds reach?</h2>
+  <p>A plan says: this is possible. A lower bound says: nothing better than this is possible. Three levels of effort: the linear program, the best of five general solvers after one minute, and programs made for the structure.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/bounds.png" alt="Lower bounds of 18 tests as a share of the best known plan"></div>
+  <figcaption>Gap = (best plan − best lower bound) / best plan. One traffic light with eight phases is open: 46.6%.</figcaption></figure>
 </div></section>
 
 <section id="world"><div class="wrap">
@@ -192,9 +209,9 @@ $('play').onclick=()=>go(!on);$('time').oninput=e=>{go(false);now=+e.target.valu
 for(const k of['simple','best'])$('p-'+k).onclick=()=>{who=k;$('p-simple').setAttribute('aria-pressed',k==='simple');$('p-best').setAttribute('aria-pressed',k==='best');draw()};
 new ResizeObserver(draw).observe(c);if(matchMedia('(prefers-reduced-motion:reduce)').matches){now=T;draw()}else{now=T*.42;draw();go(true)}})();
 /* tests */
-(()=>{const groups=['All',...new Set(D.tests.map(t=>t.group))];let pick='All';
+(()=>{$('count').textContent=D.tests.length;const groups=['All',...new Set(D.tests.map(t=>t.group))];let pick='All';
 function show(){$('cards').replaceChildren(...D.tests.filter(t=>pick==='All'||t.group===pick).map(t=>{const b=document.createElement('button');b.className='card';b.innerHTML=`<span class="pic"><img src="pictures/${t.name}.png" alt="" loading="lazy" width="1600" height="900"></span><span class="q"></span><span class="m"></span><span class="tag${t.open?' open':''}"></span>`;b.querySelector('.q').textContent=t.question;b.querySelector('.m').textContent=t.place+' · '+t.size;b.querySelector('.tag').textContent=t.word;b.onclick=()=>open(t);return b}))}
-function open(t){$('b-q').textContent=t.question;$('b-s').textContent=t.place+' · '+t.size+' · number '+t.number;$('b-i').src=`pictures/${t.name}.png`;$('b-i').alt='The best stored plan';$('b-n').innerHTML='';for(const[a,b]of[['simple plan',t.simple],['best known plan',t.best],['lower bound',t.low],['gap',t.best?(100*(t.best-t.low)/t.best).toFixed(1).replace('0.0','0')+'%':null]]){const d=document.createElement('div');d.innerHTML='<b></b><span></span>';d.firstChild.textContent=typeof b==='string'?b:fmt(b);d.lastChild.textContent=a;$('b-n').append(d)}$('b-t').textContent='The value counts '+t.value+'. Smaller is better. Status: '+t.status+'.';$('b-c').textContent=`python grade.py ${t.name} my_answer.csv`;$('b-l').href='https://github.com/asu-trans-ai-lab/SchedulingNet/tree/main/tests/'+t.name;$('box').showModal()}
+function open(t){$('b-q').textContent=t.question;$('b-s').textContent=t.place+' · '+t.size+' · number '+t.number;$('b-i').src=`pictures/${t.name}.png`;$('b-i').alt='The best stored plan';$('b-n').innerHTML='';for(const[a,b]of[['best known plan',t.best],['lower bound',t.low],['gap',t.best?(100*(t.best-t.low)/t.best).toFixed(1).replace('0.0','0')+'%':null]]){const d=document.createElement('div');d.innerHTML='<b></b><span></span>';d.firstChild.textContent=typeof b==='string'?b:fmt(b);d.lastChild.textContent=a;$('b-n').append(d)}$('b-t').textContent='The value counts '+t.value+'. Smaller is better. Status: '+t.status+'.';$('b-c').textContent=`python grade.py ${t.name} my_answer.csv`;$('b-l').href='https://github.com/asu-trans-ai-lab/SchedulingNet/tree/main/tests/'+t.name;$('box').showModal()}
 $('b-x').onclick=()=>$('box').close();$('box').onclick=e=>{if(e.target===$('box'))$('box').close()};
 $('chips').append(...groups.map(g=>{const b=document.createElement('button');const n=g==='All'?D.tests.length:D.tests.filter(t=>t.group===g).length;b.textContent=`${g} ${n}`;b.setAttribute('aria-pressed',g===pick);b.onclick=()=>{pick=g;[...$('chips').children].forEach(c=>c.setAttribute('aria-pressed',c===b));show()};return b}));show()})();
 /* cities */
@@ -203,9 +220,9 @@ $('cityhead').textContent=`How few vehicles can run a day? ${C.length} timetable
 const W=1000,H=520,l=62,b=48,lx=v=>l+(W-l-16)*(Math.log10(v)-.8)/(4.75-.8),ly=v=>H-b-(H-b-14)*(Math.log10(v)-.1)/(3.55-.1),hue={bus:'#257de0',trolleybus:'#257de0',ferry:'#00b894'};
 let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Trips against fewest vehicles, both on a log scale">`;for(const v of[10,100,1000,10000])s+=`<line x1="${lx(v)}" x2="${lx(v)}" y1="14" y2="${H-b}" stroke="#e7e7e7"/><text x="${lx(v)}" y="${H-b+22}" text-anchor="middle">${v.toLocaleString('en-US')}</text>`;for(const v of[10,100,1000])s+=`<line x1="${l}" x2="${W-16}" y1="${ly(v)}" y2="${ly(v)}" stroke="#e7e7e7"/><text x="${l-10}" y="${ly(v)+5}" text-anchor="end">${v.toLocaleString('en-US')}</text>`;
 s+=`<text x="${W-16}" y="${H-4}" text-anchor="end">trips in the day</text><text x="${l}" y="10">fewest vehicles</text>`;C.forEach((c,i)=>{s+=`<circle cx="${lx(c.trips)}" cy="${ly(c.vehicles)}" r="8.5" fill="${hue[c.kind]||'#f47230'}" stroke="#fff" stroke-width="1.5" data-i="${i}"/>`});s+='</svg>';$('chart').insertAdjacentHTML('afterbegin',s);const g=$('chart').querySelector('svg');g.style.font='17px Inter,system-ui,sans-serif';g.querySelectorAll('text').forEach(t=>t.setAttribute('fill','#5c6570'));
-const near=e=>{const r=g.getBoundingClientRect(),k=W/r.width,mx=(e.clientX-r.left)*k,my=(e.clientY-r.top)*k;let m=1e9,w=null;C.forEach(c=>{const d=Math.hypot(lx(c.trips)-mx,ly(c.vehicles)-my);if(d<m){m=d;w=c}});if(m>60){$('tip').style.opacity=0;return}$('tip').innerHTML='';$('tip').append(`${w.city}, ${w.operator}, ${w.kind}`,document.createElement('br'),`${fmt(w.trips)} trips, ${fmt(w.vehicles)} vehicles; simple plan ${fmt(w.simple)}`);const p=lx(w.trips)/k;$('tip').style.left=Math.max(120,Math.min(r.width-120,p))+'px';$('tip').style.top=ly(w.vehicles)/k+'px';$('tip').style.opacity=1};
+const near=e=>{const r=g.getBoundingClientRect(),k=W/r.width,mx=(e.clientX-r.left)*k,my=(e.clientY-r.top)*k;let m=1e9,w=null;C.forEach(c=>{const d=Math.hypot(lx(c.trips)-mx,ly(c.vehicles)-my);if(d<m){m=d;w=c}});if(m>60){$('tip').style.opacity=0;return}$('tip').innerHTML='';$('tip').append(`${w.city}, ${w.operator}, ${w.kind}`,document.createElement('br'),`${fmt(w.trips)} trips, ${fmt(w.vehicles)} vehicles; without empty runs ${fmt(w.simple)}`);const p=lx(w.trips)/k;$('tip').style.left=Math.max(120,Math.min(r.width-120,p))+'px';$('tip').style.top=ly(w.vehicles)/k+'px';$('tip').style.opacity=1};
 g.addEventListener('pointermove',near);g.addEventListener('pointerdown',near);g.addEventListener('pointerleave',()=>$('tip').style.opacity=0);
-$('citytable').innerHTML='<thead><tr><th>City</th><th>Operator</th><th>Kind</th><th>Day</th><th class="n">Trips</th><th class="n">Simple plan</th><th class="n">Fewest vehicles, proven</th></tr></thead>';const tb=document.createElement('tbody');for(const c of[...C].sort((a,b)=>b.trips-a.trips)){const tr=document.createElement('tr');for(const[v,n]of[[c.city],[c.operator],[c.kind],[c.day],[fmt(c.trips),1],[fmt(c.simple),1],[fmt(c.vehicles),1]]){const td=document.createElement('td');td.textContent=v;if(n)td.className='n';tr.append(td)}tb.append(tr)}$('citytable').append(tb)})();
+$('citytable').innerHTML='<thead><tr><th>City</th><th>Operator</th><th>Kind</th><th>Day</th><th class="n">Trips</th><th class="n">Without empty runs</th><th class="n">Fewest vehicles, proven</th></tr></thead>';const tb=document.createElement('tbody');for(const c of[...C].sort((a,b)=>b.trips-a.trips)){const tr=document.createElement('tr');for(const[v,n]of[[c.city],[c.operator],[c.kind],[c.day],[fmt(c.trips),1],[fmt(c.simple),1],[fmt(c.vehicles),1]]){const td=document.createElement('td');td.textContent=v;if(n)td.className='n';tr.append(td)}tb.append(tr)}$('citytable').append(tb)})();
 </script>
 </body>
 </html>

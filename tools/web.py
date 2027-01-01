@@ -24,7 +24,7 @@ def line():
     place = {r["place"]: r for r in rows(folder / "place.csv")}
     blocks, run = rows(folder / "block.csv"), {(r["block"], r["speed"]): int(r["minutes"]) for r in rows(folder / "minutes.csv")}
     plans, total = {}, {}
-    for kind, path in (("simple", folder / "simple.csv"), ("best", ROOT / "results" / "answers" / f"{LINE}--train-runs.csv")):
+    for kind, path in (("simple", ROOT / "results" / "answers" / f"{LINE}--example-heuristic.csv"), ("best", ROOT / "results" / "answers" / f"{LINE}--train-runs.csv")):
         enter, plans[kind], total[kind] = {(r["train"], r["block"]): int(r["minute"]) for r in rows(path)}, [], 0
         for tr in rows(folder / "train.csv"):
             out, now = tr["direction"] == "out", int(tr["ready_minute"])

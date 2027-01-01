@@ -195,6 +195,19 @@ def gallery(tests):
     return "<table>\n" + "".join("<tr>\n" + "".join(cells[i:i + 3]) + "</tr>\n" for i in range(0, len(cells), 3)) + "</table>\n"
 
 
+def cities():
+    """the largest bus timetable of each place, from results/cities.csv"""
+    with open(ROOT / "results" / "cities.csv", newline="", encoding="utf-8") as f:
+        rows = [{k: int(v) if k in ("trips", "simple", "vehicles") else v for k, v in r.items()} for r in csv.DictReader(f)]
+    best = {}
+    for r in sorted(rows, key=lambda r: -r["trips"]):
+        if r["kind"] == "bus":
+            best.setdefault(r["city"], r)
+    text = f"We have done it for {len(rows)} timetables in {len({r['city'] for r in rows})} places, {sum(r['trips'] for r in rows):,} trips in all. Each time the question is: how few vehicles can run this day? Each time the program finds the fewest and proves it. The largest bus timetable of each place:\n\n"
+    text += grid(("Place", "Operator", "Day", "Trips", "Without empty runs", "Fewest buses, proven"), [(r["city"], r["operator"], r["day"], num(r["trips"]), num(r["simple"]), f"**{num(r['vehicles'])}**") for r in best.values()])
+    return text + "\n![Trips and fewest vehicles of all timetables, on a log scale](pictures/cities.png)\n\nThe rules are simple: a bus may change lines and drive empty between terminals, and it knows no depot, no charging and no break. So these numbers are a floor and no advice, and they do not say how many buses an operator has. All of them: [results/cities.csv](results/cities.csv). The timetables stay with their owners.\n"
+
+
 def written():
     """-> {path: text} of every page that is written from JSON"""
     tests, rs = core.tests(), results()
@@ -212,11 +225,16 @@ def written():
     front, begin, end = (ROOT / "README.md").read_text(encoding="utf-8"), "<!-- gallery: written by grade.py build -->\n", "<!-- end -->"
     if begin in front:
         a, rest = front.split(begin, 1)
-        out[ROOT / "README.md"] = a + begin + gallery(cat["tests"]) + end + rest.split(end, 1)[1]
+        front = a + begin + gallery(cat["tests"]) + end + rest.split(end, 1)[1]
+    begin, stop = "<!-- cities: written by grade.py build -->\n", "<!-- end of cities -->"
+    if begin in front and (ROOT / "results" / "cities.csv").exists():
+        a, rest = front.split(begin, 1)
+        front = a + begin + cities() + stop + rest.split(stop, 1)[1]
+    out[ROOT / "README.md"] = front
     front, begin = (ROOT / "TESTS.md").read_text(encoding="utf-8"), "<!-- tests: written by grade.py build -->\n"
     if begin in front:
         a, rest = front.split(begin, 1)
-        out[ROOT / "TESTS.md"] = a + begin + grid(("Number", "Test", "Question", "Size", "Simple answer", "Best known", "Lower bound", "Status"),
+        out[ROOT / "TESTS.md"] = a + begin + grid(("Number", "Test", "Question", "Size", "Example answer", "Best known", "Lower bound", "Status"),
                                                   [(f"`{c['number']}`", f"[{c['name']}](tests/{c['name']})", c["question"], c["size"], num(c["simple"]), num(c["best"]), num(max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)), c["status"]) for c in cat["tests"]]) + end + rest.split(end, 1)[1]
     return out
 

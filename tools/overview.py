@@ -21,7 +21,7 @@ SHORT = {"airport-gates-san-francisco": "gates, San Francisco", "bus-15-vehicle-
 def scores():
     """test -> simple, best, bound, from the table in README or GUIDE that grade.py writes"""
     out = {}
-    for file in ("README.md", "TESTS.md"):
+    for file in ("TESTS.md",):
         if (ROOT / file).is_file():
             for m in re.finditer(r"^\|[^|]*\| \[([a-z0-9-]+)\]\([^)]*\) \|[^|]*\|[^|]*\| ([\d,.]+) \| ([\d,.]+|-) \| ([\d,.]+) \|", (ROOT / file).read_text(encoding="utf-8"), re.M):
                 if m[3] != "-":
@@ -147,34 +147,100 @@ def structure():
     save(fig, "structure", 200)
 
 
-def gaps():
-    found = scores()
-    names = sorted(found, key=lambda n: (found[n][1] - found[n][2], found[n][0] / found[n][1]))
-    fig, ax = plt.subplots(figsize=(11.5, 7.4), layout="constrained")
-    for y, n in enumerate(names):
-        simple, best, low = found[n]
-        ax.plot([100 * low / best, 100 * simple / best], [y, y], color="#dfe3e8", lw=5, solid_capstyle="round", zorder=1)
-        ax.scatter(100 * simple / best, y, s=95, facecolor="white", edgecolor=SOFT, lw=2, zorder=3)
-        if low < best:
-            ax.plot([100 * low / best, 100], [y, y], color=ORANGE, lw=5, zorder=2)
-            ax.scatter(100 * low / best, y, s=110, marker="|", color=ORANGE, lw=4, zorder=4)
-            ax.text(100 * (low / best) ** .5, y - .3, f"gap {100 * (best - low) / best:.1f}%", ha="center", va="bottom", color=INK, fontsize=14)
-        ax.scatter(100, y, s=125, color=BLUE, zorder=5)
-        ax.text(100 * simple / best * 1.06, y, f"+{100 * (simple - best) / best:,.0f}%" if simple / best > 1.005 else "+<1%", va="center", color=SOFT, fontsize=13)
-    ax.set_xscale("log")
-    ax.set_xticks([50, 100, 200, 500, 1000], ["50", "100", "200", "500", "1000"])
-    ax.minorticks_off()
-    ax.set_xlim(44, 2100)
-    ax.set_yticks(range(len(names)), [SHORT[n] for n in names], color=INK)
-    ax.set_ylim(len(names) - .4, -1.1)
-    ax.axvline(100, color="#cce3fd", lw=2, zorder=0)
+def bounds():
+    """how high the lower bounds reach: linear program, general solvers in one minute, best effort"""
+    linear = {r["test"]: r["linear_gap_percent"] for r in table(ROOT / "results/passport.csv")}
+    minute = defaultdict(float)
+    for r in table(ROOT / "results/open_programs.csv"):
+        if r["program"] in ("highs", "scip", "cbc", "glpk", "cpsat") and r["lower_bound"] != "":
+            minute[r["test"]] = max(minute[r["test"]], r["lower_bound"])
+    rows = []
+    for c in catalog["tests"]:
+        low = max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)
+        if c["best"] and low is not None and c["name"] in SHORT:
+            lp = linear.get(c["name"], "")
+            rows.append((100 * low / c["best"], min(100, 100 * minute[c["name"]] / c["best"]), None if lp == "" or c["name"] == "rail-23-crew-boston" else 100 - lp, c["name"]))
+    rows.sort(key=lambda r: (-r[0], -r[1], -(r[2] if r[2] is not None else r[1])))
+    fig, ax = plt.subplots(figsize=(11.5, 7.6), layout="constrained")
+    for y, (best, one, lp, n) in enumerate(rows):
+        ax.plot([0, 100], [y, y], color="#eef1f4", lw=9, solid_capstyle="butt", zorder=1)
+        ax.plot([0, best], [y, y], color="#cce3fd", lw=9, solid_capstyle="butt", zorder=2)
+        if best < 99.9:
+            ax.plot([best, 100], [y, y], color=ORANGE, lw=9, solid_capstyle="butt", zorder=2)
+            ax.text((best + 100) / 2, y - .36, f"gap {100 - best:.1f}%", ha="center", va="bottom", fontsize=14, color=INK)
+        if lp is not None:
+            ax.scatter(lp, y, s=105, marker="D", facecolor="white", edgecolor="#5c6570", lw=1.8, zorder=4)
+        if n != "rail-23-crew-boston":                                   # its model file holds only some of the days, so a solver cannot prove anything for all of them
+            ax.scatter(one, y, s=105, marker="o", facecolor="#84b9f3", edgecolor="white", lw=1.2, zorder=5)
+        ax.scatter(best, y, s=330, marker="|", color="#0e3d7e", lw=4, zorder=6)
+    ax.set_yticks(range(len(rows)), [SHORT[r[3]] for r in rows], color=INK)
+    ax.set_ylim(len(rows) - .4, -1.9)
+    ax.set_xlim(-1.5, 103)
+    ax.set_xticks([0, 25, 50, 75, 100], ["0", "25%", "50%", "75%", "the best plan"])
     ax.spines["left"].set_visible(False)
-    ax.set_xlabel("value of the plan, best known plan = 100 (each step to the right doubles)")
-    ax.scatter([], [], s=125, color=BLUE, label="best known plan")
-    ax.scatter([], [], s=95, facecolor="white", edgecolor=SOFT, lw=2, label="simple plan to start from")
-    ax.plot([], [], color=ORANGE, lw=5, label="still open: lower bound to best plan")
-    ax.legend(frameon=False, loc="upper right", fontsize=14)
-    save(fig, "gaps")
+    ax.set_xlabel("lower bound, as a share of the best known plan")
+    ax.scatter([], [], s=105, marker="D", facecolor="white", edgecolor="#5c6570", lw=1.8, label="linear program")
+    ax.scatter([], [], s=105, color="#84b9f3", label="general solvers, one minute")
+    ax.scatter([], [], s=330, marker="|", color="#0e3d7e", lw=4, label="best effort so far")
+    ax.legend(frameon=False, loc="upper left", ncols=3, fontsize=14, bbox_to_anchor=(0, 1.0), columnspacing=1.6)
+    save(fig, "bounds")
+
+
+def corners(digits):
+    """corners of an S2 square, given by its digits: first the side of the globe, then 0 to 3 for each level"""
+    side, turn, i, j = int(digits[0]), int(digits[0]) & 1, 0, 0
+    for d in map(int, digits[1:]):
+        step = ((0, 1, 3, 2), (0, 3, 1, 2), (2, 3, 1, 0), (2, 1, 3, 0))[turn].index(d)
+        i, j = i << 1 | step >> 1, j << 1 | step & 1
+        turn ^= (1, 0, 0, 3)[d]
+    n = 1 << len(digits) - 1
+    out = []
+    for (a, b), (c, d) in zip(((0, 0), (1, 0), (1, 1), (0, 1)), ((1, 0), (1, 1), (0, 1), (0, 0))):
+        for k in range(24):
+            s_, t_ = (i + a + (c - a) * k / 24) / n, (j + b + (d - b) * k / 24) / n
+            u, v = (((4 * w * w - 1) / 3 if w >= .5 else (1 - 4 * (1 - w) ** 2) / 3) for w in (s_, t_))
+            x, y, z = ((1, u, v), (-u, 1, v), (-u, -v, 1), (-1, -v, -u), (v, -1, -u), (v, u, -1))[side]
+            out.append((math.degrees(math.atan2(y, x)), math.degrees(math.atan2(z, math.hypot(x, y)))))
+    return out
+
+
+def names():
+    """the address of a test: S2 squares inside each other, then mode, decision and width"""
+    fig, (a, b) = plt.subplots(1, 2, figsize=(13.2, 6.3), layout="constrained", width_ratios=[1.12, 1])
+    for ring in json.loads((ROOT / "tools/maps/land.json").read_text()):
+        if not any(abs(p[0] - q[0]) > 180 for p, q in zip(ring, ring[1:])):
+            a.add_patch(Polygon(ring, facecolor="#eff1f3", edgecolor="none"))
+    for ring in json.loads((ROOT / "tools/maps/states.json").read_text()):
+        a.add_patch(Polygon(ring, facecolor="none", edgecolor="#d8dde2", lw=.7))
+    for k, (digits, (x, y)) in enumerate({"40": (-91.5, 43.6), "400": (-113.6, 23.5), "4001": (-123.4, 32.4), "40010": (-139, 45.6), "4001013": (-139, 41.2)}.items()):
+        a.add_patch(Polygon(corners(digits), facecolor=BLUE, alpha=.06 + .06 * k, edgecolor="none", zorder=2))
+        a.add_patch(Polygon(corners(digits), facecolor="none", edgecolor="#0e3d7e", lw=(2.4, 2.1, 1.8, 1.5, 1.8)[k], zorder=3))
+        a.text(x, y, digits, fontsize=16, fontweight="bold", color="#0e3d7e", ha="left" if k > 1 else "right", va="center", zorder=6)
+    a.plot([-130.6, -121.2], [45.2, 40.6], color="#0e3d7e", lw=1, zorder=5)
+    a.plot([-127.6, -122.6], [40.8, 37.9], color="#0e3d7e", lw=1, zorder=5)
+    for digits, (x, y), name in (("4032111", (-110.2, 31.2), "4032111 Tempe"), ("410330", (-69.3, 45.6), "410330 Boston")):
+        a.add_patch(Polygon(corners(digits), facecolor=ORANGE, alpha=.35, edgecolor="#c2540f", lw=1.6, zorder=4))
+        a.text(x, y, name, fontsize=13, color="#8f3a06", ha="right" if "Boston" in name else "left", va="center", fontweight="bold", zorder=6)
+    a.set_xlim(-140, -64)
+    a.set_ylim(16, 60)
+    a.set_aspect(1.28)
+    a.axis("off")
+    b.axis("off")
+    b.set_xlim(0, 100)
+    b.set_ylim(0, 100)
+    parts = [("4001013", 0, BLUE, "place, by Google's S2 squares", "San Francisco. Every further digit is\none quarter of the square before."), ("T05", 38, GREEN, "mode and decision", "city transit, timetable at one place"), ("5", 62, VIOLET, "size", "ten thousands of columns"), ("01", 76, "#b8460b", "count", "the first of its kind here")]
+    for text, x, hue, _, _ in parts:
+        b.text(x, 93, text, fontsize=31, fontweight="bold", color=hue, va="center")
+    for x in (34, 58.5, 71.5):
+        b.text(x, 93, "-", fontsize=31, color=SOFT, va="center")
+    for k, (text, _, hue, head, says) in enumerate(parts):
+        y = (78, 60, 46, 34)[k]
+        b.add_patch(Rectangle((0, y - 3), 1.2, 7 + 3 * (k == 0), color=hue, lw=0))
+        b.text(4, y + 3, head, fontsize=17, fontweight="bold", va="center")
+        b.text(4, y - 2.2 - 1.6 * (k == 0), says, fontsize=14.5, color=SOFT, va="center", linespacing=1.25)
+    b.text(0, 21, "T  city transit    R  passenger rail    F  freight rail    A  air    C  road\nD  on demand    L  trucks    S  sea    E  robots    X  between modes", fontsize=13, color=INK, va="center", linespacing=1.6)
+    b.text(0, 7, "who goes where,  timetable,  track or gate,  vehicles,  control,  crews\neach at one place, on a line, in a network, or in a region", fontsize=13, color=INK, va="center", linespacing=1.6)
+    save(fig, "names")
 
 
 GRID_COLUMNS = ["who goes where", "timetable", "track or gate", "vehicles", "control", "drivers and crews"]
@@ -228,13 +294,10 @@ def cities():
     ax.set_axisbelow(True)
     ax.set_xlabel("trips in the timetable of one Wednesday")
     ax.set_ylabel("fewest vehicles, proven")
-    big = sorted((r for r in rows if r["kind"] == "bus"), key=lambda r: -r["trips"])
-    seen = set()
-    for r in big:
-        if r["city"] not in seen and len(seen) < 9:
-            seen.add(r["city"])
-            up = len(seen) % 2
-            ax.annotate(r["city"], (r["trips"], r["vehicles"]), xytext=(-9, 7) if up else (9, -5), textcoords="offset points", ha="right" if up else "left", va="bottom" if up else "top", fontsize=12.5, color=INK, zorder=5)
+    for place, shift, ha in (("Tokyo", (-9, 6), "right"), ("Barcelona", (9, -9), "left"), ("Honolulu", (9, -10), "left"), ("Wellington", (-9, 6), "right")):
+        big = max((r for r in rows if r["city"] == place and r["kind"] == "bus"), key=lambda r: r["trips"], default=None)
+        if big:
+            ax.annotate(place, (big["trips"], big["vehicles"]), xytext=shift, textcoords="offset points", ha=ha, va="center", fontsize=14, color=INK, zorder=5)
     for hue, text in ((BLUE, "buses"), (ORANGE, "trains and trams"), (AQUA, "ferries")):
         ax.scatter([], [], s=90, color=hue, label=text)
     ax.legend(frameon=False, loc="upper left")
@@ -303,7 +366,7 @@ def banner():
     save(fig, "banner")
 
 
-PARTS = {"banner": banner, "world": world, "structure": structure, "gaps": gaps, "grid": grid, "cities": cities}
+PARTS = {"banner": banner, "world": world, "structure": structure, "bounds": bounds, "names": names, "grid": grid, "cities": cities}
 
 if __name__ == "__main__":
     for part in sys.argv[1:] or PARTS:

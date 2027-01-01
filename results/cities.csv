@@ -1,0 +1,65 @@
+city,operator,kind,day,trips,simple,vehicles,value,lower_bound,lat,lon
+Atlanta,Atlanta Streetcar,tram,2017-09-20,137,2,2,2000,2000,33.75,-84.39
+Atlanta,CobbLinc,bus,2021-10-20,575,61,54,54079,54079,33.75,-84.39
+Atlanta,GRTA Xpress,bus,2021-10-13,197,145,98,98225,98225,33.75,-84.39
+Atlanta,Gwinnett County Transit,bus,2021-08-11,423,71,50,50914,50914,33.75,-84.39
+Atlanta,MARTA,bus,2021-10-13,8216,423,372,373994,373994,33.75,-84.39
+Atlanta,MARTA,metro,2021-10-13,603,21,21,21000,21000,33.75,-84.39
+Atlanta,MARTA,tram,2021-10-13,118,2,2,2000,2000,33.75,-84.39
+Barcelona,AMB,bus,2027-01-13,12637,1959,608,612898,612898,41.39,2.17
+Honolulu,TheBus,bus,2027-01-13,5044,477,324,325478,325478,21.31,-157.86
+Krakow,ZTP,bus,2027-01-06,5375,243,212,212862,212862,50.06,19.94
+Lille,ilévia,bus,2027-01-13,6663,873,477,481043,481043,50.63,3.06
+Nantes,Naolib,bus,2027-01-13,7269,501,416,416684,416684,47.22,-1.55
+Phoenix,Valley Metro,tram,2023-11-22,281,20,18,18031,18031,33.45,-112.07
+San Francisco Bay Area,AC Transit,bus,2024-01-10,5472,539,322,328313,328313,37.77,-122.27
+San Francisco Bay Area,ACE,rail,2021-10-20,8,4,4,4000,4000,37.77,-122.27
+San Francisco Bay Area,BART,metro,2024-01-10,1005,57,57,57000,57000,37.77,-122.27
+San Francisco Bay Area,Caltrain,rail,2024-01-31,104,17,17,17000,17000,37.77,-122.27
+San Francisco Bay Area,Capitol Corridor,bus,2024-04-03,33,9,6,6145,6145,37.77,-122.27
+San Francisco Bay Area,Capitol Corridor,rail,2024-04-03,24,7,7,7000,7000,37.77,-122.27
+San Francisco Bay Area,Commute.org,bus,2024-04-10,322,64,29,29362,29362,37.77,-122.27
+San Francisco Bay Area,County Connection,bus,2024-02-28,915,88,63,63479,63479,37.77,-122.27
+San Francisco Bay Area,Dumbarton Express,bus,2024-01-17,89,9,8,8081,8081,37.77,-122.27
+San Francisco Bay Area,Emery Go-Round,bus,2023-01-18,133,8,7,7004,7004,37.77,-122.27
+San Francisco Bay Area,FAST,bus,2023-12-20,185,9,9,9000,9000,37.77,-122.27
+San Francisco Bay Area,Golden Gate Ferry,ferry,2024-01-10,68,5,5,5000,5000,37.77,-122.27
+San Francisco Bay Area,Golden Gate Transit,bus,2023-12-13,207,74,40,40450,40450,37.77,-122.27
+San Francisco Bay Area,LAVTA,bus,2024-01-31,459,67,49,49238,49238,37.77,-122.27
+San Francisco Bay Area,MVgo,bus,2024-02-07,80,9,7,7018,7018,37.77,-122.27
+San Francisco Bay Area,Marin Transit,bus,2023-12-13,647,55,48,48138,48138,37.77,-122.27
+San Francisco Bay Area,Mission Bay TMA,bus,2022-06-22,110,88,10,10267,10267,37.77,-122.27
+San Francisco Bay Area,Petaluma Transit,bus,2022-11-30,230,13,8,8057,8057,37.77,-122.27
+San Francisco Bay Area,Rio Vista Delta Breeze,bus,2022-10-26,8,2,2,2000,2000,37.77,-122.27
+San Francisco Bay Area,SF Bay Ferry,ferry,2024-02-21,153,17,11,11210,11210,37.77,-122.27
+San Francisco Bay Area,SFMTA,bus,2024-01-17,8006,533,422,423190,423190,37.77,-122.27
+San Francisco Bay Area,SFMTA,cable tram,2024-01-17,557,26,17,17064,17064,37.77,-122.27
+San Francisco Bay Area,SFMTA,tram,2024-01-17,1227,68,59,59137,59137,37.77,-122.27
+San Francisco Bay Area,SMART,rail,2024-02-14,38,6,6,6000,6000,37.77,-122.27
+San Francisco Bay Area,SamTrans,bus,2024-01-10,1485,231,149,149628,149628,37.77,-122.27
+San Francisco Bay Area,Santa Rosa CityBus,bus,2024-01-17,558,18,17,17007,17007,37.77,-122.27
+San Francisco Bay Area,SolTrans,bus,2025-03-26,402,27,26,26104,26104,37.77,-122.27
+San Francisco Bay Area,Sonoma County Transit,bus,2023-11-01,264,39,34,34186,34186,37.77,-122.27
+San Francisco Bay Area,Tri Delta Transit,bus,2020-09-16,471,55,49,49204,49204,37.77,-122.27
+San Francisco Bay Area,Union City Transit,bus,2021-12-01,281,13,10,10064,10064,37.77,-122.27
+San Francisco Bay Area,VTA,bus,2024-03-13,3552,389,306,307247,307247,37.77,-122.27
+San Francisco Bay Area,VTA,tram,2024-03-13,408,27,27,27000,27000,37.77,-122.27
+San Francisco Bay Area,Vacaville City Coach,bus,2023-06-21,132,11,10,10005,10005,37.77,-122.27
+San Francisco Bay Area,Vine,bus,2024-02-07,251,29,25,25101,25101,37.77,-122.27
+San Francisco Bay Area,WESTCAT,bus,2020-11-11,427,22,18,18057,18057,37.77,-122.27
+Seattle,King County Metro,bus,2023-12-06,11218,1455,700,704573,704573,47.61,-122.33
+Seattle,King County Metro,ferry,2023-12-06,46,2,2,2000,2000,47.61,-122.33
+Seattle,King County Metro,tram,2023-12-06,305,8,8,8000,8000,47.61,-122.33
+Strasbourg,CTS,bus,2027-01-13,4355,276,236,236274,236274,48.57,7.75
+Tallinn,TLT,bus,2027-01-13,7535,545,372,372338,372338,59.44,24.75
+Tokyo,Toei,bus,2027-01-13,15043,1043,878,879610,879610,35.68,139.76
+Toulouse,Tisséo,bus,2027-01-13,9360,618,515,516811,516811,43.6,1.44
+Vilnius,Vilnius Transport,bus,2027-01-13,9027,516,392,394000,394000,54.69,25.28
+Washington DC,Annapolis,bus,2020-01-29,250,12,11,11003,11003,38.9,-77.04
+Washington DC,Carroll County Transit,bus,2020-07-22,50,11,6,6115,6115,38.9,-77.04
+Washington DC,Fairfax CUE,bus,2002-01-23,220,36,8,8028,8028,38.9,-77.04
+Washington DC,TransIT,bus,2011-01-26,219,27,23,23151,23151,38.9,-77.04
+Washington DC,VANGO,bus,2019-04-17,205,15,15,15000,15000,38.9,-77.04
+Washington DC,VRE,rail,2022-01-05,32,13,13,13000,13000,38.9,-77.04
+Washington DC,WMATA,metro,2026-12-02,1723,118,108,108449,108449,38.9,-77.04
+Wellington,Metlink,bus,2027-01-13,3731,507,297,299930,299930,-41.29,174.78
