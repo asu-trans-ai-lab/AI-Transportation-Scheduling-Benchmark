@@ -1,0 +1,686 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-brest",
+ "number": "2100023-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Bibus: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,488 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Brest, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "AFPA",
+   "lat": 48.41279,
+   "lon": -4.50133,
+   "s2": "4816bb8c"
+  },
+  {
+   "id": "2",
+   "name": "Aéroport",
+   "lat": 48.44279,
+   "lon": -4.41977,
+   "s2": "4816ba84"
+  },
+  {
+   "id": "3",
+   "name": "Anne de Bretagne",
+   "lat": 48.43711,
+   "lon": -4.40835,
+   "s2": "4816b07c"
+  },
+  {
+   "id": "4",
+   "name": "Amiral Ronarc'h",
+   "lat": 48.39545,
+   "lon": -4.52381,
+   "s2": "4816bc1c"
+  },
+  {
+   "id": "5",
+   "name": "Baradozic",
+   "lat": 48.39539,
+   "lon": -4.41514,
+   "s2": "4816ba04"
+  },
+  {
+   "id": "6",
+   "name": "Le Bergot",
+   "lat": 48.40817,
+   "lon": -4.51328,
+   "s2": "4816bc0c"
+  },
+  {
+   "id": "7",
+   "name": "Bordenave",
+   "lat": 48.39286,
+   "lon": -4.50209,
+   "s2": "4816bbfc"
+  },
+  {
+   "id": "8",
+   "name": "Bruyère",
+   "lat": 48.4381,
+   "lon": -4.47027,
+   "s2": "4816bb04"
+  },
+  {
+   "id": "9",
+   "name": "Quatre Pompes",
+   "lat": 48.3662,
+   "lon": -4.52532,
+   "s2": "4816beec"
+  },
+  {
+   "id": "10",
+   "name": "Fontaine Margot",
+   "lat": 48.38292,
+   "lon": -4.54037,
+   "s2": "4816be84"
+  },
+  {
+   "id": "11",
+   "name": "Croix Rouge Chalotais",
+   "lat": 48.40993,
+   "lon": -4.48537,
+   "s2": "4816bbec"
+  },
+  {
+   "id": "12",
+   "name": "Chevillotte",
+   "lat": 48.39076,
+   "lon": -4.4443,
+   "s2": "4816b984"
+  },
+  {
+   "id": "13",
+   "name": "CHU La Cavale",
+   "lat": 48.40111,
+   "lon": -4.52459,
+   "s2": "4816bc14"
+  },
+  {
+   "id": "14",
+   "name": "CHU Questel",
+   "lat": 48.40011,
+   "lon": -4.52986,
+   "s2": "4816bc3c"
+  },
+  {
+   "id": "15",
+   "name": "C. Vallaux",
+   "lat": 48.40139,
+   "lon": -4.39774,
+   "s2": "4816b0b4"
+  },
+  {
+   "id": "16",
+   "name": "Chapelle Croix",
+   "lat": 48.41145,
+   "lon": -4.3735,
+   "s2": "4816b0dc"
+  },
+  {
+   "id": "17",
+   "name": "Centre Funéraire",
+   "lat": 48.39283,
+   "lon": -4.54028,
+   "s2": "4816bc2c"
+  },
+  {
+   "id": "18",
+   "name": "Croas-Saliou",
+   "lat": 48.3812,
+   "lon": -4.59866,
+   "s2": "481695fc"
+  },
+  {
+   "id": "19",
+   "name": "Danton",
+   "lat": 48.40781,
+   "lon": -4.40207,
+   "s2": "4816b0a4"
+  },
+  {
+   "id": "20",
+   "name": "Diwan",
+   "lat": 48.39803,
+   "lon": -4.41132,
+   "s2": "4816ba04"
+  },
+  {
+   "id": "21",
+   "name": "Le Douvez",
+   "lat": 48.41502,
+   "lon": -4.34901,
+   "s2": "4816b13c"
+  },
+  {
+   "id": "22",
+   "name": "Dupleix",
+   "lat": 48.39277,
+   "lon": -4.48369,
+   "s2": "4816bbe4"
+  },
+  {
+   "id": "23",
+   "name": "Place des FFI",
+   "lat": 48.41534,
+   "lon": -4.49102,
+   "s2": "4816bb94"
+  },
+  {
+   "id": "24",
+   "name": "Port de Commerce",
+   "lat": 48.38585,
+   "lon": -4.47573,
+   "s2": "4816b964"
+  },
+  {
+   "id": "25",
+   "name": "Roberval",
+   "lat": 48.42743,
+   "lon": -4.57061,
+   "s2": "4816bda4"
+  },
+  {
+   "id": "26",
+   "name": "Place des Fusillés",
+   "lat": 48.45067,
+   "lon": -4.46616,
+   "s2": "4816bb1c"
+  },
+  {
+   "id": "27",
+   "name": "Gares",
+   "lat": 48.3878,
+   "lon": -4.48141,
+   "s2": "4816b95c"
+  },
+  {
+   "id": "28",
+   "name": "Gascogne",
+   "lat": 48.40653,
+   "lon": -4.51757,
+   "s2": "4816bc14"
+  },
+  {
+   "id": "29",
+   "name": "Grétry",
+   "lat": 48.40933,
+   "lon": -4.49684,
+   "s2": "4816bbf4"
+  },
+  {
+   "id": "30",
+   "name": "Harteloire",
+   "lat": 48.39287,
+   "lon": -4.49099,
+   "s2": "4816bbfc"
+  },
+  {
+   "id": "31",
+   "name": "St Herbot",
+   "lat": 48.43506,
+   "lon": -4.40074,
+   "s2": "4816b064"
+  },
+  {
+   "id": "32",
+   "name": "Laforgue",
+   "lat": 48.39694,
+   "lon": -4.44119,
+   "s2": "4816ba24"
+  },
+  {
+   "id": "33",
+   "name": "Kerfeunteun",
+   "lat": 48.38805,
+   "lon": -4.52847,
+   "s2": "4816be9c"
+  },
+  {
+   "id": "34",
+   "name": "Kerjean",
+   "lat": 48.39928,
+   "lon": -4.40505,
+   "s2": "4816b0ac"
+  },
+  {
+   "id": "35",
+   "name": "Kerourin",
+   "lat": 48.35594,
+   "lon": -4.60026,
+   "s2": "48169584"
+  },
+  {
+   "id": "36",
+   "name": "Petit Kerven",
+   "lat": 48.43239,
+   "lon": -4.50082,
+   "s2": "4816bb7c"
+  },
+  {
+   "id": "37",
+   "name": "Kermengleuz",
+   "lat": 48.42468,
+   "lon": -4.56486,
+   "s2": "4816bdac"
+  },
+  {
+   "id": "38",
+   "name": "Kervenal",
+   "lat": 48.38194,
+   "lon": -4.34983,
+   "s2": "4816b6c4"
+  },
+  {
+   "id": "39",
+   "name": "Kerichen Lesven",
+   "lat": 48.40604,
+   "lon": -4.47907,
+   "s2": "4816bbc4"
+  },
+  {
+   "id": "40",
+   "name": "Lambézellec",
+   "lat": 48.41716,
+   "lon": -4.48694,
+   "s2": "4816bb94"
+  },
+  {
+   "id": "41",
+   "name": "Landais",
+   "lat": 48.38874,
+   "lon": -4.50984,
+   "s2": "4816beac"
+  },
+  {
+   "id": "42",
+   "name": "Lannoc",
+   "lat": 48.41139,
+   "lon": -4.52268,
+   "s2": "4816bc6c"
+  },
+  {
+   "id": "43",
+   "name": "Lanroze",
+   "lat": 48.42009,
+   "lon": -4.49105,
+   "s2": "4816bb94"
+  },
+  {
+   "id": "44",
+   "name": "Lantel",
+   "lat": 48.45325,
+   "lon": -4.47081,
+   "s2": "4816bb24"
+  },
+  {
+   "id": "45",
+   "name": "Le Bot Haut",
+   "lat": 48.40203,
+   "lon": -4.4594,
+   "s2": "4816bbd4"
+  },
+  {
+   "id": "46",
+   "name": "Liberté Foyer du Marin",
+   "lat": 48.38998,
+   "lon": -4.48277,
+   "s2": "4816b95c"
+  },
+  {
+   "id": "47",
+   "name": "Liberté Morvan",
+   "lat": 48.39145,
+   "lon": -4.48659,
+   "s2": "4816bbe4"
+  },
+  {
+   "id": "48",
+   "name": "Malmanche",
+   "lat": 48.38247,
+   "lon": -4.60452,
+   "s2": "481695fc"
+  },
+  {
+   "id": "49",
+   "name": "Ty ar Menez",
+   "lat": 48.38419,
+   "lon": -4.35475,
+   "s2": "4816b6dc"
+  },
+  {
+   "id": "50",
+   "name": "Le Minou 1",
+   "lat": 48.34524,
+   "lon": -4.61254,
+   "s2": "4816950c"
+  },
+  {
+   "id": "51",
+   "name": "Fort Montbarey",
+   "lat": 48.37852,
+   "lon": -4.54453,
+   "s2": "4816be8c"
+  },
+  {
+   "id": "52",
+   "name": "Océanopolis 2",
+   "lat": 48.39116,
+   "lon": -4.43592,
+   "s2": "4816b98c"
+  },
+  {
+   "id": "53",
+   "name": "Palaren Sud",
+   "lat": 48.3967,
+   "lon": -4.43611,
+   "s2": "4816ba24"
+  },
+  {
+   "id": "54",
+   "name": "Pen Ar C'hleuz",
+   "lat": 48.41728,
+   "lon": -4.48214,
+   "s2": "4816bbbc"
+  },
+  {
+   "id": "55",
+   "name": "Croas ar Pennoc",
+   "lat": 48.42572,
+   "lon": -4.55067,
+   "s2": "4816bc54"
+  },
+  {
+   "id": "56",
+   "name": "Peupliers",
+   "lat": 48.45603,
+   "lon": -4.46155,
+   "s2": "4816badc"
+  },
+  {
+   "id": "57",
+   "name": "Petite Gare",
+   "lat": 48.43141,
+   "lon": -4.51072,
+   "s2": "4816bc84"
+  },
+  {
+   "id": "58",
+   "name": "Porte de Gouesnou",
+   "lat": 48.43103,
+   "lon": -4.46685,
+   "s2": "4816bbac"
+  },
+  {
+   "id": "59",
+   "name": "Père Gwenaël",
+   "lat": 48.38112,
+   "lon": -4.36839,
+   "s2": "4816b724"
+  },
+  {
+   "id": "60",
+   "name": "Piccard",
+   "lat": 48.36209,
+   "lon": -4.56388,
+   "s2": "4816be44"
+  },
+  {
+   "id": "61",
+   "name": "Prat Lédan",
+   "lat": 48.38389,
+   "lon": -4.50511,
+   "s2": "4816beac"
+  },
+  {
+   "id": "62",
+   "name": "Plouzané Bourg",
+   "lat": 48.38181,
+   "lon": -4.62233,
+   "s2": "481695dc"
+  },
+  {
+   "id": "63",
+   "name": "Porte de Guipavas",
+   "lat": 48.41902,
+   "lon": -4.44452,
+   "s2": "4816ba44"
+  },
+  {
+   "id": "64",
+   "name": "Résistance",
+   "lat": 48.40658,
+   "lon": -4.38997,
+   "s2": "4816b0bc"
+  },
+  {
+   "id": "65",
+   "name": "Roch Glas",
+   "lat": 48.43098,
+   "lon": -4.49798,
+   "s2": "4816bb84"
+  },
+  {
+   "id": "66",
+   "name": "St Charles",
+   "lat": 48.43402,
+   "lon": -4.39718,
+   "s2": "4816b08c"
+  },
+  {
+   "id": "67",
+   "name": "Cosquer St Jean",
+   "lat": 48.39585,
+   "lon": -4.35334,
+   "s2": "4816b6d4"
+  },
+  {
+   "id": "68",
+   "name": "Strasbourg Jaurès",
+   "lat": 48.40195,
+   "lon": -4.46807,
+   "s2": "4816bbd4"
+  },
+  {
+   "id": "69",
+   "name": "Technopôle",
+   "lat": 48.3603,
+   "lon": -4.56968,
+   "s2": "4816be3c"
+  },
+  {
+   "id": "70",
+   "name": "Thibaudet",
+   "lat": 48.37527,
+   "lon": -4.54143,
+   "s2": "4816be8c"
+  },
+  {
+   "id": "71",
+   "name": "Pen an Traon",
+   "lat": 48.40803,
+   "lon": -4.34775,
+   "s2": "4816b13c"
+  },
+  {
+   "id": "72",
+   "name": "Vali Hir",
+   "lat": 48.38703,
+   "lon": -4.52607,
+   "s2": "4816be9c"
+  },
+  {
+   "id": "73",
+   "name": "Warspite",
+   "lat": 48.39011,
+   "lon": -4.52164,
+   "s2": "4816bc1c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,488 trips, 73 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1488,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 73,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 5256,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 179000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Bibus, feed tdg-43286 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Bibus. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

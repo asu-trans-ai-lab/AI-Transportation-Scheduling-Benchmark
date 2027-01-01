@@ -1,0 +1,658 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-levis",
+ "number": "2121130-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Société de transport de Lévis: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "806 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Lévis, Canada",
+ "places": [
+  {
+   "id": "1",
+   "name": "Terminus Lagueux",
+   "lat": 46.67191,
+   "lon": -71.34094,
+   "s2": "4cb88e44"
+  },
+  {
+   "id": "2",
+   "name": "Station Cégep de Lévis",
+   "lat": 46.81634,
+   "lon": -71.15306,
+   "s2": "4cb89574"
+  },
+  {
+   "id": "3",
+   "name": "G.-Couture / Mgr-Bourget",
+   "lat": 46.81485,
+   "lon": -71.14945,
+   "s2": "4cb89574"
+  },
+  {
+   "id": "4",
+   "name": "des Riveurs - arrêt 1065",
+   "lat": 46.81583,
+   "lon": -71.11216,
+   "s2": "4cb8955c"
+  },
+  {
+   "id": "5",
+   "name": "Terminus de la Traverse",
+   "lat": 46.81072,
+   "lon": -71.18751,
+   "s2": "4cb895bc"
+  },
+  {
+   "id": "6",
+   "name": "Lallemand / des Riveurs",
+   "lat": 46.81525,
+   "lon": -71.10438,
+   "s2": "4cb89554"
+  },
+  {
+   "id": "7",
+   "name": "Station du V.-Fort",
+   "lat": 46.81839,
+   "lon": -71.15539,
+   "s2": "4cb89584"
+  },
+  {
+   "id": "8",
+   "name": "des Capucines / des Jacinthes",
+   "lat": 46.81789,
+   "lon": -71.13877,
+   "s2": "4cb89564"
+  },
+  {
+   "id": "9",
+   "name": "École P.-Lévy / C. jeunesse",
+   "lat": 46.80319,
+   "lon": -71.17487,
+   "s2": "4cb895a4"
+  },
+  {
+   "id": "10",
+   "name": "Collège de Lévis - Mgr-Gosselin",
+   "lat": 46.8111,
+   "lon": -71.18,
+   "s2": "4cb895bc"
+  },
+  {
+   "id": "11",
+   "name": "E.-J.-Massicotte / L.-Ruelland",
+   "lat": 46.81229,
+   "lon": -71.15346,
+   "s2": "4cb89574"
+  },
+  {
+   "id": "12",
+   "name": "P.-É.-Borduas / A.-Pellan",
+   "lat": 46.80849,
+   "lon": -71.15978,
+   "s2": "4cb89574"
+  },
+  {
+   "id": "13",
+   "name": "de l'Écho / du Quotidien",
+   "lat": 46.78034,
+   "lon": -71.17516,
+   "s2": "4cb894f4"
+  },
+  {
+   "id": "14",
+   "name": "de St-Romuald / 4e Rue",
+   "lat": 46.74739,
+   "lon": -71.22419,
+   "s2": "4cb89394"
+  },
+  {
+   "id": "15",
+   "name": "Vieux Chemin / du Flottage",
+   "lat": 46.64999,
+   "lon": -71.24399,
+   "s2": "4cb88d1c"
+  },
+  {
+   "id": "16",
+   "name": "St-Augustin / des Arbrisseaux",
+   "lat": 46.68169,
+   "lon": -71.22978,
+   "s2": "4cb8929c"
+  },
+  {
+   "id": "17",
+   "name": "Station Rivière Etchemin",
+   "lat": 46.75912,
+   "lon": -71.22896,
+   "s2": "4cb893f4"
+  },
+  {
+   "id": "18",
+   "name": "Station de la Foresterie",
+   "lat": 46.7802,
+   "lon": -71.27849,
+   "s2": "4cb896c4"
+  },
+  {
+   "id": "19",
+   "name": "Station Université Laval",
+   "lat": 46.77921,
+   "lon": -71.27093,
+   "s2": "4cb896c4"
+  },
+  {
+   "id": "20",
+   "name": "de la Lisière / des Charmilles",
+   "lat": 46.66756,
+   "lon": -71.38836,
+   "s2": "4cb88fa4"
+  },
+  {
+   "id": "21",
+   "name": "de la Seine / Olivier",
+   "lat": 46.70847,
+   "lon": -71.29879,
+   "s2": "4cb891f4"
+  },
+  {
+   "id": "22",
+   "name": "PRB des Rivières",
+   "lat": 46.72749,
+   "lon": -71.29612,
+   "s2": "4cb8919c"
+  },
+  {
+   "id": "23",
+   "name": "de l'Hôtel-des-Plaines / Robertson",
+   "lat": 46.74999,
+   "lon": -71.11782,
+   "s2": "4cb8eb5c"
+  },
+  {
+   "id": "24",
+   "name": "P.-Turgeon / Robertson",
+   "lat": 46.74797,
+   "lon": -71.11612,
+   "s2": "4cb8eb5c"
+  },
+  {
+   "id": "25",
+   "name": "Pintendre / Brouard",
+   "lat": 46.7561,
+   "lon": -71.12834,
+   "s2": "4cb8eb4c"
+  },
+  {
+   "id": "26",
+   "name": "Octave-Crémazie/du Président-Kennedy",
+   "lat": 46.76194,
+   "lon": -71.12632,
+   "s2": "4cb8eb4c"
+  },
+  {
+   "id": "27",
+   "name": "Parc Industriel de Pintendre",
+   "lat": 46.73487,
+   "lon": -71.09944,
+   "s2": "4cb8ec84"
+  },
+  {
+   "id": "28",
+   "name": "du Président-Kennedy / Jean-Marie-Demers",
+   "lat": 46.75165,
+   "lon": -71.11993,
+   "s2": "4cb8eb44"
+  },
+  {
+   "id": "29",
+   "name": "Station Desjardins - Le 6300",
+   "lat": 46.80297,
+   "lon": -71.16701,
+   "s2": "4cb895a4"
+  },
+  {
+   "id": "30",
+   "name": "Station Alphonse-Desjardins",
+   "lat": 46.79874,
+   "lon": -71.1725,
+   "s2": "4cb895ac"
+  },
+  {
+   "id": "31",
+   "name": "Station du Président-Kennedy",
+   "lat": 46.79639,
+   "lon": -71.1752,
+   "s2": "4cb895ac"
+  },
+  {
+   "id": "32",
+   "name": "Station des Rubis",
+   "lat": 46.77488,
+   "lon": -71.19539,
+   "s2": "4cb8945c"
+  },
+  {
+   "id": "33",
+   "name": "T.-Chapais / J.-Laurin",
+   "lat": 46.77555,
+   "lon": -71.18414,
+   "s2": "4cb8945c"
+  },
+  {
+   "id": "34",
+   "name": "A.-Desjardins / des Commandeurs",
+   "lat": 46.80114,
+   "lon": -71.17414,
+   "s2": "4cb895a4"
+  },
+  {
+   "id": "35",
+   "name": "Station UQAR - A.-Desjardins",
+   "lat": 46.79275,
+   "lon": -71.16243,
+   "s2": "4cb89504"
+  },
+  {
+   "id": "36",
+   "name": "Centre de formation en mécanique de véhicules lourds",
+   "lat": 46.74775,
+   "lon": -71.18856,
+   "s2": "4cb8937c"
+  },
+  {
+   "id": "37",
+   "name": "des Îles / G.-Couture",
+   "lat": 46.76946,
+   "lon": -71.20118,
+   "s2": "4cb89464"
+  },
+  {
+   "id": "38",
+   "name": "Taniata / de St-J.-Chrysostome",
+   "lat": 46.73457,
+   "lon": -71.21051,
+   "s2": "4cb8930c"
+  },
+  {
+   "id": "39",
+   "name": "des Champs / Taniata",
+   "lat": 46.71337,
+   "lon": -71.19388,
+   "s2": "4cb892dc"
+  },
+  {
+   "id": "40",
+   "name": "Taniata / Manic",
+   "lat": 46.70417,
+   "lon": -71.18567,
+   "s2": "4cb892d4"
+  },
+  {
+   "id": "41",
+   "name": "Station Taniata",
+   "lat": 46.75234,
+   "lon": -71.2393,
+   "s2": "4cb893f4"
+  },
+  {
+   "id": "42",
+   "name": "Station du Sault",
+   "lat": 46.73264,
+   "lon": -71.268,
+   "s2": "4cb893d4"
+  },
+  {
+   "id": "43",
+   "name": "Station de la Concorde",
+   "lat": 46.73137,
+   "lon": -71.27611,
+   "s2": "4cb8917c"
+  },
+  {
+   "id": "44",
+   "name": "des Fougères / des Îles",
+   "lat": 46.75317,
+   "lon": -71.17688,
+   "s2": "4cb8949c"
+  },
+  {
+   "id": "45",
+   "name": "G.-Couture / St-Joseph",
+   "lat": 46.8228,
+   "lon": -71.11529,
+   "s2": "4cb8bfe4"
+  },
+  {
+   "id": "46",
+   "name": "St-Laurent / Gravel",
+   "lat": 46.76281,
+   "lon": -71.22456,
+   "s2": "4cb8940c"
+  },
+  {
+   "id": "47",
+   "name": "5e Rue / Taniata",
+   "lat": 46.74358,
+   "lon": -71.22439,
+   "s2": "4cb89394"
+  },
+  {
+   "id": "48",
+   "name": "École de l'Aubier",
+   "lat": 46.73349,
+   "lon": -71.27168,
+   "s2": "4cb8917c"
+  },
+  {
+   "id": "49",
+   "name": "des T.-Manoirs / de l'Oiselet",
+   "lat": 46.66779,
+   "lon": -71.22877,
+   "s2": "4cb88d6c"
+  },
+  {
+   "id": "50",
+   "name": "des B.-Amours / du C.-Hospitalier",
+   "lat": 46.72522,
+   "lon": -71.2525,
+   "s2": "4cb893cc"
+  },
+  {
+   "id": "51",
+   "name": "du Parc / des Éperviers",
+   "lat": 46.56727,
+   "lon": -71.25271,
+   "s2": "4cb8f4d4"
+  },
+  {
+   "id": "52",
+   "name": "des Églises / du C.-Hospitalier",
+   "lat": 46.72253,
+   "lon": -71.26687,
+   "s2": "4cb8922c"
+  },
+  {
+   "id": "53",
+   "name": "Josée / Sylvain",
+   "lat": 46.58144,
+   "lon": -71.22224,
+   "s2": "4cb8f494"
+  },
+  {
+   "id": "54",
+   "name": "École Les Etchemins",
+   "lat": 46.71931,
+   "lon": -71.26843,
+   "s2": "4cb8922c"
+  },
+  {
+   "id": "55",
+   "name": "Station Plante",
+   "lat": 46.71703,
+   "lon": -71.29866,
+   "s2": "4cb89194"
+  },
+  {
+   "id": "56",
+   "name": "Station de l'A.-Gingras",
+   "lat": 46.73816,
+   "lon": -71.29243,
+   "s2": "4cb89174"
+  },
+  {
+   "id": "57",
+   "name": "École de l'Envol",
+   "lat": 46.72372,
+   "lon": -71.29979,
+   "s2": "4cb8919c"
+  },
+  {
+   "id": "58",
+   "name": "de l'Estran / Marie-Victorin",
+   "lat": 46.72853,
+   "lon": -71.31178,
+   "s2": "4cb891a4"
+  },
+  {
+   "id": "59",
+   "name": "des Pionniers / Baronet",
+   "lat": 46.70152,
+   "lon": -71.39812,
+   "s2": "4cb88ffc"
+  },
+  {
+   "id": "60",
+   "name": "M.-Victorin / de la Vallée",
+   "lat": 46.70366,
+   "lon": -71.3857,
+   "s2": "4cb88fe4"
+  },
+  {
+   "id": "61",
+   "name": "des Genévriers / M.-Victorin",
+   "lat": 46.71302,
+   "lon": -71.35635,
+   "s2": "4cb8903c"
+  },
+  {
+   "id": "62",
+   "name": "de l'Estran / M.-Victorin",
+   "lat": 46.72489,
+   "lon": -71.32579,
+   "s2": "4cb891b4"
+  },
+  {
+   "id": "63",
+   "name": "M.-Victorin / de l'Étoile",
+   "lat": 46.72641,
+   "lon": -71.31668,
+   "s2": "4cb891a4"
+  },
+  {
+   "id": "64",
+   "name": "M.-Victorin / des Érables",
+   "lat": 46.71502,
+   "lon": -71.35073,
+   "s2": "4cb89034"
+  },
+  {
+   "id": "65",
+   "name": "Station de St-Denis",
+   "lat": 46.69079,
+   "lon": -71.2805,
+   "s2": "4cb8920c"
+  },
+  {
+   "id": "66",
+   "name": "de St-Denis / Lapointe",
+   "lat": 46.68814,
+   "lon": -71.29494,
+   "s2": "4cb88dfc"
+  },
+  {
+   "id": "67",
+   "name": "de St-Denis / des G.-Ducs",
+   "lat": 46.69272,
+   "lon": -71.29869,
+   "s2": "4cb891fc"
+  },
+  {
+   "id": "68",
+   "name": "Juvénat N.-Dame",
+   "lat": 46.76126,
+   "lon": -71.23567,
+   "s2": "4cb8940c"
+  },
+  {
+   "id": "69",
+   "name": "Arguin / des Rivières",
+   "lat": 46.65893,
+   "lon": -71.28954,
+   "s2": "4cb88db4"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "806 trips, 69 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 806,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 69,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 4572,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 209000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Société de transport de Lévis, feed mdb-763 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.fr"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Société de transport de Lévis. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

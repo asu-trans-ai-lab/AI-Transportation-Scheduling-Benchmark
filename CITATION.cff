@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this benchmark, please cite it."
 title: "SchedulingNet: the AI Transportation Scheduling Benchmark"
 type: dataset
-version: 0.7.0
-date-released: 2026-12-31
+version: 0.8.0
+date-released: 2027-01-01
 authors:
   - name: "Transportation+AI Lab, Arizona State University"
 repository-code: "https://github.com/asu-trans-ai-lab/SchedulingNet"

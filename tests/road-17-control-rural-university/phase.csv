@@ -1,0 +1,9 @@
+phase,serves
+1,University Drive westbound: left; University Drive eastbound: left
+2,University Drive eastbound: left and through
+3,University Drive westbound: left and through
+4,University Drive westbound: through; University Drive eastbound: through
+5,Rural Road southbound: left; University Drive westbound: right; University Drive eastbound: right; Rural Road northbound: left
+6,University Drive eastbound: right; Rural Road northbound: left and through+right
+7,Rural Road southbound: left and through+right; University Drive westbound: right
+8,Rural Road southbound: through+right; Rural Road northbound: through+right

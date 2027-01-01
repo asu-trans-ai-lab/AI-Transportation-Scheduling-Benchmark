@@ -1,0 +1,215 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "road-17-control-broadway-frontage",
+ "number": "4032111-C17-4-04",
+ "also": [
+  "C05"
+ ],
+ "form": "path",
+ "version": "0.8.0",
+ "title": "A traffic light: Broadway Road at the frontage road",
+ "question": "Which light is green, and for how long?",
+ "story": "Broadway Road meets the frontage road in Tempe. The light has 3 phases. In 10 minutes 567 cars come. Which phase is green when, so that all cars together wait as little as possible?",
+ "mode": "road",
+ "place": "Tempe, Arizona",
+ "places": [
+  {
+   "id": "90",
+   "name": "Broadway Road at the frontage road",
+   "lat": 33.4084,
+   "lon": -111.9731,
+   "s2": "872b0f3c"
+  }
+ ],
+ "decision": "control",
+ "scale": "crossing",
+ "cell": "C17",
+ "judge": "signal",
+ "size": "3 phases, 567 cars in 10 minutes",
+ "rules": [
+  "Time runs in steps of `step_seconds`. The plan is a list of greens from second 0 to `last_second`. Any phase may be the first, and any phase may follow any other.",
+  "From one phase to the next it takes `clearance_seconds` of `change.csv` (yellow and all red). Then the new phase is green for at least `shortest_green_seconds`; `from_phase` 0 is the start. Both are rounded up to whole steps. Only the last green may be shorter.",
+  "A lane group has green in the phases listed in `lane_group.csv`. If it has green in both phases, it keeps its green during the change.",
+  "Cars come evenly: a lane group with n = `cars_an_hour` x `minutes_of_arrivals` / 60 cars (to the nearest whole number) gets car j at second (j - 1/2) x 60 x `minutes_of_arrivals` / n, rounded down to a step.",
+  "In each step every lane with green lets one car go, first come, first served. A car may go in the step in which it comes. Nobody goes in any other step.",
+  "All cars are gone at `last_second`."
+ ],
+ "numbers": {
+  "step_seconds": {
+   "value": 2,
+   "unit": "seconds",
+   "meaning": "length of a step; also the time between two cars of a lane"
+  },
+  "minutes_of_arrivals": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "cars come during this time"
+  },
+  "last_second": {
+   "value": 900,
+   "unit": "seconds",
+   "meaning": "end of the plan"
+  }
+ },
+ "tables": [
+  {
+   "file": "phase.csv",
+   "rows": 3,
+   "holds": "the phases: which lane groups have green together",
+   "columns": [
+    {
+     "name": "phase",
+     "type": "integer",
+     "meaning": "number of the phase"
+    },
+    {
+     "name": "serves",
+     "type": "text",
+     "meaning": "who has green"
+    }
+   ]
+  },
+  {
+   "file": "lane_group.csv",
+   "rows": 6,
+   "holds": "the lanes at the stop lines; lanes with the same turn and the same green stand together",
+   "columns": [
+    {
+     "name": "group_id",
+     "type": "text",
+     "meaning": "the lane group"
+    },
+    {
+     "name": "street",
+     "type": "text",
+     "meaning": "where the cars come from"
+    },
+    {
+     "name": "heading",
+     "type": "text",
+     "meaning": "where they drive to"
+    },
+    {
+     "name": "turn",
+     "type": "text",
+     "meaning": "left, through, right"
+    },
+    {
+     "name": "lanes",
+     "type": "integer",
+     "unit": "lanes",
+     "meaning": "lanes"
+    },
+    {
+     "name": "cars_an_hour",
+     "type": "integer",
+     "unit": "cars an hour",
+     "meaning": "cars that come in one hour"
+    },
+    {
+     "name": "phases",
+     "type": "text",
+     "meaning": "the phases with green for this lane group"
+    }
+   ]
+  },
+  {
+   "file": "change.csv",
+   "rows": 9,
+   "holds": "what a change of phase takes",
+   "columns": [
+    {
+     "name": "from_phase",
+     "type": "integer",
+     "meaning": "the phase that ends; 0: the start of the plan"
+    },
+    {
+     "name": "to_phase",
+     "type": "integer",
+     "meaning": "the phase that begins"
+    },
+    {
+     "name": "clearance_seconds",
+     "type": "integer",
+     "unit": "seconds",
+     "meaning": "yellow and all red in between"
+    },
+    {
+     "name": "shortest_green_seconds",
+     "type": "integer",
+     "unit": "seconds",
+     "meaning": "shortest green of the new phase; it includes the time that people need to walk across"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each green, in the order of time",
+  "columns": [
+   {
+    "name": "phase",
+    "type": "integer",
+    "meaning": "the phase that is green"
+   },
+   {
+    "name": "green_from",
+    "type": "integer",
+    "unit": "seconds",
+    "meaning": "first second"
+   },
+   {
+    "name": "green_until",
+    "type": "integer",
+    "unit": "seconds",
+    "meaning": "the green ends here"
+   }
+  ]
+ },
+ "value": {
+  "counts": "seconds that all cars wait at the stop lines",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 18494
+ },
+ "data": {
+  "real": "the crossing, its lanes, the cars an hour, the phases, the shortest greens and the clearances",
+  "chosen_or_made_up": [
+   "cars come evenly; on the street they come in groups",
+   "one car a lane every 2 seconds",
+   "a left turn goes only in a phase of its own; no right turn on red",
+   "any phase may follow any other, as in the paper of Li, Mirchandani and Zhou (2015)"
+  ],
+  "sources": [
+   {
+    "text": "Lanes, cars an hour, shortest greens, yellow and all red, and the morning plan: the signal file of Tempe, Arizona, an example of the open tool utdf2gmns (Luo, Zhang and Zhou)",
+    "license": "MIT License",
+    "url": "https://github.com/xyluo25/utdf2gmns"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to a city. The City of Tempe took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Li, Mirchandani, Zhou (2015), Solving simultaneous route guidance and traffic signal optimization problem using space-phase-time hypernetwork, Transportation Research Part B",
+   "doi": "10.1016/j.trb.2015.08.011"
+  },
+  {
+   "text": "Sen, Head (1997), Controlled optimization of phases at an intersection, Transportation Science",
+   "doi": "10.1287/trsc.31.1.5"
+  },
+  {
+   "text": "Lin, Wang (2004), An enhanced 0-1 mixed-integer LP formulation for traffic signal control, IEEE Transactions on Intelligent Transportation Systems",
+   "doi": "10.1109/tits.2004.838217"
+  },
+  {
+   "text": "Lo (2001), A cell-based traffic control formulation, Transportation Science",
+   "doi": "10.1287/trsc.35.2.148.10136"
+  },
+  {
+   "text": "Varaiya (2013), Max pressure control of a network of signalized intersections, Transportation Research Part C",
+   "doi": "10.1016/j.trc.2013.08.014"
+  }
+ ]
+}

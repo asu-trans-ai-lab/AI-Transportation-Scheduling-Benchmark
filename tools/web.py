@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUP = {"T": "City transit", "D": "City transit", "X": "City transit", "R": "Railways", "F": "Railways", "A": "Airport", "C": "Traffic lights"}
+GROUP = {"T": "City transit", "D": "City transit", "X": "City transit", "R": "Railways", "F": "Railways", "A": "Airport", "C": "Traffic lights", "S": "Ferries"}
 LINE = "freight-06-time-clovis"
 
 
@@ -47,12 +47,11 @@ def line():
 def tests():
     import pages
     cat = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))["tests"]
-    by = {c["name"]: c for c in cat}
     out = []
-    for c in [by[n] for n in pages.ORDER if n in by]:
+    for kind, face, c in [(q, face, c) for q, face, mine in pages.families(cat) for c in mine]:
         low = max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)
         word = "open" if c["status"] == "open" else "waits for answers" if c["best"] is None else "solved"
-        out.append({"name": c["name"], "number": c["number"], "question": c["question"], "place": c["place"], "size": c["size"], "group": GROUP[c["cell"][0]], "simple": c["simple"], "best": c["best"], "low": low, "value": c["value"], "status": c["status"], "word": word, "open": word != "solved"})
+        out.append({"kind": kind, "face": c["name"] == face, "name": c["name"], "number": c["number"], "question": c["question"], "place": c["place"], "size": c["size"], "group": GROUP[c["cell"][0]], "simple": c["simple"], "best": c["best"], "low": low, "value": c["value"], "status": c["status"], "word": word, "open": word != "solved"})
     return out
 
 

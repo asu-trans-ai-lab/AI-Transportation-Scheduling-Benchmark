@@ -1,0 +1,364 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-23-driver-levis",
+ "number": "2121130-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the bus drivers of Société de transport de Lévis",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "629 bus trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "bus",
+ "place": "Lévis, Canada",
+ "places": [
+  {
+   "id": "10010",
+   "name": "Terminus Lagueux",
+   "lat": 46.67191,
+   "lon": -71.34094,
+   "s2": "4cb88e44"
+  },
+  {
+   "id": "1065",
+   "name": "des Riveurs - arrêt 1065",
+   "lat": 46.81583,
+   "lon": -71.11216,
+   "s2": "4cb8955c"
+  },
+  {
+   "id": "110002",
+   "name": "Terminus de la Traverse",
+   "lat": 46.81072,
+   "lon": -71.18751,
+   "s2": "4cb895bc"
+  },
+  {
+   "id": "110245",
+   "name": "Lallemand / des Riveurs",
+   "lat": 46.81525,
+   "lon": -71.10438,
+   "s2": "4cb89554"
+  },
+  {
+   "id": "120310",
+   "name": "École P.-Lévy / C. jeunesse",
+   "lat": 46.80319,
+   "lon": -71.17487,
+   "s2": "4cb895a4"
+  },
+  {
+   "id": "130325",
+   "name": "de l'Écho / du Quotidien",
+   "lat": 46.78034,
+   "lon": -71.17516,
+   "s2": "4cb894f4"
+  },
+  {
+   "id": "190010",
+   "name": "Vieux Chemin / du Flottage",
+   "lat": 46.64999,
+   "lon": -71.24399,
+   "s2": "4cb88d1c"
+  },
+  {
+   "id": "20375",
+   "name": "Station Rivière Etchemin",
+   "lat": 46.75912,
+   "lon": -71.22896,
+   "s2": "4cb893f4"
+  },
+  {
+   "id": "20575",
+   "name": "Station de la Foresterie",
+   "lat": 46.7802,
+   "lon": -71.27849,
+   "s2": "4cb896c4"
+  },
+  {
+   "id": "220005",
+   "name": "de la Lisière / des Charmilles",
+   "lat": 46.66756,
+   "lon": -71.38836,
+   "s2": "4cb88fa4"
+  },
+  {
+   "id": "220420",
+   "name": "de la Seine / Olivier",
+   "lat": 46.70847,
+   "lon": -71.29879,
+   "s2": "4cb891f4"
+  },
+  {
+   "id": "240345",
+   "name": "PRB des Rivières",
+   "lat": 46.72749,
+   "lon": -71.29612,
+   "s2": "4cb8919c"
+  },
+  {
+   "id": "2607",
+   "name": "Parc Industriel de Pintendre",
+   "lat": 46.73487,
+   "lon": -71.09944,
+   "s2": "4cb8ec84"
+  },
+  {
+   "id": "3016",
+   "name": "Station Desjardins - Le 6300",
+   "lat": 46.80297,
+   "lon": -71.16701,
+   "s2": "4cb895a4"
+  },
+  {
+   "id": "3021",
+   "name": "Station Alphonse-Desjardins",
+   "lat": 46.79874,
+   "lon": -71.1725,
+   "s2": "4cb895ac"
+  },
+  {
+   "id": "3301",
+   "name": "Station des Rubis",
+   "lat": 46.77488,
+   "lon": -71.19539,
+   "s2": "4cb8945c"
+  },
+  {
+   "id": "3929",
+   "name": "Centre de formation en mécanique de véhicules lourds",
+   "lat": 46.74775,
+   "lon": -71.18856,
+   "s2": "4cb8937c"
+  },
+  {
+   "id": "4901",
+   "name": "Taniata / Manic",
+   "lat": 46.70417,
+   "lon": -71.18567,
+   "s2": "4cb892d4"
+  },
+  {
+   "id": "5013",
+   "name": "Station Taniata",
+   "lat": 46.75234,
+   "lon": -71.2393,
+   "s2": "4cb893f4"
+  },
+  {
+   "id": "5047",
+   "name": "Station de la Concorde",
+   "lat": 46.73137,
+   "lon": -71.27611,
+   "s2": "4cb8917c"
+  },
+  {
+   "id": "5403",
+   "name": "5e Rue / Taniata",
+   "lat": 46.74358,
+   "lon": -71.22439,
+   "s2": "4cb89394"
+  },
+  {
+   "id": "6101",
+   "name": "des T.-Manoirs / de l'Oiselet",
+   "lat": 46.66779,
+   "lon": -71.22877,
+   "s2": "4cb88d6c"
+  },
+  {
+   "id": "6501",
+   "name": "des Églises / du C.-Hospitalier",
+   "lat": 46.72253,
+   "lon": -71.26687,
+   "s2": "4cb8922c"
+  },
+  {
+   "id": "650175",
+   "name": "Josée / Sylvain",
+   "lat": 46.58144,
+   "lon": -71.22224,
+   "s2": "4cb8f494"
+  },
+  {
+   "id": "6919",
+   "name": "École Les Etchemins",
+   "lat": 46.71931,
+   "lon": -71.26843,
+   "s2": "4cb8922c"
+  },
+  {
+   "id": "7002",
+   "name": "Station Plante",
+   "lat": 46.71703,
+   "lon": -71.29866,
+   "s2": "4cb89194"
+  },
+  {
+   "id": "7280",
+   "name": "de l'Estran / Marie-Victorin",
+   "lat": 46.72853,
+   "lon": -71.31178,
+   "s2": "4cb891a4"
+  },
+  {
+   "id": "7301",
+   "name": "des Pionniers / Baronet",
+   "lat": 46.70152,
+   "lon": -71.39812,
+   "s2": "4cb88ffc"
+  },
+  {
+   "id": "7824",
+   "name": "de l'Estran / M.-Victorin",
+   "lat": 46.72489,
+   "lon": -71.32579,
+   "s2": "4cb891b4"
+  },
+  {
+   "id": "8075",
+   "name": "Station de St-Denis",
+   "lat": 46.69079,
+   "lon": -71.2805,
+   "s2": "4cb8920c"
+  },
+  {
+   "id": "8085",
+   "name": "de St-Denis / Lapointe",
+   "lat": 46.68814,
+   "lon": -71.29494,
+   "s2": "4cb88dfc"
+  },
+  {
+   "id": "970038",
+   "name": "Juvénat N.-Dame",
+   "lat": 46.76126,
+   "lon": -71.23567,
+   "s2": "4cb8940c"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "629 trips, 32 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 629,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 169
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "177 of the 806 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Société de transport de Lévis, feed mdb-763 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.fr"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Société de transport de Lévis. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

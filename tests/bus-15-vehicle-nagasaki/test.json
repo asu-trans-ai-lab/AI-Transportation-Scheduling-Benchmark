@@ -1,0 +1,1057 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-nagasaki",
+ "number": "1222-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Nagasaki Prefectural Bus: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,608 bus trips run on 2026-12-09, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Nagasaki, Japan",
+ "places": [
+  {
+   "id": "1",
+   "name": "長崎駅前",
+   "lat": 32.75341,
+   "lon": 129.87137,
+   "s2": "3515533c"
+  },
+  {
+   "id": "2",
+   "name": "長崎駅前東口",
+   "lat": 32.75168,
+   "lon": 129.87315,
+   "s2": "3515533c"
+  },
+  {
+   "id": "3",
+   "name": "中央橋",
+   "lat": 32.74524,
+   "lon": 129.87644,
+   "s2": "3515533c"
+  },
+  {
+   "id": "4",
+   "name": "三つ山口",
+   "lat": 32.77924,
+   "lon": 129.89073,
+   "s2": "356aac9c"
+  },
+  {
+   "id": "5",
+   "name": "西山台団地",
+   "lat": 32.7817,
+   "lon": 129.88996,
+   "s2": "356aac9c"
+  },
+  {
+   "id": "6",
+   "name": "三原団地",
+   "lat": 32.78651,
+   "lon": 129.88181,
+   "s2": "356aac94"
+  },
+  {
+   "id": "7",
+   "name": "フランシスコ病院前",
+   "lat": 32.78395,
+   "lon": 129.87381,
+   "s2": "356aacec"
+  },
+  {
+   "id": "8",
+   "name": "本原一丁目",
+   "lat": 32.78116,
+   "lon": 129.87097,
+   "s2": "356aacc4"
+  },
+  {
+   "id": "9",
+   "name": "三原台",
+   "lat": 32.78157,
+   "lon": 129.87828,
+   "s2": "356aacec"
+  },
+  {
+   "id": "10",
+   "name": "平和町",
+   "lat": 32.77495,
+   "lon": 129.86433,
+   "s2": "356aacd4"
+  },
+  {
+   "id": "11",
+   "name": "浦上駅前",
+   "lat": 32.76562,
+   "lon": 129.86397,
+   "s2": "3515532c"
+  },
+  {
+   "id": "12",
+   "name": "ココウォーク茂里町",
+   "lat": 32.76249,
+   "lon": 129.86475,
+   "s2": "3515532c"
+  },
+  {
+   "id": "13",
+   "name": "銭座町長崎スタジアムシティ",
+   "lat": 32.7601,
+   "lon": 129.86578,
+   "s2": "3515532c"
+  },
+  {
+   "id": "14",
+   "name": "宝町",
+   "lat": 32.75766,
+   "lon": 129.86935,
+   "s2": "35155334"
+  },
+  {
+   "id": "15",
+   "name": "住吉",
+   "lat": 32.79078,
+   "lon": 129.86121,
+   "s2": "356aace4"
+  },
+  {
+   "id": "16",
+   "name": "西山木場",
+   "lat": 32.77163,
+   "lon": 129.90008,
+   "s2": "356aab5c"
+  },
+  {
+   "id": "17",
+   "name": "浜平",
+   "lat": 32.76101,
+   "lon": 129.87322,
+   "s2": "35155334"
+  },
+  {
+   "id": "18",
+   "name": "立山",
+   "lat": 32.75509,
+   "lon": 129.8761,
+   "s2": "35155334"
+  },
+  {
+   "id": "19",
+   "name": "長崎東高",
+   "lat": 32.76072,
+   "lon": 129.87859,
+   "s2": "3515534c"
+  },
+  {
+   "id": "20",
+   "name": "飽の浦",
+   "lat": 32.74325,
+   "lon": 129.8553,
+   "s2": "351552e4"
+  },
+  {
+   "id": "21",
+   "name": "立神",
+   "lat": 32.73517,
+   "lon": 129.85154,
+   "s2": "351552fc"
+  },
+  {
+   "id": "22",
+   "name": "西泊",
+   "lat": 32.73143,
+   "lon": 129.84988,
+   "s2": "35155254"
+  },
+  {
+   "id": "23",
+   "name": "神崎鼻口",
+   "lat": 32.72939,
+   "lon": 129.85111,
+   "s2": "35155254"
+  },
+  {
+   "id": "24",
+   "name": "長与駅西口",
+   "lat": 32.81912,
+   "lon": 129.87901,
+   "s2": "356aac14"
+  },
+  {
+   "id": "25",
+   "name": "県立大学シーボルト校",
+   "lat": 32.80968,
+   "lon": 129.87449,
+   "s2": "356aac5c"
+  },
+  {
+   "id": "26",
+   "name": "女の都団地",
+   "lat": 32.80206,
+   "lon": 129.87868,
+   "s2": "356aac64"
+  },
+  {
+   "id": "27",
+   "name": "サニータウン車庫",
+   "lat": 32.81317,
+   "lon": 129.88357,
+   "s2": "356aac6c"
+  },
+  {
+   "id": "28",
+   "name": "西崎団地",
+   "lat": 32.8007,
+   "lon": 129.87541,
+   "s2": "356aac5c"
+  },
+  {
+   "id": "29",
+   "name": "女の都入口",
+   "lat": 32.80415,
+   "lon": 129.87095,
+   "s2": "356aac5c"
+  },
+  {
+   "id": "30",
+   "name": "長崎商業",
+   "lat": 32.80873,
+   "lon": 129.86726,
+   "s2": "356aac54"
+  },
+  {
+   "id": "31",
+   "name": "大井手",
+   "lat": 32.79154,
+   "lon": 129.87201,
+   "s2": "356aacec"
+  },
+  {
+   "id": "32",
+   "name": "昭和町",
+   "lat": 32.78932,
+   "lon": 129.8711,
+   "s2": "356aacec"
+  },
+  {
+   "id": "33",
+   "name": "文教町",
+   "lat": 32.78671,
+   "lon": 129.86895,
+   "s2": "356aacec"
+  },
+  {
+   "id": "34",
+   "name": "北陽小学校前",
+   "lat": 32.80613,
+   "lon": 129.83122,
+   "s2": "356aad6c"
+  },
+  {
+   "id": "35",
+   "name": "長崎県庁前",
+   "lat": 32.75068,
+   "lon": 129.8691,
+   "s2": "3515533c"
+  },
+  {
+   "id": "36",
+   "name": "メディカルセンター",
+   "lat": 32.73941,
+   "lon": 129.87195,
+   "s2": "35155314"
+  },
+  {
+   "id": "37",
+   "name": "中川町",
+   "lat": 32.75201,
+   "lon": 129.8917,
+   "s2": "35155354"
+  },
+  {
+   "id": "38",
+   "name": "南高前",
+   "lat": 32.7311,
+   "lon": 129.8861,
+   "s2": "3515536c"
+  },
+  {
+   "id": "39",
+   "name": "芒塚",
+   "lat": 32.75341,
+   "lon": 129.92842,
+   "s2": "356aab3c"
+  },
+  {
+   "id": "40",
+   "name": "団地前",
+   "lat": 32.76348,
+   "lon": 129.93693,
+   "s2": "356aab1c"
+  },
+  {
+   "id": "41",
+   "name": "イオン東長崎店",
+   "lat": 32.76797,
+   "lon": 129.95278,
+   "s2": "356aaaf4"
+  },
+  {
+   "id": "42",
+   "name": "東望道",
+   "lat": 32.76732,
+   "lon": 129.94853,
+   "s2": "356aaafc"
+  },
+  {
+   "id": "43",
+   "name": "矢上",
+   "lat": 32.77548,
+   "lon": 129.95177,
+   "s2": "356aaa5c"
+  },
+  {
+   "id": "44",
+   "name": "東長崎営業所",
+   "lat": 32.7817,
+   "lon": 129.94765,
+   "s2": "356aaa54"
+  },
+  {
+   "id": "45",
+   "name": "つつじが丘入口",
+   "lat": 32.80494,
+   "lon": 129.96353,
+   "s2": "356aa9f4"
+  },
+  {
+   "id": "46",
+   "name": "春日車庫前",
+   "lat": 32.74275,
+   "lon": 129.95326,
+   "s2": "356aaac4"
+  },
+  {
+   "id": "47",
+   "name": "潮見町",
+   "lat": 32.74166,
+   "lon": 129.94303,
+   "s2": "356aaad4"
+  },
+  {
+   "id": "48",
+   "name": "矢筈",
+   "lat": 32.76995,
+   "lon": 129.92211,
+   "s2": "356aab14"
+  },
+  {
+   "id": "49",
+   "name": "瀬古",
+   "lat": 32.78747,
+   "lon": 129.95577,
+   "s2": "356aaa44"
+  },
+  {
+   "id": "50",
+   "name": "彩が丘北口",
+   "lat": 32.78775,
+   "lon": 129.95339,
+   "s2": "356aaa44"
+  },
+  {
+   "id": "51",
+   "name": "中央通",
+   "lat": 32.77202,
+   "lon": 129.96177,
+   "s2": "356aaa64"
+  },
+  {
+   "id": "52",
+   "name": "ガーデンシティ東",
+   "lat": 32.76848,
+   "lon": 129.97433,
+   "s2": "356aaa7c"
+  },
+  {
+   "id": "53",
+   "name": "尾崎(戸石)",
+   "lat": 32.76835,
+   "lon": 129.97753,
+   "s2": "356aaa7c"
+  },
+  {
+   "id": "54",
+   "name": "戸石",
+   "lat": 32.76436,
+   "lon": 129.9801,
+   "s2": "356aaa7c"
+  },
+  {
+   "id": "55",
+   "name": "臼の浦",
+   "lat": 32.75357,
+   "lon": 129.97801,
+   "s2": "356aaa84"
+  },
+  {
+   "id": "56",
+   "name": "田結東",
+   "lat": 32.7739,
+   "lon": 129.99458,
+   "s2": "354001c4"
+  },
+  {
+   "id": "57",
+   "name": "飯盛団地",
+   "lat": 32.77447,
+   "lon": 130.01607,
+   "s2": "3540019c"
+  },
+  {
+   "id": "58",
+   "name": "江の浦",
+   "lat": 32.76991,
+   "lon": 130.02586,
+   "s2": "35400174"
+  },
+  {
+   "id": "59",
+   "name": "高城台南",
+   "lat": 32.77542,
+   "lon": 129.94623,
+   "s2": "356aaa54"
+  },
+  {
+   "id": "60",
+   "name": "高城台西",
+   "lat": 32.77678,
+   "lon": 129.94295,
+   "s2": "356aaa54"
+  },
+  {
+   "id": "61",
+   "name": "現川駅前",
+   "lat": 32.79134,
+   "lon": 129.92609,
+   "s2": "356aabbc"
+  },
+  {
+   "id": "62",
+   "name": "新田頭",
+   "lat": 32.81076,
+   "lon": 129.93254,
+   "s2": "356aabd4"
+  },
+  {
+   "id": "63",
+   "name": "古賀木場",
+   "lat": 32.79999,
+   "lon": 129.97645,
+   "s2": "356aa9fc"
+  },
+  {
+   "id": "64",
+   "name": "つつじが丘",
+   "lat": 32.81208,
+   "lon": 129.96412,
+   "s2": "356aa9f4"
+  },
+  {
+   "id": "65",
+   "name": "西川内",
+   "lat": 32.8246,
+   "lon": 129.95282,
+   "s2": "356aa994"
+  },
+  {
+   "id": "66",
+   "name": "喜々津橋",
+   "lat": 32.82444,
+   "lon": 129.97535,
+   "s2": "356aa9dc"
+  },
+  {
+   "id": "67",
+   "name": "諫早日赤病院",
+   "lat": 32.82638,
+   "lon": 129.98402,
+   "s2": "3540027c"
+  },
+  {
+   "id": "68",
+   "name": "久山台ニュータウン",
+   "lat": 32.82515,
+   "lon": 129.99495,
+   "s2": "35400264"
+  },
+  {
+   "id": "69",
+   "name": "西陵高校",
+   "lat": 32.82699,
+   "lon": 129.99091,
+   "s2": "3540027c"
+  },
+  {
+   "id": "70",
+   "name": "諫早駅前",
+   "lat": 32.85263,
+   "lon": 130.04151,
+   "s2": "35401ccc"
+  },
+  {
+   "id": "71",
+   "name": "東厚生町",
+   "lat": 32.83752,
+   "lon": 130.06775,
+   "s2": "354004ac"
+  },
+  {
+   "id": "72",
+   "name": "目代",
+   "lat": 32.88321,
+   "lon": 130.05293,
+   "s2": "35401c8c"
+  },
+  {
+   "id": "73",
+   "name": "川頭",
+   "lat": 32.91342,
+   "lon": 130.05278,
+   "s2": "35401c1c"
+  },
+  {
+   "id": "74",
+   "name": "上後古場",
+   "lat": 32.80533,
+   "lon": 130.01837,
+   "s2": "3540024c"
+  },
+  {
+   "id": "75",
+   "name": "有喜",
+   "lat": 32.79774,
+   "lon": 130.08232,
+   "s2": "3540048c"
+  },
+  {
+   "id": "76",
+   "name": "早見",
+   "lat": 32.79164,
+   "lon": 130.06361,
+   "s2": "35400474"
+  },
+  {
+   "id": "77",
+   "name": "柳原",
+   "lat": 32.81093,
+   "lon": 130.09383,
+   "s2": "354004ec"
+  },
+  {
+   "id": "78",
+   "name": "川口",
+   "lat": 32.79902,
+   "lon": 130.11384,
+   "s2": "3540051c"
+  },
+  {
+   "id": "79",
+   "name": "有喜港",
+   "lat": 32.79343,
+   "lon": 130.08256,
+   "s2": "35400464"
+  },
+  {
+   "id": "80",
+   "name": "喜々津シーサイド",
+   "lat": 32.84135,
+   "lon": 129.99116,
+   "s2": "35400284"
+  },
+  {
+   "id": "81",
+   "name": "喜々津駅前",
+   "lat": 32.83243,
+   "lon": 129.98556,
+   "s2": "3540027c"
+  },
+  {
+   "id": "82",
+   "name": "東園",
+   "lat": 32.84489,
+   "lon": 129.95724,
+   "s2": "356aa9b4"
+  },
+  {
+   "id": "83",
+   "name": "中学校前(多良見)",
+   "lat": 32.85616,
+   "lon": 129.93068,
+   "s2": "356aa8fc"
+  },
+  {
+   "id": "84",
+   "name": "大浦",
+   "lat": 32.86737,
+   "lon": 129.89188,
+   "s2": "356aaed4"
+  },
+  {
+   "id": "85",
+   "name": "夫婦木",
+   "lat": 32.81652,
+   "lon": 130.06701,
+   "s2": "3540049c"
+  },
+  {
+   "id": "86",
+   "name": "猿崎",
+   "lat": 32.88038,
+   "lon": 130.10234,
+   "s2": "35401bb4"
+  },
+  {
+   "id": "87",
+   "name": "小長井支所前",
+   "lat": 32.92712,
+   "lon": 130.18933,
+   "s2": "35401634"
+  },
+  {
+   "id": "88",
+   "name": "県界",
+   "lat": 32.95852,
+   "lon": 130.20218,
+   "s2": "35403d94"
+  },
+  {
+   "id": "89",
+   "name": "みさかえの園",
+   "lat": 32.96001,
+   "lon": 130.16871,
+   "s2": "35403d64"
+  },
+  {
+   "id": "90",
+   "name": "中学校前(長田)",
+   "lat": 32.86417,
+   "lon": 130.07736,
+   "s2": "35401b6c"
+  },
+  {
+   "id": "91",
+   "name": "国立少年自然の家",
+   "lat": 32.92886,
+   "lon": 130.06806,
+   "s2": "3540194c"
+  },
+  {
+   "id": "92",
+   "name": "御手水(諫早)",
+   "lat": 32.8896,
+   "lon": 130.06434,
+   "s2": "35401b8c"
+  },
+  {
+   "id": "93",
+   "name": "本野",
+   "lat": 32.88039,
+   "lon": 130.0212,
+   "s2": "35401d1c"
+  },
+  {
+   "id": "94",
+   "name": "日焼(大村)",
+   "lat": 32.88701,
+   "lon": 130.00323,
+   "s2": "35401d14"
+  },
+  {
+   "id": "95",
+   "name": "西諫早駅",
+   "lat": 32.84012,
+   "lon": 130.0208,
+   "s2": "354002dc"
+  },
+  {
+   "id": "96",
+   "name": "津水",
+   "lat": 32.84826,
+   "lon": 130.01389,
+   "s2": "354002dc"
+  },
+  {
+   "id": "97",
+   "name": "諫早営業所",
+   "lat": 32.84189,
+   "lon": 130.01336,
+   "s2": "354002e4"
+  },
+  {
+   "id": "98",
+   "name": "今村",
+   "lat": 32.86198,
+   "lon": 130.00715,
+   "s2": "354002cc"
+  },
+  {
+   "id": "99",
+   "name": "小学校前(三浦)",
+   "lat": 32.86196,
+   "lon": 129.98489,
+   "s2": "354002a4"
+  },
+  {
+   "id": "100",
+   "name": "上祝崎",
+   "lat": 32.87779,
+   "lon": 129.96669,
+   "s2": "356aa80c"
+  },
+  {
+   "id": "101",
+   "name": "破籠井",
+   "lat": 32.86954,
+   "lon": 130.02445,
+   "s2": "35401cdc"
+  },
+  {
+   "id": "102",
+   "name": "富川",
+   "lat": 32.92687,
+   "lon": 130.0338,
+   "s2": "35401c24"
+  },
+  {
+   "id": "103",
+   "name": "青葉台",
+   "lat": 32.83002,
+   "lon": 130.00559,
+   "s2": "354002f4"
+  },
+  {
+   "id": "104",
+   "name": "中核団地",
+   "lat": 32.82356,
+   "lon": 130.00978,
+   "s2": "3540025c"
+  },
+  {
+   "id": "105",
+   "name": "大村ターミナル",
+   "lat": 32.91039,
+   "lon": 129.96025,
+   "s2": "356aa7a4"
+  },
+  {
+   "id": "106",
+   "name": "原口",
+   "lat": 32.93695,
+   "lon": 129.94769,
+   "s2": "356aa71c"
+  },
+  {
+   "id": "107",
+   "name": "発電所前",
+   "lat": 32.96881,
+   "lon": 129.94317,
+   "s2": "356aa0d4"
+  },
+  {
+   "id": "108",
+   "name": "野岳入口",
+   "lat": 32.97525,
+   "lon": 129.94671,
+   "s2": "356aa0dc"
+  },
+  {
+   "id": "109",
+   "name": "野岳湖",
+   "lat": 32.97699,
+   "lon": 129.97827,
+   "s2": "356aa09c"
+  },
+  {
+   "id": "110",
+   "name": "長崎医療センター",
+   "lat": 32.89575,
+   "lon": 129.97324,
+   "s2": "356aa7f4"
+  },
+  {
+   "id": "111",
+   "name": "向木場入口",
+   "lat": 32.90321,
+   "lon": 129.97896,
+   "s2": "356aa784"
+  },
+  {
+   "id": "112",
+   "name": "三石",
+   "lat": 32.91175,
+   "lon": 129.98588,
+   "s2": "35401d84"
+  },
+  {
+   "id": "113",
+   "name": "横山頭",
+   "lat": 32.93176,
+   "lon": 130.01685,
+   "s2": "35401dd4"
+  },
+  {
+   "id": "114",
+   "name": "玖島中学校",
+   "lat": 32.89312,
+   "lon": 129.96379,
+   "s2": "356aa7ec"
+  },
+  {
+   "id": "115",
+   "name": "松山(大村)",
+   "lat": 32.91142,
+   "lon": 129.94869,
+   "s2": "356aa7b4"
+  },
+  {
+   "id": "116",
+   "name": "消防学校前",
+   "lat": 32.92393,
+   "lon": 129.93891,
+   "s2": "356aa654"
+  },
+  {
+   "id": "117",
+   "name": "黒丸入口",
+   "lat": 32.94955,
+   "lon": 129.93907,
+   "s2": "356aa6dc"
+  },
+  {
+   "id": "118",
+   "name": "三彩の里",
+   "lat": 32.94269,
+   "lon": 129.98646,
+   "s2": "35401dfc"
+  },
+  {
+   "id": "119",
+   "name": "坂口",
+   "lat": 32.94038,
+   "lon": 129.9674,
+   "s2": "356aa744"
+  },
+  {
+   "id": "120",
+   "name": "黒木",
+   "lat": 32.97712,
+   "lon": 130.05733,
+   "s2": "35401f34"
+  },
+  {
+   "id": "121",
+   "name": "新大村駅",
+   "lat": 32.93313,
+   "lon": 129.95736,
+   "s2": "356aa714"
+  },
+  {
+   "id": "122",
+   "name": "長崎空港",
+   "lat": 32.91484,
+   "lon": 129.92211,
+   "s2": "356aa63c"
+  },
+  {
+   "id": "123",
+   "name": "佐世保バスセンター",
+   "lat": 33.1639,
+   "lon": 129.72775,
+   "s2": "356a942c"
+  },
+  {
+   "id": "124",
+   "name": "愛津",
+   "lat": 32.80899,
+   "lon": 130.14921,
+   "s2": "35400ffc"
+  },
+  {
+   "id": "125",
+   "name": "雲仙",
+   "lat": 32.74152,
+   "lon": 130.26119,
+   "s2": "35400da4"
+  },
+  {
+   "id": "126",
+   "name": "唐比車庫",
+   "lat": 32.79232,
+   "lon": 130.13757,
+   "s2": "35400564"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,608 trips, 126 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1608,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 126,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 13876,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 352000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Nagasaki Prefectural Bus, feed jbda-keneibus-nagasaki-kenei-bus in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Nagasaki Prefectural Bus. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

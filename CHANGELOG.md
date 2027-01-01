@@ -1,5 +1,16 @@
 # Changes
 
+## 0.8.0 (intermediate version, for review)
+
+From 19 to 99 tests.
+
+- **Eighty new tests**, made by program from open data: the gates of 16 more airlines at their airports (one day of flight records of the United States), a day of vehicles for 17 bus networks, 4 ferries and 3 railways, whole days for the crews of 6 railways and for the drivers of 18 metro, tram and bus networks, 14 more traffic lights of Tempe, and the freight cars of two more groups of railroads. They bring Japan, France, Poland, Finland, England, Italy, Canada and New Zealand into the set. The rules are those of version 0.7: there are 14 sets of rules in all.
+- **Only timetables with an open license.** Each source, its number in the Mobility Database and its license are in [LICENSE-DATA.md](LICENSE-DATA.md).
+- **The front page** begins with the goals, shows how a test is named by S2 squares, and one picture of all plans. The figure of the gaps now shows how high the lower bounds reach, with the linear program, general solvers and our best effort. The answer that comes with a test is called an *example answer*: it shows the form and is no method that anybody uses.
+- **`solvers/crew_days.py`** has a last step: a general solver picks the plan from all days that were ever a column.
+- **`grade.py solver ... --keep`** keeps the proof and the words of the program, too. Reading large models is five times faster.
+
+
 ## 0.7.0 (intermediate version, for review)
 
 Passenger railways, and how hard each problem is.

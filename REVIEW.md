@@ -42,7 +42,7 @@ Version 0.7 is an intermediate version: everything runs and is graded, but names
 **If you know traffic lights**
 
 - Are the rules fair? Shortest green, clearance, green that stays on when both phases serve a lane, any phase after any other.
-- Which simple plan should everybody have to beat: the fixed plan, the longest queue, or something else?
+- Against what should a new method be measured: the fixed plan, the longest queue, or the best known plan alone?
 
 **If you plan at an agency, an airport or a railroad**
 
@@ -58,9 +58,10 @@ Version 0.7 is an intermediate version: everything runs and is graded, but names
 - Cars come evenly. On the street they come in groups from the light before.
 - No time is lost when a queue starts to move, and queues have no length: they do not block a side street.
 - **Buses**: one fleet for the whole region, no garages, no breaks, no chargers. In 48 groups of trips where agencies publish their own vehicle work, their plans had 3,981 vehicles on the road at once; our rules need 3,666. In 7 of the 48 the agency's number is below ours. Part of it is speed: with empty runs at 80 instead of 30 km/h it is 4 of 48. And the two numbers are not quite the same: ours is all vehicles of the day, theirs the busiest minute.
-- **Freight**: the cars are worked out from public statistics, there are no trains, crews or days, and the simple plan leaves most groups behind.
-- The simple plans are ours. They say little about what an agency does today.
-- 19 tests in 14 of 240 squares. No truck, ship or robot yet, and no test joins two questions. Vehicles and drivers in one plan, or planes and crews, is what many papers ask for: see [PAPERS.md](PAPERS.md).
+- **Freight**: the cars are worked out from public statistics, there are no trains, crews or days, and the example answer leaves most groups behind.
+- The example answers are ours. They show the form of an answer and say nothing about what an agency does today.
+- 99 tests in 16 of 240 squares, with 14 sets of rules. No truck or robot yet, and no test joins two questions. About half of the tests are easy for a general solver: the linear program alone already gives the best value for gates, buses, ferries and train sets.
+- The rules of work are the same everywhere: 10 hours a day, or 13 with a long rest at home, and the federal hours of the United States for train crews in every country. Real rules differ. Vehicles and drivers in one plan, or planes and crews, is what many papers ask for: see [PAPERS.md](PAPERS.md).
 - **Passenger rail**: the crews of Boston follow a short form of the federal rules; home stations, meals, pay and labor agreements are missing. The crowded line is one queue for each direction: riders who get off on the way and make room are not in it.
 - **Trains on one line**: the lines are real, the trains and their times are made up. There are no other routes, no lengths of trains, no crews, and a waiting train always finds room at a passing place.
 - The tunnel hardly tells methods apart. First come, first served is 0.4% above the best plan on the public day and 0.9% on twelve new days; a rule that hears of delays 5 minutes before reaches the best plan on all of them. A network of tunnels and junctions would be another matter.

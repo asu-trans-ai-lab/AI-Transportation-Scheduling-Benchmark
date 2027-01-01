@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "freight-03-blocks-east",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "solver",
+ "method": "the model file",
+ "program": "highs",
+ "program_version": "1.16.1",
+ "code": "solvers/solve_model.py",
+ "seconds": 0.9,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "optimal",
+ "value": 4793715.8,
+ "answer": "answers/freight-03-blocks-east--highs.csv",
+ "lower_bound": 4793715.8,
+ "proof": "proofs/freight-03-blocks-east--highs.csv"
+}

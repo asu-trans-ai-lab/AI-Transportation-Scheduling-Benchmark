@@ -41,7 +41,7 @@ A CSV file with the header `train,tour,position,rider`, one row for each of the 
 
 **Value (smaller is better):** minutes of all vans.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 2,323.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 2,323.
 
 ```bash
 python grade.py metro-13-vehicle-station answer.csv

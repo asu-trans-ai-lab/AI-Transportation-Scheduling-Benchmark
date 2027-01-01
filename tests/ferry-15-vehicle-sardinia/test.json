@@ -1,0 +1,210 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "ferry-15-vehicle-sardinia",
+ "number": "0211-S15-3-01",
+ "version": "0.8.0",
+ "title": "One day of Delcomar: how few ships?",
+ "question": "How few ships can run this day?",
+ "story": "126 ferry trips run on 2026-12-09, a Wednesday. After a trip the ship waits for the next one, or it goes empty to another place. Which ship runs which trip, so that the day needs as few ships as possible and little empty running?",
+ "mode": "sea",
+ "place": "Sardinia, Italy",
+ "places": [
+  {
+   "id": "1",
+   "name": "Carloforte (ITCLF)",
+   "lat": 39.14527,
+   "lon": 8.30858,
+   "s2": "12e7b1d4"
+  },
+  {
+   "id": "2",
+   "name": "Calasetta (ITCLS)",
+   "lat": 39.1114,
+   "lon": 8.3721,
+   "s2": "12e7ae9c"
+  },
+  {
+   "id": "3",
+   "name": "La Maddalena (ITMDA)",
+   "lat": 41.21198,
+   "lon": 9.40671,
+   "s2": "12d94284"
+  },
+  {
+   "id": "4",
+   "name": "Palau (ITPAU)",
+   "lat": 41.18216,
+   "lon": 9.38599,
+   "s2": "12d942dc"
+  },
+  {
+   "id": "5",
+   "name": "Porto Vesme (ITPVE)",
+   "lat": 39.19803,
+   "lon": 8.3914,
+   "s2": "12e7a5e4"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "S15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "126 trips, 5 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 126,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 5,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 8,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 5000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Delcomar, feed mdb-1047 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.it"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Delcomar. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

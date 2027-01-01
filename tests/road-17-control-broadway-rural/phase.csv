@@ -1,0 +1,9 @@
+phase,serves
+1,Broadway Road eastbound: left; Broadway Road westbound: left
+2,Broadway Road eastbound: left and through+right
+3,Broadway Road westbound: left and through
+4,Broadway Road eastbound: through+right; Broadway Road westbound: through
+5,Rural Road northbound: left; Rural Road southbound: left; Broadway Road westbound: right
+6,Rural Road northbound: left and through+right
+7,Rural Road southbound: left and through+right; Broadway Road westbound: right
+8,Rural Road northbound: through+right; Rural Road southbound: through+right

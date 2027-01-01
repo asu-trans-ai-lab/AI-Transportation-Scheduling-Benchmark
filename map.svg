@@ -51,8 +51,8 @@
 <rect x="504" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T13: metro-13-vehicle-station</title></rect>
 <text x="515.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1+1</text>
 <rect x="530" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T14: open</title></rect>
-<rect x="556" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T15: bus-15-vehicle-phoenix</title></rect>
-<text x="567.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="556" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T15: bus-15-vehicle-angers, bus-15-vehicle-annecy, bus-15-vehicle-belfort, bus-15-vehicle-besancon, bus-15-vehicle-blackpool, bus-15-vehicle-brest, bus-15-vehicle-cannes, bus-15-vehicle-dunedin, bus-15-vehicle-east-yorkshire, bus-15-vehicle-greensboro, bus-15-vehicle-jyvaskyla, bus-15-vehicle-kumamoto, bus-15-vehicle-levis, bus-15-vehicle-mulhouse, bus-15-vehicle-nagasaki, bus-15-vehicle-phoenix, bus-15-vehicle-reims, bus-15-vehicle-torun</title></rect>
+<text x="567.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">18</text>
 <rect x="582" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T16: open</title></rect>
 <rect x="622" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T17: metro-17-control-station</title></rect>
 <text x="633.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1+1</text>
@@ -62,8 +62,8 @@
 <rect x="740" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T21: metro-21-driver-station</title></rect>
 <text x="751.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
 <rect x="766" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T22: open</title></rect>
-<rect x="792" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T23: metro-23-driver-network</title></rect>
-<text x="803.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="792" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T23: bus-23-driver-amiens, bus-23-driver-blackpool, bus-23-driver-dunedin, bus-23-driver-joensuu, bus-23-driver-levis, bus-23-driver-toyama, bus-23-driver-troyes, metro-23-driver-network, metro-23-driver-rouen, metro-23-driver-tokyo, tram-23-driver-angers, tram-23-driver-besancon, tram-23-driver-brest, tram-23-driver-dijon, tram-23-driver-kumamoto, tram-23-driver-reims, tram-23-driver-tokyo, tram-23-driver-torun, tram-23-driver-toyama</title></rect>
+<text x="803.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">19</text>
 <rect x="818" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T24: open</title></rect>
 <text x="0" y="134" font-size="13" >D  on demand</text>
 <rect x="150" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D01: open</title></rect>
@@ -106,7 +106,8 @@
 <rect x="464" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R12: open</title></rect>
 <rect x="504" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R13: open</title></rect>
 <rect x="530" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R14: open</title></rect>
-<rect x="556" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R15: open</title></rect>
+<rect x="556" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R15: rail-15-vehicle-eurostar, rail-15-vehicle-provence, rail-15-vehicle-warsaw</title></rect>
+<text x="567.5" y="162" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">3</text>
 <rect x="582" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R16: open</title></rect>
 <rect x="622" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R17: open</title></rect>
 <rect x="648" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R18: open</title></rect>
@@ -114,14 +115,14 @@
 <rect x="700" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R20: open</title></rect>
 <rect x="740" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R21: open</title></rect>
 <rect x="766" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R22: open</title></rect>
-<rect x="792" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R23: rail-23-crew-boston</title></rect>
-<text x="803.5" y="162" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="792" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R23: rail-23-crew-boston, rail-23-crew-brittany, rail-23-crew-eurostar, rail-23-crew-hirosaki, rail-23-crew-kumamoto, rail-23-crew-provence, rail-23-crew-warsaw</title></rect>
+<text x="803.5" y="162" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">7</text>
 <rect x="818" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R24: open</title></rect>
 <text x="0" y="194" font-size="13" >F  freight rail</text>
 <rect x="150" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F01: open</title></rect>
 <rect x="176" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F02: open</title></rect>
-<rect x="202" y="176" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>F03: freight-03-blocks-ras2026, freight-03-blocks-ras2026-large</title></rect>
-<text x="213.5" y="192" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">2</text>
+<rect x="202" y="176" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>F03: freight-03-blocks-east, freight-03-blocks-ras2026, freight-03-blocks-ras2026-large, freight-03-blocks-west</title></rect>
+<text x="213.5" y="192" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">4</text>
 <rect x="228" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F04: open</title></rect>
 <rect x="268" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F05: open</title></rect>
 <rect x="294" y="176" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>F06: freight-06-time-bluefield, freight-06-time-clovis, freight-06-time-waynoka</title></rect>
@@ -174,13 +175,13 @@
 <rect x="176" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A02: open</title></rect>
 <rect x="202" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A03: open</title></rect>
 <rect x="228" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A04: open</title></rect>
-<rect x="268" y="236" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>A05: also: airport-gates-san-francisco</title></rect>
-<text x="279.5" y="252" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">1</text>
+<rect x="268" y="236" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>A05: also: airport-gates-atlanta, airport-gates-baltimore, airport-gates-boston, airport-gates-charlotte, airport-gates-chicago-american, airport-gates-chicago-united, airport-gates-dallas, airport-gates-denver, airport-gates-detroit, airport-gates-houston, airport-gates-las-vegas, airport-gates-minneapolis, airport-gates-new-york, airport-gates-newark, airport-gates-phoenix, airport-gates-san-francisco, airport-gates-seattle</title></rect>
+<text x="279.5" y="252" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">17</text>
 <rect x="294" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A06: open</title></rect>
 <rect x="320" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A07: open</title></rect>
 <rect x="346" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A08: open</title></rect>
-<rect x="386" y="236" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>A09: airport-gates-san-francisco</title></rect>
-<text x="397.5" y="252" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="386" y="236" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>A09: airport-gates-atlanta, airport-gates-baltimore, airport-gates-boston, airport-gates-charlotte, airport-gates-chicago-american, airport-gates-chicago-united, airport-gates-dallas, airport-gates-denver, airport-gates-detroit, airport-gates-houston, airport-gates-las-vegas, airport-gates-minneapolis, airport-gates-new-york, airport-gates-newark, airport-gates-phoenix, airport-gates-san-francisco, airport-gates-seattle</title></rect>
+<text x="397.5" y="252" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">17</text>
 <rect x="412" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A10: open</title></rect>
 <rect x="438" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A11: open</title></rect>
 <rect x="464" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A12: open</title></rect>
@@ -211,7 +212,8 @@
 <rect x="464" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S12: open</title></rect>
 <rect x="504" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S13: open</title></rect>
 <rect x="530" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S14: open</title></rect>
-<rect x="556" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S15: open</title></rect>
+<rect x="556" y="266" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>S15: ferry-15-vehicle-kagoshima, ferry-15-vehicle-san-francisco, ferry-15-vehicle-sardinia, ferry-15-vehicle-toba</title></rect>
+<text x="567.5" y="282" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">4</text>
 <rect x="582" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S16: open</title></rect>
 <rect x="622" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S17: open</title></rect>
 <rect x="648" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S18: open</title></rect>
@@ -277,8 +279,8 @@
 <rect x="176" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C02: open</title></rect>
 <rect x="202" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C03: open</title></rect>
 <rect x="228" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C04: open</title></rect>
-<rect x="268" y="356" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>C05: also: road-17-control-mill-us60, road-17-control-rural-southern, road-17-control-rural-us60</title></rect>
-<text x="279.5" y="372" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">3</text>
+<rect x="268" y="356" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>C05: also: road-17-control-apache-rural, road-17-control-baseline-i10, road-17-control-broadway-52nd, road-17-control-broadway-frontage, road-17-control-broadway-rural, road-17-control-curry-mcclintock, road-17-control-elliot-price, road-17-control-mcclintock-us60, road-17-control-mill-5th, road-17-control-mill-university, road-17-control-mill-us60, road-17-control-priest-202, road-17-control-priest-alameda, road-17-control-rural-southern, road-17-control-rural-university, road-17-control-rural-us60, road-17-control-scottsdale-202</title></rect>
+<text x="279.5" y="372" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">17</text>
 <rect x="294" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C06: open</title></rect>
 <rect x="320" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C07: open</title></rect>
 <rect x="346" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C08: open</title></rect>
@@ -290,8 +292,8 @@
 <rect x="530" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C14: open</title></rect>
 <rect x="556" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C15: open</title></rect>
 <rect x="582" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C16: open</title></rect>
-<rect x="622" y="356" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>C17: road-17-control-mill-us60, road-17-control-rural-southern, road-17-control-rural-us60</title></rect>
-<text x="633.5" y="372" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">3</text>
+<rect x="622" y="356" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>C17: road-17-control-apache-rural, road-17-control-baseline-i10, road-17-control-broadway-52nd, road-17-control-broadway-frontage, road-17-control-broadway-rural, road-17-control-curry-mcclintock, road-17-control-elliot-price, road-17-control-mcclintock-us60, road-17-control-mill-5th, road-17-control-mill-university, road-17-control-mill-us60, road-17-control-priest-202, road-17-control-priest-alameda, road-17-control-rural-southern, road-17-control-rural-university, road-17-control-rural-us60, road-17-control-scottsdale-202</title></rect>
+<text x="633.5" y="372" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">17</text>
 <rect x="648" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C18: open</title></rect>
 <rect x="674" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C19: open</title></rect>
 <rect x="700" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C20: open</title></rect>

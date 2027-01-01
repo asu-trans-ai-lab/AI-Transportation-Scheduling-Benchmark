@@ -3,6 +3,7 @@
     pip install highspy scipy
     python tools/passport.py             every test that has a model (about 20 minutes)
     python tools/passport.py TEST ...    some of them, printed only
+    python tools/passport.py --new       only tests that are not in the file yet
 
 The questions follow the paper on MIPLIB 2017 (Gleixner et al. 2021, https://doi.org/10.1007/s12532-020-00194-3): size, kinds of variables and of
 constraints (its Table 5), range of the numbers, blocks that come apart when some constraints are taken out (its Section 4.5), the linear program alone,
@@ -133,27 +134,34 @@ def passport(name, path):
     linear, seconds = linear_program(path)
     search = load(path, time_limit=60.0, mip_rel_gap=0.0)
     search.run()
-    best = CATALOG[name]["best"]
+    best, info = CATALOG[name]["best"], search.getInfo()
+    proven = info.objective_function_value if "kOptimal" in str(search.getModelStatus()) else info.mip_dual_bound if kind.any() else None
     return {"test": name, "rows": m, "columns": n, "entries": int(A.nnz), "binary": int(binary.sum()), "whole": int(kind.sum() - binary.sum()), "continuous": int((kind == 0).sum()),
             "constraints": "; ".join(f"{names[k]} {100 * count[k] / m:.0f}%" for k in np.argsort(-count) if count[k] / m >= 0.005),
             "largest_ratio_in_a_row": round(float((largest / smallest).max()), 1), "largest_ratio_in_the_goal": round(float(cost.max() / cost.min()), 1) if len(cost) else 1,
             "blocks": blocks[1], "linking_constraints": blocks[2], "block_score": round(blocks[0], 3),
             "linear_program": "" if linear is None else round(linear, 4), "linear_seconds": round(seconds, 1),
             "linear_gap_percent": "" if linear is None or not best else max(0, round(100 * (best - linear) / best, 1)),
-            "search_nodes_one_minute": max(0, int(search.getInfo().mip_node_count)), "ended": {"kOptimal": "closed", "kTimeLimit": "time limit"}.get(str(search.getModelStatus()).split(".")[-1], "other")}
+            "search_nodes_one_minute": max(0, int(info.mip_node_count)), "lower_bound_one_minute": "" if proven is None or abs(proven) > INF else round(proven, 4), "ended": {"kOptimal": "closed", "kTimeLimit": "time limit"}.get(str(search.getModelStatus()).split(".")[-1], "other")}
 
 
 if __name__ == "__main__":
-    wanted = sys.argv[1:] or [n for n, t in CATALOG.items() if t.get("model")]
-    rows = []
+    file = ROOT / "results" / "passport.csv"
+    add = sys.argv[1:2] == ["--new"]
+    old = list(csv.DictReader(open(file, encoding="utf-8"))) if add and file.exists() else []
+    have = {r["test"] for r in old}
+    only = tuple(sys.argv[2:] if add else ())                             # --new BEGIN ...: only tests whose names begin like this
+    wanted = [n for n, t in CATALOG.items() if t.get("model") and n not in have and (not only or n.startswith(only))] if add or not sys.argv[1:] else sys.argv[1:]
+    rows = old
     with tempfile.TemporaryDirectory() as folder:
         for name in wanted:
             path = Path(folder) / f"{name}.mps"
             path.write_bytes(gzip.decompress(write.file(name).read_bytes()))
             rows.append(passport(name, path))
             print(json.dumps(rows[-1]), flush=True)
-    if not sys.argv[1:]:
-        with open(ROOT / "results" / "passport.csv", "w", newline="", encoding="utf-8") as f:
-            table = csv.DictWriter(f, rows[0], lineterminator="\n")
-            table.writeheader()
-            table.writerows(rows)
+            path.unlink()
+            if add or not sys.argv[1:]:
+                with open(file, "w", newline="", encoding="utf-8") as f:
+                    table = csv.DictWriter(f, rows[-1], restval="", lineterminator="\n")
+                    table.writeheader()
+                    table.writerows(sorted(rows, key=lambda r: list(CATALOG).index(r["test"])))

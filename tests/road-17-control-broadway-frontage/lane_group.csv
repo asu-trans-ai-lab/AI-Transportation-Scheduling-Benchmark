@@ -1,0 +1,7 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Broadway Road,west,left,1,324,1
+2,Broadway Road,west,through,3,923,1 2
+3,Broadway Road,east,through,3,1124,2
+4,Broadway Road,east,right,1,366,2
+5,Broadway Frontage,east,left,1,429,3
+6,Broadway Frontage,east,through+right,1,232,3

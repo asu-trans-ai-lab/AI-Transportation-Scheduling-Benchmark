@@ -49,7 +49,7 @@ A CSV file with the header `direction,minute`, one row for each departure:
 
 **Value (smaller is better):** minutes that all riders wait, plus 960 for every run.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 2,107,284.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 2,107,284.
 
 ```bash
 python grade.py metro-06-time-line answer.csv

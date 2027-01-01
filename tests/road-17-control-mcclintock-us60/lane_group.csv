@@ -1,0 +1,8 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,McClintock Drive,north,left,2,353,3
+2,McClintock Drive,north,through,2,1691,2 3
+3,McClintock Drive,south,through,2,846,2
+4,McClintock Drive,south,right,1,213,2
+5,US 60 WB,west,left,1,282,1
+6,US 60 WB,west,through,1,1,1
+7,US 60 WB,west,right,1,260,1

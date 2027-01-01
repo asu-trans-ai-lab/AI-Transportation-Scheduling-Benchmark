@@ -61,7 +61,7 @@ A CSV file with the header `phase,green_from,green_until`, one row for each gree
 
 **Value (smaller is better):** seconds that all cars wait at the stop lines.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 62,286.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 62,286.
 
 ```bash
 python grade.py road-17-control-rural-southern answer.csv

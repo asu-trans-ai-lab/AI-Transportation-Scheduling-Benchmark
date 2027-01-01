@@ -114,7 +114,7 @@ while open_runs:
     if first:
         with open(answer.with_name("prices.csv"), "w", newline="", encoding="utf-8") as f:            # weak prices prove less, but never something false
             csv.writer(f, lineterminator="\n").writerows([("run", "price"), *((r["trip_id"], f"{p:.9f}") for r, p in zip(runs, price))])
-        first = False
+        first, first_price, done_first = False, price.copy(), done
         lonely = [r["trip_id"] for r, x in zip(runs, bare) if x > 1e-6]
         if lonely and done:
             raise SystemExit(f"no legal day holds the trains {', '.join(lonely[:9])}: there is no plan")
@@ -129,6 +129,31 @@ while open_runs:
     if not fixed:
         raise SystemExit("not enough time for a plan")
     open_runs = sorted(left)
+
+
+def choose(days, plan, floor):
+    """a last look: a general solver picks whole days from all that were ever a column, beginning with the plan at hand"""
+    h, hint = highspy.Highs(), highspy.HighsSolution()
+    for option, value in (("output_flag", False), ("threads", 1), ("time_limit", max(1., end - time.time())), ("mip_abs_gap", .99)):
+        h.setOptionValue(option, value)
+    for _ in range(n):
+        h.addRow(1, highspy.kHighsInf, 0, [], [])
+    for d in days:
+        h.addCol(1, 0, 1, len(d), np.array(sorted(d), dtype=np.int32), np.ones(len(d)))
+    h.changeColsIntegrality(len(days), np.arange(len(days), dtype=np.int32), np.full(len(days), highspy.HighsVarType.kInteger))
+    chosen = set(plan)
+    hint.col_value = [float(d in chosen) for d in days]
+    h.setSolution(hint)
+    h.run()
+    better = [d for d, x in zip(days, h.getSolution().col_value) if x > .5]
+    return better if floor <= len(better) < len(plan) and len({k for d in better for k in d}) == n else plan
+
+
+floor = -int(-(sum(first_price) - 1e-6) // 1)
+if done_first and len(plan) > floor and time.time() < end - 5:
+    found = len(plan)
+    plan = choose(days, plan, floor)
+    print(f"days fixed one after the other: {found}; chosen from {len(days):,} days: {len(plan)}; no plan is below {floor}")
 with open(answer, "w", newline="", encoding="utf-8") as f:
     csv.writer(f, lineterminator="\n").writerows([("trip_id", "crew"), *((runs[k]["trip_id"], d) for d, day in enumerate(plan, 1) for k in day)])
 with open(answer.with_name("days.csv"), "w", newline="", encoding="utf-8") as f:                       # every day that was ever a column

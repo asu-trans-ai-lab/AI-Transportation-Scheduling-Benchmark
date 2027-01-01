@@ -57,7 +57,7 @@ A CSV file with the header `stay,gate,arrival_shift,departure_shift`, one row fo
 
 **Value (smaller is better):** 1000 for a gate, 1 for a minute moved.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 31,000.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 31,000.
 
 ```bash
 python grade.py airport-gates-san-francisco answer.csv

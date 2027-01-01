@@ -1,0 +1,73 @@
+# Whole days for the tram drivers of Irigo
+
+*Number 21000-T23-0-01. Metro, drivers, network; Angers, France. Kind of model: choose columns. S2 cells: Avrillé-Ardenne `48087e94`, Roseraie `4807d61c`, Belle-Beille Campus `48087f1c`, Molière `480878c4` and 3 more in `test.json`*
+
+570 tram trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?
+
+## Rules
+
+- Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.
+- The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.
+- A driver ends its day at the station where it began.
+- From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes.
+
+| Number | Value | Unit | What it says |
+| --- | --- | --- | --- |
+| `shortest_break` | 5 | minutes | shortest time between two trips of a driver |
+| `sign_on_and_off` | 30 | minutes | time for signing on before the first trip and signing off after the last one, together |
+| `longest_day` | 600 | minutes | longest day of a driver, from signing on to signing off |
+| `long_rest` | 180 | minutes | a rest at home of at least this length makes the day a day with a long rest |
+| `longest_day_with_rest` | 780 | minutes | longest day of a driver that has a long rest at home in between |
+
+## Tables
+
+**`run.csv`**, 570 rows: the trips of the day
+
+| Column | Type | Unit | What it says |
+| --- | --- | --- | --- |
+| `trip_id` | text |  | the trip |
+| `line` | text |  | its line |
+| `origin` | text |  | station where it starts |
+| `destination` | text |  | station where it ends |
+| `departure_min` | whole number | minutes after midnight | it leaves then, rounded down |
+| `arrival_min` | whole number | minutes after midnight | it arrives then, rounded up |
+
+## Hand in
+
+A CSV file with the header `trip_id,crew`, one row for each driver on each trip:
+
+| Column | Type | Unit | What it says |
+| --- | --- | --- | --- |
+| `trip_id` | text |  | the trip |
+| `crew` | whole number |  | number of the driver |
+
+**Value (smaller is better):** drivers.
+
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 88.
+
+```bash
+python grade.py tram-23-driver-angers answer.csv
+```
+
+## What is real, what is not
+
+- Real: trips, times and stops of the timetable.
+- Chosen or made up: all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own.
+- Chosen or made up: a driver may begin at any place where a trip starts; an operator has fixed depots.
+- Chosen or made up: meals, days off, spare drivers and trips by car are left out.
+
+## Sources and terms
+
+- Timetable (GTFS) of Irigo, feed tdg-80036 in the Mobility Database on 1 January 2027; the trips of one day are taken from it. Terms: Open Database License (ODbL) 1.0; the tables here keep this license, https://opendatacommons.org/licenses/odbl/1.0/.
+
+## Papers on this question
+
+- Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming, [10.1007/bf02614314](https://doi.org/10.1007/bf02614314)
+
+## A picture
+
+[The best stored plan as a picture](../../pictures/tram-23-driver-angers.png). It shows an answer, so look at it after your own try.
+
+This is a test of planning methods, not advice to Irigo. The operator took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
+
+This page is written from `test.json`.

@@ -1,0 +1,9 @@
+phase,serves
+1,University Drive eastbound: left; University Drive westbound: left
+2,University Drive eastbound: left and through
+3,University Drive westbound: left and through
+4,University Drive eastbound: through; University Drive westbound: through
+5,Mill Avenue southbound: left; University Drive eastbound: right; University Drive westbound: right; Mill Avenue northbound: left
+6,University Drive eastbound: right; Mill Avenue northbound: left and through and right
+7,Mill Avenue southbound: left and through and right; University Drive westbound: right
+8,Mill Avenue southbound: through and right; Mill Avenue northbound: through and right

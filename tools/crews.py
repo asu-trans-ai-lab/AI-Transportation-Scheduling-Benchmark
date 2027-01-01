@@ -7,6 +7,7 @@
     kind            rail (as given), metro, tram, bus
     agency          only the trains of this agency, if a feed has several
     longest_run     minutes; longer trains are left out, because one crew does not run them out and home again on one day
+    near=1          terminal stops less than 200 m apart are one station (for buses and trams, whose stops differ by direction)
     longest_day, longest_day_with_rest, long_rest, shortest_break, sign_on_and_off          the rules, in minutes
 
 The feed stays yours: this program only reads it. Python only. With highspy, `solvers/crew_days.py` finds the best plan and its lower bound.
@@ -107,7 +108,7 @@ def plan(runs, c, luck=lambda: 0):
     return [d + ride(home, d[-1], runs[d[0]]["origin"]) for d, _ in days]
 
 
-def make(path, name, day=None, kind="rail", agency="", longest_run="100000", place=None, **rules):
+def make(path, name, day=None, kind="rail", agency="", longest_run="100000", place=None, near="0", **rules):
     folder = core.ROOT / "tests" / name
     if folder.exists():
         sys.exit(f"tests/{name} is there already")
@@ -119,6 +120,9 @@ def make(path, name, day=None, kind="rail", agency="", longest_run="100000", pla
         mine = {r["agency_id"]: r["agency_name"] for r in city.Feed(path).rows("agency.txt") if r["agency_name"].strip().lower() == agency.lower()}
         ends, who = {t: x for t, x in ends.items() if routes[today[t]["route_id"]].get("agency_id") in mine}, " and ".join(dict.fromkeys(mine.values()))
     top = lambda s: stops[s]["station"] if stops[s]["station"] in stops else s
+    if int(near):                                                        # terminal stops less than 200 m apart are one place, as in `grade.py city`
+        where, first = city.places(stops, {e[0] for x in ends.values() for e in x})
+        top = lambda s: first[where[s]]
     rows, names = [], {}
     for t, (a, b) in ends.items():
         start, end = math.floor(a[1]), math.ceil(b[1])
@@ -159,7 +163,7 @@ def make(path, name, day=None, kind="rail", agency="", longest_run="100000", pla
     (folder / "test.json").write_text(json.dumps(about, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     g = kinds.grade(core.Test(folder), folder / "simple.csv")
     if not g["legal"]:
-        sys.exit(f"the simple plan is not legal: {g['reason']}")
+        sys.exit(f"the example answer is not legal: {g['reason']}")
     about["simple"]["value"] = g["value"]
     (folder / "test.json").write_text(json.dumps(about, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"tests/{name}: {who}, {day}, {len(runs):,} trains between {len(used)} stations" + (f"; {lost} trains left out that no legal day can hold" if lost else ""))

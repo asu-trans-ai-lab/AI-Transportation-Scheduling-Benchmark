@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "road-17-control-curry-mcclintock",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "exact method",
+ "method": "walk through the phase-time network with a floor from small teams of lane groups, every plan covered",
+ "program": "phase_time_walk.cpp",
+ "program_version": "1",
+ "code": "solvers/phase_time_walk.cpp",
+ "seconds": 18,
+ "threads": 2,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "every plan covered",
+ "value": 4892,
+ "answer": "answers/road-17-control-curry-mcclintock--phase-time-walk.csv",
+ "lower_bound": 4892,
+ "proof": null
+}

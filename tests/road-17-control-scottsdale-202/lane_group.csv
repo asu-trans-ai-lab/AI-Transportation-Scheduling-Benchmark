@@ -1,0 +1,11 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Scottsdale Road,south,left,2,320,3 5
+2,Scottsdale Road,south,through,3,1316,5 6
+3,Scottsdale Road,south,right,1,492,5 6
+4,Scottsdale Road,north,left,2,394,3 4
+5,Scottsdale Road,north,through,3,1159,4 6
+6,Scottsdale Road,north,right,1,227,4 6
+7,202,east,left,2,397,1 2
+8,202,east,through,1,152,2
+9,202,east,right,1,778,2
+10,202,west,left,2,685,1

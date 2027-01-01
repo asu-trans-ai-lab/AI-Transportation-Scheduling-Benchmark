@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "airport-gates-baltimore",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "solver",
+ "method": "the model file",
+ "program": "highs",
+ "program_version": "1.16.1",
+ "code": "solvers/solve_model.py",
+ "seconds": 0.2,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "optimal",
+ "value": 27010,
+ "answer": "answers/airport-gates-baltimore--highs.csv",
+ "lower_bound": 27010.0,
+ "proof": "proofs/airport-gates-baltimore--highs.csv"
+}

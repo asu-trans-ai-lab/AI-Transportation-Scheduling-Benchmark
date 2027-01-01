@@ -1,0 +1,385 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-23-driver-dunedin",
+ "number": "510-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the bus drivers of Orbus",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "1,346 bus trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "bus",
+ "place": "Dunedin, New Zealand",
+ "places": [
+  {
+   "id": "59000022",
+   "name": "Andersons Bay Rd, 271",
+   "lat": -45.89092,
+   "lon": 170.50232,
+   "s2": "a82eaea4"
+  },
+  {
+   "id": "59000073",
+   "name": "St Clair Terminus",
+   "lat": -45.91174,
+   "lon": 170.48846,
+   "s2": "a82eaecc"
+  },
+  {
+   "id": "59000146",
+   "name": "Brockville Terminus",
+   "lat": -45.86712,
+   "lon": 170.45424,
+   "s2": "a82eabb4"
+  },
+  {
+   "id": "59000269",
+   "name": "Mosgiel Terminus",
+   "lat": -45.86934,
+   "lon": 170.36378,
+   "s2": "a82c019c"
+  },
+  {
+   "id": "59000285",
+   "name": "Forresbank Ave (Wakari Terminus)",
+   "lat": -45.85764,
+   "lon": 170.48206,
+   "s2": "a82eab9c"
+  },
+  {
+   "id": "59000290",
+   "name": "Garden Village Terminus",
+   "lat": -45.84437,
+   "lon": 170.49995,
+   "s2": "a82eab7c"
+  },
+  {
+   "id": "59000368",
+   "name": "Harington Point Rd, 897",
+   "lat": -45.79703,
+   "lon": 170.7243,
+   "s2": "a8294b74"
+  },
+  {
+   "id": "59000372",
+   "name": "Harrington St, cnr Fox St",
+   "lat": -45.8247,
+   "lon": 170.61712,
+   "s2": "a82eb2b4"
+  },
+  {
+   "id": "59000414",
+   "name": "Highcliff Rd, 281",
+   "lat": -45.88572,
+   "lon": 170.54473,
+   "s2": "a82eadd4"
+  },
+  {
+   "id": "59000457",
+   "name": "Kaikorai Valley Rd, 513",
+   "lat": -45.88603,
+   "lon": 170.46422,
+   "s2": "a82eabdc"
+  },
+  {
+   "id": "59000533",
+   "name": "Green Island Super Stop (Outbound)",
+   "lat": -45.90293,
+   "lon": 170.42644,
+   "s2": "a82ea99c"
+  },
+  {
+   "id": "59000584",
+   "name": "Middleton Rd, 292",
+   "lat": -45.91016,
+   "lon": 170.46546,
+   "s2": "a82ea93c"
+  },
+  {
+   "id": "59000596",
+   "name": "Murano St, 64",
+   "lat": -45.88425,
+   "lon": 170.53972,
+   "s2": "a82eadd4"
+  },
+  {
+   "id": "59000641",
+   "name": "North Rd, 428",
+   "lat": -45.84404,
+   "lon": 170.54012,
+   "s2": "a82eace4"
+  },
+  {
+   "id": "59000700",
+   "name": "Pine Hill Rd, 386",
+   "lat": -45.84165,
+   "lon": 170.51937,
+   "s2": "a82eac94"
+  },
+  {
+   "id": "59000756",
+   "name": "Harington Point Rd, 2 (Portobello)",
+   "lat": -45.83954,
+   "lon": 170.65141,
+   "s2": "a82eb324"
+  },
+  {
+   "id": "59000812",
+   "name": "Rosebery St, 47",
+   "lat": -45.87703,
+   "lon": 170.47728,
+   "s2": "a82eabec"
+  },
+  {
+   "id": "59000849",
+   "name": "SH88, Logan Park",
+   "lat": -45.86818,
+   "lon": 170.52383,
+   "s2": "a82eac44"
+  },
+  {
+   "id": "59000888",
+   "name": "Signal Hill Rd, 160",
+   "lat": -45.85202,
+   "lon": 170.53717,
+   "s2": "a82eacfc"
+  },
+  {
+   "id": "59000915",
+   "name": "South Rd, 545",
+   "lat": -45.89656,
+   "lon": 170.46507,
+   "s2": "a82ea95c"
+  },
+  {
+   "id": "59000939",
+   "name": "Main South Rd, 12",
+   "lat": -45.90207,
+   "lon": 170.45737,
+   "s2": "a82ea96c"
+  },
+  {
+   "id": "59000994",
+   "name": "Ocean Grove Terminus",
+   "lat": -45.90362,
+   "lon": 170.54964,
+   "s2": "a82eae74"
+  },
+  {
+   "id": "59000999",
+   "name": "Brighton Terminus",
+   "lat": -45.95031,
+   "lon": 170.32336,
+   "s2": "a82c032c"
+  },
+  {
+   "id": "59001000",
+   "name": "Helensburgh Terminus",
+   "lat": -45.8522,
+   "lon": 170.4786,
+   "s2": "a82eab9c"
+  },
+  {
+   "id": "59001117",
+   "name": "Mornington Rd Terminus",
+   "lat": -45.89535,
+   "lon": 170.46307,
+   "s2": "a82ea95c"
+  },
+  {
+   "id": "59001121",
+   "name": "St Kilda Terminus (102 Victoria Rd)",
+   "lat": -45.90674,
+   "lon": 170.50534,
+   "s2": "a82eaebc"
+  },
+  {
+   "id": "59003077",
+   "name": "Palmerston",
+   "lat": -45.48491,
+   "lon": 170.71589,
+   "s2": "a829662c"
+  },
+  {
+   "id": "59005000",
+   "name": "Bus Hub Stop A",
+   "lat": -45.87324,
+   "lon": 170.50567,
+   "s2": "a82eac14"
+  },
+  {
+   "id": "59010001",
+   "name": "Treetops",
+   "lat": -45.04531,
+   "lon": 168.62574,
+   "s2": "a9d4e2bc"
+  },
+  {
+   "id": "59010031",
+   "name": "Frankton Bus Hub",
+   "lat": -45.01698,
+   "lon": 168.73172,
+   "s2": "a9d51e6c"
+  },
+  {
+   "id": "59010044",
+   "name": "Adamson Drive (Reed Park)",
+   "lat": -44.94495,
+   "lon": 168.83528,
+   "s2": "a9d5227c"
+  },
+  {
+   "id": "59010077",
+   "name": "Kelvin Heights (Four View / Grove Lane)",
+   "lat": -45.04563,
+   "lon": 168.68062,
+   "s2": "a9d4e20c"
+  },
+  {
+   "id": "59010206",
+   "name": "Red Oaks Drive",
+   "lat": -45.0255,
+   "lon": 168.7475,
+   "s2": "a9d51e4c"
+  },
+  {
+   "id": "59010220",
+   "name": "Jacks Point Terminus",
+   "lat": -45.07709,
+   "lon": 168.74333,
+   "s2": "a9d4e054"
+  },
+  {
+   "id": "59010630",
+   "name": "Quail Rise, near Snowshill Lane",
+   "lat": -45.00202,
+   "lon": 168.74882,
+   "s2": "a9d51ef4"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "1,346 trips, 35 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 1346,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 183
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "117 of the 1463 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Orbus, feed mdb-983 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Orbus. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-23-crew-provence",
+ "number": "9-R23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the train crews of the regional trains ZOU!",
+ "question": "How few crews can run this day, if every crew is home again in time?",
+ "story": "631 trains run on 2027-01-13, a Wednesday. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. Which crew is on which trains, so that as few crews as possible come to work?",
+ "mode": "rail",
+ "place": "Provence, France",
+ "places": [
+  {
+   "id": "MCN:Navitia:87751008",
+   "name": "Marseille-Saint-Charles",
+   "lat": 43.30267,
+   "lon": 5.38041,
+   "s2": "12c9c094"
+  },
+  {
+   "id": "MCN:Navitia:87755009",
+   "name": "Toulon",
+   "lat": 43.12837,
+   "lon": 5.92929,
+   "s2": "12c91b1c"
+  },
+  {
+   "id": "MCN:Navitia:87756056",
+   "name": "Gare de Nice-Ville",
+   "lat": 43.70456,
+   "lon": 7.2619,
+   "s2": "12cdd004"
+  },
+  {
+   "id": "SNC:FR::LMO:6c1cfa30-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Hyères",
+   "lat": 43.1089,
+   "lon": 6.12421,
+   "s2": "12c923bc"
+  },
+  {
+   "id": "SNC:FR::LMO:a260cb70-337a-11e9-b154-294c36c22c4f:",
+   "name": "VENTIMIGLIA",
+   "lat": 43.79257,
+   "lon": 7.61023,
+   "s2": "12cded8c"
+  },
+  {
+   "id": "SNC:FR::LMU:61657270-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Narbonne",
+   "lat": 43.19062,
+   "lon": 3.00567,
+   "s2": "12b1ac6c"
+  },
+  {
+   "id": "SNC:FR::LMU:61c65720-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Montpellier Saint-Roch",
+   "lat": 43.60474,
+   "lon": 3.88067,
+   "s2": "12b6afa4"
+  },
+  {
+   "id": "SNC:FR::LMU:63c1b1f0-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Valence Ville",
+   "lat": 44.92808,
+   "lon": 4.89329,
+   "s2": "47f5582c"
+  },
+  {
+   "id": "SNC:FR::LMU:65508f50-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Romans - Bourg-de-Péage",
+   "lat": 45.04886,
+   "lon": 5.04957,
+   "s2": "47f54d74"
+  },
+  {
+   "id": "SNC:FR::LMU:66193680-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Annecy",
+   "lat": 45.90205,
+   "lon": 6.12183,
+   "s2": "478b8ffc"
+  },
+  {
+   "id": "SNC:FR::LMU:69967660-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Menton",
+   "lat": 43.77443,
+   "lon": 7.49321,
+   "s2": "12cdebdc"
+  },
+  {
+   "id": "SNC:FR::LMU:6a19d730-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Miramas",
+   "lat": 43.58074,
+   "lon": 4.99956,
+   "s2": "12b603bc"
+  },
+  {
+   "id": "SNC:FR::LMU:6a3b9000-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Chambéry - Challes-les-Eaux",
+   "lat": 45.5713,
+   "lon": 5.91955,
+   "s2": "478ba8f4"
+  },
+  {
+   "id": "SNC:FR::LMU:6ae7fca0-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Clelles - Mens",
+   "lat": 44.82727,
+   "lon": 5.60503,
+   "s2": "12cad304"
+  },
+  {
+   "id": "SNC:FR::LMU:6af3bc70-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Lyon Part Dieu",
+   "lat": 45.7606,
+   "lon": 4.85941,
+   "s2": "47f4ea64"
+  },
+  {
+   "id": "SNC:FR::LMU:6b59f850-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Tende",
+   "lat": 44.08992,
+   "lon": 7.59412,
+   "s2": "12cd9cbc"
+  },
+  {
+   "id": "SNC:FR::LMU:6b6012d0-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Breil-sur-Roya",
+   "lat": 43.94406,
+   "lon": 7.51645,
+   "s2": "12cd96cc"
+  },
+  {
+   "id": "SNC:FR::LMU:6dba7d90-cb0a-11e8-8bfa-f784c1c7c611:",
+   "name": "Aix-en-Provence",
+   "lat": 43.5229,
+   "lon": 5.44533,
+   "s2": "12c98d9c"
+  },
+  {
+   "id": "ZOE:00155-0602900C",
+   "name": "Gare SNCF Cannes",
+   "lat": 43.55369,
+   "lon": 7.01956,
+   "s2": "12ce8194"
+  },
+  {
+   "id": "ZOE:00748-8403100C",
+   "name": "PEM Gare Routière",
+   "lat": 44.04794,
+   "lon": 5.04518,
+   "s2": "12b58a14"
+  },
+  {
+   "id": "ZOE:10290-0502300C",
+   "name": "Briançon - Gare SNCF",
+   "lat": 44.88931,
+   "lon": 6.63292,
+   "s2": "4789e484"
+  },
+  {
+   "id": "ZOE:13260-3818500C",
+   "name": "Gare Routière",
+   "lat": 45.19287,
+   "lon": 5.71417,
+   "s2": "478af484"
+  },
+  {
+   "id": "ZOP:00237-8400700C",
+   "name": "Gare d'Avignon TGV",
+   "lat": 43.92279,
+   "lon": 4.78494,
+   "s2": "12b5ebdc"
+  },
+  {
+   "id": "ZOP:00265-8400700C",
+   "name": "Gare d'Avignon centre",
+   "lat": 43.94249,
+   "lon": 4.80633,
+   "s2": "12b5eb8c"
+  },
+  {
+   "id": "ZOP:00774-9800000C",
+   "name": "Gare de Monaco - Pont Sainte Dévote",
+   "lat": 43.73869,
+   "lon": 7.41952,
+   "s2": "12cdc28c"
+  },
+  {
+   "id": "ZOP:01058-8300400C",
+   "name": "Gare de Les Arcs - Draguignan",
+   "lat": 43.45575,
+   "lon": 6.48164,
+   "s2": "12ceadf4"
+  },
+  {
+   "id": "ZOP:01723-8408900C",
+   "name": "Gare SNCF",
+   "lat": 43.68466,
+   "lon": 5.50409,
+   "s2": "12ca2714"
+  },
+  {
+   "id": "ZOP:04357-0605400C",
+   "name": "Gare de Drap",
+   "lat": 43.75965,
+   "lon": 7.31989,
+   "s2": "12cdc444"
+  },
+  {
+   "id": "ZOP:26459-1300500C",
+   "name": "Pôle Multimodal Aubagne",
+   "lat": 43.29566,
+   "lon": 5.56545,
+   "s2": "12c9a334"
+  },
+  {
+   "id": "ZOS:01056-0606900C",
+   "name": "Gare SNCF",
+   "lat": 43.65264,
+   "lon": 6.92685,
+   "s2": "12cc28ac"
+  },
+  {
+   "id": "ZOS:01063-8303300C",
+   "name": "Gare SNCF",
+   "lat": 43.29781,
+   "lon": 6.18687,
+   "s2": "12c9388c"
+  },
+  {
+   "id": "ZOS:02169-0506100C",
+   "name": "Gare de Gap",
+   "lat": 44.56333,
+   "lon": 6.08597,
+   "s2": "12cb406c"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "R23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "631 trains, 32 stations",
+ "rules": [
+  "Every train of `run.csv` gets at least one crew. If a train has several crews, one runs it and the others ride along; for them it is work too.",
+  "The next train of a crew starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A crew ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the crew has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains of a crew"
+  },
+  "sign_on_and_off": {
+   "value": 45,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first train and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 720,
+   "unit": "minutes",
+   "meaning": "longest day of a crew, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 240,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 960,
+   "unit": "minutes",
+   "meaning": "longest day of a crew that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 631,
+   "holds": "the trains of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each crew on each train",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the crew"
+   }
+  ]
+ },
+ "value": {
+  "counts": "crews",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 218
+ },
+ "data": {
+  "real": "trains, times and stations of the timetable; the 12 hours and the rest of 4 hours follow the federal rules for passenger train crews, 49 CFR 228.405, in a short form",
+  "chosen_or_made_up": [
+   "10 minutes between two trains, 45 minutes for signing on and off",
+   "a crew may begin at any station where a train starts; a railway has fixed home stations",
+   "one crew for each train; the number of people in it, days off, labor agreements, spare crews and trips by road are left out",
+   "30 of the 661 trains cannot be reached, or not be left again, on a legal day with the trains of this timetable; they are left out. A railway sends the crew by road or with an empty train"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of the regional trains ZOU!, feed tdg-83990 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   },
+   {
+    "text": "Hours of passenger train crews: Code of Federal Regulations, title 49, section 228.405. Used here for every railway, so that the tests can be compared; other countries have other rules",
+    "license": "public law; only the numbers are used"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the regional trains ZOU!. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

@@ -59,7 +59,7 @@ def answer(body):
         out.append(f"**This is better than the best known plan ({pages.num(best)}).** Congratulations.")
     elif best is not None:
         out.append(f"The best known plan has {pages.num(best)}: yours is {(v - best) / abs(best) if best else 0:.2%} above it." if v > best + 1e-6 * abs(best) else "It equals the best known plan.")
-    out.append(f"The simple plan has {pages.num(simple)}.")
+    out.append(f"The example answer has {pages.num(simple)}.")
     floors = [x for x in (c.get("lower_bound_checked"), c.get("lower_bound_reported")) if x is not None]
     if floors:
         out.append(f"No plan can go below {pages.num(max(floors))}.")

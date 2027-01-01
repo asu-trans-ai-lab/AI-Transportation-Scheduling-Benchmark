@@ -1,0 +1,224 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "ferry-15-vehicle-toba",
+ "number": "3000002-S15-3-01",
+ "version": "0.8.0",
+ "title": "One day of Toba City Ferry: how few ships?",
+ "question": "How few ships can run this day?",
+ "story": "66 ferry trips run on 2027-01-13, a Wednesday. After a trip the ship waits for the next one, or it goes empty to another place. Which ship runs which trip, so that the day needs as few ships as possible and little empty running?",
+ "mode": "sea",
+ "place": "Toba, Japan",
+ "places": [
+  {
+   "id": "1",
+   "name": "佐田浜（鳥羽マリンターミナル）",
+   "lat": 34.49014,
+   "lon": 136.84503,
+   "s2": "6004f8f4"
+  },
+  {
+   "id": "2",
+   "name": "坂手",
+   "lat": 34.48363,
+   "lon": 136.85774,
+   "s2": "6004f8dc"
+  },
+  {
+   "id": "3",
+   "name": "和具",
+   "lat": 34.52262,
+   "lon": 136.89805,
+   "s2": "6004f984"
+  },
+  {
+   "id": "4",
+   "name": "答志",
+   "lat": 34.53014,
+   "lon": 136.90313,
+   "s2": "6004fa2c"
+  },
+  {
+   "id": "5",
+   "name": "桃取",
+   "lat": 34.51398,
+   "lon": 136.85236,
+   "s2": "6004f844"
+  },
+  {
+   "id": "6",
+   "name": "菅島",
+   "lat": 34.49924,
+   "lon": 136.89891,
+   "s2": "6004f95c"
+  },
+  {
+   "id": "7",
+   "name": "神島",
+   "lat": 34.55034,
+   "lon": 136.98051,
+   "s2": "6004fb2c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "S15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "66 trips, 7 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 66,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 7,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 42,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 5000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Toba City Ferry, feed jbda-tobacity-teikisen in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Toba City Ferry. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

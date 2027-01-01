@@ -7,26 +7,13 @@ Needs matplotlib and Pillow.
 """
 import csv, gzip, json, re, sys
 from collections import defaultdict
+from pathlib import Path
 
 from pictures import *                                                    # the same colors, fonts and readers
 from pictures import ROOT
+import pages
 
 catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
-SHORT = {"airport-gates-san-francisco": "gates, San Francisco", "bus-15-vehicle-phoenix": "buses, Phoenix", "freight-03-blocks-ras2026": "freight cars, 23 yards", "freight-03-blocks-ras2026-large": "freight cars, 41 yards",
-         "freight-06-time-bluefield": "trains, Bluefield line", "freight-06-time-clovis": "trains, Clovis line", "freight-06-time-waynoka": "trains, Waynoka line", "metro-05-time-station": "tunnel, Bay Area",
-         "metro-06-time-line": "crowded line, Bay Area", "metro-09-track-yard": "yards, Bay Area", "metro-13-vehicle-station": "vans, Dublin", "metro-17-control-station": "holding, Pittsburg", "metro-21-driver-station": "drivers at stations",
-         "metro-23-driver-network": "whole days of drivers", "rail-23-crew-boston": "crews, Boston", "road-17-control-mill-us60": "light, Mill and US 60", "road-17-control-rural-southern": "light, Rural and Southern", "road-17-control-rural-us60": "light, Rural and US 60"}
-
-
-def scores():
-    """test -> simple, best, bound, from the table in README or GUIDE that grade.py writes"""
-    out = {}
-    for file in ("TESTS.md",):
-        if (ROOT / file).is_file():
-            for m in re.finditer(r"^\|[^|]*\| \[([a-z0-9-]+)\]\([^)]*\) \|[^|]*\|[^|]*\| ([\d,.]+) \| ([\d,.]+|-) \| ([\d,.]+) \|", (ROOT / file).read_text(encoding="utf-8"), re.M):
-                if m[3] != "-":
-                    out[m[1]] = [float(x.replace(",", "")) for x in m.groups()[1:]]
-    return out
 
 
 def world():
@@ -48,12 +35,12 @@ def world():
         p = about.get("places") or []
         if p:
             tests.append((sum(q["lon"] for q in p) / len(p), sum(q["lat"] for q in p) / len(p)))
-    ax.scatter(*zip(*tests), s=95, marker="D", color=ORANGE, edgecolor="white", lw=1.2, zorder=6)
+    ax.scatter(*zip(*tests), s=52, marker="D", color=ORANGE, edgecolor="white", lw=.9, zorder=6)
     ax.set_xlim(-170, 180)
     ax.set_ylim(-57, 78)
     ax.set_aspect(1.25)
     ax.axis("off")
-    ax.scatter([], [], s=110, marker="D", color=ORANGE, label="a test of this set")
+    ax.scatter([], [], s=80, marker="D", color=ORANGE, label="a test of this set")
     ax.scatter([], [], s=80, color=BLUE, label="a city whose timetable we solved with the same program")
     ax.scatter([], [], s=26, color="#84b9f3", label="a public timetable in the same form, not tried yet")
     ax.legend(frameon=False, loc="lower left", bbox_to_anchor=(.0, .02), fontsize=14, labelspacing=.55)
@@ -148,42 +135,73 @@ def structure():
 
 
 def bounds():
-    """how high the lower bounds reach: linear program, general solvers in one minute, best effort"""
+    """how high the lower bounds reach, one row for each kind of question, one mark for each test"""
     linear = {r["test"]: r["linear_gap_percent"] for r in table(ROOT / "results/passport.csv")}
     minute = defaultdict(float)
     for r in table(ROOT / "results/open_programs.csv"):
         if r["program"] in ("highs", "scip", "cbc", "glpk", "cpsat") and r["lower_bound"] != "":
             minute[r["test"]] = max(minute[r["test"]], r["lower_bound"])
+    for r in table(ROOT / "results/passport.csv"):                         # the tests of version 0.8 had one general solver, HiGHS, for one minute
+        if r["lower_bound_one_minute"] != "":
+            minute[r["test"]] = max(minute[r["test"]], r["lower_bound_one_minute"])
     rows = []
-    for c in catalog["tests"]:
-        low = max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)
-        if c["best"] and low is not None and c["name"] in SHORT:
-            lp = linear.get(c["name"], "")
-            rows.append((100 * low / c["best"], min(100, 100 * minute[c["name"]] / c["best"]), None if lp == "" or c["name"] == "rail-23-crew-boston" else 100 - lp, c["name"]))
-    rows.sort(key=lambda r: (-r[0], -r[1], -(r[2] if r[2] is not None else r[1])))
-    fig, ax = plt.subplots(figsize=(11.5, 7.6), layout="constrained")
-    for y, (best, one, lp, n) in enumerate(rows):
-        ax.plot([0, 100], [y, y], color="#eef1f4", lw=9, solid_capstyle="butt", zorder=1)
-        ax.plot([0, best], [y, y], color="#cce3fd", lw=9, solid_capstyle="butt", zorder=2)
-        if best < 99.9:
-            ax.plot([best, 100], [y, y], color=ORANGE, lw=9, solid_capstyle="butt", zorder=2)
-            ax.text((best + 100) / 2, y - .36, f"gap {100 - best:.1f}%", ha="center", va="bottom", fontsize=14, color=INK)
-        if lp is not None:
-            ax.scatter(lp, y, s=105, marker="D", facecolor="white", edgecolor="#5c6570", lw=1.8, zorder=4)
-        if n != "rail-23-crew-boston":                                   # its model file holds only some of the days, so a solver cannot prove anything for all of them
-            ax.scatter(one, y, s=105, marker="o", facecolor="#84b9f3", edgecolor="white", lw=1.2, zorder=5)
-        ax.scatter(best, y, s=330, marker="|", color="#0e3d7e", lw=4, zorder=6)
-    ax.set_yticks(range(len(rows)), [SHORT[r[3]] for r in rows], color=INK)
-    ax.set_ylim(len(rows) - .4, -1.9)
-    ax.set_xlim(-1.5, 103)
+    for question, _, mine in pages.families(catalog["tests"]):
+        dots = []
+        for c in mine:
+            low = pages.floor_of(c)
+            if c["best"] and low is not None:
+                lp = linear.get(c["name"], "")
+                fit = c["judge"] != "crew_days"                           # the model file of crews holds only some of the days, so a solver cannot prove anything for all of them
+                dots.append((100 * low / c["best"], min(100, 100 * minute[c["name"]] / c["best"]) if fit and c["name"] in minute else None, 100 - lp if fit and lp != "" else None))
+        if dots:
+            rows.append((question, dots, len(mine), sum(c["status"].startswith("solved") for c in mine)))
+    rows.sort(key=lambda r: (-min(d[0] for d in r[1]), -sum(d[0] for d in r[1]) / len(r[1]), -min((d[1] if d[1] is not None else 100) for d in r[1])))
+    fig, ax = plt.subplots(figsize=(12.6, 8.4), layout="constrained")
+    for y, (question, dots, n, closed) in enumerate(rows):
+        worst = min(d[0] for d in dots)
+        ax.plot([0, 100], [y, y], color="#cce3fd", lw=9, solid_capstyle="butt", zorder=1)
+        if worst < 99.95:
+            ax.plot([worst, 100], [y, y], color="#f9c5a8", lw=9, solid_capstyle="butt", zorder=2)
+        for best, one, lp in dots:
+            if lp is not None:
+                ax.scatter(lp, y, s=80, marker="D", facecolor="white", edgecolor="#5c6570", lw=1.5, zorder=4)
+        for best, one, lp in dots:
+            if one is not None:
+                ax.scatter(one, y, s=80, color="#84b9f3", edgecolor="white", lw=1, zorder=5)
+        for best, one, lp in dots:
+            ax.scatter(best, y, s=300, marker="|", color="#0e3d7e", lw=2.6, zorder=6)
+        ax.text(103, y, f"{closed} of {n} closed" if n > 1 else "closed" if closed else f"gap {100 - worst:.1f}%", va="center", fontsize=14, color=SOFT if closed == n else INK)
+    ax.set_yticks(range(len(rows)), [r[0].rstrip("?") for r in rows], color=INK, fontsize=14)
+    ax.set_ylim(len(rows) - .4, -.7)
+    ax.set_xlim(-1.5, 122)
     ax.set_xticks([0, 25, 50, 75, 100], ["0", "25%", "50%", "75%", "the best plan"])
-    ax.spines["left"].set_visible(False)
+    for side in ("left", "bottom"):
+        ax.spines[side].set_visible(False)
     ax.set_xlabel("lower bound, as a share of the best known plan")
-    ax.scatter([], [], s=105, marker="D", facecolor="white", edgecolor="#5c6570", lw=1.8, label="linear program")
-    ax.scatter([], [], s=105, color="#84b9f3", label="general solvers, one minute")
-    ax.scatter([], [], s=330, marker="|", color="#0e3d7e", lw=4, label="best effort so far")
-    ax.legend(frameon=False, loc="upper left", ncols=3, fontsize=14, bbox_to_anchor=(0, 1.0), columnspacing=1.6)
+    ax.scatter([], [], s=90, marker="D", facecolor="white", edgecolor="#5c6570", lw=1.6, label="linear program")
+    ax.scatter([], [], s=90, color="#84b9f3", label="general solvers, one minute")
+    ax.scatter([], [], s=300, marker="|", color="#0e3d7e", lw=2.6, label="best effort so far")
+    fig.legend(frameon=False, loc="outside upper center", ncols=3, fontsize=15, columnspacing=2)
     save(fig, "bounds")
+
+
+def wall():
+    """the best plans of all tests side by side, without words and axes"""
+    import tempfile
+    import pictures
+    from PIL import Image
+    names = [c["name"] for _, _, mine in pages.families(catalog["tests"]) for c in mine]
+    wide, tall, gap, across = 170, 96, 10, 11
+    down = -(-len(names) // across)
+    sheet = Image.new("RGB", (across * (wide + gap) - gap, down * (tall + gap) - gap), "white")
+    with tempfile.TemporaryDirectory() as d:
+        pictures.BARE.append(d)
+        for k, n in enumerate(names):
+            pictures.draw(n)
+            sheet.paste(Image.open(Path(d) / f"{n}.png").convert("RGB").resize((wide, tall), Image.LANCZOS), (k % across * (wide + gap), k // across * (tall + gap)))
+        pictures.BARE.clear()
+    sheet.quantize(256, method=Image.Quantize.MAXCOVERAGE, dither=Image.Dither.NONE).save(ROOT / "pictures" / "wall.png", optimize=True)
+    print(f"pictures/wall.png  {len(names)} plans, {(ROOT / 'pictures' / 'wall.png').stat().st_size // 1024} KB")
 
 
 def corners(digits):
@@ -366,7 +384,7 @@ def banner():
     save(fig, "banner")
 
 
-PARTS = {"banner": banner, "world": world, "structure": structure, "bounds": bounds, "names": names, "grid": grid, "cities": cities}
+PARTS = {"banner": banner, "wall": wall, "world": world, "structure": structure, "bounds": bounds, "names": names, "grid": grid, "cities": cities}
 
 if __name__ == "__main__":
     for part in sys.argv[1:] or PARTS:

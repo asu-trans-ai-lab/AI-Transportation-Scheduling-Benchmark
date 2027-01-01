@@ -67,7 +67,7 @@ def page(t):
     out.append(f"\n## Hand in\n\nA CSV file with the header `{','.join(c['name'] for c in a['answer']['columns'])}`, {a['answer']['rows']}:\n\n{columns(a['answer']['columns'])}\n")
     out.append(f"**Value (smaller is better):** {a['value']['counts']}.\n\n")
     if a["simple"]["value"] is not None:
-        out.append(f"`{a['simple']['file']}` is a legal answer that a careful person finds quickly. Its value is {num(a['simple']['value'])}.\n\n")
+        out.append(f"`{a['simple']['file']}` is an example. It shows the form of an answer and is no method that anybody uses. Its value is {num(a['simple']['value'])}.\n\n")
     out.append(f"```bash\npython grade.py {t.name} answer.csv\n```\n")
     if write.has_model(t):
         out.append(f"\nFor a solver: `python models/write.py {t.name}` writes this test as a model file (MPS), `python models/gams_source.py {t.name}` as complete GAMS source.\n")
@@ -116,8 +116,7 @@ def catalog(tests, rs, low):
     for t in tests.values():
         a, m = t.about, None
         if stem(t.name).exists():
-            rows, cols = bound.read(stem(t.name))
-            m = dict(mps=f"python models/write.py {t.name}", gams=f"python models/gams_source.py {t.name}", rows=len(rows), columns=len(cols), whole_columns=sum(c[2] for c in cols.values()), entries=sum(len(c[3]) for c in cols.values()))
+            m = dict(mps=f"python models/write.py {t.name}", gams=f"python models/gams_source.py {t.name}", **bound.size(stem(t.name)))
         files = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(t.folder.iterdir()) if p.name in {"simple.csv", *(s["file"] for s in a["tables"])}}
         out.append({k: a.get(k) for k in ("name", "number", "version", "question", "mode", "place", "places", "decision", "scale", "cell", "also", "form", "judge", "size")} | dict(folder=f"tests/{t.name}", description=f"tests/{t.name}/test.json", value=a["value"]["counts"], simple=a["simple"]["value"], **standing(t, rs, low), papers=[x["doi"] for x in a.get("papers", [])], model=m, sha256=files))
     return dict(name="AI Transportation Scheduling Benchmark", schema="schemas/test.schema.json", tests=out)
@@ -127,7 +126,7 @@ def table_of_results(tests, rs, low, cat):
     link = lambda n: f"[{n}](../tests/{n})"
     out = ["# Results\n\nThis page is written from the files in this folder. Every value here was counted again by the judge, and every checked bound was counted again from its prices.\n\n",
            "**How to read it.** The *value* of a plan is an upper bound on the best possible value. A *lower bound* is a floor that no plan can go below. If the two meet, the test is solved. *Lower bound, checked* is proven by a file in `results/proofs` with exact arithmetic, so nobody has to trust a solver. *Lower bound, reported* is the word of a solver. *Above the best*: 100% is the best value known for the test.\n\nAll open programs side by side, with the same minute and the same machine: [OPEN_PROGRAMS.md](OPEN_PROGRAMS.md).\n\n## Where each test stands\n\n",
-           grid(("Test", "Simple answer", "Best value", "By", "Lower bound, checked", "Lower bound, reported", "Status"),
+           grid(("Test", "Example answer", "Best value", "By", "Lower bound, checked", "Lower bound, reported", "Status"),
                 [(link(c["name"]), num(c["simple"]), num(c["best"]), ", ".join(c["by"]), num(c["lower_bound_checked"]), num(c["lower_bound_reported"]), c["status"]) for c in cat["tests"]])]
     for c in cat["tests"]:
         mine = sorted(((p, r) for p, r in rs if r["test"] == c["name"]), key=lambda x: (x[1]["value"], x[1]["seconds"]))
@@ -178,21 +177,77 @@ def map_of(tests):
     return dict(type="FeatureCollection", features=[dict(type="Feature", geometry=dict(type="Point", coordinates=[x, y]), properties=dict(name=name, s2=cell, tests=", ".join(names))) for (x, y, name, cell), names in sorted(at.items(), key=lambda v: v[0][2])])
 
 
-ORDER = """freight-06-time-clovis metro-06-time-line road-17-control-rural-southern freight-03-blocks-ras2026-large rail-23-crew-boston airport-gates-san-francisco bus-15-vehicle-phoenix metro-23-driver-network metro-05-time-station
-metro-13-vehicle-station metro-09-track-yard metro-17-control-station road-17-control-mill-us60 freight-06-time-waynoka metro-21-driver-station freight-03-blocks-ras2026 freight-06-time-bluefield road-17-control-rural-us60 metro-01-riders-station""".split()
+# one line for each kind of test: how the names begin, the question, the test whose picture stands for all
+FAMILIES = [("freight-06-time", "Which train waits where on a shared track?", "freight-06-time-clovis"), ("rail-23-crew", "How few crews run the trains and are home again?", "rail-23-crew-boston"), ("rail-15-vehicle", "How few train sets run the day?", "rail-15-vehicle-provence"),
+            ("metro-05-time-station", "Which train goes first into the tunnel?", "metro-05-time-station"), ("metro-06-time-line", "When does each train leave a crowded line?", "metro-06-time-line"), ("metro-17-control-station", "How long to hold a train, so that the gaps are even?", "metro-17-control-station"),
+            ("metro-09-track-yard", "Which train sleeps on which track?", "metro-09-track-yard"), ("metro-21-driver-station", "Which driver takes the next train?", "metro-21-driver-station"), ("metro-01-riders-station", "How long is the queue on a platform?", "metro-01-riders-station"),
+            ("metro-23-driver-network", "How few drivers, if nobody works longer than ten hours?", "metro-23-driver-network"), ("metro-23-driver tram-23-driver", "How few metro and tram drivers are home again in time?", "metro-23-driver-tokyo"), ("bus-23-driver", "How few bus drivers are home again in time?", "bus-23-driver-amiens"),
+            ("bus-15-vehicle", "How few buses run the day?", "bus-15-vehicle-phoenix"), ("ferry-15-vehicle", "How few ships run the day?", "ferry-15-vehicle-san-francisco"), ("metro-13-vehicle-station", "Which van picks up which rider?", "metro-13-vehicle-station"),
+            ("airport-gates", "How few gates for one airline and one day?", "airport-gates-atlanta"), ("road-17-control", "Which light is green, and for how long?", "road-17-control-rural-southern"), ("freight-03-blocks", "Which freight cars travel together?", "freight-03-blocks-ras2026-large")]
+
+
+def family(name):
+    """the place of a test in FAMILIES; the first line that fits counts"""
+    return next((i for i, (begin, _, _) in enumerate(FAMILIES) if name.startswith(tuple(begin.split()))), len(FAMILIES))
+
+
+def families(tests):
+    """-> [(question, test for the picture, its tests)]"""
+    out = [(q, face, [c for c in tests if family(c["name"]) == i]) for i, (_, q, face) in enumerate(FAMILIES)]
+    rest = [c for c in tests if family(c["name"]) == len(FAMILIES)]
+    return [x for x in out if x[2]] + ([("Other questions", rest[0]["name"], rest)] if rest else [])
+
+
+def anchor(title):
+    """the address that GitHub gives to a heading"""
+    return re.sub(r"[^a-z0-9 -]", "", title.lower()).replace(" ", "-")
+
+
+def floor_of(c):
+    return max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)
+
+
+def state(tests):
+    """how many are closed, and how large the gaps of the others are"""
+    gaps = [(c["best"] - floor_of(c)) / c["best"] for c in tests if c["status"].startswith("open") and c["best"] and floor_of(c) is not None]
+    closed = sum(c["status"].startswith("solved") for c in tests)
+    none = len(tests) - closed - len(gaps)
+    if len(tests) == 1:
+        return "closed: plan and lower bound meet" if closed else f"open, gap {gaps[0]:.1%}" if gaps else "waits for answers"
+    text = [f"{closed} closed"] if closed else []
+    if gaps:
+        text.append(f"{len(gaps)} open, gap {min(gaps):.1%}" + (f" to {max(gaps):.1%}" if len(gaps) > 1 else ""))
+    return ", ".join(text + ([f"{none} without a bound"] if none else []))
 
 
 def gallery(tests):
-    """three pictures in a row; a test without a picture (your own copy) is only in TESTS.md"""
-    by = {c["name"]: c for c in tests}
+    """one picture for each kind of question, three in a row"""
     cells = []
-    for c in [by[n] for n in ORDER if n in by] + [c for n, c in by.items() if n not in ORDER]:
-        if not (ROOT / "pictures" / f"{c['name']}.png").exists():
-            continue
-        low = max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)
-        value = f"best plan {num(c['best'])}, lower bound {num(low)}" if c["best"] is not None else "no answer yet"
-        cells.append(f"""<td width="33%" valign="top"><a href="tests/{c['name']}"><img src="pictures/{c['name']}.png" alt="{c['question']}"></a><br><a href="tests/{c['name']}"><b>{c['question']}</b></a><br>{c['size']}<br><sub>{value}: {c['status']}</sub></td>\n""")
+    for question, face, mine in families(tests):
+        one = next(c for c in mine if c["name"] == face)
+        where = f"tests/{face}" if len(mine) == 1 else f"TESTS.md#{anchor(question)}"
+        cells.append(f"""<td width="33%" valign="top"><a href="{where}"><img src="pictures/{face}.png" alt="{one['question']} {one['size']}"></a><br><a href="{where}"><b>{question}</b></a><br>{f'{len(mine)} tests' if len(mine) > 1 else '1 test'}<br><sub>{state(mine)}</sub></td>\n""")
     return "<table>\n" + "".join("<tr>\n" + "".join(cells[i:i + 3]) + "</tr>\n" for i in range(0, len(cells), 3)) + "</table>\n"
+
+
+def long_table(tests):
+    """all tests, one table for each kind of question"""
+    out = []
+    for question, _, mine in families(tests):
+        out.append(f"\n## {question}\n\n{len(mine)} test{'s' * (len(mine) > 1)}, {state(mine)}. Counted: {mine[0]['value']}.\n\n" if mine[0].get("value") else f"\n## {question}\n\n")
+        out.append(grid(("Number", "Test", "Place", "Size", "Example answer", "Best known", "Lower bound", "Status"),
+                        [(f"`{c['number']}`", f"[{c['name']}](tests/{c['name']})", c["place"], c["size"], num(c["simple"]), num(c["best"]), num(floor_of(c)), c["status"]) for c in mine]))
+    return "".join(out)
+
+
+SQUARES = [("4001", "San Francisco Bay Area"), ("4032", "Arizona, New Mexico, Colorado"), ("410", "eastern United States"), ("1222", "Kyushu, Japan"), ("30000", "Tokyo and Ise Bay, Japan"), ("2033", "France, from Normandy to the Alps"), ("2032", "Poland, north and center")]
+
+
+def squares(tests):
+    """some beginnings of numbers, and what lies there"""
+    of = lambda begin: [c for c in tests if c["number"].split("-")[0].startswith(begin)]
+    words = lambda cs: ", ".join(f"{k} {n}" for k, n in sorted(((m, sum(c["mode"] == m for c in cs)) for m in {c["mode"] for c in cs}), key=lambda x: (-x[1], x[0])))
+    return grid(("Number begins with", "Where", "Tests", "Modes"), [(f"`{b}`", where, len(of(b)), words(of(b))) for b, where in SQUARES if of(b)])
 
 
 def cities():
@@ -226,6 +281,10 @@ def written():
     if begin in front:
         a, rest = front.split(begin, 1)
         front = a + begin + gallery(cat["tests"]) + end + rest.split(end, 1)[1]
+    begin, stop = "<!-- squares: written by grade.py build -->\n", "<!-- end of squares -->"
+    if begin in front:
+        a, rest = front.split(begin, 1)
+        front = a + begin + squares(cat["tests"]) + stop + rest.split(stop, 1)[1]
     begin, stop = "<!-- cities: written by grade.py build -->\n", "<!-- end of cities -->"
     if begin in front and (ROOT / "results" / "cities.csv").exists():
         a, rest = front.split(begin, 1)
@@ -233,15 +292,13 @@ def written():
     out[ROOT / "README.md"] = front
     front, begin = (ROOT / "TESTS.md").read_text(encoding="utf-8"), "<!-- tests: written by grade.py build -->\n"
     if begin in front:
-        a, rest = front.split(begin, 1)
-        out[ROOT / "TESTS.md"] = a + begin + grid(("Number", "Test", "Question", "Size", "Example answer", "Best known", "Lower bound", "Status"),
-                                                  [(f"`{c['number']}`", f"[{c['name']}](tests/{c['name']})", c["question"], c["size"], num(c["simple"]), num(c["best"]), num(max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)), c["status"]) for c in cat["tests"]]) + end + rest.split(end, 1)[1]
+        out[ROOT / "TESTS.md"] = front.split(begin, 1)[0] + begin + long_table(cat["tests"])
     return out
 
 
 def wide(t):
     """columns of its model"""
-    return len(bound.read(stem(t.name))[1]) if stem(t.name).exists() and write.has_model(t) else 0
+    return bound.size(stem(t.name))["columns"] if stem(t.name).exists() and write.has_model(t) else 0
 
 
 def count(tests):
@@ -336,7 +393,7 @@ def copy(t, name, changes):
     about["simple"]["value"] = g["value"]
     (folder / "test.json").write_text(dump(about), encoding="utf-8")
     finish(new)
-    print(f"written: tests/{name}. " + (f"The simple answer is worth {num(g['value'])} there." if g["legal"] else f"The simple answer is not legal there: {g['reason']}."))
+    print(f"written: tests/{name}. " + (f"The example answer is worth {num(g['value'])} there." if g["legal"] else f"The example answer is not legal there: {g['reason']}."))
     print("Change its tables and its test.json as you like, then: python grade.py build")
 
 
@@ -383,8 +440,8 @@ def check():
                     say(folder.name, f"{s['file']} has {n} rows and test.json says {s['rows']}")
             g = kinds.grade(t, folder / about["simple"]["file"])
             if g["value"] != about["simple"]["value"]:
-                say(folder.name, f"the simple answer is worth {g['value']} ({g.get('reason', 'legal')}) and test.json says {about['simple']['value']}")
-            if write.has_model(t):
+                say(folder.name, f"the example answer is worth {g['value']} ({g.get('reason', 'legal')}) and test.json says {about['simple']['value']}")
+            if write.has_model(t) and (ROOT / "models" / f"{t.name}.mps.gz").exists():     # a stored model must still fit its test; the others are written new
                 with tempfile.TemporaryDirectory() as d:
                     write.MODELS[about["judge"]][0](t).write(Path(d) / "m.gz", t.name)
                     if not stem(t.name).exists() or gzip.open(stem(t.name)).read() != gzip.open(Path(d) / "m.gz").read():

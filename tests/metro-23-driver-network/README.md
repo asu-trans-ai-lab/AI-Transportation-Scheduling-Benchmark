@@ -39,7 +39,7 @@ A CSV file with the header `trip_id,driver`, one row for each run:
 
 **Value (smaller is better):** drivers.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 124.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 124.
 
 ```bash
 python grade.py metro-23-driver-network answer.csv

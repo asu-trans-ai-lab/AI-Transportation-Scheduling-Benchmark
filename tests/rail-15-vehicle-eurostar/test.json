@@ -1,0 +1,224 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-15-vehicle-eurostar",
+ "number": "2-R15-3-01",
+ "version": "0.8.0",
+ "title": "One day of Eurostar: how few train sets?",
+ "question": "How few train sets can run this day?",
+ "story": "99 rail trips run on 2027-01-13, a Wednesday. After a trip the train set waits for the next one, or it goes empty to another place. Which train set runs which trip, so that the day needs as few train sets as possible and little empty running?",
+ "mode": "rail",
+ "place": "Western Europe",
+ "places": [
+  {
+   "id": "1",
+   "name": "Amsterdam-Centraal",
+   "lat": 52.37913,
+   "lon": 4.90027,
+   "s2": "47c609b4"
+  },
+  {
+   "id": "2",
+   "name": "Bruxelles-Midi",
+   "lat": 50.83537,
+   "lon": 4.3357,
+   "s2": "47c3c46c"
+  },
+  {
+   "id": "3",
+   "name": "Dortmund Hbf",
+   "lat": 51.5179,
+   "lon": 7.45929,
+   "s2": "47b919e4"
+  },
+  {
+   "id": "4",
+   "name": "Düsseldorf Hbf",
+   "lat": 51.21996,
+   "lon": 6.79432,
+   "s2": "47b8ca34"
+  },
+  {
+   "id": "5",
+   "name": "Köln Hbf",
+   "lat": 50.94321,
+   "lon": 6.9586,
+   "s2": "47bf25bc"
+  },
+  {
+   "id": "6",
+   "name": "Paris-Nord",
+   "lat": 48.88095,
+   "lon": 2.35531,
+   "s2": "47e66e6c"
+  },
+  {
+   "id": "7",
+   "name": "St-Pancras-International",
+   "lat": 51.53143,
+   "lon": -0.12613,
+   "s2": "48761b3c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "R15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "99 trips, 7 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 99,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 7,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 0,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 29000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Eurostar, feed tdg-82199 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Eurostar. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

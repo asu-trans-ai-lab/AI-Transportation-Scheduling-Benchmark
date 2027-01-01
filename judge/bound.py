@@ -17,6 +17,7 @@ because every column lies between 0 and its upper bound. A price with the wrong 
 bound is rounded up to the next one. Otherwise it is rounded down to 6 decimals, so that it never claims more than it proves.
 """
 import csv
+import functools
 import gzip
 import json
 import math
@@ -25,6 +26,9 @@ from fractions import Fraction
 
 import kinds
 from core import NUMBER, need, plain
+
+
+exact = functools.lru_cache(maxsize=None)(Fraction)                     # the same few numbers stand in a model many thousand times
 
 
 def read(path):
@@ -49,18 +53,41 @@ def read(path):
                 c = columns.setdefault(w[0], [Fraction(0), None, whole, {}])
                 for r, v in zip(w[1::2], w[2::2]):
                     if r == goal:
-                        c[0] = Fraction(v)
+                        c[0] = exact(v)
                     else:
-                        c[3][r] = Fraction(v)
+                        c[3][r] = exact(v)
             elif part == "RHS":
                 for r, v in zip(w[1::2], w[2::2]):
-                    rows[r] = (rows[r][0], Fraction(v))
+                    rows[r] = (rows[r][0], exact(v))
             elif part == "BOUNDS":
                 need(w[0] == "UP", f"this check knows upper bounds only, not {w[0]}")
-                columns[w[2]][1] = Fraction(w[3])
+                columns[w[2]][1] = exact(w[3])
             else:
                 need(False, f"this check does not know the part {part}")
     return rows, columns
+
+
+def size(path):
+    """rows, columns, whole columns and entries of a model file, without keeping it in memory"""
+    rows, columns, entries, whole, wholes, part, goal, last = 0, 0, 0, False, 0, None, None, None
+    with (gzip.open if str(path).endswith(".gz") else open)(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            w = line.split()
+            if not w or line.startswith("*"):
+                continue
+            if not line[0].isspace():
+                part = w[0]
+            elif part == "ROWS":
+                goal = goal or (w[1] if w[0] == "N" else None)
+                rows += w[0] != "N"
+            elif part == "COLUMNS":
+                if len(w) == 3 and w[1] == "'MARKER'":
+                    whole = w[2] == "'INTORG'"
+                    continue
+                if w[0] != last:
+                    last, columns, wholes = w[0], columns + 1, wholes + whole
+                entries += sum(r != goal for r in w[1::2])
+    return dict(rows=rows, columns=columns, whole_columns=wholes, entries=entries)
 
 
 def check(model, prices):

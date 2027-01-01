@@ -1,0 +1,476 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-dunedin",
+ "number": "510-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Orbus: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,463 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Dunedin, New Zealand",
+ "places": [
+  {
+   "id": "1",
+   "name": "Andersons Bay Rd, 271",
+   "lat": -45.89092,
+   "lon": 170.50232,
+   "s2": "a82eaea4"
+  },
+  {
+   "id": "2",
+   "name": "Ashmore St, 7",
+   "lat": -45.85671,
+   "lon": 170.4709,
+   "s2": "a82eaba4"
+  },
+  {
+   "id": "3",
+   "name": "St Clair Terminus",
+   "lat": -45.91174,
+   "lon": 170.48846,
+   "s2": "a82eaecc"
+  },
+  {
+   "id": "4",
+   "name": "Brockville Terminus",
+   "lat": -45.86712,
+   "lon": 170.45424,
+   "s2": "a82eabb4"
+  },
+  {
+   "id": "5",
+   "name": "Mosgiel Terminus",
+   "lat": -45.86934,
+   "lon": 170.36378,
+   "s2": "a82c019c"
+  },
+  {
+   "id": "6",
+   "name": "Forresbank Ave (Wakari Terminus)",
+   "lat": -45.85764,
+   "lon": 170.48206,
+   "s2": "a82eab9c"
+  },
+  {
+   "id": "7",
+   "name": "Garden Village Terminus",
+   "lat": -45.84437,
+   "lon": 170.49995,
+   "s2": "a82eab7c"
+  },
+  {
+   "id": "8",
+   "name": "Harington Point Rd, 897",
+   "lat": -45.79703,
+   "lon": 170.7243,
+   "s2": "a8294b74"
+  },
+  {
+   "id": "9",
+   "name": "Harrington St, cnr Fox St",
+   "lat": -45.8247,
+   "lon": 170.61712,
+   "s2": "a82eb2b4"
+  },
+  {
+   "id": "10",
+   "name": "Highcliff Rd, 281",
+   "lat": -45.88572,
+   "lon": 170.54473,
+   "s2": "a82eadd4"
+  },
+  {
+   "id": "11",
+   "name": "Kaikorai Valley Rd, 513",
+   "lat": -45.88603,
+   "lon": 170.46422,
+   "s2": "a82eabdc"
+  },
+  {
+   "id": "12",
+   "name": "Braeburn St Playground",
+   "lat": -45.88652,
+   "lon": 170.52766,
+   "s2": "a82eac2c"
+  },
+  {
+   "id": "13",
+   "name": "Green Island Super Stop (Outbound)",
+   "lat": -45.90293,
+   "lon": 170.42644,
+   "s2": "a82ea99c"
+  },
+  {
+   "id": "14",
+   "name": "Middleton Rd, 292",
+   "lat": -45.91016,
+   "lon": 170.46546,
+   "s2": "a82ea93c"
+  },
+  {
+   "id": "15",
+   "name": "Murano St, 64",
+   "lat": -45.88425,
+   "lon": 170.53972,
+   "s2": "a82eadd4"
+  },
+  {
+   "id": "16",
+   "name": "North Rd, 428",
+   "lat": -45.84404,
+   "lon": 170.54012,
+   "s2": "a82eace4"
+  },
+  {
+   "id": "17",
+   "name": "Pine Hill Rd, 386",
+   "lat": -45.84165,
+   "lon": 170.51937,
+   "s2": "a82eac94"
+  },
+  {
+   "id": "18",
+   "name": "Harington Point Rd, 2 (Portobello)",
+   "lat": -45.83954,
+   "lon": 170.65141,
+   "s2": "a82eb324"
+  },
+  {
+   "id": "19",
+   "name": "Rosebery St, 47",
+   "lat": -45.87703,
+   "lon": 170.47728,
+   "s2": "a82eabec"
+  },
+  {
+   "id": "20",
+   "name": "Scott St, Scout Hall",
+   "lat": -45.88866,
+   "lon": 170.52761,
+   "s2": "a82eac2c"
+  },
+  {
+   "id": "21",
+   "name": "SH88, Logan Park",
+   "lat": -45.86818,
+   "lon": 170.52383,
+   "s2": "a82eac44"
+  },
+  {
+   "id": "22",
+   "name": "Signal Hill Rd, 160",
+   "lat": -45.85202,
+   "lon": 170.53717,
+   "s2": "a82eacfc"
+  },
+  {
+   "id": "23",
+   "name": "South Rd, 545",
+   "lat": -45.89656,
+   "lon": 170.46507,
+   "s2": "a82ea95c"
+  },
+  {
+   "id": "24",
+   "name": "Main South Rd, 12",
+   "lat": -45.90207,
+   "lon": 170.45737,
+   "s2": "a82ea96c"
+  },
+  {
+   "id": "25",
+   "name": "Taieri Rd, 416",
+   "lat": -45.85511,
+   "lon": 170.46798,
+   "s2": "a82eaba4"
+  },
+  {
+   "id": "26",
+   "name": "Ocean Grove Terminus",
+   "lat": -45.90362,
+   "lon": 170.54964,
+   "s2": "a82eae74"
+  },
+  {
+   "id": "27",
+   "name": "Brighton Terminus",
+   "lat": -45.95031,
+   "lon": 170.32336,
+   "s2": "a82c032c"
+  },
+  {
+   "id": "28",
+   "name": "Helensburgh Terminus",
+   "lat": -45.8522,
+   "lon": 170.4786,
+   "s2": "a82eab9c"
+  },
+  {
+   "id": "29",
+   "name": "Mornington Rd Terminus",
+   "lat": -45.89535,
+   "lon": 170.46307,
+   "s2": "a82ea95c"
+  },
+  {
+   "id": "30",
+   "name": "St Kilda Terminus (102 Victoria Rd)",
+   "lat": -45.90674,
+   "lon": 170.50534,
+   "s2": "a82eaebc"
+  },
+  {
+   "id": "31",
+   "name": "Palmerston",
+   "lat": -45.48491,
+   "lon": 170.71589,
+   "s2": "a829662c"
+  },
+  {
+   "id": "32",
+   "name": "Bus Hub Stop A",
+   "lat": -45.87324,
+   "lon": 170.50567,
+   "s2": "a82eac14"
+  },
+  {
+   "id": "33",
+   "name": "North End (Oamaru)",
+   "lat": -45.06851,
+   "lon": 170.99363,
+   "s2": "a82997a4"
+  },
+  {
+   "id": "34",
+   "name": "Treetops",
+   "lat": -45.04531,
+   "lon": 168.62574,
+   "s2": "a9d4e2bc"
+  },
+  {
+   "id": "35",
+   "name": "Frankton Bus Hub",
+   "lat": -45.01698,
+   "lon": 168.73172,
+   "s2": "a9d51e6c"
+  },
+  {
+   "id": "36",
+   "name": "Lake Hayes Estate / Nerin Square",
+   "lat": -45.00182,
+   "lon": 168.78949,
+   "s2": "a9d51f74"
+  },
+  {
+   "id": "37",
+   "name": "Adamson Drive (Reed Park)",
+   "lat": -44.94495,
+   "lon": 168.83528,
+   "s2": "a9d5227c"
+  },
+  {
+   "id": "38",
+   "name": "Kelvin Heights (Four View / Grove Lane)",
+   "lat": -45.04563,
+   "lon": 168.68062,
+   "s2": "a9d4e20c"
+  },
+  {
+   "id": "39",
+   "name": "Red Oaks Drive",
+   "lat": -45.0255,
+   "lon": 168.7475,
+   "s2": "a9d51e4c"
+  },
+  {
+   "id": "40",
+   "name": "Jacks Point Terminus",
+   "lat": -45.07709,
+   "lon": 168.74333,
+   "s2": "a9d4e054"
+  },
+  {
+   "id": "41",
+   "name": "Onslow Rd, opposite 64",
+   "lat": -45.00513,
+   "lon": 168.79212,
+   "s2": "a9d51f74"
+  },
+  {
+   "id": "42",
+   "name": "Stanley Street Bus Hub B, Playcentre",
+   "lat": -45.03067,
+   "lon": 168.66236,
+   "s2": "a9d51d84"
+  },
+  {
+   "id": "43",
+   "name": "Quail Rise, near Snowshill Lane",
+   "lat": -45.00202,
+   "lon": 168.74882,
+   "s2": "a9d51ef4"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,463 trips, 43 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1463,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 43,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 1006,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 142000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Orbus, feed mdb-983 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Orbus. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

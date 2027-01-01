@@ -18,7 +18,7 @@ from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import Polygon, Rectangle
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "judge"))
+sys.path[:0] = [str(ROOT / "judge"), str(ROOT / "models"), str(ROOT / "tools")]
 OUT = ROOT / "pictures"
 INK, SOFT, GRID, FAINT = "#191919", "#666666", "#e7e7e7", "#f1f3f5"
 BLUE, ORANGE, AQUA, YELLOW, GREEN, RED, VIOLET = "#257de0", "#f47230", "#00b894", "#f2a600", "#008a17", "#ec4647", "#6a4ce2"
@@ -52,6 +52,21 @@ def plan(name, method=None):
     return t(name, "simple.csv") if method is None else table(ROOT / "results" / "answers" / f"{name}--{method}.csv")
 
 
+def about(name):
+    return json.loads((ROOT / "tests" / name / "test.json").read_text(encoding="utf-8"))
+
+
+def best(name):
+    """the answer with the best value that is stored for a test"""
+    rs = [json.loads(p.read_text(encoding="utf-8")) for p in (ROOT / "results").glob(f"{name}--*.json")]
+    rs = [r for r in rs if r["test"] == name]
+    return table(ROOT / "results" / min(rs, key=lambda r: r["value"])["answer"]) if rs else t(name, "simple.csv")
+
+
+def city_of(name):
+    return about(name)["place"].split(",")[0]
+
+
 def numbers(name):
     return {k: v["value"] for k, v in json.loads((ROOT / "tests" / name / "test.json").read_text(encoding="utf-8"))["numbers"].items()}
 
@@ -60,11 +75,25 @@ def canvas(w=10, h=5.625):
     return plt.subplots(figsize=(w, h), layout="constrained")
 
 
-def save(fig, name, colors=128):
+BARE = []                                                               # a folder here: save() writes small pictures without words into it
+
+
+def save(fig, name, colors=128, dpi=None):
+    if BARE:                                                            # for the wall: only the marks, no words and no axes
+        for ax in fig.axes:
+            ax.axis("off")
+            ax.set_title("")
+            if ax.get_legend():
+                ax.get_legend().remove()
+            for x in list(ax.texts):
+                x.remove()
+        fig.savefig(Path(BARE[0]) / f"{name}.png", dpi=44)
+        plt.close(fig)
+        return
     from PIL import Image
     OUT.mkdir(exist_ok=True)
     path = OUT / f"{name}.png"
-    fig.savefig(path, dpi=160)
+    fig.savefig(path, dpi=dpi or (160 if name in TESTS or not (ROOT / "tests" / name).exists() else 100))
     plt.close(fig)
     image = Image.open(path).convert("RGB").quantize(colors, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     image.save(path, optimize=True)
@@ -129,15 +158,15 @@ def days(name, title, rows, color, xlim, height=.82, step=180):
     return fig, ax
 
 
-def buses():
-    name = "bus-15-vehicle-phoenix"
+def buses(name="bus-15-vehicle-phoenix"):
     trips, rows = {r["trip_id"]: r for r in t(name, "trip.csv")}, defaultdict(list)
-    for r in plan(name, "highs"):
+    for r in best(name):
         x = trips[r["trip_id"]]
         rows[r["vehicle"]].append((x["start_minute"], x["end_minute"], "trip"))
     rows = sorted((sorted(v) for v in rows.values()), key=lambda v: (v[0][0], v[-1][1]))
-    fig, ax = days(name, f"{len(rows)} buses, {len(trips):,} trips, one day in Phoenix", rows, {"trip": BLUE}, (min(v[0][0] for v in rows), max(v[-1][1] for v in rows)), 1)
-    ax.set_ylabel("one row for each bus")
+    many, one = {"ferry": ("ships", "ship"), "rail": ("train sets", "train set")}.get(name.split("-")[0], ("buses", "bus"))
+    fig, ax = days(name, f"{len(rows)} {many}, {len(trips):,} trips, one day in {city_of(name).replace(' metropolitan area', '')}", rows, {"trip": BLUE}, (min(v[0][0] for v in rows), max(v[-1][1] for v in rows)), 1 if len(rows) > 300 else .84)
+    ax.set_ylabel(f"one row for each {one}")
     ax.set_yticks([])
     save(fig, name)
 
@@ -173,33 +202,31 @@ def chains():
     save(fig, name)
 
 
-def crews():
-    name = "rail-23-crew-boston"
+def crews(name="rail-23-crew-boston"):
     runs, rows, seen = {r["trip_id"]: r for r in t(name, "run.csv")}, defaultdict(list), set()
-    for r in plan(name, "whole-days"):
+    for r in best(name):
         x = runs[r["trip_id"]]
         rows[r["crew"]].append((x["departure_min"], x["arrival_min"], "ride" if r["trip_id"] in seen else "work"))
         seen.add(r["trip_id"])
     rows = sorted((sorted(v) for v in rows.values()), key=lambda v: (v[0][0], v[-1][1]))
-    fig, ax = days(name, f"{len(rows)} crews for {len(runs)} trains, all home again", rows, {"work": BLUE, "ride": "#c2c2c2"}, (min(v[0][0] for v in rows), max(v[-1][1] for v in rows)))
-    ax.set_ylabel("one row for each crew")
+    fig, ax = days(name, f"{len(rows)} {'crews' if name.startswith('rail') else 'drivers'}, {len(runs):,} {'trains' if name.startswith('rail') else 'trips'}, {city_of(name).replace('Greater ', '')}", rows, {"work": BLUE, "ride": "#c2c2c2"}, (min(v[0][0] for v in rows), max(v[-1][1] for v in rows)))
+    ax.set_ylabel(f"one row for each {'crew' if name.startswith('rail') else 'driver'}")
     ax.set_yticks([])
-    ax.scatter([], [], marker="s", s=120, color=BLUE, label="works on the train")
+    ax.scatter([], [], marker="s", s=120, color=BLUE, label="works")
     ax.scatter([], [], marker="s", s=120, color="#c2c2c2", label="rides along")
     ax.legend(loc="lower left", frameon=False)
     save(fig, name)
 
 
-def gates():
-    name = "airport-gates-san-francisco"
+def gates(name="airport-gates-san-francisco"):
     stays, rows = {r["stay"]: r for r in t(name, "stay.csv")}, defaultdict(list)
-    for r in plan(name, "highs"):
+    for r in best(name):
         x = stays[r["stay"]]
         a = x["arrival_minute"] if x["arrival_minute"] != "" else 0
         z = x["departure_minute"] if x["departure_minute"] != "" else 1440
         rows[r["gate"]].append((a + r["arrival_shift"], z + r["departure_shift"], "night" if "" in (x["arrival_minute"], x["departure_minute"]) else "day"))
     rows = sorted((sorted(v) for v in rows.values()), key=lambda v: v[0])
-    fig, ax = days(name, f"{len(stays)} stays on {len(rows)} gates, San Francisco", rows, {"day": BLUE, "night": "#9dc8f7"}, (0, 1440), .78, 240)
+    fig, ax = days(name, f"{len(stays)} stays on {len(rows)} gates, {city_of(name).replace(' International Airport', '').replace(' airport', '')}", rows, {"day": BLUE, "night": "#9dc8f7"}, (0, 1440), .78, 240)
     ax.set_ylabel("one row for each gate")
     ax.set_yticks([])
     save(fig, name)
@@ -370,10 +397,11 @@ def riders():
 
 # ---- freight cars on the map
 
-def rail_map(name, title):
+def rail_map(name, title=None):
     yards = {r["yard_id"]: r for r in t(name, "yard.csv")}
     groups, flow, through = {r["group_id"]: r for r in t(name, "group.csv")}, defaultdict(int), defaultdict(int)
-    for r in plan(name, "highs"):
+    title = title or f"{sum(g['cars'] for g in groups.values()):,} freight cars, {len(yards)} yards"
+    for r in best(name):
         flow[r["from_yard"], r["to_yard"]] += groups[r["group_id"]]["cars"]
         if r["step"] > 1:
             through[r["from_yard"]] += groups[r["group_id"]]["cars"]
@@ -388,7 +416,7 @@ def rail_map(name, title):
         cx, cy = mx - dy * .16, my + dx * .16
         pts = [((1 - s) ** 2 * x1 + 2 * s * (1 - s) * cx + s * s * x2, (1 - s) ** 2 * y1 + 2 * s * (1 - s) * cy + s * s * y2) for s in [i / 30 for i in range(31)]]
         ax.plot(*zip(*pts), color=BLUE, lw=.8 + 6.5 * (cars / most), alpha=.62, solid_capstyle="round", zorder=3)
-    top = max(through.values())
+    top = max(through.values(), default=1)
     for y, r in yards.items():
         n = through.get(y, 0)
         ax.scatter([r["lon"] * k], [r["lat"]], s=26 + 420 * n / top, color=ORANGE if n else INK, edgecolor="white", lw=1.1, zorder=5)
@@ -406,7 +434,7 @@ def rail_map(name, title):
 
 # ---- traffic lights
 
-def light(name, method, title):
+def light(name, method=None, title=None):
     from core import Test
     from kinds import signal_rules
     test = Test(ROOT / "tests" / name)
@@ -433,11 +461,12 @@ def light(name, method, title):
         return total
 
     fig, (ax, low) = plt.subplots(2, 1, figsize=(10, 5.625), layout="constrained", sharex=True, height_ratios=[1.25, 1])
-    best, simple = plan(name, method), plan(name)
+    good, simple = best(name), plan(name)
+    title = title or about(name)["title"].split(": ")[-1]
     at = {p: i for i, p in enumerate(phases)}
     for p in phases:
         ax.axhline(at[p], color=GRID, lw=1, zorder=0)
-    for r, n in zip(best, best[1:] + [None]):
+    for r, n in zip(good, good[1:] + [None]):
         ax.plot([r["green_from"], r["green_until"]], [at[r["phase"]]] * 2, color=GREEN, lw=9 if len(phases) < 5 else 7, solid_capstyle="butt", zorder=3)
         if n:
             ax.plot([r["green_until"], n["green_from"]], [at[r["phase"]], at[n["phase"]]], color="#9aa3ad", lw=1.4, zorder=2)
@@ -445,16 +474,16 @@ def light(name, method, title):
     ax.set_ylim(len(phases) - .5, -.5)
     ax.spines["left"].set_visible(False)
     x = [s * step for s in range(T)]
-    low.step(x, waiting(simple), color=ORANGE, lw=2, label="simple plan")
-    low.fill_between(x, waiting(best), color=BLUE, alpha=.28, lw=0, step="pre")
-    low.step(x, waiting(best), color=BLUE, lw=2, label="best known plan")
+    low.step(x, waiting(simple), color=ORANGE, lw=2, label="a rule: most waiting cars first")
+    low.fill_between(x, waiting(good), color=BLUE, alpha=.28, lw=0, step="pre")
+    low.step(x, waiting(good), color=BLUE, lw=2, label="best known plan")
     low.set_ylabel("cars waiting")
     low.set_ylim(0, None)
     low.set_xlim(0, T * step)
     gap = 60 if T * step <= 300 else 120
     low.set_xticks(range(0, T * step + 1, gap), [f"{s // 60} min" for s in range(0, T * step + 1, gap)])
     low.legend(frameon=False, loc="lower right", bbox_to_anchor=(1, .93), ncols=2)
-    low.set_ylim(0, max(max(waiting(simple)), max(waiting(best))) * 1.12)
+    low.set_ylim(0, max(max(waiting(simple)), max(waiting(good))) * 1.12)
     ax.set_title(title)
     save(fig, name)
 
@@ -481,6 +510,13 @@ TESTS = {
     "road-17-control-rural-us60": lambda: light("road-17-control-rural-us60", "phase-time-walk", "Rural Road: a walk through phases and time"),
 }
 
+KIND = {"fleet": buses, "crew_days": crews, "gates": gates, "blocks": rail_map, "signal": light}
+
+
+def draw(name):
+    TESTS[name]() if name in TESTS else KIND[about(name)["judge"]](name)
+
+
 if __name__ == "__main__":
-    for name in sys.argv[1:] or TESTS:
-        TESTS[name]()
+    for name in sys.argv[1:] or sorted(p.name for p in (ROOT / "tests").iterdir() if p.is_dir()):
+        draw(name)

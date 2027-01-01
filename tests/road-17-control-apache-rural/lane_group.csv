@@ -1,0 +1,11 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Apache Boulevard,west,left,1,96,1 3
+2,Apache Boulevard,west,through,2,239,3 4
+3,Apache Boulevard,west,right,1,70,3 4
+4,Apache Boulevard,east,left,1,90,1 2
+5,Apache Boulevard,east,through,2,95,2 4
+6,Apache Boulevard,east,right,1,65,2 4
+7,Rural Road,south,left,2,40,5 7
+8,Rural Road,south,through+right,3,585,7 8
+9,Rural Road,north,left,2,277,5 6
+10,Rural Road,north,through+right,3,1047,6 8

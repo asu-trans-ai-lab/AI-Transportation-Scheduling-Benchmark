@@ -1,0 +1,266 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-23-driver-blackpool",
+ "number": "2100331-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the bus drivers of Blackpool Transport",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "762 bus trips run on 2026-12-30, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "bus",
+ "place": "Blackpool, England",
+ "places": [
+  {
+   "id": "250014868",
+   "name": "Fleetwood Ferry",
+   "lat": 53.92757,
+   "lon": -3.00788,
+   "s2": "487b5c4c"
+  },
+  {
+   "id": "25001666",
+   "name": "Knott End Ferry Car Park",
+   "lat": 53.92846,
+   "lon": -2.99584,
+   "s2": "487b5db4"
+  },
+  {
+   "id": "25001731",
+   "name": "St Chads Church",
+   "lat": 53.84744,
+   "lon": -2.99249,
+   "s2": "487b42e4"
+  },
+  {
+   "id": "2500320",
+   "name": "Cleveleys Bus Station",
+   "lat": 53.87856,
+   "lon": -3.04481,
+   "s2": "487b5cac"
+  },
+  {
+   "id": "2500B0200",
+   "name": "Cleveleys Crescent",
+   "lat": 53.87595,
+   "lon": -3.04223,
+   "s2": "487b5cac"
+  },
+  {
+   "id": "2500B0288",
+   "name": "St Annes Square",
+   "lat": 53.75101,
+   "lon": -3.03358,
+   "s2": "487b412c"
+  },
+  {
+   "id": "2500B0449",
+   "name": "Saltcotes Road",
+   "lat": 53.74375,
+   "lon": -2.94464,
+   "s2": "487b4034"
+  },
+  {
+   "id": "2500B0636",
+   "name": "Staining Bibby Drive",
+   "lat": 53.81629,
+   "lon": -2.98587,
+   "s2": "487b424c"
+  },
+  {
+   "id": "2500B0720",
+   "name": "Cleveleys Park",
+   "lat": 53.88844,
+   "lon": -3.02955,
+   "s2": "487b5cbc"
+  },
+  {
+   "id": "2500BTA01076",
+   "name": "Affinity Outlet",
+   "lat": 53.91676,
+   "lon": -3.01534,
+   "s2": "487b5c5c"
+  },
+  {
+   "id": "2500LAA15912",
+   "name": "Lytham Square",
+   "lat": 53.73691,
+   "lon": -2.96282,
+   "s2": "487b404c"
+  },
+  {
+   "id": "2590B0106",
+   "name": "Pilling Crescent",
+   "lat": 53.83548,
+   "lon": -3.01402,
+   "s2": "487b430c"
+  },
+  {
+   "id": "2590B0127",
+   "name": "Market Street",
+   "lat": 53.81795,
+   "lon": -3.05483,
+   "s2": "487b447c"
+  },
+  {
+   "id": "2590B0152",
+   "name": "Mereside Tesco",
+   "lat": 53.79581,
+   "lon": -2.9923,
+   "s2": "487b43d4"
+  },
+  {
+   "id": "2590B0378",
+   "name": "Halfway House",
+   "lat": 53.78105,
+   "lon": -3.03394,
+   "s2": "487b4154"
+  },
+  {
+   "id": "2590B0776",
+   "name": "Victoria Hospital (Main Entrance)",
+   "lat": 53.82108,
+   "lon": -3.01284,
+   "s2": "487b43a4"
+  },
+  {
+   "id": "2590B1207",
+   "name": "Blackpool Zoo",
+   "lat": 53.81682,
+   "lon": -3.01057,
+   "s2": "487b43bc"
+  },
+  {
+   "id": "2590BTA01322",
+   "name": "Enterprise Zone",
+   "lat": 53.7764,
+   "lon": -3.02941,
+   "s2": "487b4154"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "762 trips, 18 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 762,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 141
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "13 of the 775 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Blackpool Transport, feed mdb-1930 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Government Licence 3.0 (United Kingdom)",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Blackpool Transport. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

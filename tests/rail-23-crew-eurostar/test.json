@@ -1,0 +1,179 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-23-crew-eurostar",
+ "number": "2-R23-0-02",
+ "version": "0.8.0",
+ "title": "Whole days for the train crews of Eurostar",
+ "question": "How few crews can run this day, if every crew is home again in time?",
+ "story": "89 trains run on 2027-01-13, a Wednesday. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. Which crew is on which trains, so that as few crews as possible come to work?",
+ "mode": "rail",
+ "place": "Western Europe",
+ "places": [
+  {
+   "id": "amsterdam_centraal_station_area",
+   "name": "Amsterdam-Centraal",
+   "lat": 52.37913,
+   "lon": 4.90027,
+   "s2": "47c609b4"
+  },
+  {
+   "id": "bruxelles_midi_station_area",
+   "name": "Bruxelles-Midi",
+   "lat": 50.83537,
+   "lon": 4.3357,
+   "s2": "47c3c46c"
+  },
+  {
+   "id": "dusseldorf_hbf_station_area",
+   "name": "Düsseldorf Hbf",
+   "lat": 51.21996,
+   "lon": 6.79432,
+   "s2": "47b8ca34"
+  },
+  {
+   "id": "paris_nord_station_area",
+   "name": "Paris-Nord",
+   "lat": 48.88095,
+   "lon": 2.35531,
+   "s2": "47e66e6c"
+  },
+  {
+   "id": "st_pancras_international_station_area",
+   "name": "St-Pancras-International",
+   "lat": 51.53143,
+   "lon": -0.12613,
+   "s2": "48761b3c"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "R23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "89 trains, 5 stations",
+ "rules": [
+  "Every train of `run.csv` gets at least one crew. If a train has several crews, one runs it and the others ride along; for them it is work too.",
+  "The next train of a crew starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A crew ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the crew has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains of a crew"
+  },
+  "sign_on_and_off": {
+   "value": 45,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first train and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 720,
+   "unit": "minutes",
+   "meaning": "longest day of a crew, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 240,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 960,
+   "unit": "minutes",
+   "meaning": "longest day of a crew that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 89,
+   "holds": "the trains of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each crew on each train",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the crew"
+   }
+  ]
+ },
+ "value": {
+  "counts": "crews",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 45
+ },
+ "data": {
+  "real": "trains, times and stations of the timetable; the 12 hours and the rest of 4 hours follow the federal rules for passenger train crews, 49 CFR 228.405, in a short form",
+  "chosen_or_made_up": [
+   "10 minutes between two trains, 45 minutes for signing on and off",
+   "a crew may begin at any station where a train starts; a railway has fixed home stations",
+   "one crew for each train; the number of people in it, days off, labor agreements, spare crews and trips by road are left out",
+   "10 of the 99 trains cannot be reached, or not be left again, on a legal day with the trains of this timetable; they are left out. A railway sends the crew by road or with an empty train"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Eurostar, feed tdg-82199 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   },
+   {
+    "text": "Hours of passenger train crews: Code of Federal Regulations, title 49, section 228.405. Used here for every railway, so that the tests can be compared; other countries have other rules",
+    "license": "public law; only the numbers are used"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Eurostar. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

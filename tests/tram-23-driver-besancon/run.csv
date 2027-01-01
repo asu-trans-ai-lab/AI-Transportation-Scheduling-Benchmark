@@ -1,0 +1,455 @@
+trip_id,line,origin,destination,departure_min,arrival_min
+S16542J112V9749342,Brulard <> Chalezeule,t_hdc1,t_chal,265,313
+S16542J124V9749361,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,289,322
+S16542J124V9749316,Brulard <> Chalezeule,t_hdc1,t_chal,304,346
+S16542J112V9749315,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,312,342
+S16542J124V9749359,Brulard <> Chalezeule,t_hdc1,t_chal,317,359
+S16542J112V9749304,Brulard <> Chalezeule,t_chal,t_brula1,319,349
+S16542J124V9749317,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,320,350
+S16542J124V9749318,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,334,364
+S16542J124V9749312,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,336,369
+S16542J112V9749319,Brulard <> Chalezeule,t_hdc1,t_chal,340,382
+S16542J124V9749320,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,347,377
+S16542J112V9749313,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,352,383
+S16542J112V9749324,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,357,387
+S16542J124V9749305,Brulard <> Chalezeule,t_chal,t_brula1,359,386
+S16542J124V9749358,Brulard <> Chalezeule,t_hdc1,t_chal,362,405
+S16542J112V9749302,Brulard <> Chalezeule,t_brula1,t_chal,365,392
+S16542J124V9749321,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,365,396
+S16542J124V9749374,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,367,398
+S16542J112V9750997,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,371,402
+S16542J124V9749306,Brulard <> Chalezeule,t_chal,t_brula1,373,400
+S16542J112V9749322,Brulard <> Chalezeule,t_hdc1,t_chal,375,418
+S16542J124V9749323,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,378,409
+S16542J124V9749372,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,378,409
+S16542J124V9751045,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,385,416
+S16542J124V9749373,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,387,419
+S16542J112V9749307,Brulard <> Chalezeule,t_chal,t_brula1,391,418
+S16542J112V9751046,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,392,423
+S16542J112V9749371,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,396,427
+S16542J112V9751047,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,398,429
+S16542J124V9749303,Brulard <> Chalezeule,t_brula1,t_chal,400,427
+S16542J124V9751275,Brulard <> Chalezeule,t_hdc1,t_chal,402,445
+S16542J112V9749360,Brulard <> Chalezeule,t_chal,t_brula1,403,430
+S16542J124V9749370,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,405,436
+S16542J124V9751048,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,406,437
+S16542J124V9749325,Brulard <> Chalezeule,t_brula1,t_chal,410,438
+S16542J112V9749369,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,412,443
+S16542J124V9751049,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,412,443
+S16542J124V9751052,Brulard <> Chalezeule,t_chal,t_brula1,414,441
+S16542J124V9751044,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,418,449
+S16542J124V9751050,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,420,451
+S16542J112V9751276,Brulard <> Chalezeule,t_chal,t_brula1,424,452
+S16542J124V9751190,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,424,456
+S16542J124V9751172,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,427,459
+S16542J112V9751264,Brulard <> Chalezeule,t_brula1,t_chal,431,459
+S16542J124V9751154,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,431,462
+S16542J112V9751173,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,434,466
+S16542J124V9751277,Brulard <> Chalezeule,t_chal,t_brula1,437,465
+S16542J112V9751155,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,438,469
+S16542J112V9751174,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,440,472
+S16542J112V9751265,Brulard <> Chalezeule,t_brula1,t_chal,441,470
+S16542J124V9751156,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,443,475
+S16542J124V9751278,Brulard <> Chalezeule,t_chal,t_brula1,444,473
+S16542J124V9751175,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,446,478
+S16542J124V9751157,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,450,481
+S16542J124V9751266,Brulard <> Chalezeule,t_brula1,t_chal,451,480
+S16542J124V9751176,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,453,485
+S16542J124V9751279,Brulard <> Chalezeule,t_chal,t_brula1,456,484
+S16542J112V9751158,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,456,487
+S16542J124V9751177,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,459,491
+S16542J112V9751267,Brulard <> Chalezeule,t_brula1,t_chal,462,491
+S16542J124V9751159,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,462,494
+S16542J112V9751280,Brulard <> Chalezeule,t_chal,t_brula1,465,494
+S16542J124V9751178,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,465,497
+S16542J124V9751160,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,469,500
+S16542J124V9751179,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,472,504
+S16542J124V9751268,Brulard <> Chalezeule,t_brula1,t_chal,473,501
+S16542J112V9751161,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,475,506
+S16542J112V9751281,Brulard <> Chalezeule,t_chal,t_brula1,477,505
+S16542J112V9751180,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,479,511
+S16542J112V9751162,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,481,513
+S16542J124V9751269,Brulard <> Chalezeule,t_brula1,t_chal,482,510
+S16542J124V9751181,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,484,516
+S16542J124V9751282,Brulard <> Chalezeule,t_chal,t_brula1,487,515
+S16542J124V9751163,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,487,519
+S16542J124V9751182,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,491,522
+S16542J124V9751270,Brulard <> Chalezeule,t_brula1,t_chal,493,522
+S16542J124V9751164,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,494,525
+S16542J112V9751183,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,497,528
+S16542J112V9751283,Brulard <> Chalezeule,t_chal,t_brula1,499,528
+S16542J124V9751165,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,501,532
+S16542J124V9751184,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,503,535
+S16542J112V9751271,Brulard <> Chalezeule,t_brula1,t_chal,504,533
+S16542J124V9751166,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,507,538
+S16542J124V9751284,Brulard <> Chalezeule,t_chal,t_brula1,508,536
+S16542J124V9751185,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,509,540
+S16542J124V9751167,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,513,544
+S16542J112V9751272,Brulard <> Chalezeule,t_brula1,t_chal,514,543
+S16542J112V9751186,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,516,548
+S16542J124V9751285,Brulard <> Chalezeule,t_chal,t_brula1,519,547
+S16542J112V9751168,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,519,551
+S16542J112V9751187,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,522,554
+S16542J124V9751273,Brulard <> Chalezeule,t_brula1,t_chal,525,554
+S16542J124V9751169,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,526,557
+S16542J124V9751286,Brulard <> Chalezeule,t_chal,t_brula1,528,556
+S16542J124V9751188,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,529,560
+S16542J124V9751170,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,533,565
+S16542J124V9751189,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,535,567
+S16542J112V9751274,Brulard <> Chalezeule,t_brula1,t_chal,537,565
+S16542J112V9751287,Brulard <> Chalezeule,t_chal,t_brula1,540,568
+S16542J112V9751171,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,540,571
+S16542J124V9751191,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,542,573
+S16542J124V9751292,Brulard <> Chalezeule,t_brula1,t_chal,546,575
+S16542J124V9751192,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,548,579
+S16542J124V9751058,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,549,581
+S16542J112V9751288,Brulard <> Chalezeule,t_chal,t_brula1,550,578
+S16542J124V9751193,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,554,585
+S16542J124V9751290,Brulard <> Chalezeule,t_brula1,t_chal,557,586
+S16542J112V9751059,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,557,588
+S16542J124V9751289,Brulard <> Chalezeule,t_chal,t_brula1,560,588
+S16542J112V9751194,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,560,591
+S16542J112V9751060,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,565,596
+S16542J124V9751291,Brulard <> Chalezeule,t_brula1,t_chal,567,595
+S16542J124V9751195,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,567,598
+S16542J112V9751053,Brulard <> Chalezeule,t_chal,t_brula1,571,599
+S16542J124V9751061,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,572,603
+S16542J124V9751110,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,574,605
+S16542J112V9749343,Brulard <> Chalezeule,t_brula1,t_chal,578,606
+S16542J124V9751054,Brulard <> Chalezeule,t_chal,t_brula1,582,609
+S16542J112V9751111,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,582,613
+S16542J124V9751062,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,582,613
+S16542J112V9749344,Brulard <> Chalezeule,t_brula1,t_chal,589,617
+S16542J124V9751063,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,589,620
+S16542J124V9751112,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,590,620
+S16542J124V9751055,Brulard <> Chalezeule,t_chal,t_brula1,592,620
+S16542J112V9751113,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,598,628
+S16542J124V9751064,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,598,629
+S16542J124V9749345,Brulard <> Chalezeule,t_brula1,t_chal,600,628
+S16542J124V9751056,Brulard <> Chalezeule,t_chal,t_hdc1,603,646
+S16542J112V9751065,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,605,636
+S16542J112V9751114,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,606,637
+S16542J112V9749346,Brulard <> Chalezeule,t_brula1,t_chal,611,639
+S16542J112V9751027,Brulard <> Chalezeule,t_chal,t_brula1,612,640
+S16542J124V9751066,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,614,645
+S16542J124V9751115,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,614,645
+S16542J112V9751067,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,621,652
+S16542J124V9751116,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,622,653
+S16542J112V9751028,Brulard <> Chalezeule,t_chal,t_brula1,624,651
+S16542J124V9749347,Brulard <> Chalezeule,t_brula1,t_chal,624,652
+S16542J124V9751068,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,629,660
+S16542J124V9751117,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,630,661
+S16542J124V9749348,Brulard <> Chalezeule,t_brula1,t_chal,636,664
+S16542J124V9751029,Brulard <> Chalezeule,t_chal,t_brula1,636,664
+S16542J112V9751069,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,637,668
+S16542J124V9751118,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,638,669
+S16542J112V9751119,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,646,677
+S16542J112V9751070,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,647,678
+S16542J112V9751024,Brulard <> Chalezeule,t_chal,t_brula1,648,675
+S16542J112V9749349,Brulard <> Chalezeule,t_brula1,t_chal,649,677
+S16542J124V9751071,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,653,684
+S16542J124V9751120,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,654,685
+S16542J112V9749350,Brulard <> Chalezeule,t_brula1,t_chal,660,688
+S16542J124V9751025,Brulard <> Chalezeule,t_chal,t_brula1,660,688
+S16542J124V9751072,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,661,692
+S16542J112V9751121,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,662,693
+S16542J124V9751073,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,669,700
+S16542J124V9751122,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,670,701
+S16542J124V9751026,Brulard <> Chalezeule,t_chal,t_brula1,672,700
+S16542J124V9751010,Brulard <> Chalezeule,t_brula1,t_chal,673,701
+S16542J112V9751123,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,678,709
+S16542J124V9751074,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,678,709
+S16542J112V9751022,Brulard <> Chalezeule,t_chal,t_brula1,684,712
+S16542J112V9751075,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,685,716
+S16542J112V9751011,Brulard <> Chalezeule,t_brula1,t_chal,686,714
+S16542J112V9751124,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,687,718
+S16542J124V9751076,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,693,724
+S16542J124V9751125,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,694,725
+S16542J112V9751030,Brulard <> Chalezeule,t_chal,t_brula1,696,724
+S16542J124V9751012,Brulard <> Chalezeule,t_brula1,t_chal,698,726
+S16542J112V9751077,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,701,732
+S16542J124V9751126,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,701,732
+S16542J124V9751023,Brulard <> Chalezeule,t_chal,t_brula1,708,736
+S16542J124V9751078,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,709,740
+S16542J124V9751013,Brulard <> Chalezeule,t_brula1,t_chal,710,738
+S16542J124V9751127,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,710,741
+S16542J112V9751079,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,717,748
+S16542J124V9751128,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,718,749
+S16542J112V9751035,Brulard <> Chalezeule,t_chal,t_brula1,720,748
+S16542J112V9751014,Brulard <> Chalezeule,t_brula1,t_chal,722,750
+S16542J112V9751129,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,725,756
+S16542J112V9751080,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,727,758
+S16542J124V9751036,Brulard <> Chalezeule,t_chal,t_brula1,732,760
+S16542J124V9751081,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,733,764
+S16542J112V9751015,Brulard <> Chalezeule,t_brula1,t_chal,734,762
+S16542J124V9751130,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,734,765
+S16542J124V9751082,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,741,772
+S16542J112V9751131,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,742,773
+S16542J124V9751037,Brulard <> Chalezeule,t_chal,t_brula1,744,772
+S16542J124V9751016,Brulard <> Chalezeule,t_brula1,t_chal,746,774
+S16542J124V9751083,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,749,780
+S16542J124V9751132,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,749,780
+S16542J112V9751038,Brulard <> Chalezeule,t_chal,t_brula1,757,784
+S16542J124V9751084,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,757,788
+S16542J112V9751005,Brulard <> Chalezeule,t_brula1,t_chal,758,786
+S16542J112V9751133,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,758,789
+S16542J112V9751085,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,765,796
+S16542J112V9751134,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,766,797
+S16542J112V9751039,Brulard <> Chalezeule,t_chal,t_brula1,768,796
+S16542J124V9751006,Brulard <> Chalezeule,t_brula1,t_chal,769,798
+S16542J124V9751086,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,773,804
+S16542J124V9751135,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,774,805
+S16542J124V9751040,Brulard <> Chalezeule,t_chal,t_brula1,780,808
+S16542J112V9751087,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,781,812
+S16542J124V9751007,Brulard <> Chalezeule,t_brula1,t_chal,782,810
+S16542J124V9751136,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,782,813
+S16542J124V9751088,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,789,820
+S16542J124V9751137,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,790,821
+S16542J112V9751041,Brulard <> Chalezeule,t_chal,t_brula1,792,820
+S16542J112V9751008,Brulard <> Chalezeule,t_brula1,t_chal,793,822
+S16542J112V9751089,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,797,828
+S16542J124V9751138,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,797,829
+S16542J124V9751042,Brulard <> Chalezeule,t_chal,t_brula1,804,832
+S16542J112V9750999,Brulard <> Chalezeule,t_brula1,t_chal,806,834
+S16542J112V9751090,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,806,837
+S16542J112V9751108,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,806,838
+S16542J124V9751091,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,813,844
+S16542J124V9751109,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,814,845
+S16542J124V9751043,Brulard <> Chalezeule,t_chal,t_brula1,816,844
+S16542J124V9751000,Brulard <> Chalezeule,t_brula1,t_chal,817,845
+S16542J112V9751095,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,821,853
+S16542J124V9751092,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,822,853
+S16542J112V9751033,Brulard <> Chalezeule,t_chal,t_brula1,828,856
+S16542J112V9751001,Brulard <> Chalezeule,t_brula1,t_chal,830,858
+S16542J124V9751096,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,830,861
+S16542J124V9751141,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,830,861
+S16542J112V9751093,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,838,869
+S16542J124V9751107,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,838,869
+S16542J112V9751034,Brulard <> Chalezeule,t_chal,t_brula1,840,868
+S16542J124V9751002,Brulard <> Chalezeule,t_brula1,t_chal,841,869
+S16542J112V9751094,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,846,877
+S16542J112V9751139,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,847,878
+S16542J124V9751031,Brulard <> Chalezeule,t_chal,t_brula1,852,880
+S16542J124V9751106,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,854,886
+S16542J124V9750998,Brulard <> Chalezeule,t_brula1,t_chal,855,883
+S16542J124V9751140,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,855,886
+S16542J112V9751105,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,862,893
+S16542J124V9751142,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,862,893
+S16542J112V9751032,Brulard <> Chalezeule,t_chal,t_brula1,865,893
+S16542J112V9751017,Brulard <> Chalezeule,t_brula1,t_chal,866,894
+S16542J124V9751143,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,870,902
+S16542J124V9751104,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,871,902
+S16542J124V9751019,Brulard <> Chalezeule,t_chal,t_brula1,877,905
+S16542J124V9751144,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,878,910
+S16542J112V9751009,Brulard <> Chalezeule,t_brula1,t_chal,879,907
+S16542J112V9751098,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,879,910
+S16542J124V9751003,Brulard <> Chalezeule,t_hdc1,t_chal,883,927
+S16542J112V9751145,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,887,918
+S16542J112V9751099,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,888,919
+S16542J124V9751004,Brulard <> Chalezeule,t_brula1,t_chal,889,917
+S16542J124V9751021,Brulard <> Chalezeule,t_chal,t_brula1,889,917
+S16542J124V9751146,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,894,926
+S16542J124V9751102,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,896,927
+S16542J112V9751020,Brulard <> Chalezeule,t_chal,t_brula1,901,930
+S16542J124V9751103,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,903,934
+S16542J112V9751147,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,903,935
+S16542J112V9751293,Brulard <> Chalezeule,t_brula1,t_chal,909,937
+S16542J124V9751148,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,911,942
+S16542J124V9751101,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,912,943
+S16542J112V9751315,Brulard <> Chalezeule,t_chal,t_brula1,913,942
+S16542J124V9751294,Brulard <> Chalezeule,t_brula1,t_chal,920,948
+S16542J112V9751149,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,920,951
+S16542J124V9751100,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,921,952
+S16542J124V9751316,Brulard <> Chalezeule,t_chal,t_brula1,923,952
+S16542J112V9751150,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,928,960
+S16542J112V9751097,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,929,960
+S16542J124V9751295,Brulard <> Chalezeule,t_brula1,t_chal,930,958
+S16542J124V9751317,Brulard <> Chalezeule,t_chal,t_brula1,934,963
+S16542J124V9751231,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,935,966
+S16542J124V9751151,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,938,970
+S16542J112V9751296,Brulard <> Chalezeule,t_brula1,t_chal,940,968
+S16542J124V9751232,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,941,972
+S16542J112V9751318,Brulard <> Chalezeule,t_chal,t_brula1,944,973
+S16542J124V9751152,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,944,976
+S16542J112V9751233,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,949,980
+S16542J112V9751297,Brulard <> Chalezeule,t_brula1,t_chal,952,980
+S16542J124V9751153,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,953,985
+S16542J124V9751234,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,954,986
+S16542J124V9751319,Brulard <> Chalezeule,t_chal,t_brula1,955,983
+S16542J112V9751235,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,960,992
+S16542J124V9751298,Brulard <> Chalezeule,t_brula1,t_chal,961,990
+S16542J124V9751218,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,961,993
+S16542J124V9751320,Brulard <> Chalezeule,t_chal,t_brula1,966,994
+S16542J124V9751236,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,966,997
+S16542J112V9751199,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,969,1001
+S16542J124V9751299,Brulard <> Chalezeule,t_brula1,t_chal,972,1001
+S16542J112V9751237,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,973,1005
+S16542J112V9751321,Brulard <> Chalezeule,t_chal,t_brula1,975,1003
+S16542J124V9751200,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,976,1007
+S16542J124V9751238,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,979,1011
+S16542J124V9751219,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,982,1014
+S16542J112V9751300,Brulard <> Chalezeule,t_brula1,t_chal,983,1012
+S16542J124V9751239,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,986,1018
+S16542J112V9751322,Brulard <> Chalezeule,t_chal,t_brula1,987,1015
+S16542J112V9751251,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,989,1021
+S16542J112V9751240,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,992,1024
+S16542J124V9751301,Brulard <> Chalezeule,t_brula1,t_chal,993,1022
+S16542J124V9751252,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,995,1026
+S16542J124V9751323,Brulard <> Chalezeule,t_chal,t_brula1,997,1026
+S16542J124V9751241,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,997,1029
+S16542J112V9751253,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1001,1033
+S16542J124V9751302,Brulard <> Chalezeule,t_brula1,t_chal,1003,1032
+S16542J124V9751242,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1004,1036
+S16542J124V9751324,Brulard <> Chalezeule,t_chal,t_brula1,1007,1035
+S16542J124V9751254,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1007,1039
+S16542J112V9751243,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1011,1043
+S16542J112V9751303,Brulard <> Chalezeule,t_brula1,t_chal,1014,1043
+S16542J112V9751255,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1014,1046
+S16542J124V9751244,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1017,1049
+S16542J112V9751325,Brulard <> Chalezeule,t_chal,t_brula1,1018,1047
+S16542J124V9751256,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1021,1053
+S16542J112V9751304,Brulard <> Chalezeule,t_brula1,t_chal,1024,1053
+S16542J124V9751245,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1024,1056
+S16542J124V9751257,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1026,1058
+S16542J124V9751326,Brulard <> Chalezeule,t_chal,t_brula1,1029,1057
+S16542J112V9751246,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1029,1061
+S16542J112V9751258,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1033,1065
+S16542J124V9751305,Brulard <> Chalezeule,t_brula1,t_chal,1035,1064
+S16542J124V9751247,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1036,1068
+S16542J124V9751327,Brulard <> Chalezeule,t_chal,t_brula1,1038,1067
+S16542J124V9751259,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1038,1070
+S16542J112V9751248,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1043,1075
+S16542J124V9751260,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1045,1077
+S16542J124V9751306,Brulard <> Chalezeule,t_brula1,t_chal,1047,1076
+S16542J124V9751249,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1049,1081
+S16542J112V9751328,Brulard <> Chalezeule,t_chal,t_brula1,1050,1078
+S16542J112V9751261,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1053,1085
+S16542J112V9751250,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1055,1087
+S16542J112V9751307,Brulard <> Chalezeule,t_brula1,t_chal,1056,1084
+S16542J124V9751229,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1058,1090
+S16542J112V9751329,Brulard <> Chalezeule,t_chal,t_brula1,1060,1089
+S16542J124V9751213,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1063,1095
+S16542J124V9751230,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1064,1096
+S16542J124V9751308,Brulard <> Chalezeule,t_brula1,t_chal,1066,1095
+S16542J124V9751205,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1068,1100
+S16542J124V9751330,Brulard <> Chalezeule,t_chal,t_brula1,1070,1099
+S16542J112V9751228,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1070,1102
+S16542J112V9751206,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1074,1106
+S16542J124V9751309,Brulard <> Chalezeule,t_brula1,t_chal,1076,1105
+S16542J124V9751227,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1077,1109
+S16542J124V9751214,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1080,1112
+S16542J124V9751331,Brulard <> Chalezeule,t_chal,t_brula1,1082,1110
+S16542J112V9751226,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1084,1116
+S16542J112V9751310,Brulard <> Chalezeule,t_brula1,t_chal,1087,1116
+S16542J124V9751223,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1087,1119
+S16542J124V9751225,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1090,1121
+S16542J112V9751332,Brulard <> Chalezeule,t_chal,t_brula1,1091,1118
+S16542J112V9751215,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1095,1127
+S16542J112V9751222,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1097,1128
+S16542J112V9751311,Brulard <> Chalezeule,t_brula1,t_chal,1098,1127
+S16542J124V9751198,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1100,1132
+S16542J124V9751333,Brulard <> Chalezeule,t_chal,t_brula1,1102,1129
+S16542J124V9751196,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1105,1136
+S16542J124V9751202,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1106,1138
+S16542J124V9751312,Brulard <> Chalezeule,t_brula1,t_chal,1108,1137
+S16542J124V9751224,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1109,1140
+S16542J112V9751216,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1112,1144
+S16542J124V9751334,Brulard <> Chalezeule,t_chal,t_hdc1,1112,1155
+S16542J112V9751220,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1115,1147
+S16542J124V9751313,Brulard <> Chalezeule,t_brula1,t_chal,1119,1148
+S16542J124V9751221,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1119,1150
+S16542J124V9751211,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1121,1153
+S16542J112V9751335,Brulard <> Chalezeule,t_chal,t_brula1,1122,1150
+S16542J112V9751217,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1125,1157
+S16542J124V9751212,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1128,1159
+S16542J112V9751314,Brulard <> Chalezeule,t_brula1,t_chal,1130,1159
+S16542J124V9751207,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1131,1163
+S16542J112V9751336,Brulard <> Chalezeule,t_chal,t_brula1,1133,1160
+S16542J112V9751201,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1136,1167
+S16542J112V9751208,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1138,1169
+S16542J124V9751197,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1140,1172
+S16542J124V9751057,Brulard <> Chalezeule,t_chal,t_brula1,1144,1171
+S16542J124V9751018,Brulard <> Chalezeule,t_brula1,t_chal,1144,1172
+S16542J124V9749362,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1146,1177
+S16542J124V9751209,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1147,1178
+S16542J112V9751210,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1153,1184
+S16542J124V9749363,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1153,1184
+S16542J124V9751337,Brulard <> Chalezeule,t_chal,t_hdc1,1156,1199
+S16542J112V9751345,Brulard <> Chalezeule,t_brula1,t_chal,1159,1187
+S16542J124V9751204,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1159,1191
+S16542J112V9749364,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1162,1193
+S16542J112V9751203,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1165,1197
+S16542J112V9751348,Brulard <> Chalezeule,t_chal,t_brula1,1166,1193
+S16542J124V9749365,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1170,1201
+S16542J124V9751262,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1172,1204
+S16542J112V9751341,Brulard <> Chalezeule,t_brula1,t_chal,1174,1202
+S16542J112V9749366,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1177,1208
+S16542J112V9751263,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1180,1211
+S16542J124V9751349,Brulard <> Chalezeule,t_chal,t_brula1,1181,1207
+S16542J124V9749367,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1186,1217
+S16542J124V9751051,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1186,1217
+S16542J124V9751354,Brulard <> Chalezeule,t_brula1,t_chal,1189,1217
+S16542J112V9749368,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1194,1224
+S16542J124V9749375,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1194,1225
+S16542J112V9751342,Brulard <> Chalezeule,t_chal,t_brula1,1196,1223
+S16542J112V9749376,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1202,1233
+S16542J124V9749326,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1203,1233
+S16542J112V9751338,Brulard <> Chalezeule,t_brula1,t_chal,1204,1232
+S16542J124V9749377,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1210,1241
+S16542J112V9751343,Brulard <> Chalezeule,t_chal,t_brula1,1211,1238
+S16542J112V9749327,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1211,1241
+S16542J112V9749378,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1217,1248
+S16542J124V9751346,Brulard <> Chalezeule,t_brula1,t_chal,1219,1247
+S16542J112V9749328,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1221,1251
+S16542J124V9751347,Brulard <> Chalezeule,t_chal,t_brula1,1226,1253
+S16542J124V9749379,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1226,1256
+S16542J124V9749329,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1232,1262
+S16542J112V9751353,Brulard <> Chalezeule,t_brula1,t_chal,1233,1261
+S16542J112V9749380,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1233,1264
+S16542J112V9751350,Brulard <> Chalezeule,t_chal,t_brula1,1242,1269
+S16542J112V9749330,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1242,1272
+S16542J124V9749384,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1242,1273
+S16542J112V9751340,Brulard <> Chalezeule,t_brula1,t_chal,1249,1277
+S16542J112V9749385,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1251,1282
+S16542J124V9749331,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1252,1282
+S16542J124V9751339,Brulard <> Chalezeule,t_chal,t_hdc1,1256,1298
+S16542J112V9749381,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1261,1292
+S16542J112V9749332,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1262,1292
+S16542J124V9751344,Brulard <> Chalezeule,t_brula1,t_chal,1264,1292
+S16542J112V9751352,Brulard <> Chalezeule,t_chal,t_brula1,1269,1296
+S16542J124V9749382,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1271,1302
+S16542J112V9749333,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1278,1308
+S16542J112V9749351,Brulard <> Chalezeule,t_brula1,t_chal,1282,1309
+S16542J112V9749383,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1282,1313
+S16542J112V9751355,Brulard <> Chalezeule,t_chal,t_brula1,1286,1313
+S16542J124V9749314,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1291,1322
+S16542J112V9749334,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1294,1324
+S16542J112V9749386,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1301,1332
+S16542J124V9751351,Brulard <> Chalezeule,t_chal,t_hdc1,1301,1343
+S16542J112V9749352,Brulard <> Chalezeule,t_brula1,t_chal,1306,1333
+S16542J112V9749335,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1309,1339
+S16542J112V9749308,Brulard <> Chalezeule,t_chal,t_brula1,1315,1342
+S16542J112V9749387,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1317,1348
+S16542J112V9749336,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1326,1356
+S16542J112V9749353,Brulard <> Chalezeule,t_brula1,t_chal,1328,1355
+S16542J112V9749388,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1333,1364
+S16542J112V9749311,Brulard <> Chalezeule,t_chal,t_brula1,1339,1366
+S16542J112V9749337,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1342,1372
+S16542J112V9749389,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1348,1379
+S16542J112V9749354,Brulard <> Chalezeule,t_brula1,t_chal,1351,1378
+S16542J112V9749338,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1357,1388
+S16542J112V9749309,Brulard <> Chalezeule,t_chal,t_brula1,1361,1388
+S16542J112V9749390,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1365,1396
+S16542J112V9749339,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1374,1404
+S16542J112V9749355,Brulard <> Chalezeule,t_brula1,t_chal,1375,1402
+S16542J112V9749391,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1381,1412
+S16542J112V9749310,Brulard <> Chalezeule,t_chal,t_brula1,1384,1411
+S16542J112V9749340,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1390,1420
+S16542J112V9749356,Brulard <> Chalezeule,t_brula1,t_chal,1397,1424
+S16542J112V9749392,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1397,1428
+S16542J112V9749341,Hauts du Chazal <> Gare Viotte,t_hdc1,t_gvio1,1407,1438
+S16542J112V9752056,Brulard <> Chalezeule,t_chal,t_hdc1,1408,1450
+S16542J112V9749393,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1413,1444
+S16542J112V9749357,Brulard <> Chalezeule,t_brula1,t_chal,1425,1452
+S16542J112V9749394,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1429,1460
+S16542J112V9749395,Hauts du Chazal <> Gare Viotte,t_gvio1,t_hdc1,1446,1477

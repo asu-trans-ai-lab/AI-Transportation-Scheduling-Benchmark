@@ -43,7 +43,7 @@ A CSV file with the header `trip_id,crew`, one row for each crew on each train:
 
 **Value (smaller is better):** crews.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 129.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 129.
 
 ```bash
 python grade.py rail-23-crew-boston answer.csv

@@ -1,0 +1,11 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Rural Road,south,left,2,116,5 7
+2,Rural Road,south,through+right,3,899,7 8
+3,University Drive,west,left,1,114,1 3
+4,University Drive,west,through,2,809,3 4
+5,University Drive,west,right,1,243,5 7
+6,University Drive,east,left,1,94,1 2
+7,University Drive,east,through,2,282,2 4
+8,University Drive,east,right,1,71,5 6
+9,Rural Road,north,left,2,231,5 6
+10,Rural Road,north,through+right,3,1224,6 8

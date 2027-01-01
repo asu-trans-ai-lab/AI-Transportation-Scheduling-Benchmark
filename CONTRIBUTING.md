@@ -61,7 +61,7 @@ Put it into `solvers`. It is called as `python my_program.py TEST_FOLDER ANSWER.
 
 ### A new test (a week)
 
-**The same question for another city or day.** `python grade.py copy TEST new-name` makes the folder. Replace the tables, change the text and the numbers in `test.json`, make a simple answer, and run `python grade.py build`. No code is needed. Put your name into `by`.
+**The same question for another city or day.** `python grade.py copy TEST new-name` makes the folder. Replace the tables, change the text and the numbers in `test.json`, make a example answer, and run `python grade.py build`. No code is needed. Put your name into `by`.
 
 **A new question.** Add one function to `judge/kinds.py`, and to `models/write.py` if it fits a mathematical program. Please [propose it](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=5-test.yml) first. [PAPERS.md](PAPERS.md) shows what the field asks and no test asks yet: timetables for riders who are left behind in a whole network, for example, have papers and no test.
 

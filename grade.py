@@ -1,7 +1,7 @@
 """AI Transportation Scheduling Benchmark. Python 3.10 or later, no packages.
 
     python grade.py list                                   the tests
-    python grade.py simple                                 grade the simple answer of every test: does it work here?
+    python grade.py simple                                 grade the example answer of every test: does it work here?
     python grade.py TEST answer.csv                        grade 1 answer; add --json for a machine
     python grade.py solver my_program.py [TEST ...]        run your program on the tests and grade it (--seconds 300)
     python grade.py solver my_program.py TEST --days 20 --seed 1       the same on 20 new days, for methods that learn
@@ -82,7 +82,7 @@ def show(test, g):
     v, s = g["value"], test.about["simple"]["value"]
     low, who = floor(test)
     far = "" if not low or not v else f"; the best possible is at most {max(0, v - low) / v:.2%} below ({number(low)}, {who})" if v > low * (1 + 1e-6) else f"; the best possible ({who})"
-    side = "" if s is None else "same as the simple answer" if v == s else f"{abs(v - s) / s:.2%} {'below' if v < s else 'above'} the simple answer" if s else ""
+    side = "" if s is None else "same as the example answer" if v == s else f"{abs(v - s) / s:.2%} {'below' if v < s else 'above'} the example answer" if s else ""
     print(f"{test.name:<32} {number(v)}   {side}{far}   ({', '.join(f'{k} {number(x)}' for k, x in g['parts'].items())})", flush=True)
 
 
@@ -97,7 +97,9 @@ def run(program, test, seconds, keep):
         case, answer = Path(d) / test.name, Path(d) / "answer.csv"
         shutil.copytree(test.folder, case, ignore=shutil.ignore_patterns("index.html", "__pycache__"))
         try:
+            said = ""
             p = subprocess.run([sys.executable, str(Path(program).resolve()), str(case), str(answer), str(seconds)], cwd=d, timeout=seconds + 15, capture_output=True, text=True)
+            said = p.stdout
             if p.returncode:
                 print(f"{test.name:<32} the program stopped: {(p.stderr.strip().splitlines() or ['no message'])[-1]}")
         except subprocess.TimeoutExpired:
@@ -112,6 +114,11 @@ def run(program, test, seconds, keep):
         if keep and answer.exists():
             Path(keep).mkdir(parents=True, exist_ok=True)
             shutil.copy(answer, Path(keep) / f"{test.name}.csv")
+            for file in ("prices.csv", "proof.json.gz"):
+                if (Path(d) / file).exists():
+                    shutil.copy(Path(d) / file, Path(keep) / f"{test.name}.{file}")
+            if said.strip():
+                (Path(keep) / f"{test.name}.txt").write_text(said, encoding="utf-8")
         return g
 
 
@@ -132,7 +139,7 @@ def main():
     a.add_argument("--json", action="store_true")
     a.add_argument("--days", type=int, default=0, help="new days instead of the public one")
     a.add_argument("--seed", type=int, default=1, help="the first of these days")
-    a.add_argument("--keep", metavar="FOLDER", help="keep the answers here")
+    a.add_argument("--keep", metavar="FOLDER", help="keep the answers, the proofs and the words of the program here")
     a = a.parse_args([" " + x if x[:1] == "-" and core.NUMBER.fullmatch(x) else x for x in sys.argv[1:]])           # a longitude below 0 is no option
     a.words = [x.strip() for x in a.words]
     if not a.words:

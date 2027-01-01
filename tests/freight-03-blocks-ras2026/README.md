@@ -68,7 +68,7 @@ A CSV file with the header `group_id,step,from_yard,to_yard`, one row for each b
 
 **Value (smaller is better):** dollars above the car-miles that nobody can avoid: extra miles, sorting, blocks, and cars that stay behind.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 52,852,181.6.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 52,852,181.6.
 
 ```bash
 python grade.py freight-03-blocks-ras2026 answer.csv

@@ -1,0 +1,448 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "freight-03-blocks-east",
+ "number": "4-F03-4-01",
+ "version": "0.8.0",
+ "title": "Freight cars that travel together, the eastern United States",
+ "question": "Which blocks of cars does each yard build?",
+ "story": "Freight cars do not travel alone. A yard puts cars for the same direction into a block, and the block runs to another yard without being touched. There it arrives, or it is taken apart and its cars go into new blocks. A block needs enough cars to be worth a train. Sorting costs money and takes tracks. Here are 85 groups of cars, 81,417 in all, between 29 yards in the eastern United States. Which blocks should run, and which blocks does each group ride in?",
+ "mode": "freight rail",
+ "place": "The eastern United States",
+ "places": [
+  {
+   "id": "10115",
+   "name": "AUBURN",
+   "lat": 33.9938,
+   "lon": -83.9058,
+   "s2": "88f5c024"
+  },
+  {
+   "id": "10296",
+   "name": "RENTON",
+   "lat": 42.1424,
+   "lon": -83.1853,
+   "s2": "883b396c"
+  },
+  {
+   "id": "10394",
+   "name": "STEARNS",
+   "lat": 36.6947,
+   "lon": -84.4753,
+   "s2": "885d1054"
+  },
+  {
+   "id": "10623",
+   "name": "HUBER",
+   "lat": 42.402,
+   "lon": -83.0349,
+   "s2": "8824d3cc"
+  },
+  {
+   "id": "10637",
+   "name": "MOUND ROAD",
+   "lat": 42.455,
+   "lon": -83.0371,
+   "s2": "8824d1ac"
+  },
+  {
+   "id": "10640",
+   "name": "PAVONIA",
+   "lat": 39.9555,
+   "lon": -75.0894,
+   "s2": "89c6c9a4"
+  },
+  {
+   "id": "10641",
+   "name": "POINIER STREET",
+   "lat": 40.7108,
+   "lon": -74.1934,
+   "s2": "89c2531c"
+  },
+  {
+   "id": "10650",
+   "name": "SOUTH PLAINFIELD",
+   "lat": 40.5753,
+   "lon": -74.4053,
+   "s2": "89c3b784"
+  },
+  {
+   "id": "10652",
+   "name": "STERLING AUTOLOAD",
+   "lat": 42.5731,
+   "lon": -83.0385,
+   "s2": "8824db7c"
+  },
+  {
+   "id": "10708",
+   "name": "BRISTOW",
+   "lat": 36.6092,
+   "lon": -82.1686,
+   "s2": "88507684"
+  },
+  {
+   "id": "10768",
+   "name": "ENSEL",
+   "lat": 42.7586,
+   "lon": -84.5596,
+   "s2": "8822ea5c"
+  },
+  {
+   "id": "10775",
+   "name": "FEDERAL",
+   "lat": 38.8816,
+   "lon": -90.1526,
+   "s2": "87df44cc"
+  },
+  {
+   "id": "10778",
+   "name": "FLORENCE",
+   "lat": 34.2015,
+   "lon": -79.7364,
+   "s2": "88555d84"
+  },
+  {
+   "id": "10784",
+   "name": "FORT DEVENS",
+   "lat": 42.5497,
+   "lon": -71.5917,
+   "s2": "89e3eb24"
+  },
+  {
+   "id": "10810",
+   "name": "HILLERY",
+   "lat": 40.1284,
+   "lon": -87.6854,
+   "s2": "880d5aa4"
+  },
+  {
+   "id": "10831",
+   "name": "KEYSER",
+   "lat": 39.4491,
+   "lon": -78.989,
+   "s2": "89b56024"
+  },
+  {
+   "id": "10855",
+   "name": "MEMPHIS JCT",
+   "lat": 36.9522,
+   "lon": -86.4845,
+   "s2": "8865e974"
+  },
+  {
+   "id": "10858",
+   "name": "MIDDLEBORO",
+   "lat": 41.8855,
+   "lon": -70.9262,
+   "s2": "89e49344"
+  },
+  {
+   "id": "10894",
+   "name": "OSBORN",
+   "lat": 38.1519,
+   "lon": -85.7452,
+   "s2": "88690e74"
+  },
+  {
+   "id": "10913",
+   "name": "PRITCHARD",
+   "lat": 30.3888,
+   "lon": -81.769,
+   "s2": "88e5bb8c"
+  },
+  {
+   "id": "10956",
+   "name": "STANLEY",
+   "lat": 41.5685,
+   "lon": -83.5218,
+   "s2": "883b88a4"
+  },
+  {
+   "id": "10957",
+   "name": "STATE STREET",
+   "lat": 39.7654,
+   "lon": -86.1206,
+   "s2": "886b506c"
+  },
+  {
+   "id": "10968",
+   "name": "UNION CITY",
+   "lat": 33.556,
+   "lon": -84.5494,
+   "s2": "88f4e6ec"
+  },
+  {
+   "id": "10976",
+   "name": "WAYNE (CSXT)",
+   "lat": 42.2737,
+   "lon": -83.4102,
+   "s2": "883b4e0c"
+  },
+  {
+   "id": "10985",
+   "name": "WOODBOURNE",
+   "lat": 40.1838,
+   "lon": -74.8937,
+   "s2": "89c153c4"
+  },
+  {
+   "id": "11012",
+   "name": "JOHNSON CITY",
+   "lat": 36.3299,
+   "lon": -82.3409,
+   "s2": "885a7dac"
+  },
+  {
+   "id": "11208",
+   "name": "BROSNAN",
+   "lat": 32.798,
+   "lon": -83.6298,
+   "s2": "88f3fdb4"
+  },
+  {
+   "id": "11420",
+   "name": "WATKINS ROAD",
+   "lat": 39.9078,
+   "lon": -82.9483,
+   "s2": "883887b4"
+  },
+  {
+   "id": "11428",
+   "name": "WILDS",
+   "lat": 38.8499,
+   "lon": -90.0981,
+   "s2": "87df5a44"
+  }
+ ],
+ "decision": "cargo",
+ "scale": "network",
+ "cell": "F03",
+ "also": [],
+ "form": "network design",
+ "judge": "blocks",
+ "size": "85 groups, 81,417 cars, 29 yards",
+ "rules": [
+  "A group of `group.csv` travels as a whole from its `origin` to its `destination`, in 1 block or in up to `most_blocks` blocks one after the other.",
+  "It comes to no yard twice. All its miles together are at most `longest_detour` times the miles from origin to destination in `miles.csv`.",
+  "A block from one yard to another needs at least `least_cars_short` cars below `short_miles` miles, `least_cars_long` cars above `long_miles` miles, and `least_cars_medium` cars in between.",
+  "A yard builds at most `tracks` blocks. All cars that change blocks in a yard are at most `cars` of this yard.",
+  "A group that is not in the answer stays behind and travels some other way."
+ ],
+ "numbers": {
+  "longest_detour": {
+   "value": 1.3,
+   "unit": "times",
+   "meaning": "longest way of a group, compared with the shortest"
+  },
+  "most_blocks": {
+   "value": 3,
+   "unit": "blocks",
+   "meaning": "most blocks that a group rides in, one after the other"
+  },
+  "short_miles": {
+   "value": 100,
+   "unit": "miles",
+   "meaning": "a block below this is short"
+  },
+  "long_miles": {
+   "value": 500,
+   "unit": "miles",
+   "meaning": "a block above this is long"
+  },
+  "least_cars_short": {
+   "value": 350,
+   "unit": "cars",
+   "meaning": "fewest cars in a short block"
+  },
+  "least_cars_medium": {
+   "value": 700,
+   "unit": "cars",
+   "meaning": "fewest cars in a medium block"
+  },
+  "least_cars_long": {
+   "value": 1050,
+   "unit": "cars",
+   "meaning": "fewest cars in a long block"
+  },
+  "dollars_a_block": {
+   "value": 2500,
+   "unit": "dollars",
+   "meaning": "cost of a block"
+  },
+  "dollars_a_car_mile": {
+   "value": 1,
+   "unit": "dollars",
+   "meaning": "cost of a car for each extra mile"
+  },
+  "dollars_a_car_mile_left_behind": {
+   "value": 4,
+   "unit": "dollars",
+   "meaning": "extra cost of a car that stays behind, for each mile of the shortest way"
+  }
+ },
+ "tables": [
+  {
+   "file": "yard.csv",
+   "rows": 29,
+   "holds": "the yards",
+   "columns": [
+    {
+     "name": "yard_id",
+     "type": "integer",
+     "meaning": "number of the yard in the RAS data"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of the yard"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    },
+    {
+     "name": "tracks",
+     "type": "integer",
+     "unit": "blocks",
+     "meaning": "most blocks that the yard can build"
+    },
+    {
+     "name": "cars",
+     "type": "integer",
+     "unit": "cars",
+     "meaning": "most cars that can change blocks here in 70 days"
+    },
+    {
+     "name": "dollars_a_car",
+     "type": "integer",
+     "unit": "dollars",
+     "meaning": "cost of a car that changes blocks here"
+    }
+   ]
+  },
+  {
+   "file": "group.csv",
+   "rows": 85,
+   "holds": "the cars to be moved in 70 days",
+   "columns": [
+    {
+     "name": "group_id",
+     "type": "integer",
+     "meaning": "the group"
+    },
+    {
+     "name": "origin",
+     "type": "integer",
+     "meaning": "yard where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "integer",
+     "meaning": "yard where it must go"
+    },
+    {
+     "name": "cars",
+     "type": "integer",
+     "unit": "cars",
+     "meaning": "cars in the group"
+    }
+   ]
+  },
+  {
+   "file": "miles.csv",
+   "rows": 812,
+   "holds": "miles by rail between the yards",
+   "columns": [
+    {
+     "name": "from_yard",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_yard",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "miles",
+     "type": "number",
+     "unit": "miles",
+     "meaning": "shortest way by rail"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each block that a group rides in",
+  "columns": [
+   {
+    "name": "group_id",
+    "type": "integer",
+    "meaning": "the group"
+   },
+   {
+    "name": "step",
+    "type": "integer",
+    "meaning": "1 for its first block, 2 for the next, and so on"
+   },
+   {
+    "name": "from_yard",
+    "type": "integer",
+    "meaning": "the block starts here"
+   },
+   {
+    "name": "to_yard",
+    "type": "integer",
+    "meaning": "the block ends here"
+   }
+  ]
+ },
+ "value": {
+  "counts": "dollars above the car-miles that nobody can avoid: extra miles, sorting, blocks, and cars that stay behind",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 47292702
+ },
+ "data": {
+  "real": "the places of the yards, the rail network behind the miles, and the kind of rules",
+  "chosen_or_made_up": [
+   "the cars are not the traffic of any railroad; the makers of the RAS data worked them out from public freight statistics",
+   "tracks, limits and costs of the yards are estimates of the makers of the RAS data",
+   "only merchandise between 29 yards that the data mark with the same company; all other traffic is left out",
+   "a group rides in at most 3 blocks: our rule, it keeps the model file small",
+   "miles are rounded to a tenth"
+  ],
+  "sources": [
+   {
+    "text": "Yards, cars, costs and rules: INFORMS RAS 2026 Problem Solving Competition, layer 2 (Peiheng Li and Xuesong Zhou). The network behind the miles comes in part from OpenStreetMap, (c) OpenStreetMap contributors",
+    "license": "for research, education and the testing of algorithms, see DATA_PROVENANCE_AND_USE.md there; parts from OpenStreetMap: Open Database License 1.0",
+    "url": "https://github.com/asu-trans-ai-lab/RAS2026-PSC"
+   },
+   {
+    "text": "The freight statistics behind the cars: Freight Analysis Framework, Bureau of Transportation Statistics",
+    "license": "public",
+    "url": "https://www.bts.gov/faf/faf5"
+   }
+  ],
+  "note": "This is a test of planning methods. It is not railroad operating data, and no railroad took part in it. The full competition has 6 railroads, 1,477 yards and 9 cases; get it from its own repository."
+ },
+ "papers": [
+  {
+   "text": "Barnhart, Jin, Vance (2000), Railroad blocking: a network design application, Operations Research",
+   "doi": "10.1287/opre.48.4.603.12416"
+  },
+  {
+   "text": "Ahuja, Jha, Liu (2007), Solving real-life railroad blocking problems, Interfaces",
+   "doi": "10.1287/inte.1070.0295"
+  }
+ ]
+}

@@ -254,7 +254,7 @@
      },
      "rows": {
       "type": "integer",
-      "minimum": 1
+      "minimum": 0
      },
      "holds": {
       "type": "string",

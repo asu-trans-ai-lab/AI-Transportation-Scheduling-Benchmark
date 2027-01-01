@@ -66,7 +66,7 @@ A CSV file with the header `train,block,minute`, one row for each train on each 
 
 **Value (smaller is better):** minutes that all trains wait.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 761.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 761.
 
 ```bash
 python grade.py freight-06-time-clovis answer.csv

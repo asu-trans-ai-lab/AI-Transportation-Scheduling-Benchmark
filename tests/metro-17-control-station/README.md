@@ -40,7 +40,7 @@ A CSV file with the header `trip_id,hold_minutes`, one row for each of the 108 t
 
 **Value (smaller is better):** minutes lost by all riders.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 83,623.5585.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 83,623.5585.
 
 ```bash
 python grade.py metro-17-control-station answer.csv

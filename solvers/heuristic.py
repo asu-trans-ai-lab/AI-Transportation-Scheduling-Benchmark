@@ -445,7 +445,7 @@ def signal():
             way[k] = dice.choice(phases), way[k][1]
         return None if any(a[0] == b[0] for a, b in zip(way, way[1:])) else way
 
-    first, was = [], 0                                                  # start from the simple answer
+    first, was = [], 0                                                  # start from the example answer
     for r in table("simple.csv"):
         p, length = int(r["phase"]), (int(r["green_until"]) - int(r["green_from"])) // step
         first.append((p, max(0, length - short[was, p])))
@@ -546,7 +546,7 @@ def blocks():
 KINDS = dict(fleet=fleet, blocks=blocks, merge=merge, yard=yard, small_vehicles=small_vehicles, hold=hold, driver_match=driver_match, driver_days=driver_days, crew_days=crew_days, crowded_line=crowded_line, line_trains=line_trains, gates=gates, signal=signal)
 if test["judge"] in KINDS:
     rows = KINDS[test["judge"]]()
-else:                                                                   # a question that asks for numbers: hand in the simple answer
+else:                                                                   # a question that asks for numbers: hand in the example answer
     rows = [tuple(r.values()) for r in table("simple.csv")]
 with open(answer, "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f, lineterminator="\n")

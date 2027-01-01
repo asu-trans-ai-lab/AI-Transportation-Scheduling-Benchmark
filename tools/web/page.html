@@ -42,6 +42,9 @@ input[type=range]{flex:1 1 180px;min-width:150px;accent-color:var(--blue);height
 .read b{display:block;font-size:22px;line-height:1.2}
 .read span{color:var(--soft);font-size:14px}
 
+.find{width:min(100%,420px);min-height:46px;border:1px solid #c9d1d9;border-radius:10px;padding:8px 14px;font-size:17px;margin-top:18px}
+.other{display:block;margin-top:14px;color:var(--soft);font-size:15px}.other[hidden]{display:none}
+.other select{display:block;width:min(100%,560px);min-height:44px;margin-top:5px;border:1px solid #c9d1d9;border-radius:9px;background:#fff;padding:6px 10px;color:var(--ink);font-size:16px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .chips button{border:1px solid #c9d1d9;background:#fff;border-radius:99px;padding:7px 15px;min-height:42px;font-size:16px}
 .chips button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
@@ -118,8 +121,10 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
 </div></section>
 
 <section id="tests"><div class="wrap">
-  <h2><span id="count"></span> tests, drawn from their best plans</h2>
-  <p>A test is one folder: the question on one page, small tables, and an example of an answer. Every picture comes from the real tables. Choose one to see its numbers.</p>
+  <h2><span id="count"></span> tests, <span id="kinds"></span> questions</h2>
+  <p>A test is one folder: the question on one page, small tables, and an example of an answer. Every picture is a best plan, drawn from the tables. Choose a question to see its tests, or look for a place.</p>
+  <input id="find" class="find" type="search" placeholder="Japan, ferry, open, 4001" aria-label="Find tests by place, mode, status or number">
+  <p id="found" aria-live="polite" style="color:var(--soft);font-size:16px;margin-top:8px"></p>
   <div class="chips" id="chips" role="group" aria-label="Filter"></div>
   <div class="cards" id="cards"></div>
 </div></section>
@@ -142,13 +147,13 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
 <section id="solved"><div class="wrap">
   <h2>How high do the lower bounds reach?</h2>
   <p>A plan says: this is possible. A lower bound says: nothing better than this is possible. Three levels of effort: the linear program, the best of five general solvers after one minute, and programs made for the structure.</p>
-  <figure><div class="scroll"><img class="wide" src="pictures/bounds.png" alt="Lower bounds of 18 tests as a share of the best known plan"></div>
-  <figcaption>Gap = (best plan − best lower bound) / best plan. One traffic light with eight phases is open: 46.6%.</figcaption></figure>
+  <figure><div class="scroll"><img class="wide" src="pictures/bounds.png" alt="Lower bounds of all tests as a share of the best known plan"></div>
+  <figcaption>Gap = (best plan − best lower bound) / best plan. It says how far a plan can be from the best possible one at most.</figcaption></figure>
 </div></section>
 
 <section id="world"><div class="wrap">
   <h2>Where the data are</h2>
-  <p>The 19 tests come from the United States. The form does not: any public timetable in GTFS form becomes a test with one line, and the same program solves it.</p>
+  <p>The tests come from ten countries. Any public timetable in GTFS form becomes a test with one line, and the same program solves it.</p>
   <figure><div class="scroll"><img class="wide" src="pictures/world.png" alt="World map of tests, solved cities and public timetables"></div>
   <figcaption>Small dots: active public timetables with a known place, Mobility Database, 1 January 2027.</figcaption></figure>
   <div id="citypart">
@@ -183,7 +188,7 @@ python grade.py metro-05-time-station my_answer.csv</pre>
 </main>
 <footer><div class="wrap">Transportation+AI Lab, Arizona State University. Text, tables and pictures CC BY 4.0, programs MIT. The source data keep their own terms. These are tests of planning methods, not advice to an agency or an airline; none of them took part in it.</div></footer>
 
-<dialog id="box" aria-labelledby="b-q"><div class="sheet"><button class="close" aria-label="Close" id="b-x">×</button><h3 id="b-q"></h3><p id="b-s" style="color:var(--soft);margin-top:6px"></p><img id="b-i" alt="" style="margin-top:16px"><div class="nums" id="b-n"></div><p id="b-t" style="margin-top:14px"></p><pre id="b-c"></pre><p style="margin-top:14px"><a id="b-l">Rules and tables on GitHub</a></p></div></dialog>
+<dialog id="box" aria-labelledby="b-q"><div class="sheet"><button class="close" aria-label="Close" id="b-x">×</button><h3 id="b-q"></h3><p id="b-s" style="color:var(--soft);margin-top:6px"></p><label id="b-m" class="other">Another test of this kind<select id="b-o"></select></label><img id="b-i" alt="" style="margin-top:16px"><div class="nums" id="b-n"></div><p id="b-t" style="margin-top:14px"></p><pre id="b-c"></pre><p style="margin-top:14px"><a id="b-l">Rules and tables on GitHub</a></p></div></dialog>
 
 <script id="data" type="application/json">/*DATA*/</script>
 <script>
@@ -209,11 +214,19 @@ $('play').onclick=()=>go(!on);$('time').oninput=e=>{go(false);now=+e.target.valu
 for(const k of['simple','best'])$('p-'+k).onclick=()=>{who=k;$('p-simple').setAttribute('aria-pressed',k==='simple');$('p-best').setAttribute('aria-pressed',k==='best');draw()};
 new ResizeObserver(draw).observe(c);if(matchMedia('(prefers-reduced-motion:reduce)').matches){now=T;draw()}else{now=T*.42;draw();go(true)}})();
 /* tests */
-(()=>{$('count').textContent=D.tests.length;const groups=['All',...new Set(D.tests.map(t=>t.group))];let pick='All';
-function show(){$('cards').replaceChildren(...D.tests.filter(t=>pick==='All'||t.group===pick).map(t=>{const b=document.createElement('button');b.className='card';b.innerHTML=`<span class="pic"><img src="pictures/${t.name}.png" alt="" loading="lazy" width="1600" height="900"></span><span class="q"></span><span class="m"></span><span class="tag${t.open?' open':''}"></span>`;b.querySelector('.q').textContent=t.question;b.querySelector('.m').textContent=t.place+' · '+t.size;b.querySelector('.tag').textContent=t.word;b.onclick=()=>open(t);return b}))}
-function open(t){$('b-q').textContent=t.question;$('b-s').textContent=t.place+' · '+t.size+' · number '+t.number;$('b-i').src=`pictures/${t.name}.png`;$('b-i').alt='The best stored plan';$('b-n').innerHTML='';for(const[a,b]of[['best known plan',t.best],['lower bound',t.low],['gap',t.best?(100*(t.best-t.low)/t.best).toFixed(1).replace('0.0','0')+'%':null]]){const d=document.createElement('div');d.innerHTML='<b></b><span></span>';d.firstChild.textContent=typeof b==='string'?b:fmt(b);d.lastChild.textContent=a;$('b-n').append(d)}$('b-t').textContent='The value counts '+t.value+'. Smaller is better. Status: '+t.status+'.';$('b-c').textContent=`python grade.py ${t.name} my_answer.csv`;$('b-l').href='https://github.com/asu-trans-ai-lab/SchedulingNet/tree/main/tests/'+t.name;$('box').showModal()}
+(()=>{const T=D.tests,kinds=[...new Set(T.map(t=>t.kind))],of=k=>T.filter(t=>t.kind===k);$('count').textContent=T.length;$('kinds').textContent=kinds.length;
+const groups=['All',...new Set(T.map(t=>t.group))];let pick='All',word='';
+const plain=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function card(t,q,m,tag,open_,go){const b=document.createElement('button');b.className='card';b.innerHTML=`<span class="pic"><img src="pictures/${t.name}.png" alt="" loading="lazy" width="1600" height="900"></span><span class="q"></span><span class="m"></span><span class="tag${open_?' open':''}"></span>`;b.querySelector('.q').textContent=q;b.querySelector('.m').textContent=m;b.querySelector('.tag').textContent=tag;b.onclick=go;return b}
+function say(mine){const n=mine.filter(t=>t.open).length,c=mine.length-n;return mine.length===1?(n?'open':'closed'):!n?`all ${c} closed`:`${c} closed, ${n} open`}
+function show(){const w=plain(word.trim());let out;if(w){out=T.filter(t=>w.split(/\s+/).every(x=>plain([t.name,t.number,t.question,t.kind,t.place,t.size,t.group,t.word].join(' ')).includes(x))).map(t=>card(t,t.place,t.size,t.open?t.word:'closed',t.open,()=>open(t)))}
+else out=kinds.filter(k=>pick==='All'||of(k)[0].group===pick).map(k=>{const mine=of(k),f=mine.find(t=>t.face)||mine[0];return card(f,k,mine.length>1?`${mine.length} tests`:f.place,say(mine),mine.some(t=>t.open),()=>open(f))});
+$('cards').replaceChildren(...out);$('found').textContent=w?(out.length?`${out.length} of ${T.length} tests`:'No test fits these words. Try a country, a mode or the beginning of a number, such as 4001.'):''}
+function open(t){$('b-q').textContent=t.kind;$('b-s').textContent=t.place+' · '+t.size+' · number '+t.number;$('b-i').src=`pictures/${t.name}.png`;$('b-i').alt='The best stored plan';$('b-n').innerHTML='';for(const[a,b]of[['best known plan',t.best],['lower bound',t.low],['gap',t.best&&t.low!=null?(100*(t.best-t.low)/t.best).toFixed(1).replace(/^0\.0$/,'0')+'%':null]]){const d=document.createElement('div');d.innerHTML='<b></b><span></span>';d.firstChild.textContent=typeof b==='string'?b:fmt(b);d.lastChild.textContent=a;$('b-n').append(d)}$('b-t').textContent='The value counts '+t.value+'. Smaller is better. Status: '+t.status+'.';$('b-c').textContent=`python grade.py ${t.name} my_answer.csv`;$('b-l').href='https://github.com/asu-trans-ai-lab/SchedulingNet/tree/main/tests/'+t.name;
+const mine=of(t.kind);$('b-m').hidden=mine.length<2;$('b-o').replaceChildren(...mine.map(o=>{const e=document.createElement('option');e.value=o.name;e.textContent=o.place+' · '+o.size;e.selected=o===t;return e}));$('b-o').onchange=e=>open(mine.find(o=>o.name===e.target.value));if(!$('box').open)$('box').showModal()}
 $('b-x').onclick=()=>$('box').close();$('box').onclick=e=>{if(e.target===$('box'))$('box').close()};
-$('chips').append(...groups.map(g=>{const b=document.createElement('button');const n=g==='All'?D.tests.length:D.tests.filter(t=>t.group===g).length;b.textContent=`${g} ${n}`;b.setAttribute('aria-pressed',g===pick);b.onclick=()=>{pick=g;[...$('chips').children].forEach(c=>c.setAttribute('aria-pressed',c===b));show()};return b}));show()})();
+$('find').oninput=e=>{word=e.target.value;show()};
+$('chips').append(...groups.map(g=>{const b=document.createElement('button');const n=g==='All'?T.length:T.filter(t=>t.group===g).length;b.textContent=`${g} ${n}`;b.setAttribute('aria-pressed',g===pick);b.onclick=()=>{pick=g;word=$('find').value='';[...$('chips').children].forEach(c=>c.setAttribute('aria-pressed',c===b));show()};return b}));show()})();
 /* cities */
 (()=>{const C=D.cities;if(!C.length){$('citypart').remove();return}
 $('cityhead').textContent=`How few vehicles can run a day? ${C.length} timetables in ${new Set(C.map(c=>c.city)).size} places, all solved with a proof`;

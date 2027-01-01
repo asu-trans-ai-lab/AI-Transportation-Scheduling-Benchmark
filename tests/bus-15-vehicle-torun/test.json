@@ -1,0 +1,672 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-torun",
+ "number": "20320-T15-6-01",
+ "version": "0.8.0",
+ "title": "One day of MZK Toruń: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "2,297 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Toruń, Poland",
+ "places": [
+  {
+   "id": "1",
+   "name": "Plac Rapackiego",
+   "lat": 53.01017,
+   "lon": 18.59929,
+   "s2": "4703351c"
+  },
+  {
+   "id": "2",
+   "name": "Dworzec Wschodni",
+   "lat": 53.02525,
+   "lon": 18.63333,
+   "s2": "470334c4"
+  },
+  {
+   "id": "3",
+   "name": "Rubinkowo P&R",
+   "lat": 53.02759,
+   "lon": 18.67886,
+   "s2": "471ccb4c"
+  },
+  {
+   "id": "4",
+   "name": "Akademiki",
+   "lat": 53.01735,
+   "lon": 18.57525,
+   "s2": "47033454"
+  },
+  {
+   "id": "5",
+   "name": "Polna",
+   "lat": 53.03742,
+   "lon": 18.6125,
+   "s2": "4703348c"
+  },
+  {
+   "id": "6",
+   "name": "Cmentarz Centralny",
+   "lat": 53.04219,
+   "lon": 18.61805,
+   "s2": "4703348c"
+  },
+  {
+   "id": "7",
+   "name": "Dworzec Główny",
+   "lat": 53.00063,
+   "lon": 18.61444,
+   "s2": "47033524"
+  },
+  {
+   "id": "8",
+   "name": "Przychodnia",
+   "lat": 53.0363,
+   "lon": 18.65798,
+   "s2": "470334b4"
+  },
+  {
+   "id": "9",
+   "name": "Olimpijska P&R",
+   "lat": 53.02633,
+   "lon": 18.70212,
+   "s2": "471ccb6c"
+  },
+  {
+   "id": "10",
+   "name": "Kolankowskiego",
+   "lat": 53.02858,
+   "lon": 18.69201,
+   "s2": "471ccb44"
+  },
+  {
+   "id": "11",
+   "name": "Koniuchy",
+   "lat": 53.03372,
+   "lon": 18.59939,
+   "s2": "470334f4"
+  },
+  {
+   "id": "12",
+   "name": "Rydygiera",
+   "lat": 53.02287,
+   "lon": 18.66002,
+   "s2": "471ccb34"
+  },
+  {
+   "id": "13",
+   "name": "Odrodzenia",
+   "lat": 53.01512,
+   "lon": 18.60097,
+   "s2": "470334fc"
+  },
+  {
+   "id": "14",
+   "name": "Barwna",
+   "lat": 53.03551,
+   "lon": 18.69222,
+   "s2": "471ccb5c"
+  },
+  {
+   "id": "15",
+   "name": "Szczecińska",
+   "lat": 53.03755,
+   "lon": 18.69377,
+   "s2": "471ccb5c"
+  },
+  {
+   "id": "16",
+   "name": "Grębocin - Pętla",
+   "lat": 53.05769,
+   "lon": 18.71895,
+   "s2": "471ccc94"
+  },
+  {
+   "id": "17",
+   "name": "Plac Św. Katarzyny",
+   "lat": 53.01366,
+   "lon": 18.61388,
+   "s2": "470334e4"
+  },
+  {
+   "id": "18",
+   "name": "Poznańska",
+   "lat": 52.9713,
+   "lon": 18.55599,
+   "s2": "47034a84"
+  },
+  {
+   "id": "19",
+   "name": "Glinki",
+   "lat": 52.9649,
+   "lon": 18.55465,
+   "s2": "47034a84"
+  },
+  {
+   "id": "20",
+   "name": "Port Drzewny",
+   "lat": 53.02006,
+   "lon": 18.51055,
+   "s2": "4703367c"
+  },
+  {
+   "id": "21",
+   "name": "Aleja Solidarności",
+   "lat": 53.01362,
+   "lon": 18.60301,
+   "s2": "470334e4"
+  },
+  {
+   "id": "22",
+   "name": "Wybickiego",
+   "lat": 53.02558,
+   "lon": 18.5918,
+   "s2": "4703345c"
+  },
+  {
+   "id": "23",
+   "name": "Żwirki i Wigury",
+   "lat": 53.02888,
+   "lon": 18.59103,
+   "s2": "4703345c"
+  },
+  {
+   "id": "24",
+   "name": "Bartkiewiczówny",
+   "lat": 53.03272,
+   "lon": 18.58808,
+   "s2": "4703345c"
+  },
+  {
+   "id": "25",
+   "name": "Św. Antoniego",
+   "lat": 53.04028,
+   "lon": 18.58199,
+   "s2": "4703346c"
+  },
+  {
+   "id": "26",
+   "name": "Wrzosy I",
+   "lat": 53.05016,
+   "lon": 18.5726,
+   "s2": "47033414"
+  },
+  {
+   "id": "27",
+   "name": "Szpital Bielany",
+   "lat": 53.0278,
+   "lon": 18.58477,
+   "s2": "4703345c"
+  },
+  {
+   "id": "28",
+   "name": "Drwęca",
+   "lat": 53.00175,
+   "lon": 18.70096,
+   "s2": "471ccb04"
+  },
+  {
+   "id": "29",
+   "name": "Wschodnia",
+   "lat": 53.02887,
+   "lon": 18.64372,
+   "s2": "470334bc"
+  },
+  {
+   "id": "30",
+   "name": "Matysiaków",
+   "lat": 52.97591,
+   "lon": 18.67764,
+   "s2": "471cca8c"
+  },
+  {
+   "id": "31",
+   "name": "Lecha",
+   "lat": 53.02844,
+   "lon": 18.5996,
+   "s2": "470334f4"
+  },
+  {
+   "id": "32",
+   "name": "Szubińska",
+   "lat": 52.9764,
+   "lon": 18.55545,
+   "s2": "47033584"
+  },
+  {
+   "id": "33",
+   "name": "Gronowo",
+   "lat": 53.1028,
+   "lon": 18.79048,
+   "s2": "471ccd9c"
+  },
+  {
+   "id": "34",
+   "name": "Forteczna",
+   "lat": 53.05558,
+   "lon": 18.61716,
+   "s2": "4703337c"
+  },
+  {
+   "id": "35",
+   "name": "Wielki Rów",
+   "lat": 53.03429,
+   "lon": 18.61101,
+   "s2": "4703348c"
+  },
+  {
+   "id": "36",
+   "name": "Czerniewice",
+   "lat": 52.98373,
+   "lon": 18.68399,
+   "s2": "471ccaf4"
+  },
+  {
+   "id": "37",
+   "name": "Osiedle Leśne - Polana",
+   "lat": 53.05917,
+   "lon": 18.56138,
+   "s2": "47033404"
+  },
+  {
+   "id": "38",
+   "name": "Długa",
+   "lat": 53.03152,
+   "lon": 18.59538,
+   "s2": "4703345c"
+  },
+  {
+   "id": "39",
+   "name": "Lotników",
+   "lat": 53.02869,
+   "lon": 18.60816,
+   "s2": "470334f4"
+  },
+  {
+   "id": "40",
+   "name": "Bielawy",
+   "lat": 53.03299,
+   "lon": 18.69125,
+   "s2": "471ccb5c"
+  },
+  {
+   "id": "41",
+   "name": "Wiśniowieckiego",
+   "lat": 53.04027,
+   "lon": 18.59854,
+   "s2": "47033464"
+  },
+  {
+   "id": "42",
+   "name": "Mazowiecka - Pętla",
+   "lat": 53.04513,
+   "lon": 18.62601,
+   "s2": "4703349c"
+  },
+  {
+   "id": "43",
+   "name": "Letnia",
+   "lat": 52.99019,
+   "lon": 18.6031,
+   "s2": "4703353c"
+  },
+  {
+   "id": "44",
+   "name": "Nad Strugą",
+   "lat": 53.05078,
+   "lon": 18.71269,
+   "s2": "471cccbc"
+  },
+  {
+   "id": "45",
+   "name": "Kołowa",
+   "lat": 53.04387,
+   "lon": 18.68564,
+   "s2": "471cccac"
+  },
+  {
+   "id": "46",
+   "name": "Motoarena",
+   "lat": 53.01567,
+   "lon": 18.54875,
+   "s2": "470335cc"
+  },
+  {
+   "id": "47",
+   "name": "Przy Lesie",
+   "lat": 53.03499,
+   "lon": 18.58347,
+   "s2": "4703345c"
+  },
+  {
+   "id": "48",
+   "name": "Stepowa",
+   "lat": 52.97888,
+   "lon": 18.57141,
+   "s2": "4703357c"
+  },
+  {
+   "id": "49",
+   "name": "Drzymały",
+   "lat": 52.99112,
+   "lon": 18.59517,
+   "s2": "47033514"
+  },
+  {
+   "id": "50",
+   "name": "Plac Skalskiego",
+   "lat": 53.01469,
+   "lon": 18.56055,
+   "s2": "470335b4"
+  },
+  {
+   "id": "51",
+   "name": "Uniwersytet",
+   "lat": 53.02292,
+   "lon": 18.56594,
+   "s2": "4703344c"
+  },
+  {
+   "id": "52",
+   "name": "Barbarka",
+   "lat": 53.0542,
+   "lon": 18.54162,
+   "s2": "470336a4"
+  },
+  {
+   "id": "53",
+   "name": "Kolonia Papowska",
+   "lat": 53.06682,
+   "lon": 18.69228,
+   "s2": "471ccccc"
+  },
+  {
+   "id": "54",
+   "name": "Krobia",
+   "lat": 53.03648,
+   "lon": 18.78628,
+   "s2": "471ccc0c"
+  },
+  {
+   "id": "55",
+   "name": "Wapienna",
+   "lat": 53.05275,
+   "lon": 18.69588,
+   "s2": "471cccb4"
+  },
+  {
+   "id": "56",
+   "name": "Popiela",
+   "lat": 53.02626,
+   "lon": 18.60026,
+   "s2": "470334f4"
+  },
+  {
+   "id": "57",
+   "name": "Od Nowa",
+   "lat": 53.01813,
+   "lon": 18.57863,
+   "s2": "47033454"
+  },
+  {
+   "id": "58",
+   "name": "Gliniecka",
+   "lat": 53.00369,
+   "lon": 18.66752,
+   "s2": "471ccb24"
+  },
+  {
+   "id": "59",
+   "name": "Łysomice",
+   "lat": 53.08446,
+   "lon": 18.61952,
+   "s2": "470333a4"
+  },
+  {
+   "id": "60",
+   "name": "Łączna",
+   "lat": 52.98681,
+   "lon": 18.62916,
+   "s2": "47033534"
+  },
+  {
+   "id": "61",
+   "name": "Lubicz Górny - Osiedle",
+   "lat": 53.02397,
+   "lon": 18.76531,
+   "s2": "471ccbf4"
+  },
+  {
+   "id": "62",
+   "name": "Lubicz Górny - DK10",
+   "lat": 53.02671,
+   "lon": 18.77174,
+   "s2": "471ccbf4"
+  },
+  {
+   "id": "63",
+   "name": "Krobia - Kalinowa",
+   "lat": 53.02967,
+   "lon": 18.7735,
+   "s2": "471ccc0c"
+  },
+  {
+   "id": "64",
+   "name": "Kopanino",
+   "lat": 52.9844,
+   "lon": 18.74412,
+   "s2": "471cca34"
+  },
+  {
+   "id": "65",
+   "name": "Grabowiec - Wieś",
+   "lat": 52.96614,
+   "lon": 18.72183,
+   "s2": "471cca14"
+  },
+  {
+   "id": "66",
+   "name": "Obrowo",
+   "lat": 52.9716,
+   "lon": 18.87816,
+   "s2": "471cc88c"
+  },
+  {
+   "id": "67",
+   "name": "Osiek - Szkoła",
+   "lat": 52.92634,
+   "lon": 18.80841,
+   "s2": "471cb7d4"
+  },
+  {
+   "id": "68",
+   "name": "Rozgarty - Stara Szkoła",
+   "lat": 53.04387,
+   "lon": 18.48953,
+   "s2": "470336ec"
+  },
+  {
+   "id": "69",
+   "name": "Zławieś Wielka - Urząd Gminy",
+   "lat": 53.09614,
+   "lon": 18.33103,
+   "s2": "4703395c"
+  },
+  {
+   "id": "70",
+   "name": "Kąkol",
+   "lat": 52.993,
+   "lon": 18.45682,
+   "s2": "47033624"
+  },
+  {
+   "id": "71",
+   "name": "Obory",
+   "lat": 52.9767,
+   "lon": 18.7701,
+   "s2": "471cc984"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "2,297 trips, 71 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 2297,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 71,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 4900,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 161000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of MZK Toruń, feed mdb-2089 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC0 1.0, public domain",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to MZK Toruń. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

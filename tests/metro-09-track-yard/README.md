@@ -59,7 +59,7 @@ A CSV file with the header `arrival_id,track,departure_id`, one row for each of 
 
 **Value (smaller is better):** tracks used + 100 for each train without a track.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 946.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 946.
 
 ```bash
 python grade.py metro-09-track-yard answer.csv

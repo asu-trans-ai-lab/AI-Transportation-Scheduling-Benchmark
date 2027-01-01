@@ -1,0 +1,469 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-23-driver-amiens",
+ "number": "2033303-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the bus drivers of Ametis",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "1,421 bus trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "bus",
+ "place": "Amiens, France",
+ "places": [
+  {
+   "id": "AMI:SP:ALLONV",
+   "name": "Allonville",
+   "lat": 49.94181,
+   "lon": 2.36385,
+   "s2": "47e78624"
+  },
+  {
+   "id": "AMI:SP:BERTAN",
+   "name": "Bertangles",
+   "lat": 49.9691,
+   "lon": 2.29469,
+   "s2": "47e7873c"
+  },
+  {
+   "id": "AMI:SP:BLTACN3",
+   "name": "ZA La Blanche Tâche",
+   "lat": 49.89815,
+   "lon": 2.35599,
+   "s2": "47e785f4"
+  },
+  {
+   "id": "AMI:SP:CAMIRO",
+   "name": "Camon Miroir",
+   "lat": 49.88853,
+   "lon": 2.36409,
+   "s2": "47e78f64"
+  },
+  {
+   "id": "AMI:SP:CCGLIN1",
+   "name": "Centre Commercial Glisy",
+   "lat": 49.86504,
+   "lon": 2.37883,
+   "s2": "47e78f9c"
+  },
+  {
+   "id": "AMI:SP:CCNOR2",
+   "name": "Centre Commercial Nord quai A",
+   "lat": 49.92265,
+   "lon": 2.30263,
+   "s2": "47e7869c"
+  },
+  {
+   "id": "AMI:SP:CCSUDN1",
+   "name": "Centre Commercial Sud",
+   "lat": 49.86177,
+   "lon": 2.27606,
+   "s2": "47e7849c"
+  },
+  {
+   "id": "AMI:SP:CEGLIS",
+   "name": "Église de Camon",
+   "lat": 49.88734,
+   "lon": 2.3464,
+   "s2": "47e78594"
+  },
+  {
+   "id": "AMI:SP:CHARDN1",
+   "name": "Chardin",
+   "lat": 49.91166,
+   "lon": 2.30004,
+   "s2": "47e78424"
+  },
+  {
+   "id": "AMI:SP:CREUSE",
+   "name": "Creuse",
+   "lat": 49.83943,
+   "lon": 2.16325,
+   "s2": "47e77804"
+  },
+  {
+   "id": "AMI:SP:DURYM3",
+   "name": "Dury",
+   "lat": 49.84617,
+   "lon": 2.26948,
+   "s2": "47e784a4"
+  },
+  {
+   "id": "AMI:SP:ESTRE1",
+   "name": "Estrées sur Noye",
+   "lat": 49.78638,
+   "lon": 2.32991,
+   "s2": "47e79a5c"
+  },
+  {
+   "id": "AMI:SP:ETOUVN1",
+   "name": "Etouvie quai A",
+   "lat": 49.91385,
+   "lon": 2.24593,
+   "s2": "47e783dc"
+  },
+  {
+   "id": "AMI:SP:FREYN1",
+   "name": "Promenade",
+   "lat": 49.92227,
+   "lon": 2.30598,
+   "s2": "47e7869c"
+  },
+  {
+   "id": "AMI:SP:GAREE",
+   "name": "Gare du Nord quai E",
+   "lat": 49.89174,
+   "lon": 2.307,
+   "s2": "47e7844c"
+  },
+  {
+   "id": "AMI:SP:GORLIN1",
+   "name": "Görlitz quai C",
+   "lat": 49.87135,
+   "lon": 2.31896,
+   "s2": "47e78504"
+  },
+  {
+   "id": "AMI:SP:HPLSU5",
+   "name": "CHU A. Picardie quai B",
+   "lat": 49.87418,
+   "lon": 2.25483,
+   "s2": "47e7839c"
+  },
+  {
+   "id": "AMI:SP:HPSDEN3",
+   "name": "Laënnec quai C",
+   "lat": 49.87141,
+   "lon": 2.25615,
+   "s2": "47e7837c"
+  },
+  {
+   "id": "AMI:SP:IUTPRN1",
+   "name": "IUT",
+   "lat": 49.86999,
+   "lon": 2.26606,
+   "s2": "47e7837c"
+  },
+  {
+   "id": "AMI:SP:LOGAREN",
+   "name": "Longueau SNCF",
+   "lat": 49.8637,
+   "lon": 2.35196,
+   "s2": "47e7857c"
+  },
+  {
+   "id": "AMI:SP:MBARB1",
+   "name": "Boves Manasses Barbier",
+   "lat": 49.849,
+   "lon": 2.37601,
+   "s2": "47e78fec"
+  },
+  {
+   "id": "AMI:SP:PBLANG",
+   "name": "Petit Blangy_test",
+   "lat": 49.8688,
+   "lon": 2.42085,
+   "s2": "47e78e5c"
+  },
+  {
+   "id": "AMI:SP:PJVERN2",
+   "name": "Pôle Jules Verne",
+   "lat": 49.86214,
+   "lon": 2.3829,
+   "s2": "47e78fa4"
+  },
+  {
+   "id": "AMI:SP:PLICON1",
+   "name": "Pôle Licorne",
+   "lat": 49.89809,
+   "lon": 2.26717,
+   "s2": "47e783f4"
+  },
+  {
+   "id": "AMI:SP:PNORDN1",
+   "name": "Pôle d'Echanges Nord quai B",
+   "lat": 49.91183,
+   "lon": 2.30319,
+   "s2": "47e78424"
+  },
+  {
+   "id": "AMI:SP:QUERRIE",
+   "name": "Querrieu",
+   "lat": 49.93857,
+   "lon": 2.43129,
+   "s2": "47e78914"
+  },
+  {
+   "id": "AMI:SP:RDOUA1",
+   "name": "Roland Douay",
+   "lat": 49.9055,
+   "lon": 2.31344,
+   "s2": "47e7842c"
+  },
+  {
+   "id": "AMI:SP:REMIE1",
+   "name": "Remiencourt",
+   "lat": 49.78237,
+   "lon": 2.3821,
+   "s2": "47e790f4"
+  },
+  {
+   "id": "AMI:SP:SAINSE",
+   "name": "Sains en Amiénois",
+   "lat": 49.81597,
+   "lon": 2.31562,
+   "s2": "47e79adc"
+  },
+  {
+   "id": "AMI:SP:SALEUX",
+   "name": "Saleux",
+   "lat": 49.86234,
+   "lon": 2.22664,
+   "s2": "47e7831c"
+  },
+  {
+   "id": "AMI:SP:SAVEUS",
+   "name": "Saveuse",
+   "lat": 49.90068,
+   "lon": 2.21236,
+   "s2": "47e78234"
+  },
+  {
+   "id": "AMI:SP:SVASTCH",
+   "name": "Saint Vaast en Chaussée",
+   "lat": 49.96995,
+   "lon": 2.20531,
+   "s2": "47e78044"
+  },
+  {
+   "id": "AMI:SP:VERSSE",
+   "name": "Vers sur Selle",
+   "lat": 49.84081,
+   "lon": 2.23428,
+   "s2": "47e78334"
+  },
+  {
+   "id": "SCO:BRANLN1",
+   "name": "Nicole Fontaine quai D",
+   "lat": 49.88929,
+   "lon": 2.29013,
+   "s2": "47e7846c"
+  },
+  {
+   "id": "SCO:CHARAN3",
+   "name": "Cité-Providence",
+   "lat": 49.87946,
+   "lon": 2.2956,
+   "s2": "47e7845c"
+  },
+  {
+   "id": "SCO:CJMLA1",
+   "name": "Collège Jean Marc Laurent",
+   "lat": 49.87093,
+   "lon": 2.31181,
+   "s2": "47e784fc"
+  },
+  {
+   "id": "SCO:CJOCU2",
+   "name": "Collège Joliot Curie",
+   "lat": 49.87328,
+   "lon": 2.35672,
+   "s2": "47e78584"
+  },
+  {
+   "id": "SCO:CJVER2",
+   "name": "Collège Jules Verne",
+   "lat": 49.9053,
+   "lon": 2.32587,
+   "s2": "47e785d4"
+  },
+  {
+   "id": "SCO:CREMATOR",
+   "name": "Crématorium",
+   "lat": 49.89894,
+   "lon": 2.25096,
+   "s2": "47e783ec"
+  },
+  {
+   "id": "SCO:GFOY1",
+   "name": "Général Foy",
+   "lat": 49.89194,
+   "lon": 2.28379,
+   "s2": "47e7846c"
+  },
+  {
+   "id": "SCO:LHOTO1",
+   "name": "Lycée La Hotoie",
+   "lat": 49.89789,
+   "lon": 2.2733,
+   "s2": "47e7840c"
+  },
+  {
+   "id": "SCO:MADEL1",
+   "name": "Gutenberg",
+   "lat": 49.9151,
+   "lon": 2.27926,
+   "s2": "47e786ac"
+  },
+  {
+   "id": "SCO:MAIGU",
+   "name": "Guignemicourt",
+   "lat": 49.86877,
+   "lon": 2.17268,
+   "s2": "47e7787c"
+  },
+  {
+   "id": "SCO:PARACL",
+   "name": "Lycée du Paraclet",
+   "lat": 49.82211,
+   "lon": 2.39038,
+   "s2": "47e79024"
+  },
+  {
+   "id": "SCO:PICOR1",
+   "name": "Pierre Corneille",
+   "lat": 49.9234,
+   "lon": 2.26489,
+   "s2": "47e78154"
+  },
+  {
+   "id": "SCO:PLIBE1",
+   "name": "Place des Libertés",
+   "lat": 49.89288,
+   "lon": 2.34652,
+   "s2": "47e785ec"
+  },
+  {
+   "id": "SCO:RAMPO1",
+   "name": "Le Ramponneau",
+   "lat": 49.95768,
+   "lon": 2.31262,
+   "s2": "47e78704"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "1,421 trips, 47 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 1421,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 267
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "15 of the 1436 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Ametis, feed tdg-80223 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Ametis. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

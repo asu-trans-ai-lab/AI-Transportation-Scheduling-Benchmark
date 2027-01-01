@@ -36,7 +36,7 @@ A CSV file with the header `arrival_trip,departure_trip`, one row for each pair 
 
 **Value (smaller is better):** runs that need a new driver.
 
-`simple.csv` is a legal answer that a careful person finds quickly. Its value is 62.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 62.
 
 ```bash
 python grade.py metro-21-driver-station answer.csv
