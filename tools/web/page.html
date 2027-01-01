@@ -87,7 +87,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
 <header class="top wrap">
   <h1>SchedulingNet</h1>
   <p>Scheduling questions from real timetables, streets, railways and airports, and a judge that counts every answer again.</p>
-  <nav aria-label="On this page"><a href="#goals">Goals</a><a href="#names">Names</a><a href="#tests">Tests</a><a href="#structure">One structure</a><a href="#apart">All 99</a><a href="#solved">Lower bounds</a><a href="#world">World map</a><a href="#grid">Modes and decisions</a><a href="#part">Take part</a><a href="https://github.com/asu-trans-ai-lab/SchedulingNet">GitHub</a></nav>
+  <nav aria-label="On this page"><a href="#goals">Goals</a><a href="#names">Names</a><a href="#tests">Tests</a><a href="#structure">One structure</a><a href="#apart">All 99</a><a href="#hard">What is hard</a><a href="#solved">Lower bounds</a><a href="#world">World map</a><a href="#grid">Modes and decisions</a><a href="#part">Take part</a><a href="https://github.com/asu-trans-ai-lab/SchedulingNet">GitHub</a></nav>
 </header>
 
 <main>
@@ -148,6 +148,14 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
   <h2>How far apart are heuristic, best plan and lower bound?</h2>
   <p>Every test is one thin line: on the right what a simple search reaches in ten seconds, in the middle the best plan that we know, on the left the lower bound. Where the orange line is long, a better method is worth the effort. Where a green line is left, nobody knows yet how good the best plan is.</p>
   <figure><div class="scroll"><img class="wide" src="pictures/apart.png" alt="All tests: lower bound, best known plan, ten-second heuristic"></div></figure>
+</div></section>
+
+<section id="hard"><div class="wrap">
+  <h2>What makes a problem hard?</h2>
+  <p>Not its size. A day of buses in Tokyo has 15,043 trips, and the linear program gives the best plan by itself: every trip is run once, and a bus goes from trip to trip. That is a network. A second constraint can open a gap, and the gap is wide when it stands between the pieces. On a single track a section holds one train at a time. The linear program gets around it with half trains:</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/halves.png" alt="One line twice: half trains in the linear program wait 124.5 minutes, whole trains wait 352 minutes"></div>
+  <figcaption>Two halves that run against each other fit on the track in the same minute, so nobody is asked which of the two trains waits. Pittsburg, Kansas, to Heavener, Oklahoma; the line is real, the trains are made up.</figcaption></figure>
+  <figure><div class="scroll"><img class="wide" src="pictures/lines.png" alt="Twelve railway lines: linear program, proven lower bound and best plan"></div></figure>
 </div></section>
 
 <section id="solved"><div class="wrap">
