@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "road-17-control-scottsdale-202",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "heuristic",
+ "method": "walk through the phase-time network; the floor comes from teams of three lane groups that are brought to one plan by prices for every step and phase (Lagrangian relaxation)",
+ "program": "light_prices.cpp",
+ "program_version": "1",
+ "code": "solvers/light_prices.cpp",
+ "seconds": 1295,
+ "threads": 2,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "time limit of the prices; the last walk kept 4,000 plans a node",
+ "value": 70804,
+ "answer": "answers/road-17-control-scottsdale-202--light-prices.csv",
+ "lower_bound": 50126,
+ "proof": null
+}

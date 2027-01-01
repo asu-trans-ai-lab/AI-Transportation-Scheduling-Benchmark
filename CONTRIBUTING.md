@@ -11,7 +11,7 @@ Each form is an issue on this page. You fill in a few lines, that is all.
 | hand in a plan | [paste the table](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=1-plan.yml) | a program grades it within a few minutes and answers under your issue: legal or not, its value, how far it is from the best. Edit your issue and it grades again |
 | say that you ran a result again | [name, value, machine](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=2-again.yml) | your name and your value go into the file of that result, also if the value is another one |
 | comment | [one remark is enough](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml) | we answer in public: changed, or not changed and why. It goes into [CHANGELOG.md](CHANGELOG.md) with your name, if you like |
-| add a paper | [DOI and one sentence](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=4-paper.yml) | it goes into [PAPERS.md](PAPERS.md). If our tests do not ask yet what the paper asks, that is the start of a new test |
+| add a paper | [DOI and one sentence](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=4-paper.yml) | it goes into [PAPERS.md](docs/PAPERS.md). If our tests do not ask yet what the paper asks, that is the start of a new test |
 | propose a test | [place, question, data](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=5-test.yml) | we find the square of the map together and say what is missing |
 | show that the judge is wrong | [the smallest file that shows it](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=6-judge.yml) | this comes before everything else |
 
@@ -63,14 +63,14 @@ Put it into `solvers`. It is called as `python my_program.py TEST_FOLDER ANSWER.
 
 **The same question for another city or day.** `python grade.py copy TEST new-name` makes the folder. Replace the tables, change the text and the numbers in `test.json`, make a example answer, and run `python grade.py build`. No code is needed. Put your name into `by`.
 
-**A new question.** Add one function to `judge/kinds.py`, and to `models/write.py` if it fits a mathematical program. Please [propose it](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=5-test.yml) first. [PAPERS.md](PAPERS.md) shows what the field asks and no test asks yet: timetables for riders who are left behind in a whole network, for example, have papers and no test.
+**A new question.** Add one function to `judge/kinds.py`, and to `models/write.py` if it fits a mathematical program. Please [propose it](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=5-test.yml) first. [PAPERS.md](docs/PAPERS.md) shows what the field asks and no test asks yet: timetables for riders who are left behind in a whole network, for example, have papers and no test.
 
 We ask for five things:
 
 1. The data are real, and `sources` says where they come from and on what terms. Whatever is chosen or made up is listed.
 2. The question fits one sentence, and every rule can be read in only one way.
 3. There is a simple legal answer.
-4. At least one paper on the question, in `papers` and in [papers.json](papers.json).
+4. At least one paper on the question, in `papers` and in [papers.json](docs/papers.json).
 5. No names or addresses of private persons.
 
 ## Who decides?
@@ -80,4 +80,4 @@ We ask for five things:
 - **We do not rank solver makers.** We show which test is easy or hard, and for whom.
 - **A test changes only with a new version.** When a table, a number or a rule changes, results for the old version stay on the page with their version and are not compared with new ones.
 - **A test retires** when every open solver closes it in a second and nobody learns from it any more. It stays here for students, and its number is never given out again.
-- **Your name stays with your work**: [PEOPLE.md](PEOPLE.md) is counted from the files. If you use a test in a paper, cite the test, its version and the papers it stands on.
+- **Your name stays with your work**: [PEOPLE.md](docs/PEOPLE.md) is counted from the files. If you use a test in a paper, cite the test, its version and the papers it stands on.

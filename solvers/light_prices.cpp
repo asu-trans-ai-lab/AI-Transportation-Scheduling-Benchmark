@@ -1,7 +1,7 @@
 // A traffic light: a floor under every plan that is made stronger by prices, and a walk that uses it.
 //
 //     g++ -O3 -march=native -fopenmp -o light_prices solvers/light_prices.cpp
-//     light_prices FILE QMAX LAST KEEP ROUNDS SECONDS KNOWN TEAM TEAM ...      started by solvers/light_prices.py
+//     light_prices FILE QUEUES KEEP ROUNDS SECONDS KNOWN TEAM TEAM ...      started by solvers/light_prices.py
 //
 // The lane groups are split into small teams. For a team alone the best light plan is found exactly, by a walk through phase, time and its queues.
 // The teams want different plans. So every team pays a price, or gets one, for each step in which a phase is green. The prices of all teams add up
@@ -9,7 +9,7 @@
 // are. They are raised where a team has green alone and lowered where the others do (Lagrangian relaxation, subgradient steps).
 // The same sum, from any node on, then tells the walk of phase_time_walk.cpp which plans cannot be better than the best one known.
 // All costs are whole numbers, 1/64 of a step of waiting, so no rounding can make the bound false.
-// QMAX: longer queues count as QMAX in the floor while the prices are looked for, and as LAST in the final floor, which the walk uses. KEEP 0: the walk covers every plan. KEEP n: the best n plans of a node stay.
+// QUEUES: for each lane group the longest queue that the floor knows; a longer one counts as this one. KEEP 0: the walk covers every plan. KEEP n: the best n plans of a node stay.
 #include <algorithm>
 #include <array>
 #include <chrono>
@@ -26,6 +26,7 @@ using namespace std;
 const int BIG = 500000000, UNIT = 64;
 typedef array<short, 14> Queues;
 int P, T, M, QMAX;                                                      // phases, steps, lane groups
+vector<int> cap;                                                        // longest queue that the floor knows, by group
 int pause_[16][16], shortest[16][16], lanes_[14];
 bool green[14][16];
 vector<vector<int>> come;                                               // cars that come, by group and step
@@ -40,18 +41,19 @@ struct Team {
     vector<char> on;                                                    // on[t * P + p]: its own best plan has green there
     long floor = 0;
 
-    void sizes() { most.clear(); step.clear(); states = 1; for (int m : group) { int all = 0; for (int y : come[m]) all += y; most.push_back(min(QMAX, all)); step.push_back(states); states *= most.back() + 1; } }
+    void sizes() { most.clear(); step.clear(); states = 1; for (int m : group) { int all = 0; for (int y : come[m]) all += y; most.push_back(min(cap[m], all)); step.push_back(states); states *= most.back() + 1; } }
 
     int state(const short* q) const { int s = 0; for (size_t j = 0; j < group.size(); j++) s += min((int)q[group[j]], most[j]) * step[j]; return s; }
 
     void solve() {
-        V.assign((size_t)(T * P) * states, BIG);
+        V.resize((size_t)(T * P) * states);
         vector<int> sum((T + 1) * P, 0);                                // prices added up over time
         for (int t = 0; t < T; t++) for (int p = 0; p < P; p++) sum[(t + 1) * P + p] = sum[t * P + p] + price[t * P + p];
         const int K = group.size();
         for (int t = T - 1; t >= 0; t--) {
             for (int p = 0; p < P; p++) {
                 int* mine = &V[(size_t)(t * P + p) * states];
+                fill(mine, mine + states, BIG);
                 for (int r = 0; r < P; r++) {
                     const int begin = r == p ? t : t + pause_[p][r], end = r == p ? t + 1 : begin + shortest[p][r];
                     const int pay = sum[min(end, T) * P + r] - sum[min(begin, T) * P + r];
@@ -61,12 +63,16 @@ struct Team {
                     vector<int> to(inner), cost(inner);
                     for (int q = 0; q < inner; q++) to[q] = min(y[0][q], most[0]), cost[q] = c[0][q] * UNIT;
                     const int* next = end < T ? &V[(size_t)(end * P + r) * states] : nullptr;
+                    int q[4] = {0, 0, 0, 0};
                     for (int o = 0; o < outer; o++) {
                         int base = 0, add = pay; bool left = false;
-                        for (int j = 1, z = o; j < K; j++) { int q = z % (most[j] + 1); z /= most[j] + 1; left |= y[j][q] > 0; base += min(y[j][q], most[j]) * step[j]; add += c[j][q] * UNIT; }
-                        int* m = mine + (size_t)o * inner;
-                        if (next) { const int* x = next + base; for (int q = 0; q < inner; q++) m[q] = min(m[q], x[to[q]] + cost[q] + add); }
-                        else if (!left) for (int q = 0; q < inner; q++) if (y[0][q] == 0) m[q] = min(m[q], cost[q] + add);
+                        for (int j = 1; j < K; j++) { const int z = y[j][q[j]]; left |= z > 0; base += min(z, most[j]) * step[j]; add += c[j][q[j]] * UNIT; }
+                        int* __restrict m = mine + (size_t)o * inner; const int* __restrict go = to.data(); const int* __restrict pays = cost.data();
+                        if (next) { const int* __restrict x = next + base;
+                            #pragma omp simd
+                            for (int i = 0; i < inner; i++) { const int z = x[go[i]] + pays[i] + add; m[i] = z < m[i] ? z : m[i]; } }
+                        else if (!left) for (int i = 0; i < inner; i++) if (y[0][i] == 0) m[i] = min(m[i], pays[i] + add);
+                        for (int j = 1; j < K && ++q[j] > most[j]; j++) q[j] = 0;
                     }
                 }
                 for (int s = 0; s < states; s++) mine[s] = min(mine[s], BIG);
@@ -102,8 +108,8 @@ struct Team {
 struct Label { int c; Queues q; int from; short p, t; };
 
 int main(int n, char** v) {
-    ifstream in(v[1]); QMAX = atoi(v[2]);
-    const int LAST = atoi(v[3]); const size_t KEEP = atoll(v[4]); const int ROUNDS = atoi(v[5]); const double SECONDS = atof(v[6]); int known = atoi(v[7]);
+    ifstream in(v[1]); { stringstream z(v[2]); string x; while (getline(z, x, ',')) cap.push_back(stoi(x)); QMAX = *max_element(cap.begin(), cap.end()); }
+    const size_t KEEP = atoll(v[3]); const int ROUNDS = atoi(v[4]); const double SECONDS = atof(v[5]); int known = atoi(v[6]);
     in >> P >> T >> M;
     for (int i = 0; i < P; i++) for (int j = 0; j < P; j++) in >> pause_[i][j];
     for (int i = 0; i < P; i++) for (int j = 0; j < P; j++) in >> shortest[i][j];
@@ -126,7 +132,7 @@ int main(int n, char** v) {
     };
     tables();
     vector<Team> teams;
-    for (int i = 8; i < n; i++) {
+    for (int i = 7; i < n; i++) {
         Team g; stringstream s(v[i]); string x;
         while (getline(s, x, ',')) g.group.push_back(stoi(x));
         g.sizes();
@@ -134,27 +140,26 @@ int main(int n, char** v) {
     }
     const int K = teams.size(); long best_floor = -1; vector<vector<int>> best_price(K);
     vector<vector<double>> price(K, vector<double>(T * P, 0)), way = price;
-    double theta = 1.2; int still = 0;
+    double theta = .05; int still = 0;
     for (int round = 0; round <= ROUNDS; round++) {
         long floor = 0;
         #pragma omp parallel for schedule(dynamic) reduction(+ : floor)
         for (int k = 0; k < K; k++) { teams[k].solve(); floor += teams[k].floor; }
-        if (floor > best_floor) { if (floor > best_floor + UNIT * 4) still = 0; best_floor = floor; for (int k = 0; k < K; k++) best_price[k] = teams[k].price; } else still++;
-        if (round % 10 == 0 || round == ROUNDS) fprintf(stderr, "round %d: %.1f, best %.1f car steps, %.0f s\n", round, (double)floor / UNIT, (double)best_floor / UNIT, now() - start);
-        if (still >= 6) theta *= .6, still = 0;
-        if (round == ROUNDS || K < 2 || theta < .01 || now() - start > SECONDS || best_floor > (long)(known - 1) * UNIT) break;
+        if (floor > best_floor) { if (floor > best_floor + UNIT * 4) still = 0; best_floor = floor; theta *= 1.05; for (int k = 0; k < K; k++) best_price[k] = teams[k].price; } else still++;
+        if (round % 40 == 0 || round == ROUNDS) fprintf(stderr, "round %d: %.1f, best %.1f car steps, %.0f s\n", round, (double)floor / UNIT, (double)best_floor / UNIT, now() - start);
+        if (still >= 4) { theta *= .7, still = 0; for (int k = 0; k < K; k++) for (int i = 0; i < T * P; i++) price[k][i] = best_price[k][i], way[k][i] = 0; }      // back to the best prices, smaller steps
+        if (round == ROUNDS || K < 2 || theta < .0005 || now() - start > SECONDS || best_floor > (long)(known - 1) * UNIT) break;
         double norm = 0;
-        for (int i = 0; i < T * P; i++) { double mean = 0; for (auto& g : teams) mean += g.on[i]; mean /= K; for (int k = 0; k < K; k++) way[k][i] = teams[k].on[i] - mean + .6 * way[k][i], norm += way[k][i] * way[k][i]; }
+        for (int i = 0; i < T * P; i++) { double mean = 0; for (auto& g : teams) mean += g.on[i]; mean /= K; for (int k = 0; k < K; k++) way[k][i] = teams[k].on[i] - mean + .8 * way[k][i], norm += way[k][i] * way[k][i]; }
+        vector<vector<double>> go = way; const int width = (int)(12 * max(0., 1 - 1.3 * (now() - start) / SECONDS));     // at first neighbors in time move together
+        if (width > 0) for (int k = 0; k < K; k++) for (int p = 0; p < P; p++) { vector<double> acc(T + 1, 0); for (int t = 0; t < T; t++) acc[t + 1] = acc[t] + way[k][t * P + p]; for (int t = 0; t < T; t++) { int a = max(0, t - width), b = min(T, t + width + 1); go[k][t * P + p] = (acc[b] - acc[a]) / (b - a); } }
+        if (width > 0) { norm = 0; for (auto& g : go) for (double x : g) norm += x * x; }
         if (norm < 1e-9) break;
         const double step = theta * max(1., (double)known * UNIT - floor) / norm;
-        for (int i = 0; i < T * P; i++) { int sum = 0; for (int k = 0; k < K; k++) { price[k][i] += step * way[k][i]; teams[k].price[i] = k + 1 < K ? (int)lround(price[k][i]) : -sum; sum += teams[k].price[i]; } }
+        for (int i = 0; i < T * P; i++) { int sum = 0; for (int k = 0; k < K; k++) { price[k][i] += step * go[k][i]; teams[k].price[i] = k + 1 < K ? (int)lround(price[k][i]) : -sum; sum += teams[k].price[i]; } }
     }
-    if (LAST != QMAX) { QMAX = LAST; tables(); }
-    long last_floor = 0;
-    #pragma omp parallel for schedule(dynamic) reduction(+ : last_floor)
-    for (int k = 0; k < K; k++) { teams[k].sizes(); teams[k].price = best_price[k]; teams[k].solve(); last_floor += teams[k].floor; }
-    fprintf(stderr, "queues up to %d: %.1f\n", LAST, (double)last_floor / UNIT);
-    best_floor = max(best_floor, last_floor);
+    #pragma omp parallel for schedule(dynamic)
+    for (int k = 0; k < K; k++) { teams[k].price = best_price[k]; teams[k].solve(); }
     const long lower = (best_floor + UNIT - 1) / UNIT;
     printf("floor %ld\n", lower); fflush(stdout);
     fprintf(stderr, "lower bound %ld car steps, %.0f s\n", lower, now() - start);

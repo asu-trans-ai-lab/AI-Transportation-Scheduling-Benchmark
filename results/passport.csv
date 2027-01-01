@@ -38,8 +38,10 @@ ferry-15-vehicle-kagoshima,187,371,648,279,0,92,mixed binary 50%; variable bound
 ferry-15-vehicle-san-francisco,413,1850,3492,1653,0,197,mixed binary 49%; set packing 46%; variable bound 3%; aggregation 1%,1.0,1000.0,197,202,0.507,12124.0,0.0,0,1,12124.0,closed
 ferry-15-vehicle-sardinia,249,546,966,425,0,121,mixed binary 50%; variable bound 27%; set packing 22%; aggregation 1%; singleton 1%,1.0,100.0,2,0,0.501,5000.0,0.0,0,1,5000.0,closed
 ferry-15-vehicle-toba,130,466,866,406,0,60,mixed binary 47%; set packing 45%; aggregation 4%; singleton 3%; variable bound 1%,1.0,250.0,69,61,0.525,4004.0,0.0,0,1,4004.0,closed
+freight-03-blocks-east,2346,1943,14571,1943,0,0,precedence 54%; knapsack 38%; set partitioning 3%; variable bound 3%; invariant knapsack 1%; aggregation 1%,24.5,9362.1,305,996,0.572,3886687.6482,0.0,18.9,1,4793715.8,closed
 freight-03-blocks-ras2026,1314,4228,56224,4228,0,0,knapsack 81%; precedence 13%; set partitioning 3%; invariant knapsack 2%; variable bound 1%; aggregation 1%,110.6,27436.4,10,1105,0.15,4713019.816,0.1,38.7,116,,closed
 freight-03-blocks-ras2026-large,8544,7239,58609,7239,0,0,precedence 62%; knapsack 33%; set partitioning 2%; variable bound 1%,49.6,37925.9,828,3061,0.628,17782700.6481,0.1,11.2,441,,time limit
+freight-03-blocks-west,54531,49118,450709,49118,0,0,precedence 76%; knapsack 23%; set partitioning 1%,110.6,37925.9,2573,12910,0.762,19052130.648,3.4,,0,20986209.1193,time limit
 freight-06-time-bluefield,39944,15840,111746,15840,0,0,precedence 75%; set covering 13%; knapsack 12%,1.0,1.0,23,9963,0.717,217.4613,31.1,23.7,0,,time limit
 freight-06-time-clovis,56513,23040,172293,23040,0,0,precedence 77%; knapsack 15%; set covering 7%,1.0,1.0,29,12725,0.746,304.2701,53.3,18.9,0,,time limit
 freight-06-time-waynoka,51930,21120,151282,21120,0,0,precedence 77%; knapsack 15%; set covering 8%,1.0,1.0,32,11962,0.746,175.336,8.1,26.9,0,,time limit
@@ -54,6 +56,12 @@ rail-15-vehicle-eurostar,178,270,441,178,0,92,mixed binary 51%; singleton 44%; a
 rail-15-vehicle-provence,1262,2707,4753,2083,0,624,mixed binary 50%; variable bound 26%; set packing 13%; singleton 9%; aggregation 2%,1.0,125.0,22,0,0.836,116162.0,0.1,,1,116162.0,closed
 rail-15-vehicle-warsaw,376,653,1116,466,0,187,mixed binary 50%; singleton 26%; variable bound 24%; aggregation 1%,1.0,83.3,2,0,0.501,12000.0,0.0,0,1,12000.0,closed
 rail-23-crew-boston,558,3870,25558,3870,0,0,set covering 100%,1.0,1.0,2,0,0.445,98.0,0.2,0,808,,time limit
+road-17-control-baseline-i10,4477,7131,80540,3981,0,3150,mixed binary 70%; equation knapsack 30%,3.0,1.0,2,1327,0.34,629.3196,5.0,96.4,102,3956.3645,time limit
+road-17-control-broadway-52nd,6190,11800,216208,7480,0,4320,mixed binary 70%; equation knapsack 30%,3.0,1.0,3,1870,0.416,518.2252,18.4,97.3,0,4432.011,time limit
+road-17-control-broadway-frontage,4020,6660,84220,3960,0,2700,mixed binary 67%; equation knapsack 33%,3.0,1.0,2,1320,0.299,450.5,3.1,96.4,45,3872.0214,time limit
+road-17-control-curry-mcclintock,3564,6192,73826,3942,0,2250,mixed binary 63%; equation knapsack 37%,3.0,1.0,2,1314,0.298,117.3333,2.2,97.6,33,1496.1962,time limit
+road-17-control-elliot-price,4463,7089,113739,3939,0,3150,mixed binary 70%; equation knapsack 29%,3.0,1.0,2,1313,0.341,314.6667,6.3,97.5,0,3442.2002,time limit
+road-17-control-mcclintock-us60,4462,7086,112754,3936,0,3150,mixed binary 70%; equation knapsack 29%,2.0,1.0,2,1312,0.341,334.0,5.4,97.5,0,2980.734,time limit
 road-17-control-mill-us60,4467,7101,100419,3951,0,3150,mixed binary 70%; equation knapsack 29%,2.0,1.0,2,1317,0.341,881.2759,5.0,97.3,34,,time limit
 road-17-control-rural-southern,9095,37060,772128,31960,0,5100,mixed binary 56%; equation knapsack 44%,3.0,1.0,2,3995,0.28,,600,,0,,time limit
 road-17-control-rural-us60,1167,1821,24675,981,0,840,mixed binary 71%; equation knapsack 28%; variable bound 1%,3.0,1.0,2,327,0.35,139.0,0.1,97.6,3206,,time limit

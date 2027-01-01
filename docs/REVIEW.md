@@ -4,10 +4,10 @@ Version 0.7 is an intermediate version: everything runs and is graded, but names
 
 ## In fifteen minutes
 
-1. Read one page: [the light at Rural Road and US 60](tests/road-17-control-rural-us60).
+1. Read one page: [the light at Rural Road and US 60](../tests/road-17-control-rural-us60).
 2. Download its folder, open `index.html`, change the greens, and let it walk through all plans.
 3. Run `python replicate.py --quick`: every stored plan and every proof is counted again. `python replicate.py --install` solves everything again too.
-4. Give one file to your own solver: [`models/road-17-control-rural-us60.mps.gz`](models) or the [GAMS source](models/road-17-control-rural-us60.gms).
+4. Give one file to your own solver: [`models/road-17-control-rural-us60.mps.gz`](../models) or the [GAMS source](../models/road-17-control-rural-us60.gms).
 5. [Open an issue](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml) with what you found, good or bad.
 
 ## What we ask
@@ -19,7 +19,7 @@ Version 0.7 is an intermediate version: everything runs and is graded, but names
 
 **If you test solvers or keep a library of instances**
 
-- Do all eighteen model files load, and does your best value equal the one in [the table of results](results)?
+- Do all eighteen model files load, and does your best value equal the one in [the table of results](../results)?
 - Which files are worth keeping for a solver test, and which are too easy? What size and what time limit would you choose?
 - Is the information next to each file enough: size, best value, bound, who proved it, terms of use?
 - Does your solver find out that no plan exists? `python grade.py twin TEST` writes the same model with a limit just below the best value.
@@ -32,11 +32,11 @@ Version 0.7 is an intermediate version: everything runs and is graded, but names
 
 **If you write mixed-integer programs**
 
-- The floor of the traffic-light model is weak. The prices of its linear program prove 139 where the best plan costs 5,870. Is there a formulation or a family of cuts that lifts it?
+- The floor of the traffic-light model is weak. The prices of its linear program prove 139 where the best plan costs 5,870. Prices between teams of lanes do much better ([`solvers/light_prices.cpp`](../solvers/light_prices.cpp)). Is there a formulation or a family of cuts that does as well?
 
 **If you know dynamic programs and bounds**
 
-- The walk drops a plan if another one at the same phase and time has waited no longer and has no longer queue in any lane group. Do you agree that this is safe? The judge uses the same rule: [`judge/bound.py`](judge/bound.py), function `walk`.
+- The walk drops a plan if another one at the same phase and time has waited no longer and has no longer queue in any lane group. Do you agree that this is safe? The judge uses the same rule: [`judge/bound.py`](../judge/bound.py), function `walk`.
 - What would you do for eight phases and seventeen minutes?
 
 **If you know traffic lights**
@@ -76,14 +76,14 @@ Version 0.7 is an intermediate version: everything runs and is graded, but names
 
 | Problem | What is known | What would help |
 | --- | --- | --- |
-| [Rural Road at Southern Avenue](tests/road-17-control-rural-southern): 8 phases, 1,344 cars | the best plan costs 50,866, no plan is below 27,148: a gap of 46.6% of the best plan. HiGHS found no plan in five minutes | a better plan, or a higher floor |
+| [Rural Road at Southern Avenue](../tests/road-17-control-rural-southern): 8 phases, 1,344 cars | the best plan costs 50,866, no plan is below 27,148: a gap of 46.6% of the best plan. HiGHS found no plan in five minutes | a better plan, or a higher floor |
 | Whole days of drivers with all rules of an agreement: meals, split days, overtime, pay | with breaks and a longest day alone, columns close it in seconds | the rules in numbers, from an agency or a union |
 | A strong model for one light | the linear program is far below the best plan | cuts, another choice of columns |
-| A short proof for [Mill Avenue at US 60](tests/road-17-control-mill-us60) | 33,218 is the best plan, by one program | a second program that says so, or a proof that the judge can check |
-| [Trains on the tracks of four yards](tests/metro-09-track-yard) | two solvers prove 130; prices alone prove 24 | a proof that anybody can check |
+| A short proof for [Mill Avenue at US 60](../tests/road-17-control-mill-us60) | 33,218 is the best plan, by one program | a second program that says so, or a proof that the judge can check |
+| [Trains on the tracks of four yards](../tests/metro-09-track-yard) | two solvers prove 130; prices alone prove 24 | a proof that anybody can check |
 | Files that are hard but not hopeless | a good open solver should need between a minute and two hours; the larger rail test does, most others do not | a test of yours, or a rule that makes one of ours real and hard |
 | From one light to four on Rural Road | not here yet | say how you would couple them |
 
 ## What happens with your review
 
-We answer every issue in public, and every change goes into [CHANGELOG.md](CHANGELOG.md) with the name of whoever asked for it, if you like. Your review also counts in [PEOPLE.md](PEOPLE.md). A result comes in as a [pull request](CONTRIBUTING.md) and is graded again by a program.
+We answer every issue in public, and every change goes into [CHANGELOG.md](../CHANGELOG.md) with the name of whoever asked for it, if you like. Your review also counts in [PEOPLE.md](PEOPLE.md). A result comes in as a [pull request](../CONTRIBUTING.md) and is graded again by a program.

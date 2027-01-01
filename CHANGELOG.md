@@ -7,6 +7,8 @@ From 19 to 99 tests.
 - **Eighty new tests**, made by program from open data: the gates of 16 more airlines at their airports (one day of flight records of the United States), a day of vehicles for 17 bus networks, 4 ferries and 3 railways, whole days for the crews of 6 railways and for the drivers of 18 metro, tram and bus networks, 14 more traffic lights of Tempe, and the freight cars of two more groups of railroads. They bring Japan, France, Poland, Finland, England, Italy, Canada and New Zealand into the set. The rules are those of version 0.7: there are 14 sets of rules in all.
 - **Only timetables with an open license.** Each source, its number in the Mobility Database and its license are in [LICENSE-DATA.md](LICENSE-DATA.md).
 - **The front page** begins with the goals, shows how a test is named by S2 squares, and one picture of all plans. The figure of the gaps now shows how high the lower bounds reach, with the linear program, general solvers and our best effort. The answer that comes with a test is called an *example answer*: it shows the form and is no method that anybody uses.
+- **`solvers/light_prices.cpp`**, a stronger lower bound for traffic lights: teams of up to three lane groups are solved exactly, and prices for every step and phase bring them to one plan. For Rural Road at Southern Avenue the lower bound rises from 27,148 to 41,058; the gap falls from 46.6% to 19.3%. Fourteen of the 17 lights are closed, among them three with eight phases.
+- **The long pages** are in the folder `docs` now, so the front page begins earlier.
 - **`solvers/crew_days.py`** has a last step: a general solver picks the plan from all days that were ever a column.
 - **`grade.py solver ... --keep`** keeps the proof and the words of the program, too. Reading large models is five times faster.
 
@@ -16,7 +18,7 @@ From 19 to 99 tests.
 Passenger railways, and how hard each problem is.
 
 - **Five new tests**: `metro-06-time-line`, a timetable for a crowded line, 76,501 riders and trains that leave people behind (best 1,239,075, two minimum cuts say that nothing is better); `rail-23-crew-boston`, whole days for the crews of a commuter railroad (98 crews, proven by prices of the trains); `freight-06-time-clovis`, `-waynoka` and `-bluefield`, trains on three real lines of the RAS 2026 network, with made-up timetables (best 375, 240 and 285 minutes of waiting; a search over whole train runs says that nothing is better).
-- **[LEVELS.md](LEVELS.md)**: four levels of difficulty, and the open data sets of others in every mode with what is known about each.
+- **[LEVELS.md](docs/LEVELS.md)**: four levels of difficulty, and the open data sets of others in every mode with what is known about each.
 - **Any railway in one line**: `grade.py crews FEED NAME` for the fewest crews, `grade.py week FEED` for the fewest train sets of a repeating week. Tried on Boston, Chicago, Philadelphia and Amtrak.
 - **`solvers/train_lines.py`**: the proof for trains on one line, for everybody to repeat. We repeated two of the three.
 - **`solvers/crowded_line.py`**, **`solvers/crew_days.py`**, and simple searches for all new tests in `solvers/heuristic.py`.
@@ -25,7 +27,7 @@ Passenger railways, and how hard each problem is.
 - **Two licenses**: CC BY 4.0 for text, tables and results, MIT for the programs.
 - **The name**: SchedulingNet. Version 0.2 was called AI Transportation Scheduling Benchmark. The address of this page has the new name since 1 January 2027; GitHub forwards the old one.
 - **Limits today**, on the front page.
-- **A new front page with pictures**: every test drawn from its tables and its best plan, a world map, the structure behind the tests, the gaps, modes and decisions. The long text is now in [GUIDE.md](GUIDE.md), the full table in [TESTS.md](TESTS.md). `index.html` is a web page where the trains of one line move.
+- **A new front page with pictures**: every test drawn from its tables and its best plan, a world map, the structure behind the tests, the gaps, modes and decisions. The long text is now in [GUIDE.md](docs/GUIDE.md), the full table in [TESTS.md](docs/TESTS.md). `index.html` is a web page where the trains of one line move.
 - **A passport for every test**, `results/passport.csv` and `tools/passport.py`: size, kinds of constraints, blocks, range of the numbers, linear gap, search nodes. After the example of MIPLIB 2017.
 
 Repaired:
@@ -46,8 +48,8 @@ What do the papers ask of a good plan, and do our tests ask it too? We went thro
 - **`grade.py late TEST answer.csv`**: how a plan of yards, buses, drivers or gates stands late trains, buses and planes.
 - **Forms**: paste a plan into an issue, and a program grades it and answers. Also for results that you ran again, for comments, papers, tests and faults of the judge.
 - **`grade.py again`**: your name and your value go into the file of a result that you ran again.
-- **[PAPERS.md](PAPERS.md)**: an open list of papers, what each asks, which test asks it too, and what is missing. `grade.py paper` adds one.
-- **[PEOPLE.md](PEOPLE.md)**: who did what, counted from the files.
+- **[PAPERS.md](docs/PAPERS.md)**: an open list of papers, what each asks, which test asks it too, and what is missing. `grade.py paper` adds one.
+- **[PEOPLE.md](docs/PEOPLE.md)**: who did what, counted from the files.
 
 Repaired:
 

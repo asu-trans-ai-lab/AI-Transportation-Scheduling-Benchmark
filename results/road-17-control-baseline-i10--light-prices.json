@@ -9,7 +9,7 @@
  "program": "light_prices.cpp",
  "program_version": "1",
  "code": "solvers/light_prices.cpp",
- "seconds": 0,
+ "seconds": 44,
  "threads": 2,
  "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
  "ended": "every plan covered",

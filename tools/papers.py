@@ -4,7 +4,7 @@
            asks="one sentence in your own words" read=abstract tests=metro-23-driver-network missing="what the test leaves out" added_by="Your name"
 
 A paper that is in the list already gets the new entries, so you can also fill in only one: `python grade.py paper DOI asks="..." read=whole added_by="..."`.
-`squares`, `tests` and `added_by` take several, with commas. The list is papers.json, the page PAPERS.md is written from it.
+`squares`, `tests` and `added_by` take several, with commas. The list is docs/papers.json, the page docs/PAPERS.md is written from it.
 """
 import json
 import re
@@ -13,7 +13,7 @@ import sys
 import address
 import core
 
-FILE = core.ROOT / "papers.json"
+FILE = core.ROOT / "docs" / "papers.json"
 READ = {"title": "only the title: who reads it?", "abstract": "abstract", "whole": "whole paper"}
 MUST = ("doi", "who", "year", "title", "journal", "squares", "read", "asks", "tests", "missing", "added_by")
 
@@ -96,7 +96,7 @@ How to read it: *Asks* is one sentence in our own words, never a quote. *Read* s
         if (now := (c[0], (int(c[1:]) - 1) // 4)) != here:
             here = now
             out.append(f"\n## {address.MODES[c[0]][0].upper() + address.MODES[c[0]][1:]}: {address.ASKS[now[1]]}\n\n| Paper | Squares | Asks | Here | Still missing | Read |\n| --- | --- | --- | --- | --- | --- |\n")
-        cells = (f"{link(p)}, {p['title']}, *{p['journal']}*", ", ".join(p["squares"]), p["asks"], ", ".join(f"[{t}](tests/{t})" for t in p["tests"]) or "no test yet", p["missing"] or "-", READ[p["read"]])
+        cells = (f"{link(p)}, {p['title']}, *{p['journal']}*", ", ".join(p["squares"]), p["asks"], ", ".join(f"[{t}](../tests/{t})" for t in p["tests"]) or "no test yet", p["missing"] or "-", READ[p["read"]])
         out.append("| " + " | ".join(x.replace("|", "\\|") for x in cells) + " |\n")
     empty = [f"{m}: {', '.join(a for q, a in enumerate(address.ASKS) if not any(c[0] == k and (int(c[1:]) - 1) // 4 == q for p in papers for c in p['squares']))}" for k, m in address.MODES.items()]
     out.append("\n## Questions without a paper in this list\n\n" + "".join(f"- {x}\n" for x in empty if not x.endswith(": ")) + "\nThere are papers on many of these. Nobody has added them yet.\n\nThis page is written from [papers.json](papers.json).\n")

@@ -159,13 +159,13 @@ def people(tests, rs):
     for p in papers.load():
         for x in p["added_by"]:
             did.setdefault(x, []).append(f"paper {p['doi']}")
-    for x in json.loads((ROOT / "reviews.json").read_text(encoding="utf-8"))["reviews"]:
+    for x in json.loads((ROOT / "docs" / "reviews.json").read_text(encoding="utf-8"))["reviews"]:
         did.setdefault(x["by"], []).append(f"review {x['what']}")
     n = lambda things, what: sum(x.startswith(what) for x in things)
     rows = [(k, n(v, "test "), n(v, "result "), n(v, "ran "), n(v, "review "), n(v, "paper ")) for k, v in sorted(did.items(), key=lambda kv: (-len(kv[1]), kv[0]))]
     return ("# Who made this\n\nEverybody who handed in a test, a result, a paper or a review, or who ran a result of somebody else again. The table is counted from the files, so nobody is forgotten and nobody is ranked by hand.\n\n"
             + grid(("Name", "Tests", "Results", "Ran again", "Reviews", "Papers added"), rows)
-            + "\nSo far this is one lab. Every other name on this page makes the benchmark more trustworthy: a value that a second person has found is worth more than one that only its author has seen. [How to take part](CONTRIBUTING.md).\n\nThe papers themselves, with their authors, are in [PAPERS.md](PAPERS.md).\n")
+            + "\nSo far this is one lab. Every other name on this page makes the benchmark more trustworthy: a value that a second person has found is worth more than one that only its author has seen. [How to take part](../CONTRIBUTING.md).\n\nThe papers themselves, with their authors, are in [PAPERS.md](PAPERS.md).\n")
 
 
 def map_of(tests):
@@ -225,7 +225,7 @@ def gallery(tests):
     cells = []
     for question, face, mine in families(tests):
         one = next(c for c in mine if c["name"] == face)
-        where = f"tests/{face}" if len(mine) == 1 else f"TESTS.md#{anchor(question)}"
+        where = f"tests/{face}" if len(mine) == 1 else f"docs/TESTS.md#{anchor(question)}"
         cells.append(f"""<td width="33%" valign="top"><a href="{where}"><img src="pictures/{face}.png" alt="{one['question']} {one['size']}"></a><br><a href="{where}"><b>{question}</b></a><br>{f'{len(mine)} tests' if len(mine) > 1 else '1 test'}<br><sub>{state(mine)}</sub></td>\n""")
     return "<table>\n" + "".join("<tr>\n" + "".join(cells[i:i + 3]) + "</tr>\n" for i in range(0, len(cells), 3)) + "</table>\n"
 
@@ -236,7 +236,7 @@ def long_table(tests):
     for question, _, mine in families(tests):
         out.append(f"\n## {question}\n\n{len(mine)} test{'s' * (len(mine) > 1)}, {state(mine)}. Counted: {mine[0]['value']}.\n\n" if mine[0].get("value") else f"\n## {question}\n\n")
         out.append(grid(("Number", "Test", "Place", "Size", "Example answer", "Best known", "Lower bound", "Status"),
-                        [(f"`{c['number']}`", f"[{c['name']}](tests/{c['name']})", c["place"], c["size"], num(c["simple"]), num(c["best"]), num(floor_of(c)), c["status"]) for c in mine]))
+                        [(f"`{c['number']}`", f"[{c['name']}](../tests/{c['name']})", c["place"], c["size"], num(c["simple"]), num(c["best"]), num(floor_of(c)), c["status"]) for c in mine]))
     return "".join(out)
 
 
@@ -270,13 +270,13 @@ def written():
     cat = catalog(tests, rs, low)
     out = {t.folder / "README.md": page(t) for t in tests.values()}
     out[ROOT / "catalog.json"] = dump(cat)
-    out[ROOT / "places.geojson"] = dump(map_of(tests))
+    out[ROOT / "docs" / "places.geojson"] = dump(map_of(tests))
     out[ROOT / "models" / f"{EXAMPLE}.gms"] = gams_source.text(tests[EXAMPLE])
-    out[ROOT / "map.svg"] = address.draw([t.about for t in tests.values()])
+    out[ROOT / "docs" / "map.svg"] = address.draw([t.about for t in tests.values()])
     out[ROOT / "results" / "README.md"] = table_of_results(tests, rs, low, cat)
     out[ROOT / "results" / "log.csv"] = log(tests, rs, low)
-    out[ROOT / "PAPERS.md"] = papers.page(papers.load())
-    out[ROOT / "PEOPLE.md"] = people(tests, rs)
+    out[ROOT / "docs" / "PAPERS.md"] = papers.page(papers.load())
+    out[ROOT / "docs" / "PEOPLE.md"] = people(tests, rs)
     front, begin, end = (ROOT / "README.md").read_text(encoding="utf-8"), "<!-- gallery: written by grade.py build -->\n", "<!-- end -->"
     if begin in front:
         a, rest = front.split(begin, 1)
@@ -290,9 +290,9 @@ def written():
         a, rest = front.split(begin, 1)
         front = a + begin + cities() + stop + rest.split(stop, 1)[1]
     out[ROOT / "README.md"] = front
-    front, begin = (ROOT / "TESTS.md").read_text(encoding="utf-8"), "<!-- tests: written by grade.py build -->\n"
+    front, begin = (ROOT / "docs" / "TESTS.md").read_text(encoding="utf-8"), "<!-- tests: written by grade.py build -->\n"
     if begin in front:
-        out[ROOT / "TESTS.md"] = front.split(begin, 1)[0] + begin + long_table(cat["tests"])
+        out[ROOT / "docs" / "TESTS.md"] = front.split(begin, 1)[0] + begin + long_table(cat["tests"])
     return out
 
 
@@ -451,11 +451,11 @@ def check():
     try:
         for text in papers.problems(papers.load()):
             bad.append(text)
-        for x in json.loads((ROOT / "reviews.json").read_text(encoding="utf-8"))["reviews"]:
+        for x in json.loads((ROOT / "docs" / "reviews.json").read_text(encoding="utf-8"))["reviews"]:
             if set(x) != {"by", "date", "what", "asked", "done"} or not x["by"].strip():
-                say("reviews.json", "every review needs by, date, what, asked and done")
+                say("docs/reviews.json", "every review needs by, date, what, asked and done")
     except (ValueError, KeyError, OSError) as e:
-        say("papers.json or reviews.json", e)
+        say("docs/papers.json or docs/reviews.json", e)
     for p in sorted((ROOT / "results").glob("*.json")):
         try:
             r = json.loads(p.read_text(encoding="utf-8"))

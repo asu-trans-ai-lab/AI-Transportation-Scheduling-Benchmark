@@ -4,7 +4,7 @@ Scheduling questions from real timetables, streets, railways and airports, and a
 
 ![Four best plans, drawn from the data here: trains on one line, crews and their day, a traffic light, freight cars through the yards](pictures/banner.png)
 
-**[Goals](#what-we-are-after)** · **[Names](#how-a-test-is-named)** · **[Tests](#the-tests)** · **[One structure](#one-structure-behind-them)** · **[Lower bounds](#how-high-do-the-lower-bounds-reach)** · **[World map](#where-the-data-are)** · **[Try it](#try-it-in-a-minute)** · **[Take part](#take-part)** · **[Guide](GUIDE.md)**
+**[Goals](#what-we-are-after)** · **[Names](#how-a-test-is-named)** · **[Tests](#the-tests)** · **[One structure](#one-structure-behind-them)** · **[Lower bounds](#how-high-do-the-lower-bounds-reach)** · **[World map](#where-the-data-are)** · **[Try it](#try-it-in-a-minute)** · **[Take part](#take-part)** · **[Guide](docs/GUIDE.md)**
 
 ## What we are after
 
@@ -54,9 +54,9 @@ One small picture for each test, drawn by a program from its tables and its best
 <!-- gallery: written by grade.py build -->
 <table>
 <tr>
-<td width="33%" valign="top"><a href="TESTS.md#which-train-waits-where-on-a-shared-track"><img src="pictures/freight-06-time-clovis.png" alt="Which train waits where, so that all trains together wait least? 32 trains, 25 blocks, 11 passing places"></a><br><a href="TESTS.md#which-train-waits-where-on-a-shared-track"><b>Which train waits where on a shared track?</b></a><br>3 tests<br><sub>3 closed</sub></td>
-<td width="33%" valign="top"><a href="TESTS.md#how-few-crews-run-the-trains-and-are-home-again"><img src="pictures/rail-23-crew-boston.png" alt="How few crews can run this day, if every crew is home again in time? 558 trains, 27 stations"></a><br><a href="TESTS.md#how-few-crews-run-the-trains-and-are-home-again"><b>How few crews run the trains and are home again?</b></a><br>7 tests<br><sub>5 closed, 2 open, gap 0.7% to 1.3%</sub></td>
-<td width="33%" valign="top"><a href="TESTS.md#how-few-train-sets-run-the-day"><img src="pictures/rail-15-vehicle-provence.png" alt="How few train sets can run this day? 661 trips, 38 terminals"></a><br><a href="TESTS.md#how-few-train-sets-run-the-day"><b>How few train sets run the day?</b></a><br>3 tests<br><sub>3 closed</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#which-train-waits-where-on-a-shared-track"><img src="pictures/freight-06-time-clovis.png" alt="Which train waits where, so that all trains together wait least? 32 trains, 25 blocks, 11 passing places"></a><br><a href="docs/TESTS.md#which-train-waits-where-on-a-shared-track"><b>Which train waits where on a shared track?</b></a><br>3 tests<br><sub>3 closed</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#how-few-crews-run-the-trains-and-are-home-again"><img src="pictures/rail-23-crew-boston.png" alt="How few crews can run this day, if every crew is home again in time? 558 trains, 27 stations"></a><br><a href="docs/TESTS.md#how-few-crews-run-the-trains-and-are-home-again"><b>How few crews run the trains and are home again?</b></a><br>7 tests<br><sub>5 closed, 2 open, gap 0.7% to 1.3%</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#how-few-train-sets-run-the-day"><img src="pictures/rail-15-vehicle-provence.png" alt="How few train sets can run this day? 661 trips, 38 terminals"></a><br><a href="docs/TESTS.md#how-few-train-sets-run-the-day"><b>How few train sets run the day?</b></a><br>3 tests<br><sub>3 closed</sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="tests/metro-05-time-station"><img src="pictures/metro-05-time-station.png" alt="Which train goes first into the tunnel? 259 trains"></a><br><a href="tests/metro-05-time-station"><b>Which train goes first into the tunnel?</b></a><br>1 test<br><sub>closed: plan and lower bound meet</sub></td>
@@ -70,23 +70,23 @@ One small picture for each test, drawn by a program from its tables and its best
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="tests/metro-23-driver-network"><img src="pictures/metro-23-driver-network.png" alt="How few drivers can run this day, if nobody works longer than ten hours? 645 runs"></a><br><a href="tests/metro-23-driver-network"><b>How few drivers, if nobody works longer than ten hours?</b></a><br>1 test<br><sub>closed: plan and lower bound meet</sub></td>
-<td width="33%" valign="top"><a href="TESTS.md#how-few-metro-and-tram-drivers-are-home-again-in-time"><img src="pictures/metro-23-driver-tokyo.png" alt="How few drivers can run this day, if every driver is home again in time? 1,892 trips, 13 stations"></a><br><a href="TESTS.md#how-few-metro-and-tram-drivers-are-home-again-in-time"><b>How few metro and tram drivers are home again in time?</b></a><br>11 tests<br><sub>5 closed, 6 open, gap 1.6% to 3.8%</sub></td>
-<td width="33%" valign="top"><a href="TESTS.md#how-few-bus-drivers-are-home-again-in-time"><img src="pictures/bus-23-driver-amiens.png" alt="How few drivers can run this day, if every driver is home again in time? 1,421 trips, 47 stations"></a><br><a href="TESTS.md#how-few-bus-drivers-are-home-again-in-time"><b>How few bus drivers are home again in time?</b></a><br>7 tests<br><sub>3 closed, 4 open, gap 0.7% to 1.8%</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#how-few-metro-and-tram-drivers-are-home-again-in-time"><img src="pictures/metro-23-driver-tokyo.png" alt="How few drivers can run this day, if every driver is home again in time? 1,892 trips, 13 stations"></a><br><a href="docs/TESTS.md#how-few-metro-and-tram-drivers-are-home-again-in-time"><b>How few metro and tram drivers are home again in time?</b></a><br>11 tests<br><sub>5 closed, 6 open, gap 1.6% to 3.8%</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#how-few-bus-drivers-are-home-again-in-time"><img src="pictures/bus-23-driver-amiens.png" alt="How few drivers can run this day, if every driver is home again in time? 1,421 trips, 47 stations"></a><br><a href="docs/TESTS.md#how-few-bus-drivers-are-home-again-in-time"><b>How few bus drivers are home again in time?</b></a><br>7 tests<br><sub>3 closed, 4 open, gap 0.7% to 1.8%</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="TESTS.md#how-few-buses-run-the-day"><img src="pictures/bus-15-vehicle-phoenix.png" alt="How few buses can run this day? 7,440 trips, 229 terminals"></a><br><a href="TESTS.md#how-few-buses-run-the-day"><b>How few buses run the day?</b></a><br>18 tests<br><sub>18 closed</sub></td>
-<td width="33%" valign="top"><a href="TESTS.md#how-few-ships-run-the-day"><img src="pictures/ferry-15-vehicle-san-francisco.png" alt="How few ships can run this day? 208 trips, 11 terminals"></a><br><a href="TESTS.md#how-few-ships-run-the-day"><b>How few ships run the day?</b></a><br>4 tests<br><sub>4 closed</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#how-few-buses-run-the-day"><img src="pictures/bus-15-vehicle-phoenix.png" alt="How few buses can run this day? 7,440 trips, 229 terminals"></a><br><a href="docs/TESTS.md#how-few-buses-run-the-day"><b>How few buses run the day?</b></a><br>18 tests<br><sub>18 closed</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#how-few-ships-run-the-day"><img src="pictures/ferry-15-vehicle-san-francisco.png" alt="How few ships can run this day? 208 trips, 11 terminals"></a><br><a href="docs/TESTS.md#how-few-ships-run-the-day"><b>How few ships run the day?</b></a><br>4 tests<br><sub>4 closed</sub></td>
 <td width="33%" valign="top"><a href="tests/metro-13-vehicle-station"><img src="pictures/metro-13-vehicle-station.png" alt="Which van picks up which rider? 3 trains, 108 riders"></a><br><a href="tests/metro-13-vehicle-station"><b>Which van picks up which rider?</b></a><br>1 test<br><sub>closed: plan and lower bound meet</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="TESTS.md#how-few-gates-for-one-airline-and-one-day"><img src="pictures/airport-gates-atlanta.png" alt="How few gates for 1 airline and 1 day? 1301 flights, 798 stays at a gate"></a><br><a href="TESTS.md#how-few-gates-for-one-airline-and-one-day"><b>How few gates for one airline and one day?</b></a><br>17 tests<br><sub>17 closed</sub></td>
-<td width="33%" valign="top"><a href="TESTS.md#which-light-is-green-and-for-how-long"><img src="pictures/road-17-control-rural-southern.png" alt="Which light is green, and for how long? 8 phases, 1,344 cars in 15 minutes"></a><br><a href="TESTS.md#which-light-is-green-and-for-how-long"><b>Which light is green, and for how long?</b></a><br>17 tests<br><sub>13 closed, 1 open, gap 46.6%, 3 without a bound</sub></td>
-<td width="33%" valign="top"><a href="TESTS.md#which-freight-cars-travel-together"><img src="pictures/freight-03-blocks-ras2026-large.png" alt="Which blocks of cars does each yard build? 233 groups, 174,658 cars, 41 yards"></a><br><a href="TESTS.md#which-freight-cars-travel-together"><b>Which freight cars travel together?</b></a><br>4 tests<br><sub>3 closed, 1 without a bound</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#how-few-gates-for-one-airline-and-one-day"><img src="pictures/airport-gates-atlanta.png" alt="How few gates for 1 airline and 1 day? 1,301 flights, 798 stays at a gate"></a><br><a href="docs/TESTS.md#how-few-gates-for-one-airline-and-one-day"><b>How few gates for one airline and one day?</b></a><br>17 tests<br><sub>17 closed</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#which-light-is-green-and-for-how-long"><img src="pictures/road-17-control-rural-southern.png" alt="Which light is green, and for how long? 8 phases, 1,344 cars in 15 minutes"></a><br><a href="docs/TESTS.md#which-light-is-green-and-for-how-long"><b>Which light is green, and for how long?</b></a><br>17 tests<br><sub>14 closed, 3 open, gap 19.3% to 30.0%</sub></td>
+<td width="33%" valign="top"><a href="docs/TESTS.md#which-freight-cars-travel-together"><img src="pictures/freight-03-blocks-ras2026-large.png" alt="Which blocks of cars does each yard build? 233 groups, 174,658 cars, 41 yards"></a><br><a href="docs/TESTS.md#which-freight-cars-travel-together"><b>Which freight cars travel together?</b></a><br>4 tests<br><sub>3 closed, 1 open, gap 3.1%</sub></td>
 </tr>
 </table>
 <!-- end -->
 
-*Closed* means that the plan and the lower bound meet, so nobody can find a better plan. All 99 with their numbers: [TESTS.md](TESTS.md). To look around, with a search by place: the [web page](index.html) in this folder.
+*Closed* means that the plan and the lower bound meet, so nobody can find a better plan. All 99 with their numbers: [TESTS.md](docs/TESTS.md). To look around, with a search by place: the [web page](index.html) in this folder.
 
 ## One structure behind them
 
@@ -104,7 +104,7 @@ The other tests are built in the same way: many pieces that are easy alone, and 
 | [buses](tests/bus-15-vehicle-phoenix), [drivers](tests/metro-23-driver-network), [crews](tests/rail-23-crew-boston) | a day from start to end | the trips that have to be run | a trip |
 | [freight cars](tests/freight-03-blocks-ras2026-large) | a way through the yards | enough cars for a block, tracks in a yard | a block, a track |
 | [vans](tests/metro-13-vehicle-station) | one round trip | the riders | a rider |
-| [traffic light](tests/road-17-control-rural-southern) | a walk through phases and time | the queues, which stay from one green to the next | a second of green |
+| [traffic light](tests/road-17-control-rural-southern) | the best plan for three lanes | the light, which shows one phase at a time | a second of green |
 
 This is also the question for a language model or a neural network: does it see the structure, or only the numbers? A plan or a set of prices may come from any method. The judge treats them alike. [learning](learning) has a small network that sets the prices of the tunnel in 2 milliseconds: on 50 new days its plans are 0.17% above the best value and its lower bounds 0.14% below.
 
@@ -114,13 +114,17 @@ This is also the question for a language model or a neural network: does it see 
 
 A plan is a claim: "this is possible". A lower bound is the other half: "nothing better than this is possible". Papers often give only the first. The picture shows the second, one mark for each test and level of effort: the linear program, where every solver starts; general solvers after one minute; and the best that we could do with programs made for the structure.
 
-**Gap** = (best plan − best lower bound) / best plan. It needs no perfect solution: it says how far the plan can be from the best possible value at most. For the traffic lights the linear program reaches only 3% of the value, so nearly all the work is in the bound. One light with eight phases is still open: 46.6%.
+**Gap** = (best plan − best lower bound) / best plan. It needs no perfect solution: it says how far the plan can be from the best possible value at most. Three things can be seen in the picture:
+
+- **About half of the tests are easy.** For gates, buses, ferries and train sets the linear program alone gives the best value. They are there for first attempts, for students and for language models.
+- **Crews and drivers are nearly closed.** Whole days as columns leave one to four people between the plan and the lower bound in 12 of 26 networks.
+- **The widest gaps are at the traffic lights.** There the linear program reaches only 3% of the value. If the lanes are split into small teams, and prices for every second of green bring the teams to one plan, the bound rises: for [Rural Road at Southern Avenue](tests/road-17-control-rural-southern) from 27,148 to 41,058 seconds, where the best plan costs 50,866 ([how it works](solvers/light_prices.cpp)). Fourteen of the 17 lights are closed; the other three have gaps of 19% to 30%.
 
 On the side of the plans: eighteen of the tests, ten open programs, one minute each:
 
 ![Eighteen tests, ten open programs, one minute each: who closes a test, who finds a plan, who finds none](results/open_programs.png)
 
-More: [all runs](results/OPEN_PROGRAMS.md), [four levels of difficulty](LEVELS.md), and a [passport](results/passport.csv) for every test after the example of [MIPLIB 2017](https://doi.org/10.1007/s12532-020-00194-3): size, kinds of constraints, blocks, range of the numbers.
+More: [all runs](results/OPEN_PROGRAMS.md), [four levels of difficulty](docs/LEVELS.md), and a [passport](results/passport.csv) for every test after the example of [MIPLIB 2017](https://doi.org/10.1007/s12532-020-00194-3): size, kinds of constraints, blocks, range of the numbers.
 
 ## Where the data are
 
@@ -133,16 +137,21 @@ python grade.py city my_feed.zip my-city
 ```
 
 <!-- cities: written by grade.py build -->
-We have done it for 64 timetables in 16 places, 139,168 trips in all. Each time the question is: how few vehicles can run this day? Each time the program finds the fewest and proves it. The largest bus timetable of each place:
+We have done it for 69 timetables in 21 places, 189,011 trips in all. Each time the question is: how few vehicles can run this day? Each time the program finds the fewest and proves it. The largest bus timetable of each place:
 
 | Place | Operator | Day | Trips | Without empty runs | Fewest buses, proven |
 | --- | --- | --- | --- | --- | --- |
 | Tokyo | Toei | 2027-01-13 | 15,043 | 1,043 | **878** |
+| Auckland | Auckland Transport | 2027-01-13 | 14,560 | 1,605 | **911** |
 | Barcelona | AMB | 2027-01-13 | 12,637 | 1,959 | **608** |
 | Seattle | King County Metro | 2023-12-06 | 11,218 | 1,455 | **700** |
+| Zagreb | ZET | 2027-01-13 | 9,724 | 292 | **251** |
 | Toulouse | Tisséo | 2027-01-13 | 9,360 | 618 | **515** |
 | Vilnius | Vilnius Transport | 2027-01-13 | 9,027 | 516 | **392** |
+| Sofia | Sofia Traffic | 2027-01-13 | 8,905 | 449 | **398** |
+| Adelaide | Adelaide Metro | 2027-01-13 | 8,595 | 1,287 | **721** |
 | Atlanta | MARTA | 2021-10-13 | 8,216 | 423 | **372** |
+| Denver | RTD | 2027-01-13 | 8,059 | 797 | **528** |
 | San Francisco Bay Area | SFMTA | 2024-01-17 | 8,006 | 533 | **422** |
 | Tallinn | TLT | 2027-01-13 | 7,535 | 545 | **372** |
 | Nantes | Naolib | 2027-01-13 | 7,269 | 501 | **416** |
@@ -162,7 +171,7 @@ The rules are simple: a bus may change lines and drive empty between terminals, 
 
 ![Table of modes and decisions: tests here, open data of others, and open squares](pictures/grid.png)
 
-Dark squares have a test here, light ones have open data of others, and we link to them instead of copying: [LEVELS.md](LEVELS.md). An empty square is an invitation.
+Dark squares have a test here, light ones have open data of others, and we link to them instead of copying: [LEVELS.md](docs/LEVELS.md). An empty square is an invitation.
 
 Which of these questions do researchers ask, and how do they solve them? [TransMAP](http://47.82.152.206/TransMAP/scheduling-network) is a map of transportation research that shows it paper by paper. We use it to find questions that are asked often and still have no test.
 
@@ -186,10 +195,10 @@ Without installing anything: [open the notebook in Colab](https://colab.research
 | **Hand in a plan** | [paste it into a form](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=1-plan.yml); a program grades it and answers |
 | **Hand in a lower bound** | prices, or a proof by cases; the judge works out what they prove |
 | **Test a language model or an agent** | give it the folder of one test and nothing else from here, then grade the table that comes back |
-| **Bring your city or your railway** | `grade.py city`, `grade.py crews`, `grade.py week`: [GUIDE.md](GUIDE.md#start-here) |
+| **Bring your city or your railway** | `grade.py city`, `grade.py crews`, `grade.py week`: [GUIDE.md](docs/GUIDE.md#start-here) |
 | **Say what is wrong** | [one remark is enough](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml) |
 
-Who did what is in [PEOPLE.md](PEOPLE.md), the papers behind each question are in [PAPERS.md](PAPERS.md), [TransMAP](http://47.82.152.206/TransMAP/scheduling-network) maps the research around them, and [NEIGHBORS.md](NEIGHBORS.md) leads to other collections such as [Hans Mittelmann's benchmarks](https://plato.asu.edu/bench.html), from which we learn.
+Who did what is in [PEOPLE.md](docs/PEOPLE.md), the papers behind each question are in [PAPERS.md](docs/PAPERS.md), [TransMAP](http://47.82.152.206/TransMAP/scheduling-network) maps the research around them, and [NEIGHBORS.md](docs/NEIGHBORS.md) leads to other collections such as [Hans Mittelmann's benchmarks](https://plato.asu.edu/bench.html), from which we learn.
 
 ## Limits today
 
@@ -197,10 +206,10 @@ Who did what is in [PEOPLE.md](PEOPLE.md), the papers behind each question are i
 - Every kind of question has the same rules everywhere. Real rules of work, depots and gates differ from place to place.
 - On the three freight lines the trains and their times are made up, and cars reach the traffic lights evenly. Every page says what is real.
 - Most tests know the whole day in advance. A dispatcher does not, and knows more rules than we wrote.
-- For some tests anybody can check the proof, for others one or two programs say that the plan is the best.
+- For 61 tests anybody can check the proof of the lower bound with the judge. For the traffic lights and some others it is the word of one or two programs.
 - One lab keeps it. Nobody outside has repeated all results yet.
 
-This is an intermediate version. [REVIEW.md](REVIEW.md) says what we ask of readers.
+This is an intermediate version. [REVIEW.md](docs/REVIEW.md) says what we ask of readers.
 
 ## Cite and reuse
 

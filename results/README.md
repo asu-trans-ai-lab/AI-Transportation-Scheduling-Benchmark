@@ -59,7 +59,7 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | [freight-03-blocks-east](../tests/freight-03-blocks-east) | 47,292,702 | 4,793,715.8 | highs | 3,886,687.7 | 4,793,715.8 | solved, 1 program says so |
 | [freight-03-blocks-ras2026](../tests/freight-03-blocks-ras2026) | 52,852,181.6 | 7,691,879 | highs, scip | 4,713,019.8 | 7,691,879 | solved, 2 programs say so |
 | [freight-03-blocks-ras2026-large](../tests/freight-03-blocks-ras2026-large) | 265,452,895.1 | 20,023,671 | highs, scip | 17,782,686.4 | 20,023,671 | solved, 2 programs say so |
-| [freight-03-blocks-west](../tests/freight-03-blocks-west) | 683,013,966.8 | - |  | - | - | waits for answers |
+| [freight-03-blocks-west](../tests/freight-03-blocks-west) | 683,013,966.8 | 22,351,330 | highs | 19,052,130.5 | 21,667,485.318049 | open |
 | [freight-06-time-bluefield](../tests/freight-06-time-bluefield) | 428 | 285 | train_tree.py | - | 285 | solved, 1 program says so |
 | [freight-06-time-clovis](../tests/freight-06-time-clovis) | 761 | 375 | train_tree.py | - | 375 | solved, 1 program says so |
 | [freight-06-time-waynoka](../tests/freight-06-time-waynoka) | 846 | 240 | train_tree.py | - | 240 | solved, 1 program says so |
@@ -87,7 +87,7 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | [road-17-control-baseline-i10](../tests/road-17-control-baseline-i10) | 31,668 | 17,682 | light_prices.cpp, phase_time_walk.cpp | - | 17,682 | solved, 2 programs say so |
 | [road-17-control-broadway-52nd](../tests/road-17-control-broadway-52nd) | 26,748 | 19,322 | phase_time_walk.cpp | - | 19,322 | solved, 1 program says so |
 | [road-17-control-broadway-frontage](../tests/road-17-control-broadway-frontage) | 18,494 | 12,554 | phase_time_walk.cpp | - | 12,554 | solved, 1 program says so |
-| [road-17-control-broadway-rural](../tests/road-17-control-broadway-rural) | 61,806 | - |  | - | - | waits for answers |
+| [road-17-control-broadway-rural](../tests/road-17-control-broadway-rural) | 61,806 | 48,126 | light_prices.cpp | - | 33,706 | open |
 | [road-17-control-curry-mcclintock](../tests/road-17-control-curry-mcclintock) | 7,926 | 4,892 | light_prices.cpp, phase_time_walk.cpp | - | 4,892 | solved, 2 programs say so |
 | [road-17-control-elliot-price](../tests/road-17-control-elliot-price) | 14,722 | 12,350 | phase_time_walk.cpp | - | 12,350 | solved, 1 program says so |
 | [road-17-control-mcclintock-us60](../tests/road-17-control-mcclintock-us60) | 15,504 | 13,498 | light_prices.cpp, phase_time_walk.cpp | - | 13,498 | solved, 2 programs say so |
@@ -96,10 +96,10 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | [road-17-control-mill-us60](../tests/road-17-control-mill-us60) | 44,802 | 33,218 | phase_time_walk.cpp | 881.275555 | 33,218 | solved, 1 program says so |
 | [road-17-control-priest-202](../tests/road-17-control-priest-202) | 21,706 | 12,028 | phase_time_walk.cpp | - | 12,028 | solved, 1 program says so |
 | [road-17-control-priest-alameda](../tests/road-17-control-priest-alameda) | 7,498 | 4,916 | light_prices.cpp, phase_time_walk.cpp | - | 4,916 | solved, 1 program says so |
-| [road-17-control-rural-southern](../tests/road-17-control-rural-southern) | 62,286 | 50,866 | phase_time_walk.cpp | - | 27,148 | open |
-| [road-17-control-rural-university](../tests/road-17-control-rural-university) | 27,338 | - |  | - | - | waits for answers |
+| [road-17-control-rural-southern](../tests/road-17-control-rural-southern) | 62,286 | 50,866 | phase_time_walk.cpp | - | 41,058 | open |
+| [road-17-control-rural-university](../tests/road-17-control-rural-university) | 27,338 | 21,284 | light_prices.cpp | - | 21,284 | solved, 1 program says so |
 | [road-17-control-rural-us60](../tests/road-17-control-rural-us60) | 6,960 | 5,870 | phase_time_walk.py | 5,870 | 5,870 | solved, anybody can check it |
-| [road-17-control-scottsdale-202](../tests/road-17-control-scottsdale-202) | 112,818 | - |  | - | - | waits for answers |
+| [road-17-control-scottsdale-202](../tests/road-17-control-scottsdale-202) | 112,818 | 70,804 | light_prices.cpp | - | 50,126 | open |
 | [tram-23-driver-angers](../tests/tram-23-driver-angers) | 88 | 63 | crew_days.py | 62 | 62 | open |
 | [tram-23-driver-besancon](../tests/tram-23-driver-besancon) | 47 | 42 | crew_days.py | 42 | 42 | solved, anybody can check it |
 | [tram-23-driver-brest](../tests/tram-23-driver-brest) | 49 | 43 | crew_days.py | 42 | 42 | open |
@@ -506,6 +506,14 @@ Dollars above the car-miles that nobody can avoid: extra miles, sorting, blocks,
 | [highs 1.16.1](freight-03-blocks-ras2026-large--highs.json) | solver | 20,023,671 | 0.00% | 17,782,686.4 | 153.5 | 1 | optimal | 2026-12-31 | Transportation+AI Lab, Arizona State University |
 | [scip 10.01](freight-03-blocks-ras2026-large--scip.json) | solver | 20,023,671 | 0.00% | - | 181.5 | 1 | optimal | 2026-12-31 | Transportation+AI Lab, Arizona State University |
 
+## freight-03-blocks-west
+
+Dollars above the car-miles that nobody can avoid: extra miles, sorting, blocks, and cars that stay behind.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [highs 1.16.1](freight-03-blocks-west--highs.json) | solver | 22,351,330 | 0.00% | 19,052,130.5 | 2700.8 | 1 | time limit reached | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
 ## freight-06-time-bluefield
 
 Minutes that all trains wait.
@@ -705,7 +713,7 @@ Seconds that all cars wait at the stop lines.
 
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [light_prices.cpp 1](road-17-control-apache-rural--light-prices.json) | exact method | 9,978 | 0.00% | - | 0 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-apache-rural--light-prices.json) | exact method | 9,978 | 0.00% | - | 6 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-baseline-i10
 
@@ -713,7 +721,7 @@ Seconds that all cars wait at the stop lines.
 
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [light_prices.cpp 1](road-17-control-baseline-i10--light-prices.json) | exact method | 17,682 | 0.00% | - | 0 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-baseline-i10--light-prices.json) | exact method | 17,682 | 0.00% | - | 44 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [phase_time_walk.cpp 1](road-17-control-baseline-i10--phase-time-walk.json) | exact method | 17,682 | 0.00% | - | 54 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-broadway-52nd
@@ -732,13 +740,22 @@ Seconds that all cars wait at the stop lines.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [phase_time_walk.cpp 1](road-17-control-broadway-frontage--phase-time-walk.json) | exact method | 12,554 | 0.00% | - | 58 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
+## road-17-control-broadway-rural
+
+Seconds that all cars wait at the stop lines.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [light_prices.cpp 0](road-17-control-broadway-rural--light-prices-first.json) | heuristic | 48,126 | 0.00% | - | 22 | 2 | walk finished, not every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-broadway-rural--light-prices.json) | heuristic | 48,284 | 0.33% | - | 1295 | 2 | time limit of the prices; the last walk kept 4,000 plans a node | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
 ## road-17-control-curry-mcclintock
 
 Seconds that all cars wait at the stop lines.
 
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [light_prices.cpp 1](road-17-control-curry-mcclintock--light-prices.json) | exact method | 4,892 | 0.00% | - | 0 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-curry-mcclintock--light-prices.json) | exact method | 4,892 | 0.00% | - | 3 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [phase_time_walk.cpp 1](road-17-control-curry-mcclintock--phase-time-walk.json) | exact method | 4,892 | 0.00% | - | 18 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-elliot-price
@@ -755,7 +772,7 @@ Seconds that all cars wait at the stop lines.
 
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [light_prices.cpp 1](road-17-control-mcclintock-us60--light-prices.json) | exact method | 13,498 | 0.00% | - | 0 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-mcclintock-us60--light-prices.json) | exact method | 13,498 | 0.00% | - | 4 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [phase_time_walk.cpp 1](road-17-control-mcclintock-us60--phase-time-walk.json) | exact method | 13,498 | 0.00% | - | 54 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-mill-5th
@@ -764,7 +781,7 @@ Seconds that all cars wait at the stop lines.
 
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [light_prices.cpp 1](road-17-control-mill-5th--light-prices.json) | exact method | 3,480 | 0.00% | - | 0 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-mill-5th--light-prices.json) | exact method | 3,480 | 0.00% | - | 4 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [phase_time_walk.cpp 1](road-17-control-mill-5th--phase-time-walk.json) | heuristic | 3,480 | 0.00% | - | 34 | 2 | walk finished, not every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-mill-university
@@ -773,7 +790,7 @@ Seconds that all cars wait at the stop lines.
 
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [light_prices.cpp 1](road-17-control-mill-university--light-prices.json) | exact method | 13,078 | 0.00% | - | 0 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-mill-university--light-prices.json) | exact method | 13,078 | 0.00% | - | 55 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-mill-us60
 
@@ -799,7 +816,7 @@ Seconds that all cars wait at the stop lines.
 
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [light_prices.cpp 1](road-17-control-priest-alameda--light-prices.json) | exact method | 4,916 | 0.00% | - | 0 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-priest-alameda--light-prices.json) | exact method | 4,916 | 0.00% | - | 5 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [phase_time_walk.cpp 1](road-17-control-priest-alameda--phase-time-walk.json) | heuristic | 4,916 | 0.00% | - | 25 | 2 | walk finished, not every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-rural-southern
@@ -809,7 +826,16 @@ Seconds that all cars wait at the stop lines.
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [phase_time_walk.cpp 1](road-17-control-rural-southern--phase-time-walk.json) | heuristic | 50,866 | 0.00% | - | 502 | 2 | walk finished, not every plan covered | 2026-12-31 | Transportation+AI Lab, Arizona State University |
+| [light_prices.cpp 1](road-17-control-rural-southern--light-prices.json) | heuristic | 51,546 | 1.34% | - | 1295 | 2 | time limit of the prices; the last walk kept 4,000 plans a node | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [heuristic.py 1](road-17-control-rural-southern--example-heuristic.json) | heuristic | 58,112 | 14.25% | - | 60 | 1 | time limit | 2026-12-31 | Transportation+AI Lab, Arizona State University |
+
+## road-17-control-rural-university
+
+Seconds that all cars wait at the stop lines.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [light_prices.cpp 1](road-17-control-rural-university--light-prices.json) | exact method | 21,284 | 0.00% | - | 99 | 2 | every plan covered | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## road-17-control-rural-us60
 
@@ -820,6 +846,14 @@ Seconds that all cars wait at the stop lines.
 | [phase_time_walk.py 1](road-17-control-rural-us60--phase-time-walk.json) | exact method | 5,870 | 0.00% | 5,870 | 1.3 | 1 | every plan covered | 2026-12-31 | Transportation+AI Lab, Arizona State University |
 | [heuristic.py 1](road-17-control-rural-us60--example-heuristic.json) | heuristic | 5,910 | 0.68% | - | 60 | 1 | time limit | 2026-12-31 | Transportation+AI Lab, Arizona State University |
 | [highs 1.16.1](road-17-control-rural-us60--highs.json) | solver | 5,914 | 0.75% | 138.999999 | 300.1 | 2 | time limit reached | 2026-12-31 | Transportation+AI Lab, Arizona State University |
+
+## road-17-control-scottsdale-202
+
+Seconds that all cars wait at the stop lines.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [light_prices.cpp 1](road-17-control-scottsdale-202--light-prices.json) | heuristic | 70,804 | 0.00% | - | 1295 | 2 | time limit of the prices; the last walk kept 4,000 plans a node | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## tram-23-driver-angers
 

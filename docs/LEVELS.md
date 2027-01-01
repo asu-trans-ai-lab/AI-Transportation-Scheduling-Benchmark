@@ -4,9 +4,9 @@ A problem is not hard because it looks hard. It is hard if something is left bet
 
 | Level | What it means | Here | From others |
 | --- | --- | --- | --- |
-| **1. Door** | an open solver finds the best plan and proves it within a minute | gates, buses, tunnel, yard tracks, vans, holding trains, drivers at one station | the small cases of most libraries |
-| **2. Workbench** | the right form of the model closes it within minutes | [a crowded line](tests/metro-06-time-line), [train crews](tests/rail-23-crew-boston), [whole days of drivers](tests/metro-23-driver-network), [blocks of freight cars](tests/freight-03-blocks-ras2026-large), [trains on three real lines](tests/freight-06-time-clovis) (11 to 70 minutes), two of the three lights | Solomon's routes with 100 customers; most cases of DISPLIB |
-| **3. Frontier** | plans and lower bounds exist, a gap stays | [the light with eight phases](tests/road-17-control-rural-southern): 46.6% | repeating timetables of PESPlib: 32% to 50%; dispatching on the RAS 2012 network: 33.9% with 40 trains |
+| **1. Door** | an open solver finds the best plan and proves it within a minute | about half of the 99: all gates, buses, ferries and train sets, where the linear program alone gives the best value, and the tunnel, yard tracks, vans, holding trains, drivers at one station | the small cases of most libraries |
+| **2. Workbench** | the right form of the model closes it within minutes | [a crowded line](../tests/metro-06-time-line), [train crews](../tests/rail-23-crew-boston), [whole days of drivers](../tests/metro-23-driver-network), [blocks of freight cars](../tests/freight-03-blocks-ras2026-large), [trains on three real lines](../tests/freight-06-time-clovis) (11 to 70 minutes), crews and drivers of 14 networks, most of the 17 lights | Solomon's routes with 100 customers; most cases of DISPLIB |
+| **3. Frontier** | plans and lower bounds exist, a gap stays | three lights with more cars than the crossing can take for some time: [Rural at Southern](../tests/road-17-control-rural-southern) 19.3%, [Scottsdale at Loop 202](../tests/road-17-control-scottsdale-202) 29.2%, [Broadway at Rural](../tests/road-17-control-broadway-rural) 30.0%; crews and drivers of 12 networks, 0.7% to 3.8%; [the freight cars of the West](../tests/freight-03-blocks-west), 3.1% | repeating timetables of PESPlib: 32% to 50%; dispatching on the RAS 2012 network: 33.9% with 40 trains |
 | **4. Integrated** | several decisions at once, often without any lower bound | none yet | ROADEF 2014, everything that happens to trains in a terminal; TimPassLib, a timetable together with the routes of its riders |
 
 Two decisions that meet make a problem hard: a timetable and its crews, a light and its queue. The mode does not: trains, buses, aircraft and trucks close alike when one decision is made at a time.
@@ -46,7 +46,7 @@ python grade.py week my_feed.zip                              # how few train se
 
 | Railway, one Wednesday in January 2027 | Trains | Simple plan | Best plan | Lower bound |
 | --- | --- | --- | --- | --- |
-| Boston, commuter rail: [the test](tests/rail-23-crew-boston) | 558 | 129 | 98 | 98 |
+| Boston, commuter rail: [the test](../tests/rail-23-crew-boston) | 558 | 129 | 98 | 98 |
 | Chicago, Metra | 655 | 210 | 157 | 157 |
 | Philadelphia, SEPTA regional rail | 632 | 151 | 108 | 107 |
 | Amtrak, trains of up to five hours | 159 | 88 | 86 | 86 |

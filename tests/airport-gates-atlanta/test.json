@@ -25,7 +25,7 @@
  ],
  "form": "intervals",
  "judge": "gates",
- "size": "1301 flights, 798 stays at a gate",
+ "size": "1,301 flights, 798 stays at a gate",
  "rules": [
   "Every row of `stay.csv` takes 1 gate. A stay with both flights holds the gate from landing to departure.",
   "A stay with only a landing holds the gate for `minutes_at_gate_after_landing`; then the plane is towed away. A stay with only a departure holds it for `minutes_at_gate_before_departure`.",

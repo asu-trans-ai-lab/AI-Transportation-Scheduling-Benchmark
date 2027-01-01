@@ -4,8 +4,8 @@ Everybody who handed in a test, a result, a paper or a review, or who ran a resu
 
 | Name | Tests | Results | Ran again | Reviews | Papers added |
 | --- | --- | --- | --- | --- | --- |
-| Transportation+AI Lab, Arizona State University | 99 | 125 | 0 | 0 | 70 |
+| Transportation+AI Lab, Arizona State University | 99 | 131 | 0 | 0 | 70 |
 
-So far this is one lab. Every other name on this page makes the benchmark more trustworthy: a value that a second person has found is worth more than one that only its author has seen. [How to take part](CONTRIBUTING.md).
+So far this is one lab. Every other name on this page makes the benchmark more trustworthy: a value that a second person has found is worth more than one that only its author has seen. [How to take part](../CONTRIBUTING.md).
 
 The papers themselves, with their authors, are in [PAPERS.md](PAPERS.md).

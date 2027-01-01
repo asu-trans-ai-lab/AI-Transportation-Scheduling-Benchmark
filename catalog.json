@@ -26,7 +26,7 @@
    ],
    "form": "intervals",
    "judge": "gates",
-   "size": "1301 flights, 798 stays at a gate",
+   "size": "1,301 flights, 798 stays at a gate",
    "folder": "tests/airport-gates-atlanta",
    "description": "tests/airport-gates-atlanta/test.json",
    "value": "1000 for a gate, 1 for a minute moved",
@@ -16402,11 +16402,13 @@
    "description": "tests/freight-03-blocks-west/test.json",
    "value": "dollars above the car-miles that nobody can avoid: extra miles, sorting, blocks, and cars that stay behind",
    "simple": 683013966.8,
-   "best": null,
-   "by": [],
-   "lower_bound_checked": null,
-   "lower_bound_reported": null,
-   "status": "waits for answers",
+   "best": 22351330,
+   "by": [
+    "highs"
+   ],
+   "lower_bound_checked": 19052130.5,
+   "lower_bound_reported": 21667485.318049,
+   "status": "open",
    "papers": [
     "10.1287/opre.48.4.603.12416",
     "10.1287/inte.1070.0295"
@@ -19737,11 +19739,13 @@
    "description": "tests/road-17-control-broadway-rural/test.json",
    "value": "seconds that all cars wait at the stop lines",
    "simple": 61806,
-   "best": null,
-   "by": [],
+   "best": 48126,
+   "by": [
+    "light_prices.cpp"
+   ],
    "lower_bound_checked": null,
-   "lower_bound_reported": null,
-   "status": "waits for answers",
+   "lower_bound_reported": 33706,
+   "status": "open",
    "papers": [
     "10.1016/j.trb.2015.08.011",
     "10.1287/trsc.31.1.5",
@@ -20266,7 +20270,7 @@
     "phase_time_walk.cpp"
    ],
    "lower_bound_checked": null,
-   "lower_bound_reported": 27148,
+   "lower_bound_reported": 41058,
    "status": "open",
    "papers": [
     "10.1016/j.trb.2015.08.011",
@@ -20319,11 +20323,13 @@
    "description": "tests/road-17-control-rural-university/test.json",
    "value": "seconds that all cars wait at the stop lines",
    "simple": 27338,
-   "best": null,
-   "by": [],
+   "best": 21284,
+   "by": [
+    "light_prices.cpp"
+   ],
    "lower_bound_checked": null,
-   "lower_bound_reported": null,
-   "status": "waits for answers",
+   "lower_bound_reported": 21284,
+   "status": "solved, 1 program says so",
    "papers": [
     "10.1016/j.trb.2015.08.011",
     "10.1287/trsc.31.1.5",
@@ -20433,11 +20439,13 @@
    "description": "tests/road-17-control-scottsdale-202/test.json",
    "value": "seconds that all cars wait at the stop lines",
    "simple": 112818,
-   "best": null,
-   "by": [],
+   "best": 70804,
+   "by": [
+    "light_prices.cpp"
+   ],
    "lower_bound_checked": null,
-   "lower_bound_reported": null,
-   "status": "waits for answers",
+   "lower_bound_reported": 50126,
+   "status": "open",
    "papers": [
     "10.1016/j.trb.2015.08.011",
     "10.1287/trsc.31.1.5",

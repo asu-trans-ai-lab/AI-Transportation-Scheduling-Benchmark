@@ -4,7 +4,7 @@ What do you hand in?
 - [ ] a result that I ran again (`python grade.py again ...`)
 - [ ] a program (`solvers/`)
 - [ ] a new test (`tests/`)
-- [ ] a paper (`papers.json`)
+- [ ] a paper (`docs/papers.json`)
 - [ ] a correction
 
 Before you send it: `python grade.py build`, then `python grade.py check` says "all good".
