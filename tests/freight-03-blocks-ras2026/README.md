@@ -94,6 +94,10 @@ For a solver: `python models/write.py freight-03-blocks-ras2026` writes this tes
 - Barnhart, Jin, Vance (2000), Railroad blocking: a network design application, Operations Research, [10.1287/opre.48.4.603.12416](https://doi.org/10.1287/opre.48.4.603.12416)
 - Ahuja, Jha, Liu (2007), Solving real-life railroad blocking problems, Interfaces, [10.1287/inte.1070.0295](https://doi.org/10.1287/inte.1070.0295)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/freight-03-blocks-ras2026.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods. It is not railroad operating data, and no railroad took part in it. The full competition has 6 railroads, 1,477 yards and 9 cases; get it from its own repository. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

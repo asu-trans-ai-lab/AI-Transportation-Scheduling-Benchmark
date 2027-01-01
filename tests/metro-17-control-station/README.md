@@ -66,6 +66,10 @@ For a solver: `python models/write.py metro-17-control-station` writes this test
 - Daganzo (2009), A headway-based approach to eliminate bus bunching, Transportation Research Part B, [10.1016/j.trb.2009.04.002](https://doi.org/10.1016/j.trb.2009.04.002)
 - Cats, Larijani, Koutsopoulos, Burghout (2011), Impacts of holding control strategies on transit performance, Transportation Research Record, [10.3141/2216-06](https://doi.org/10.3141/2216-06)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/metro-17-control-station.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

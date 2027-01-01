@@ -91,6 +91,10 @@ For a solver: `python models/write.py road-17-control-rural-us60` writes this te
 - Lo (2001), A cell-based traffic control formulation, Transportation Science, [10.1287/trsc.35.2.148.10136](https://doi.org/10.1287/trsc.35.2.148.10136)
 - Varaiya (2013), Max pressure control of a network of signalized intersections, Transportation Research Part C, [10.1016/j.trc.2013.08.014](https://doi.org/10.1016/j.trc.2013.08.014)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/road-17-control-rural-us60.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to a city. The City of Tempe took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

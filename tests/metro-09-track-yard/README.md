@@ -83,6 +83,10 @@ For a solver: `python models/write.py metro-09-track-yard` writes this test as a
 
 - Freling, Lentink, Kroon, Huisman (2005), Shunting of passenger train units in a railway station, Transportation Science, [10.1287/trsc.1030.0076](https://doi.org/10.1287/trsc.1030.0076)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/metro-09-track-yard.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

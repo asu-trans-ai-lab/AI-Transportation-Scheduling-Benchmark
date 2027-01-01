@@ -61,6 +61,10 @@ python grade.py metro-01-riders-station answer.csv
 
 - Ceder (1984), Bus frequency determination using passenger count data, Transportation Research Part A, [10.1016/0191-2607(84)90019-0](https://doi.org/10.1016/0191-2607%2884%2990019-0)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/metro-01-riders-station.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

@@ -69,6 +69,10 @@ For a solver: `python models/write.py rail-23-crew-boston` writes this test as a
 - Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming, [10.1007/bf02614314](https://doi.org/10.1007/bf02614314)
 - Caprara, Fischetti, Toth (1999), A heuristic method for the set covering problem, Operations Research, [10.1287/opre.47.5.730](https://doi.org/10.1287/opre.47.5.730)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/rail-23-crew-boston.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

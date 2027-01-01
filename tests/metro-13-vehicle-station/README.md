@@ -62,6 +62,10 @@ For a solver: `python models/write.py metro-13-vehicle-station` writes this test
 
 - Cordeau (2006), A branch-and-cut algorithm for the dial-a-ride problem, Operations Research, [10.1287/opre.1060.0283](https://doi.org/10.1287/opre.1060.0283)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/metro-13-vehicle-station.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

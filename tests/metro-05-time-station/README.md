@@ -61,6 +61,10 @@ For a solver: `python models/write.py metro-05-time-station` writes this test as
 
 - D'Ariano, Pacciarelli, Pranzo (2007), A branch and bound algorithm for scheduling trains in a railway network, European Journal of Operational Research, [10.1016/j.ejor.2006.10.034](https://doi.org/10.1016/j.ejor.2006.10.034)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/metro-05-time-station.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

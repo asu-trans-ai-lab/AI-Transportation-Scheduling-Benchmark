@@ -77,6 +77,8 @@ def page(t):
     out.append("\n## Sources and terms\n\n" + "".join(f"- {s['text']}. Terms: {s['license']}" + (f", {s['url']}" if s.get("url") else "") + ".\n" for s in d["sources"]))
     if a.get("papers"):
         out.append("\n## Papers on this question\n\n" + "".join(f"- {x['text']}, [{x['doi']}](https://doi.org/{x['doi'].replace('(', '%28').replace(')', '%29')})\n" for x in a["papers"]))
+    if (ROOT / "pictures" / f"{t.name}.png").exists():
+        out.append(f"\n## A picture\n\n[The best stored plan as a picture](../../pictures/{t.name}.png). It shows an answer, so look at it after your own try.\n")
     out.append(f"\n{d['note']} Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.\n\nThis page is written from `test.json`.\n")
     return "".join(out)
 
@@ -176,6 +178,23 @@ def map_of(tests):
     return dict(type="FeatureCollection", features=[dict(type="Feature", geometry=dict(type="Point", coordinates=[x, y]), properties=dict(name=name, s2=cell, tests=", ".join(names))) for (x, y, name, cell), names in sorted(at.items(), key=lambda v: v[0][2])])
 
 
+ORDER = """freight-06-time-clovis metro-06-time-line road-17-control-rural-southern freight-03-blocks-ras2026-large rail-23-crew-boston airport-gates-san-francisco bus-15-vehicle-phoenix metro-23-driver-network metro-05-time-station
+metro-13-vehicle-station metro-09-track-yard metro-17-control-station road-17-control-mill-us60 freight-06-time-waynoka metro-21-driver-station freight-03-blocks-ras2026 freight-06-time-bluefield road-17-control-rural-us60 metro-01-riders-station""".split()
+
+
+def gallery(tests):
+    """three pictures in a row; a test without a picture (your own copy) is only in TESTS.md"""
+    by = {c["name"]: c for c in tests}
+    cells = []
+    for c in [by[n] for n in ORDER if n in by] + [c for n, c in by.items() if n not in ORDER]:
+        if not (ROOT / "pictures" / f"{c['name']}.png").exists():
+            continue
+        low = max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)
+        value = f"best plan {num(c['best'])}, lower bound {num(low)}" if c["best"] is not None else "no answer yet"
+        cells.append(f"""<td width="33%" valign="top"><a href="tests/{c['name']}"><img src="pictures/{c['name']}.png" alt="{c['question']}"></a><br><a href="tests/{c['name']}"><b>{c['question']}</b></a><br>{c['size']}<br><sub>{value}: {c['status']}</sub></td>\n""")
+    return "<table>\n" + "".join("<tr>\n" + "".join(cells[i:i + 3]) + "</tr>\n" for i in range(0, len(cells), 3)) + "</table>\n"
+
+
 def written():
     """-> {path: text} of every page that is written from JSON"""
     tests, rs = core.tests(), results()
@@ -190,10 +209,14 @@ def written():
     out[ROOT / "results" / "log.csv"] = log(tests, rs, low)
     out[ROOT / "PAPERS.md"] = papers.page(papers.load())
     out[ROOT / "PEOPLE.md"] = people(tests, rs)
-    front, begin, end = (ROOT / "README.md").read_text(encoding="utf-8"), "<!-- tests: written by grade.py build -->\n", "<!-- end -->"
+    front, begin, end = (ROOT / "README.md").read_text(encoding="utf-8"), "<!-- gallery: written by grade.py build -->\n", "<!-- end -->"
     if begin in front:
         a, rest = front.split(begin, 1)
-        out[ROOT / "README.md"] = a + begin + grid(("Number", "Test", "Question", "Size", "Simple answer", "Best known", "Lower bound", "Status"),
+        out[ROOT / "README.md"] = a + begin + gallery(cat["tests"]) + end + rest.split(end, 1)[1]
+    front, begin = (ROOT / "TESTS.md").read_text(encoding="utf-8"), "<!-- tests: written by grade.py build -->\n"
+    if begin in front:
+        a, rest = front.split(begin, 1)
+        out[ROOT / "TESTS.md"] = a + begin + grid(("Number", "Test", "Question", "Size", "Simple answer", "Best known", "Lower bound", "Status"),
                                                   [(f"`{c['number']}`", f"[{c['name']}](tests/{c['name']})", c["question"], c["size"], num(c["simple"]), num(c["best"]), num(max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)), c["status"]) for c in cat["tests"]]) + end + rest.split(end, 1)[1]
     return out
 

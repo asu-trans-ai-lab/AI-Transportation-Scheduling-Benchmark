@@ -14,6 +14,7 @@ Passenger railways, and how hard each problem is.
 - **Two licenses**: CC BY 4.0 for text, tables and results, MIT for the programs.
 - **The name**: SchedulingNet. Version 0.2 was called AI Transportation Scheduling Benchmark. The address of this page has the new name since 1 January 2027; GitHub forwards the old one.
 - **Limits today**, on the front page.
+- **A new front page with pictures**: every test drawn from its tables and its best plan, a world map, the structure behind the tests, the gaps, modes and decisions. The long text is now in [GUIDE.md](GUIDE.md), the full table in [TESTS.md](TESTS.md). `index.html` is a web page where the trains of one line move.
 - **A passport for every test**, `results/passport.csv` and `tools/passport.py`: size, kinds of constraints, blocks, range of the numbers, linear gap, search nodes. After the example of MIPLIB 2017.
 
 Repaired:

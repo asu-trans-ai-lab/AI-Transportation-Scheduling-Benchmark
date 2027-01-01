@@ -80,6 +80,10 @@ For a solver: `python models/write.py bus-15-vehicle-phoenix` writes this test a
 
 - Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport, [10.1007/s12469-010-0018-5](https://doi.org/10.1007/s12469-010-0018-5)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/bus-15-vehicle-phoenix.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to an agency. Neither Valley Metro nor the City of Phoenix took part in it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

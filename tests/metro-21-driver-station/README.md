@@ -59,6 +59,10 @@ For a solver: `python models/write.py metro-21-driver-station` writes this test 
 
 - Smith, Wren (1988), A bus crew scheduling system using a set covering formulation, Transportation Research Part A, [10.1016/0191-2607(88)90022-2](https://doi.org/10.1016/0191-2607%2888%2990022-2)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/metro-21-driver-station.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

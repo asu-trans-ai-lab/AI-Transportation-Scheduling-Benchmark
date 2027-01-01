@@ -83,6 +83,10 @@ For a solver: `python models/write.py airport-gates-san-francisco` writes this t
 
 - Bouras, Ghaleb, Suryahatmaja, Salem (2014), The airport gate assignment problem: a survey, The Scientific World Journal, [10.1155/2014/923859](https://doi.org/10.1155/2014/923859)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/airport-gates-san-francisco.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not a study of United or of the airport. Neither they nor the Bureau took part in it. `index.html` is a web page that shows the test, draws an answer gate by gate and grades it in the browser; it needs no other file. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

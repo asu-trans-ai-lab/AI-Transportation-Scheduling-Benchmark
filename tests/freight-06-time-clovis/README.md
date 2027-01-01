@@ -94,6 +94,10 @@ For a solver: `python models/write.py freight-06-time-clovis` writes this test a
 - Meng, Zhou (2014), Simultaneous train rerouting and rescheduling on an N-track network, Transportation Research Part B, [10.1016/j.trb.2014.05.005](https://doi.org/10.1016/j.trb.2014.05.005)
 - Harrod (2012), A tutorial on fundamental model structures for railway timetable optimization, Surveys in Operations Research and Management Science, [10.1016/j.sorms.2012.08.002](https://doi.org/10.1016/j.sorms.2012.08.002)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/freight-06-time-clovis.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods. It is not railroad operating data, and no railroad took part in it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

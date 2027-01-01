@@ -76,6 +76,10 @@ For a solver: `python models/write.py metro-06-time-line` writes this test as a 
 - Barrena, Canca, Coelho, Laporte (2014), Exact formulations and algorithm for the train timetabling problem with dynamic demand, Computers & Operations Research, [10.1016/j.cor.2013.11.003](https://doi.org/10.1016/j.cor.2013.11.003)
 - Murota (2003), Discrete Convex Analysis, SIAM, [10.1137/1.9780898718508](https://doi.org/10.1137/1.9780898718508)
 
+## A picture
+
+[The best stored plan as a picture](../../pictures/metro-06-time-line.png). It shows an answer, so look at it after your own try.
+
 This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

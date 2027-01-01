@@ -1,0 +1,1 @@
+Outlines for the pictures: `land.json` from Natural Earth and `states.json` from the U.S. Census Bureau, both in the public domain, taken from the packages world-atlas and us-atlas (ISC License) and simplified.
