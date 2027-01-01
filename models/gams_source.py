@@ -90,7 +90,7 @@ def signal(test):
            "The light walks through the phase-time network of Li, Mirchandani and Zhou (2015): a node is a phase and a time, an arc keeps the phase",
            "or changes it. A change takes the clearance and the shortest green of the next phase at once, so every path is a legal plan.",
            f"All times are in steps of {test.numbers['step_seconds']} seconds. Smaller is better. Test, rules and judge:",
-           "https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark", "Written by models/gams_source.py from the tables of the test. MIT License.", "$offtext", "$offsymxref offsymlist offlisting", "$eolcom //", "$onlisting", "",
+           "https://github.com/asu-trans-ai-lab/SchedulingNet", "Written by models/gams_source.py from the tables of the test. MIT License.", "$offtext", "$offsymxref offsymlist offlisting", "$eolcom //", "$onlisting", "",
            "sets", "    p 'phases' /"] + [f"      {p} {quoted(say[p])}" for p in phases] + ["    /", f"    t 'steps' / 1*{T} /", "    g 'lane groups' /"]
     out += [f"      g{i} {quoted(' '.join((r['street'], r['heading'], r['turn'])))}" for i, r in enumerate(lanes, 1)] + ["    /;", "", f"scalar step 'seconds in a step' / {test.numbers['step_seconds']} /;", ""]
     out += ["parameter lanes(g) 'cars that can go in a step of green' / " + ", ".join(f"g{i} {g['lanes']}" for i, g in enumerate(groups, 1)) + " /;",
@@ -122,7 +122,7 @@ def solve(test, model, goal):
 
 def head(test, *notes):
     return [f"$title {test.name}: {test.about['title']}", "$ontext", *wrap(test.about["story"]), "", *notes, "Smaller is better. The same program as models/" + test.name + ".mps.gz. Test, rules and judge:",
-            "https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark", "Written by models/gams_source.py from the tables of the test. MIT License; for the data see the page of the test.", "$offtext", "$offsymxref offsymlist offlisting", "$eolcom //", "$onlisting", ""]
+            "https://github.com/asu-trans-ai-lab/SchedulingNet", "Written by models/gams_source.py from the tables of the test. MIT License; for the data see the page of the test.", "$offtext", "$offsymxref offsymlist offlisting", "$eolcom //", "$onlisting", ""]
 
 
 def data(kind, name, says, pairs, each=8):

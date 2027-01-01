@@ -14,15 +14,15 @@ No Git LFS and no large files: a plain download of about 1.1 MB (3 MB unpacked).
 
 | Where | Do this |
 | --- | --- |
-| **in the browser** | [Open the notebook in Colab](https://colab.research.google.com/github/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/blob/main/replicate.ipynb), then *Run all* |
+| **in the browser** | [Open the notebook in Colab](https://colab.research.google.com/github/asu-trans-ai-lab/SchedulingNet/blob/main/replicate.ipynb), then *Run all* |
 | **on GitHub** | fork, then *Actions*, *replicate*, *Run workflow*: the page with all results appears under *Summary* |
-| **on your computer** | [download the zip](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/archive/refs/heads/main.zip) or clone, then `python replicate.py --install` |
+| **on your computer** | [download the zip](https://github.com/asu-trans-ai-lab/SchedulingNet/archive/refs/heads/main.zip) or clone, then `python replicate.py --install` |
 
 It grades every stored plan and every proof again, solves every test again with five open solvers and our own programs, and writes one page. This is [how that page looks for us](results/OPEN_PROGRAMS.md). `python replicate.py --quick` needs no package and takes about a minute.
 
 ```bash
-git clone https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark.git
-cd AI-Transportation-Scheduling-Benchmark
+git clone https://github.com/asu-trans-ai-lab/SchedulingNet.git
+cd SchedulingNet
 python grade.py simple                                       # does it work here?
 python grade.py metro-05-time-station my_answer.csv          # grade a plan
 python grade.py replay metro-05-time-station my_answer.csv   # what happens in it, event by event
@@ -133,7 +133,7 @@ Three stored plans for the [yards](tests/metro-09-track-yard) all cost 130. If t
 python grade.py late metro-09-track-yard my_answer.csv       # also for buses, drivers and gates
 ```
 
-For the gates it takes the real delays of that day. It is no part of the value yet. Should it be? [Tell us](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=3-comment.yml).
+For the gates it takes the real delays of that day. It is no part of the value yet. Should it be? [Tell us](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml).
 
 ## Start here
 
@@ -165,9 +165,9 @@ The copy has its own page, judge and model file at once, because all of them rea
 
 | | How | Who decides |
 | --- | --- | --- |
-| **Contribute** a plan, a bound, a program, a test, a paper | [paste a plan into a form](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=1-plan.yml): a program grades it in a few minutes and answers. Or a pull request | the judge, a program |
-| **Evaluate** what is here | `python replicate.py`, then [say what came out](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=2-again.yml). Your name goes next to the value, also if you got another one | the numbers |
-| **Comment** on a rule, a test, all of it | [one remark is enough](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=3-comment.yml) | nobody: we answer in public, and both views can stand |
+| **Contribute** a plan, a bound, a program, a test, a paper | [paste a plan into a form](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=1-plan.yml): a program grades it in a few minutes and answers. Or a pull request | the judge, a program |
+| **Evaluate** what is here | `python replicate.py`, then [say what came out](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=2-again.yml). Your name goes next to the value, also if you got another one | the numbers |
+| **Comment** on a rule, a test, all of it | [one remark is enough](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml) | nobody: we answer in public, and both views can stand |
 
 [CONTRIBUTING.md](CONTRIBUTING.md) says what takes two minutes, an hour or a week. [PEOPLE.md](PEOPLE.md) counts who did what. [PAPERS.md](PAPERS.md) lists papers, what each one asks of a good plan, and which test asks it too. Add yours.
 

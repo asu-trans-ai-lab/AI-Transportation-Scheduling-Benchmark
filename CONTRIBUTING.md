@@ -8,12 +8,12 @@ Each form is an issue on this page. You fill in a few lines, that is all.
 
 | You want to | Form | What happens then |
 | --- | --- | --- |
-| hand in a plan | [paste the table](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=1-plan.yml) | a program grades it within a few minutes and answers under your issue: legal or not, its value, how far it is from the best. Edit your issue and it grades again |
-| say that you ran a result again | [name, value, machine](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=2-again.yml) | your name and your value go into the file of that result, also if the value is another one |
-| comment | [one remark is enough](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=3-comment.yml) | we answer in public: changed, or not changed and why. It goes into [CHANGELOG.md](CHANGELOG.md) with your name, if you like |
-| add a paper | [DOI and one sentence](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=4-paper.yml) | it goes into [PAPERS.md](PAPERS.md). If our tests do not ask yet what the paper asks, that is the start of a new test |
-| propose a test | [place, question, data](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=5-test.yml) | we find the square of the map together and say what is missing |
-| show that the judge is wrong | [the smallest file that shows it](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=6-judge.yml) | this comes before everything else |
+| hand in a plan | [paste the table](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=1-plan.yml) | a program grades it within a few minutes and answers under your issue: legal or not, its value, how far it is from the best. Edit your issue and it grades again |
+| say that you ran a result again | [name, value, machine](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=2-again.yml) | your name and your value go into the file of that result, also if the value is another one |
+| comment | [one remark is enough](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml) | we answer in public: changed, or not changed and why. It goes into [CHANGELOG.md](CHANGELOG.md) with your name, if you like |
+| add a paper | [DOI and one sentence](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=4-paper.yml) | it goes into [PAPERS.md](PAPERS.md). If our tests do not ask yet what the paper asks, that is the start of a new test |
+| propose a test | [place, question, data](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=5-test.yml) | we find the square of the map together and say what is missing |
+| show that the judge is wrong | [the smallest file that shows it](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=6-judge.yml) | this comes before everything else |
 
 ## With a pull request
 
@@ -63,7 +63,7 @@ Put it into `solvers`. It is called as `python my_program.py TEST_FOLDER ANSWER.
 
 **The same question for another city or day.** `python grade.py copy TEST new-name` makes the folder. Replace the tables, change the text and the numbers in `test.json`, make a simple answer, and run `python grade.py build`. No code is needed. Put your name into `by`.
 
-**A new question.** Add one function to `judge/kinds.py`, and to `models/write.py` if it fits a mathematical program. Please [propose it](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=5-test.yml) first. [PAPERS.md](PAPERS.md) shows what the field asks and no test asks yet: timetables for riders who are left behind in a whole network, for example, have papers and no test.
+**A new question.** Add one function to `judge/kinds.py`, and to `models/write.py` if it fits a mathematical program. Please [propose it](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=5-test.yml) first. [PAPERS.md](PAPERS.md) shows what the field asks and no test asks yet: timetables for riders who are left behind in a whole network, for example, have papers and no test.
 
 We ask for five things:
 

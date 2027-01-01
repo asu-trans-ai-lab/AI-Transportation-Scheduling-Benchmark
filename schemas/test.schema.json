@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://raw.githubusercontent.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/main/schemas/test.schema.json",
+ "$id": "https://raw.githubusercontent.com/asu-trans-ai-lab/SchedulingNet/main/schemas/test.schema.json",
  "title": "One test",
  "description": "Everything about one test: the question, the rules, the numbers, the tables, the answer to hand in, the value, and where the data come from.",
  "type": "object",

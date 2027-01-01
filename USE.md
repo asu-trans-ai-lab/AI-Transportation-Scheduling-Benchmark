@@ -59,4 +59,4 @@ It finds the terminals, writes the tables, a page and a model file, and, with `p
 - **Rules that you know and we do not.** Union rules, garages, chargers, contracts, who may use which bus. The part "What is real, what is not" on each page says what was left out.
 - **It is not advice**, and none of the agencies named here took part.
 
-Does a rule make a test useless for you? That is the most useful thing you can tell us: [open an issue](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=3-comment.yml).
+Does a rule make a test useless for you? That is the most useful thing you can tell us: [open an issue](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml).

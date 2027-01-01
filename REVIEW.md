@@ -8,7 +8,7 @@ Version 0.7 is an intermediate version: everything runs and is graded, but names
 2. Download its folder, open `index.html`, change the greens, and let it walk through all plans.
 3. Run `python replicate.py --quick`: every stored plan and every proof is counted again. `python replicate.py --install` solves everything again too.
 4. Give one file to your own solver: [`models/road-17-control-rural-us60.mps.gz`](models) or the [GAMS source](models/road-17-control-rural-us60.gms).
-5. [Open an issue](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=3-comment.yml) with what you found, good or bad.
+5. [Open an issue](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml) with what you found, good or bad.
 
 ## What we ask
 

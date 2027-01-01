@@ -6,7 +6,7 @@ version: 0.7.0
 date-released: 2026-12-31
 authors:
   - name: "Transportation+AI Lab, Arizona State University"
-repository-code: "https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark"
+repository-code: "https://github.com/asu-trans-ai-lab/SchedulingNet"
 license:
   - CC-BY-4.0
   - MIT

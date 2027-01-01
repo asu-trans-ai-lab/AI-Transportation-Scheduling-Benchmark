@@ -55,4 +55,4 @@ Trains that no legal day can hold are left out: 2, 23, 2 and 35. The rule of wor
 
 Only the timetable of Boston is in this repository, because its terms allow it. For the others take the feed from its owner; Amtrak's feed states no terms, so we give the commands and the numbers and not the table. Some trains of its feed show times that are a day late from Vancouver, Washington, on; the program corrects them and says so.
 
-Do you know a data set that is missing, or a better value? [Tell us](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=3-comment.yml).
+Do you know a data set that is missing, or a better value? [Tell us](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=3-comment.yml).

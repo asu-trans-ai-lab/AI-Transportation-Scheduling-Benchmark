@@ -12,7 +12,7 @@ Passenger railways, and how hard each problem is.
 
 - **Small**: the model files are written on demand instead of stored. The repository is 3 MB instead of 20.
 - **Two licenses**: CC BY 4.0 for text, tables and results, MIT for the programs.
-- **The name**: SchedulingNet. Version 0.2 was called AI Transportation Scheduling Benchmark; the address of this page stays the same for now.
+- **The name**: SchedulingNet. Version 0.2 was called AI Transportation Scheduling Benchmark. The address of this page has the new name since 1 January 2027; GitHub forwards the old one.
 - **Limits today**, on the front page.
 
 Repaired:

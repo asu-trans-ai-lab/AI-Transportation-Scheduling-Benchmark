@@ -2,7 +2,7 @@
 
 A test is only worth something if it asks what the field asks. This list says for 70 papers what they ask of a good plan, which test asks it here, and what is still missing. 29 of them have a test; the others are work to do.
 
-**Everybody can add to it**: [fill in the form](https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/issues/new?template=4-paper.yml), or `python grade.py paper DOI ...` and a pull request. Yours or somebody else's, old or new. If we got your paper wrong, tell us; you know it best.
+**Everybody can add to it**: [fill in the form](https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=4-paper.yml), or `python grade.py paper DOI ...` and a pull request. Yours or somebody else's, old or new. If we got your paper wrong, tell us; you know it best.
 
 How to read it: *Asks* is one sentence in our own words, never a quote. *Read* says how far whoever wrote it had read. The order is that of the [scheduling map](map.svg); it is no ranking, and a paper that is not here is only not here yet. `T23` is a square: city transit, drivers, network.
 

@@ -1,6 +1,6 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
- "$id": "https://raw.githubusercontent.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/main/schemas/result.schema.json",
+ "$id": "https://raw.githubusercontent.com/asu-trans-ai-lab/SchedulingNet/main/schemas/result.schema.json",
  "title": "One result",
  "description": "Who solved which test, how, how long it took, and the two numbers: the value of the plan and a lower bound. The value and the prices are checked again.",
  "type": "object",

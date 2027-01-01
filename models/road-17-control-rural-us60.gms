@@ -7,7 +7,7 @@ when, so that all cars together wait as little as possible?
 The light walks through the phase-time network of Li, Mirchandani and Zhou (2015): a node is a phase and a time, an arc keeps the phase
 or changes it. A change takes the clearance and the shortest green of the next phase at once, so every path is a legal plan.
 All times are in steps of 2 seconds. Smaller is better. Test, rules and judge:
-https://github.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark
+https://github.com/asu-trans-ai-lab/SchedulingNet
 Written by models/gams_source.py from the tables of the test. MIT License.
 $offtext
 $offsymxref offsymlist offlisting
