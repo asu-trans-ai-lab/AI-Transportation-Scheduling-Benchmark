@@ -83,6 +83,14 @@ This is an intermediate version. Please check it with us: [REVIEW.md](REVIEW.md)
 - **Proofs of two kinds.** For some tests anybody can check the proof, for others one or two programs say that the plan is the best. The column *Status* says which. One traffic light is open.
 - **Few hands.** One lab keeps it, and nobody outside has repeated all results yet. [You can be the first](CONTRIBUTING.md).
 
+## More than the gap
+
+A gap says how good a plan is. It does not say whether a test is a good test. We follow the example of [MIPLIB 2017](https://doi.org/10.1007/s12532-020-00194-3), which records much more than that, and give every test with a model a **passport**: [results/passport.csv](results/passport.csv), measured by `python tools/passport.py`. It holds the kinds of variables and constraints, the range of the numbers, the blocks that come apart, what the linear program leaves open, and the search of one solver in one minute.
+
+- **Blocks.** Take out the constraints on the shared track, and the model of [trains on one long line](tests/freight-06-time-waynoka) falls into 32 blocks, one for each of its 32 trains. The [tunnel](tests/metro-05-time-station) falls into 259, one for each train. This is where prices and columns begin.
+- **The linear program alone** leaves nothing open for the gates, the buses and the tunnel, about a quarter for the three rail lines, and nearly everything for the traffic lights.
+- **A first look at the MIPLIB rules** for a set that compares solvers (one solver finishes, the middle one needs more than 10 seconds), with our one-minute runs: 4 of the 19 tests pass, 5 are too easy, 9 need a longer run, and the forecast of riders is no such model. The easy ones stay, for students and new programs.
+
 ## The number of a test
 
 `4001013-T05-5-01` is an address, like the tile numbers of a web map:
@@ -194,7 +202,7 @@ Then open a pull request. A program grades your answer again. No value is taken 
 | [`replicate.py`](replicate.py) | everything again with one command |
 | [`solvers`](solvers) | adapters for 11 solvers, and example programs to start from |
 | [`learning`](learning) | an example of a method that learns |
-| [`results`](results) | who solved what, how, in what time, who ran it again, and the proofs |
+| [`results`](results) | who solved what, how, in what time, who ran it again, the proofs, and a passport for every test |
 | [`schemas`](schemas) | what a test and a result must contain |
 
 ## Neighbors

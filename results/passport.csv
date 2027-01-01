@@ -1,0 +1,19 @@
+test,rows,columns,entries,binary,whole,continuous,constraints,largest_ratio_in_a_row,largest_ratio_in_the_goal,blocks,linking_constraints,block_score,linear_program,linear_seconds,left_open_by_linear_program_percent,search_nodes_one_minute,ended
+airport-gates-san-francisco,1109,2861,20851,2860,1,0,integer knapsack 67%; set partitioning 23%; knapsack 7%; precedence 1%; singleton 1%,5.0,1000.0,165,738,0.329,29019.0,0.0,0,1,closed
+bus-15-vehicle-phoenix,14679,130784,254128,123566,0,7218,mixed binary 50%; set packing 47%; variable bound 1%; singleton 1%; aggregation 1%,1.0,1000.0,205,6918,0.524,591462.0,7.4,0,1,closed
+freight-03-blocks-ras2026,1314,4228,56224,4228,0,0,knapsack 81%; precedence 13%; set partitioning 3%; invariant knapsack 2%; variable bound 1%; aggregation 1%,110.6,27436.4,10,1105,0.15,4713019.816,0.1,38.7,116,closed
+freight-03-blocks-ras2026-large,8544,7239,58609,7239,0,0,precedence 62%; knapsack 33%; set partitioning 2%; variable bound 1%,49.6,37925.9,828,3061,0.628,17782700.6481,0.1,11.2,441,time limit
+freight-06-time-bluefield,39944,15840,111746,15840,0,0,precedence 75%; set covering 13%; knapsack 12%,1.0,1.0,23,9963,0.717,217.4613,31.1,23.7,0,time limit
+freight-06-time-clovis,56513,23040,172293,23040,0,0,precedence 77%; knapsack 15%; set covering 7%,1.0,1.0,29,12725,0.746,304.2701,53.3,18.9,0,time limit
+freight-06-time-waynoka,51930,21120,151282,21120,0,0,precedence 77%; knapsack 15%; set covering 8%,1.0,1.0,32,11962,0.746,175.336,8.1,26.9,0,time limit
+metro-05-time-station,46068,46879,182671,46879,0,0,equation knapsack 50%; precedence 46%; set packing 3%; aggregation 1%; set partitioning 1%,1.0,5121.0,259,22332,0.513,139732.2,0.8,0,1,closed
+metro-06-time-line,10932,8694,90017,2898,0,5796,mixed binary 53%; set packing 26%; set covering 21%,920.0,960.0,2,5792,0.392,813934.5652,2.6,34.3,0,time limit
+metro-09-track-yard,11686,1932,107074,1932,0,0,invariant knapsack 44%; knapsack 43%; precedence 6%; set covering 4%; set partitioning 1%,5.0,100.0,17,165,0.671,23.1871,0.5,82.2,732,time limit
+metro-13-vehicle-station,108,4546,13840,4546,0,0,set partitioning 100%,1.0,3.5,3,0,0.667,991.1237,0.0,3.1,1,closed
+metro-17-control-station,964,8167,16253,0,0,8167,mixed binary 100%,1.0,2749.2,1,0,0.0,79431.4195,0.1,0,0,closed
+metro-21-driver-station,645,1290,1923,0,0,1290,mixed binary 98%; aggregation 2%,1.0,1.0,12,0,0.855,58.0,0.0,0,0,closed
+metro-23-driver-network,38478,37220,181585,18610,0,18610,variable bound 93%; mixed binary 3%; set packing 2%; set partitioning 2%,596.0,1.0,696,1833,0.951,99.1918,86.5,14.5,0,time limit
+rail-23-crew-boston,558,3870,25558,3870,0,0,set covering 100%,1.0,1.0,2,0,0.445,98.0,0.2,0,808,time limit
+road-17-control-mill-us60,4467,7101,100419,3951,0,3150,mixed binary 70%; equation knapsack 29%,2.0,1.0,2,1317,0.341,881.2759,5.0,97.3,34,time limit
+road-17-control-rural-southern,9095,37060,772128,31960,0,5100,mixed binary 56%; equation knapsack 44%,3.0,1.0,2,3995,0.28,,600,,0,time limit
+road-17-control-rural-us60,1167,1821,24675,981,0,840,mixed binary 71%; equation knapsack 28%; variable bound 1%,3.0,1.0,2,327,0.35,139.0,0.1,97.6,3206,time limit
