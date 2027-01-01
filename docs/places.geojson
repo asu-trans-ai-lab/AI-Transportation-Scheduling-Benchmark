@@ -2601,21 +2601,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -76.6684,
-     39.1774
-    ]
-   },
-   "properties": {
-    "name": "Baltimore airport",
-    "s2": "89b7e2e4",
-    "tests": "airport-gates-baltimore"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -4.41514,
      48.39539
     ]
@@ -2923,7 +2908,7 @@
    "properties": {
     "name": "Belen",
     "s2": "8721f0d4",
-    "tests": "freight-03-blocks-ras2026-large"
+    "tests": "freight-03-blocks-ras2026-large, freight-06-time-clovis-day"
    }
   },
   {
@@ -3291,6 +3276,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -86.684,
+     33.5621
+    ]
+   },
+   "properties": {
+    "name": "Birmingham",
+    "s2": "888911c4",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -3.01057,
      53.81682
     ]
@@ -3494,21 +3494,6 @@
     "name": "Boroughbridge, St James Square",
     "s2": "487eb33c",
     "tests": "bus-15-vehicle-east-yorkshire"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -71.0096,
-     42.3656
-    ]
-   },
-   "properties": {
-    "name": "Boston airport",
-    "s2": "89e37024",
-    "tests": "airport-gates-boston"
    }
   },
   {
@@ -5376,6 +5361,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -89.1511,
+     38.4774
+    ]
+   },
+   "properties": {
+    "name": "Centralia",
+    "s2": "88769764",
+    "tests": "freight-06-time-champaign"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -112.58882,
      33.36677
     ]
@@ -5631,6 +5631,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -88.2285,
+     40.1457
+    ]
+   },
+   "properties": {
+    "name": "Champaign",
+    "s2": "880cd9ec",
+    "tests": "freight-06-time-champaign"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -111.82503,
      33.30637
     ]
@@ -5729,21 +5744,6 @@
     "name": "Chardin",
     "s2": "47e78424",
     "tests": "bus-23-driver-amiens"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.9473,
-     35.2144
-    ]
-   },
-   "properties": {
-    "name": "Charlotte airport",
-    "s2": "88569864",
-    "tests": "airport-gates-charlotte"
    }
   },
   {
@@ -5908,7 +5908,7 @@
    "properties": {
     "name": "Chicago O'Hare airport",
     "s2": "880fb424",
-    "tests": "airport-gates-chicago-american, airport-gates-chicago-united"
+    "tests": "airport-gates-chicago-united"
    }
   },
   {
@@ -6163,7 +6163,7 @@
    "properties": {
     "name": "Clovis",
     "s2": "8702dddc",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
    }
   },
   {
@@ -7101,21 +7101,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -97.0403,
-     32.8998
-    ]
-   },
-   "properties": {
-    "name": "Dallas Fort Worth airport",
-    "s2": "864c2a64",
-    "tests": "airport-gates-dallas"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -122.469,
      37.7063
     ]
@@ -7356,6 +7341,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -104.9347,
+     39.8145
+    ]
+   },
+   "properties": {
+    "name": "Denver",
+    "s2": "876c7a1c",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.6737,
      39.8561
     ]
@@ -7409,21 +7409,6 @@
     "name": "Desert Sky TC",
     "s2": "872b155c",
     "tests": "bus-15-vehicle-phoenix"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -83.3554,
-     42.2162
-    ]
-   },
-   "properties": {
-    "name": "Detroit airport",
-    "s2": "883b4f44",
-    "tests": "airport-gates-detroit"
    }
   },
   {
@@ -9486,6 +9471,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -94.84,
+     29.2952
+    ]
+   },
+   "properties": {
+    "name": "Galveston",
+    "s2": "863f9db4",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.08567,
      44.56371
     ]
@@ -11391,6 +11391,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -107.3435,
+     39.5557
+    ]
+   },
+   "properties": {
+    "name": "Glenwood Springs",
+    "s2": "8741097c",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.66752,
      53.00369
     ]
@@ -12351,6 +12366,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -109.6642,
+     48.5616
+    ]
+   },
+   "properties": {
+    "name": "Havre",
+    "s2": "536ab354",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -1.06005,
      54.01679
     ]
@@ -12389,6 +12419,36 @@
     "name": "Healy",
     "s2": "8641442c",
     "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.5981,
+     30.8889
+    ]
+   },
+   "properties": {
+    "name": "Hearne",
+    "s2": "8645cfec",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.6013,
+     34.8969
+    ]
+   },
+   "properties": {
+    "name": "Heavener",
+    "s2": "87caef04",
+    "tests": "freight-06-time-pittsburg"
    }
   },
   {
@@ -14076,6 +14136,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -83.9217,
+     35.9709
+    ]
+   },
+   "properties": {
+    "name": "Knoxville",
+    "s2": "885c17d4",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      29.85287,
      62.62668
     ]
@@ -15614,21 +15689,6 @@
     "name": "Larnod - Lotissement",
     "s2": "478d6444",
     "tests": "bus-15-vehicle-besancon"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -115.1537,
-     36.084
-    ]
-   },
-   "properties": {
-    "name": "Las Vegas airport",
-    "s2": "80c8c594",
-    "tests": "airport-gates-las-vegas"
    }
   },
   {
@@ -18231,21 +18291,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -93.2223,
-     44.8848
-    ]
-   },
-   "properties": {
-    "name": "Minneapolis airport",
-    "s2": "87f628d4",
-    "tests": "airport-gates-minneapolis"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -101.2677,
      48.2374
     ]
@@ -19334,21 +19379,6 @@
     "name": "New York Kennedy airport",
     "s2": "89c2665c",
     "tests": "airport-gates-new-york"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -74.1745,
-     40.6895
-    ]
-   },
-   "properties": {
-    "name": "Newark airport",
-    "s2": "89c252f4",
-    "tests": "airport-gates-newark"
    }
   },
   {
@@ -20901,6 +20931,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -119.0989,
+     46.2684
+    ]
+   },
+   "properties": {
+    "name": "Pasco",
+    "s2": "54987dd4",
+    "tests": "freight-06-time-columbia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.35318,
      47.51071
     ]
@@ -21464,6 +21509,21 @@
     "name": "Pirey - Cartannaz",
     "s2": "478d617c",
     "tests": "bus-15-vehicle-besancon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.6883,
+     37.4363
+    ]
+   },
+   "properties": {
+    "name": "Pittsburg",
+    "s2": "87c7c24c",
+    "tests": "freight-06-time-pittsburg"
    }
   },
   {
@@ -24471,6 +24531,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -98.5657,
+     29.3666
+    ]
+   },
+   "properties": {
+    "name": "San Antonio",
+    "s2": "865c5984",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -122.39161,
      37.79511
     ]
@@ -25259,6 +25334,21 @@
     "name": "Spence Av & Rural Rd",
     "s2": "872b08ec",
     "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.3363,
+     47.6696
+    ]
+   },
+   "properties": {
+    "name": "Spokane",
+    "s2": "549e1f5c",
+    "tests": "freight-06-time-columbia"
    }
   },
   {
@@ -26474,6 +26564,21 @@
     "name": "Tempe TC",
     "s2": "872b08dc",
     "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.3619,
+     31.109
+    ]
+   },
+   "properties": {
+    "name": "Temple",
+    "s2": "86456b84",
+    "tests": "freight-06-time-gulf"
    }
   },
   {
@@ -28671,6 +28776,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.6464,
+     48.0913
+    ]
+   },
+   "properties": {
+    "name": "Wolf Point",
+    "s2": "533ccdb4",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -1.12271,
      53.93641
     ]
@@ -29211,6 +29331,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -107.6066,
+     48.3927
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 102",
+    "s2": "533e0a0c",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.7784,
+     30.2197
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 102",
+    "s2": "8644b4b4",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -82.331,
      37.7408
     ]
@@ -29233,7 +29383,22 @@
    "properties": {
     "name": "passing place at mile 104",
     "s2": "871e97d4",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.8263,
+     46.7716
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 104",
+    "s2": "5498dadc",
+    "tests": "freight-06-time-columbia"
    }
   },
   {
@@ -29256,6 +29421,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -106.4223,
+     40.0493
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 105",
+    "s2": "876a03c4",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.3838,
+     48.4705
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 114",
+    "s2": "533def14",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -105.0884,
      34.5153
     ]
@@ -29263,7 +29458,7 @@
    "properties": {
     "name": "passing place at mile 116",
     "s2": "871e9c34",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
    }
   },
   {
@@ -29286,6 +29481,111 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -94.5687,
+     35.9895
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 117",
+    "s2": "87c98ff4",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.3744,
+     35.0084
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 118",
+    "s2": "88605b94",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.5796,
+     39.9248
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 119",
+    "s2": "8741fd2c",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.9548,
+     46.6002
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 120",
+    "s2": "5498eb9c",
+    "tests": "freight-06-time-columbia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.0934,
+     38.5902
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 122",
+    "s2": "8876a1dc",
+    "tests": "freight-06-time-champaign"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.1556,
+     29.7847
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 125",
+    "s2": "8641442c",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.9065,
+     29.9107
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 125",
+    "s2": "865ca9d4",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -100.0004,
      36.1279
     ]
@@ -29301,6 +29601,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -96.0629,
+     29.6308
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 137",
+    "s2": "8641154c",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.9116,
+     48.3547
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 138",
+    "s2": "533dbb64",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.7899,
      34.4326
     ]
@@ -29308,7 +29638,22 @@
    "properties": {
     "name": "passing place at mile 139",
     "s2": "871c3104",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.0715,
+     29.7682
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 139",
+    "s2": "865ca30c",
+    "tests": "freight-06-time-texas"
    }
   },
   {
@@ -29331,6 +29676,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -119.0983,
+     46.3501
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 140",
+    "s2": "5498880c",
+    "tests": "freight-06-time-columbia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.7274,
+     35.7347
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 140",
+    "s2": "87ca2204",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.9668,
      37.5472
     ]
@@ -29346,6 +29721,66 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -106.8565,
+     39.8857
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 141",
+    "s2": "8741f27c",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.5375,
+     34.6943
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 143",
+    "s2": "8860340c",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.999,
+     39.7755
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 154",
+    "s2": "87419404",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.6309,
+     48.1934
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 155",
+    "s2": "533dab9c",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -104.5055,
      34.4186
     ]
@@ -29353,7 +29788,67 @@
    "properties": {
     "name": "passing place at mile 156",
     "s2": "871c4dc4",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.7714,
+     29.575
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 156",
+    "s2": "86411e7c",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.6694,
+     34.4972
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 159",
+    "s2": "8861d43c",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.2155,
+     30.9263
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 16",
+    "s2": "86450efc",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -109.4024,
+     48.5905
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 16",
+    "s2": "531545ec",
+    "tests": "freight-06-time-havre"
    }
   },
   {
@@ -29391,6 +29886,141 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -94.7954,
+     35.4548
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 163",
+    "s2": "87ca6b44",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.4187,
+     29.5647
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 165",
+    "s2": "865c8b0c",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.8189,
+     34.3201
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 174",
+    "s2": "888a7114",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.4643,
+     29.5004
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 176",
+    "s2": "8640edf4",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.1721,
+     48.0746
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 179",
+    "s2": "533ce59c",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.6248,
+     35.3057
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 179",
+    "s2": "87ca44b4",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.2475,
+     39.8611
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 18",
+    "s2": "876b918c",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.2506,
+     39.5596
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 180",
+    "s2": "8741a724",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.551,
+     29.3835
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 181",
+    "s2": "865c5974",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -81.4905,
      37.4183
     ]
@@ -29413,7 +30043,7 @@
    "properties": {
     "name": "passing place at mile 182",
     "s2": "871cfc5c",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
    }
   },
   {
@@ -29436,6 +30066,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -95.1692,
+     29.3996
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 195",
+    "s2": "8640869c",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.0828,
+     34.0256
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 199",
+    "s2": "888a3cc4",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -106.5106,
      34.4654
     ]
@@ -29443,7 +30103,22 @@
    "properties": {
     "name": "passing place at mile 20",
     "s2": "871f5fa4",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.5806,
+     47.4826
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 20",
+    "s2": "549e4764",
+    "tests": "freight-06-time-columbia"
    }
   },
   {
@@ -29466,6 +30141,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.6757,
+     48.0859
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 202",
+    "s2": "533ccdd4",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -103.7681,
      34.4271
     ]
@@ -29473,7 +30163,7 @@
    "properties": {
     "name": "passing place at mile 204",
     "s2": "871d2784",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
    }
   },
   {
@@ -29489,6 +30179,36 @@
     "name": "passing place at mile 204",
     "s2": "87af3ee4",
     "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.6279,
+     34.9568
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 205",
+    "s2": "87caf1e4",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.272,
+     33.8825
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 214",
+    "s2": "8889879c",
+    "tests": "freight-06-time-crescent"
    }
   },
   {
@@ -29526,6 +30246,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -103.4052,
+     34.4099
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 225",
+    "s2": "8702d6e4",
+    "tests": "freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.2873,
+     39.823
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 23",
+    "s2": "88732f9c",
+    "tests": "freight-06-time-champaign"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2694,
+     35.788
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 24",
+    "s2": "885c2aac",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -101.4233,
      35.3233
     ]
@@ -29534,6 +30299,81 @@
     "name": "passing place at mile 24",
     "s2": "87012b84",
     "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.6001,
+     33.6213
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 241",
+    "s2": "88890cdc",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.5135,
+     37.1092
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 25",
+    "s2": "87c87bcc",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.8641,
+     30.7075
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 27",
+    "s2": "86444ccc",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.3209,
+     39.6037
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 38",
+    "s2": "8873182c",
+    "tests": "freight-06-time-champaign"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.4383,
+     39.9372
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 38",
+    "s2": "876bc06c",
+    "tests": "freight-06-time-moffat"
    }
   },
   {
@@ -29578,7 +30418,172 @@
    "properties": {
     "name": "passing place at mile 40",
     "s2": "871f410c",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.4578,
+     35.609
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 41",
+    "s2": "885e6fe4",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.3859,
+     36.9419
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 41",
+    "s2": "87c88a14",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.0806,
+     30.6354
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 41",
+    "s2": "86445594",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -117.9706,
+     47.3015
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 44",
+    "s2": "549ef86c",
+    "tests": "freight-06-time-columbia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.8051,
+     48.5389
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 44",
+    "s2": "53157c0c",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.8641,
+     30.7075
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 45",
+    "s2": "86444ccc",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.5479,
+     48.4745
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 56",
+    "s2": "533e2a54",
+    "tests": "freight-06-time-havre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.2556,
+     47.2144
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 59",
+    "s2": "549ee5d4",
+    "tests": "freight-06-time-columbia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.7316,
+     30.541
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 60",
+    "s2": "864437f4",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.4674,
+     39.2883
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 61",
+    "s2": "8873a03c",
+    "tests": "freight-06-time-champaign"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.4069,
+     30.5674
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 61",
+    "s2": "8644e714",
+    "tests": "freight-06-time-texas"
    }
   },
   {
@@ -29616,6 +30621,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -105.816,
+     39.9427
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 62",
+    "s2": "876a349c",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.6955,
+     35.3787
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 63",
+    "s2": "885e3c1c",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.4468,
+     36.6486
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 64",
+    "s2": "87c856fc",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -105.8553,
      34.6389
     ]
@@ -29623,7 +30673,22 @@
    "properties": {
     "name": "passing place at mile 65",
     "s2": "871f2694",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.2509,
+     48.3991
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 71",
+    "s2": "533e24d4",
+    "tests": "freight-06-time-havre"
    }
   },
   {
@@ -29638,7 +30703,22 @@
    "properties": {
     "name": "passing place at mile 75",
     "s2": "871ed93c",
-    "tests": "freight-06-time-clovis"
+    "tests": "freight-06-time-clovis, freight-06-time-clovis-day"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.5568,
+     39.084
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 76",
+    "s2": "88739134",
+    "tests": "freight-06-time-champaign"
    }
   },
   {
@@ -29661,6 +30741,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     -118.4884,
+     47.0231
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 77",
+    "s2": "549ed7fc",
+    "tests": "freight-06-time-columbia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.543,
+     30.3637
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 77",
+    "s2": "8644187c",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.6605,
+     30.5122
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 78",
+    "s2": "8644d1b4",
+    "tests": "freight-06-time-texas"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -82.4868,
      37.9447
     ]
@@ -29669,6 +30794,111 @@
     "name": "passing place at mile 80",
     "s2": "88459724",
     "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.8595,
+     35.1655
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 81",
+    "s2": "885e2b8c",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.0782,
+     40.0854
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 84",
+    "s2": "876a2144",
+    "tests": "freight-06-time-moffat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.4708,
+     36.3786
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 86",
+    "s2": "87c9a8cc",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.4025,
+     30.1584
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 94",
+    "s2": "8646a824",
+    "tests": "freight-06-time-gulf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -85.0686,
+     35.0788
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 96",
+    "s2": "88607d04",
+    "tests": "freight-06-time-crescent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.4947,
+     36.2523
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 96",
+    "s2": "87c9a3ec",
+    "tests": "freight-06-time-pittsburg"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.7686,
+     38.8357
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 97",
+    "s2": "8873f7bc",
+    "tests": "freight-06-time-champaign"
    }
   },
   {

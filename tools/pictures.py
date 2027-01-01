@@ -98,7 +98,7 @@ def clock(ax, lo, hi, step=120, which="x"):
 def line(name, title, until=None):
     places, blocks = {r["place"]: r for r in t(name, "place.csv")}, t(name, "block.csv")
     run = {(r["block"], r["speed"]): r["minutes"] for r in t(name, "minutes.csv")}
-    enter = {(r["train"], r["block"]): r["minute"] for r in plan(name, "train-runs")}
+    enter = {(r["train"], r["block"]): r["minute"] for r in best(name)}
     fig, ax = canvas()
     for b in blocks:                                                     # single track is shaded
         if b["tracks"] == 1:
@@ -482,6 +482,15 @@ TESTS = {
     "freight-06-time-bluefield": lambda: line("freight-06-time-bluefield", "24 trains meet and pass, Bluefield line"),
     "freight-06-time-clovis": lambda: line("freight-06-time-clovis", "32 trains meet and pass, Clovis line"),
     "freight-06-time-waynoka": lambda: line("freight-06-time-waynoka", "32 trains meet and pass, Waynoka line"),
+    "freight-06-time-moffat": lambda: line("freight-06-time-moffat", "10 trains meet and pass, Denver to Glenwood Springs"),
+    "freight-06-time-gulf": lambda: line("freight-06-time-gulf", "12 trains meet and pass, Temple to Galveston"),
+    "freight-06-time-champaign": lambda: line("freight-06-time-champaign", "20 trains meet and pass, Champaign to Centralia"),
+    "freight-06-time-havre": lambda: line("freight-06-time-havre", "16 trains meet and pass, Havre to Wolf Point"),
+    "freight-06-time-pittsburg": lambda: line("freight-06-time-pittsburg", "12 trains meet and pass, Pittsburg to Heavener"),
+    "freight-06-time-texas": lambda: line("freight-06-time-texas", "24 trains meet and pass, Hearne to San Antonio"),
+    "freight-06-time-columbia": lambda: line("freight-06-time-columbia", "24 trains meet and pass, Spokane to Pasco"),
+    "freight-06-time-crescent": lambda: line("freight-06-time-crescent", "24 trains meet and pass, Knoxville to Birmingham"),
+    "freight-06-time-clovis-day": lambda: line("freight-06-time-clovis-day", "88 trains meet and pass, a whole day, Belen to Clovis"),
     "metro-01-riders-station": riders,
     "metro-05-time-station": tunnel,
     "metro-06-time-line": crowded,

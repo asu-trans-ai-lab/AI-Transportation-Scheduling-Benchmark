@@ -11,19 +11,10 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | Test | Example answer | Best value | By | Lower bound, checked | Lower bound, reported | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | [airport-gates-atlanta](../tests/airport-gates-atlanta) | 97,000 | 87,116 | highs | 87,116 | 87,116 | solved, anybody can check it |
-| [airport-gates-baltimore](../tests/airport-gates-baltimore) | 28,000 | 27,010 | highs | 27,010 | 27,010 | solved, anybody can check it |
-| [airport-gates-boston](../tests/airport-gates-boston) | 23,000 | 19,042 | highs | 19,042 | 19,042 | solved, anybody can check it |
-| [airport-gates-charlotte](../tests/airport-gates-charlotte) | 51,000 | 50,004 | highs | 50,004 | 50,004 | solved, anybody can check it |
-| [airport-gates-chicago-american](../tests/airport-gates-chicago-american) | 29,000 | 28,009 | highs | 28,009 | 28,009 | solved, anybody can check it |
 | [airport-gates-chicago-united](../tests/airport-gates-chicago-united) | 42,000 | 41,010 | highs | 41,010 | 41,010 | solved, anybody can check it |
-| [airport-gates-dallas](../tests/airport-gates-dallas) | 72,000 | 70,035 | highs | 70,035 | 70,035 | solved, anybody can check it |
 | [airport-gates-denver](../tests/airport-gates-denver) | 52,000 | 52,000 | highs | 52,000 | 52,000 | solved, anybody can check it |
-| [airport-gates-detroit](../tests/airport-gates-detroit) | 31,000 | 30,001 | highs | 30,001 | 30,001 | solved, anybody can check it |
 | [airport-gates-houston](../tests/airport-gates-houston) | 43,000 | 43,000 | highs | 43,000 | 43,000 | solved, anybody can check it |
-| [airport-gates-las-vegas](../tests/airport-gates-las-vegas) | 26,000 | 22,165 | highs | 22,165 | 22,165 | solved, anybody can check it |
-| [airport-gates-minneapolis](../tests/airport-gates-minneapolis) | 36,000 | 35,005 | highs | 35,005 | 35,005 | solved, anybody can check it |
 | [airport-gates-new-york](../tests/airport-gates-new-york) | 18,000 | 16,047 | highs | 16,047 | 16,047 | solved, anybody can check it |
-| [airport-gates-newark](../tests/airport-gates-newark) | 32,000 | 29,026 | highs | 29,026 | 29,026 | solved, anybody can check it |
 | [airport-gates-phoenix](../tests/airport-gates-phoenix) | 23,000 | 20,095 | highs | 20,095 | 20,095 | solved, anybody can check it |
 | [airport-gates-san-francisco](../tests/airport-gates-san-francisco) | 31,000 | 29,019 | highs | 29,019 | 29,019 | solved, anybody can check it |
 | [airport-gates-seattle](../tests/airport-gates-seattle) | 33,000 | 30,055 | highs | 30,055 | 30,055 | solved, anybody can check it |
@@ -60,7 +51,16 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | [freight-03-blocks-ras2026-large](../tests/freight-03-blocks-ras2026-large) | 265,452,895.1 | 20,023,671 | highs, scip | 17,782,686.4 | 20,023,671 | solved, 2 programs say so |
 | [freight-03-blocks-west](../tests/freight-03-blocks-west) | 683,013,966.8 | 22,351,330 | highs | 19,052,130.5 | 21,667,485.318049 | open |
 | [freight-06-time-bluefield](../tests/freight-06-time-bluefield) | 428 | 285 | train_tree.py | - | 285 | solved, 1 program says so |
+| [freight-06-time-champaign](../tests/freight-06-time-champaign) | 1,054 | 339 | train_state.py | - | 339 | solved, 1 program says so |
 | [freight-06-time-clovis](../tests/freight-06-time-clovis) | 761 | 375 | train_tree.py | - | 375 | solved, 1 program says so |
+| [freight-06-time-clovis-day](../tests/freight-06-time-clovis-day) | 17,461 | 9,477 | train_groups.py | - | 1,258 | open |
+| [freight-06-time-columbia](../tests/freight-06-time-columbia) | 2,453 | 639 | train_state.py | - | 639 | solved, 1 program says so |
+| [freight-06-time-crescent](../tests/freight-06-time-crescent) | 3,604 | 1,445 | train_groups.py | - | 1,190 | open |
+| [freight-06-time-gulf](../tests/freight-06-time-gulf) | 716 | 397 | train_state.py | - | 397 | solved, 1 program says so |
+| [freight-06-time-havre](../tests/freight-06-time-havre) | 621 | 146 | train_state.py | - | 146 | solved, 1 program says so |
+| [freight-06-time-moffat](../tests/freight-06-time-moffat) | 1,023 | 256 | train_state.py | - | 256 | solved, 1 program says so |
+| [freight-06-time-pittsburg](../tests/freight-06-time-pittsburg) | 548 | 352 | train_state.py | - | 352 | solved, 1 program says so |
+| [freight-06-time-texas](../tests/freight-06-time-texas) | 1,608 | 826 | train_state.py | - | 826 | solved, 1 program says so |
 | [freight-06-time-waynoka](../tests/freight-06-time-waynoka) | 846 | 240 | train_tree.py | - | 240 | solved, 1 program says so |
 | [metro-01-riders-station](../tests/metro-01-riders-station) | 58.585859 | - |  | 0 | - | waits for answers; 0 is perfect |
 | [metro-05-time-station](../tests/metro-05-time-station) | 142,350.6 | 139,732.2 | heuristic.py, highs, look_ahead.py, tunnel_prices.py | 139,732.2 | 139,732.2 | solved, anybody can check it |
@@ -118,38 +118,6 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](airport-gates-atlanta--highs.json) | solver | 87,116 | 0.00% | 87,116 | 0.7 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
-## airport-gates-baltimore
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-baltimore--highs.json) | solver | 27,010 | 0.00% | 27,010 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
-## airport-gates-boston
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-boston--highs.json) | solver | 19,042 | 0.00% | 19,042 | 0.1 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
-## airport-gates-charlotte
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-charlotte--highs.json) | solver | 50,004 | 0.00% | 50,004 | 0.3 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
-## airport-gates-chicago-american
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-chicago-american--highs.json) | solver | 28,009 | 0.00% | 28,009 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
 ## airport-gates-chicago-united
 
 1000 for a gate, 1 for a minute moved.
@@ -157,14 +125,6 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](airport-gates-chicago-united--highs.json) | solver | 41,010 | 0.00% | 41,010 | 0.3 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
-## airport-gates-dallas
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-dallas--highs.json) | solver | 70,035 | 0.00% | 70,035 | 0.5 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## airport-gates-denver
 
@@ -174,14 +134,6 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](airport-gates-denver--highs.json) | solver | 52,000 | 0.00% | 52,000 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
-## airport-gates-detroit
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-detroit--highs.json) | solver | 30,001 | 0.00% | 30,001 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
 ## airport-gates-houston
 
 1000 for a gate, 1 for a minute moved.
@@ -190,22 +142,6 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](airport-gates-houston--highs.json) | solver | 43,000 | 0.00% | 43,000 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
-## airport-gates-las-vegas
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-las-vegas--highs.json) | solver | 22,165 | 0.00% | 22,165 | 0.3 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
-## airport-gates-minneapolis
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-minneapolis--highs.json) | solver | 35,005 | 0.00% | 35,005 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
 ## airport-gates-new-york
 
 1000 for a gate, 1 for a minute moved.
@@ -213,14 +149,6 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](airport-gates-new-york--highs.json) | solver | 16,047 | 0.00% | 16,047 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
-## airport-gates-newark
-
-1000 for a gate, 1 for a minute moved.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](airport-gates-newark--highs.json) | solver | 29,026 | 0.00% | 29,026 | 0.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## airport-gates-phoenix
 
@@ -515,6 +443,14 @@ Minutes that all trains wait.
 | [train_tree.py 1](freight-06-time-bluefield--train-runs.json) | exact method | 285 | 0.00% | - | 660 | 4 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [heuristic.py 1](freight-06-time-bluefield--example-heuristic.json) | heuristic | 428 | 50.18% | - | 60 | 1 | time limit | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
+## freight-06-time-champaign
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_state.py 1](freight-06-time-champaign--state-program.json) | exact method | 339 | 0.00% | - | 75 | 1 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
 ## freight-06-time-clovis
 
 Minutes that all trains wait.
@@ -523,6 +459,70 @@ Minutes that all trains wait.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [train_tree.py 1](freight-06-time-clovis--train-runs.json) | exact method | 375 | 0.00% | - | 4200 | 4 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 | [heuristic.py 1](freight-06-time-clovis--example-heuristic.json) | heuristic | 519 | 38.40% | - | 60 | 1 | time limit | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-clovis-day
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_groups.py 1](freight-06-time-clovis-day--groups-of-trains.json) | heuristic | 9,477 | 0.00% | - | 0 | 1 | a gap stays | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-columbia
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_state.py 1](freight-06-time-columbia--state-program.json) | exact method | 639 | 0.00% | - | 429 | 1 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-crescent
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_groups.py 1](freight-06-time-crescent--groups-of-trains.json) | heuristic | 1,445 | 0.00% | - | 0 | 1 | a gap stays | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-gulf
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_state.py 1](freight-06-time-gulf--state-program.json) | exact method | 397 | 0.00% | - | 36 | 1 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-havre
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_state.py 1](freight-06-time-havre--state-program.json) | exact method | 146 | 0.00% | - | 33 | 1 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-moffat
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_state.py 1](freight-06-time-moffat--state-program.json) | exact method | 256 | 0.00% | - | 33 | 1 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-pittsburg
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_state.py 1](freight-06-time-pittsburg--state-program.json) | exact method | 352 | 0.00% | - | 32 | 1 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## freight-06-time-texas
+
+Minutes that all trains wait.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [train_state.py 1](freight-06-time-texas--state-program.json) | exact method | 826 | 0.00% | - | 128 | 1 | no better plan exists | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## freight-06-time-waynoka
 

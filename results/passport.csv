@@ -1,18 +1,9 @@
 test,rows,columns,entries,binary,whole,continuous,constraints,largest_ratio_in_a_row,largest_ratio_in_the_goal,blocks,linking_constraints,block_score,linear_program,linear_seconds,linear_gap_percent,search_nodes_one_minute,lower_bound_one_minute,ended
 airport-gates-atlanta,2941,14312,111781,14311,1,0,set partitioning 44%; integer knapsack 38%; knapsack 17%,5.0,1000.0,795,1130,0.615,87116.0,0.1,0,1,87116.0,closed
-airport-gates-baltimore,1565,4478,32274,4477,1,0,integer knapsack 62%; set partitioning 26%; knapsack 10%; precedence 1%; singleton 1%,5.0,1000.0,233,975,0.374,27010.0,0.1,0,1,27010.0,closed
-airport-gates-boston,1173,2454,19629,2453,1,0,integer knapsack 74%; set partitioning 19%; knapsack 5%; precedence 1%; singleton 1%,5.0,1000.0,149,865,0.258,19042.0,0.0,0,1,19042.0,closed
-airport-gates-charlotte,1947,7756,58450,7755,1,0,integer knapsack 50%; set partitioning 36%; knapsack 14%,5.0,1000.0,437,965,0.503,50004.0,0.1,0,1,50004.0,closed
-airport-gates-chicago-american,1146,3367,24075,3366,1,0,integer knapsack 62%; set partitioning 27%; knapsack 9%; singleton 1%; precedence 1%,5.0,1000.0,189,706,0.38,28009.0,0.1,0,1,28009.0,closed
 airport-gates-chicago-united,1582,5413,41275,5412,1,0,integer knapsack 57%; set partitioning 31%; knapsack 11%; precedence 1%; singleton 1%,5.0,1000.0,309,896,0.431,41010.0,0.1,0,1,41010.0,closed
-airport-gates-dallas,2380,10462,85023,10461,1,0,integer knapsack 46%; set partitioning 40%; knapsack 13%,5.0,1000.0,628,1098,0.538,70035.0,0.1,0,1,70035.0,closed
 airport-gates-denver,1573,6348,44277,6347,1,0,integer knapsack 48%; set partitioning 37%; knapsack 14%; singleton 1%,5.0,1000.0,352,761,0.514,52000.0,0.1,0,1,52000.0,closed
-airport-gates-detroit,1277,3697,27177,3696,1,0,integer knapsack 62%; set partitioning 26%; knapsack 9%; singleton 1%; precedence 1%,5.0,1000.0,205,792,0.376,30001.0,0.0,0,1,30001.0,closed
 airport-gates-houston,1349,4214,32163,4213,1,0,integer knapsack 62%; set partitioning 28%; knapsack 7%; singleton 1%; precedence 1%,5.0,1000.0,273,843,0.373,43000.0,0.1,0,1,43000.0,closed
-airport-gates-las-vegas,1683,5094,36733,5093,1,0,integer knapsack 60%; set partitioning 28%; knapsack 12%,5.0,1000.0,260,1012,0.397,22165.0,0.1,0,1,22165.0,closed
-airport-gates-minneapolis,1512,4885,35417,4884,1,0,integer knapsack 58%; set partitioning 29%; knapsack 11%; singleton 1%; precedence 1%,5.0,1000.0,269,881,0.415,35005.0,0.1,0,1,35005.0,closed
 airport-gates-new-york,1092,2190,18972,2189,1,0,integer knapsack 75%; set partitioning 18%; knapsack 4%; singleton 2%; precedence 1%,5.0,1000.0,144,817,0.245,16047.0,0.0,0,1,16047.0,closed
-airport-gates-newark,1528,3972,34171,3971,1,0,integer knapsack 69%; set partitioning 24%; knapsack 6%; precedence 1%,5.0,1000.0,263,1061,0.304,29026.0,0.1,0,1,29026.0,closed
 airport-gates-phoenix,1518,4060,30300,4059,1,0,integer knapsack 65%; set partitioning 24%; knapsack 10%,5.0,1000.0,217,993,0.344,20095.0,0.1,0,1,20095.0,closed
 airport-gates-san-francisco,1109,2861,20851,2860,1,0,integer knapsack 67%; set partitioning 23%; knapsack 7%; precedence 1%; singleton 1%,5.0,1000.0,165,738,0.329,29019.0,0.0,0,1,,closed
 airport-gates-seattle,1634,4951,38398,4950,1,0,integer knapsack 62%; set partitioning 28%; knapsack 10%; precedence 1%,5.0,1000.0,282,1007,0.381,30055.0,0.1,0,1,30055.0,closed
@@ -40,9 +31,17 @@ ferry-15-vehicle-toba,130,466,866,406,0,60,mixed binary 47%; set packing 45%; ag
 freight-03-blocks-east,2346,1943,14571,1943,0,0,precedence 54%; knapsack 38%; set partitioning 3%; variable bound 3%; invariant knapsack 1%; aggregation 1%,24.5,9362.1,305,996,0.572,3886687.6482,0.0,18.9,1,4793715.8,closed
 freight-03-blocks-ras2026,1314,4228,56224,4228,0,0,knapsack 81%; precedence 13%; set partitioning 3%; invariant knapsack 2%; variable bound 1%; aggregation 1%,110.6,27436.4,10,1105,0.15,4713019.816,0.1,38.7,116,,closed
 freight-03-blocks-ras2026-large,8544,7239,58609,7239,0,0,precedence 62%; knapsack 33%; set partitioning 2%; variable bound 1%,49.6,37925.9,828,3061,0.628,17782700.6481,0.1,11.2,441,,time limit
-freight-03-blocks-west,54531,49118,450709,49118,0,0,precedence 76%; knapsack 23%; set partitioning 1%,110.6,37925.9,2573,12910,0.762,19052130.648,3.4,,0,20986209.1193,time limit
+freight-03-blocks-west,54531,49118,450709,49118,0,0,precedence 76%; knapsack 23%; set partitioning 1%,110.6,37925.9,2573,12910,0.762,19052130.648,3.4,14.8,0,20986209.1193,time limit
 freight-06-time-bluefield,39944,15840,111746,15840,0,0,precedence 75%; set covering 13%; knapsack 12%,1.0,1.0,23,9963,0.717,217.4613,31.1,23.7,0,,time limit
+freight-06-time-champaign,45641,16800,157942,16800,0,0,precedence 68%; knapsack 24%; set covering 8%,1.0,1.0,20,14581,0.647,161.6667,10.6,52.3,0,178.0,time limit
 freight-06-time-clovis,56513,23040,172293,23040,0,0,precedence 77%; knapsack 15%; set covering 7%,1.0,1.0,29,12725,0.746,304.2701,53.3,18.9,0,,time limit
+freight-06-time-columbia,109327,46080,416634,46080,0,0,precedence 79%; knapsack 19%; set covering 2%,1.0,1.0,24,23119,0.756,269.3004,18.7,57.9,0,3.0,time limit
+freight-06-time-crescent,260897,112320,915196,112320,0,0,precedence 83%; knapsack 15%; set covering 2%,1.0,1.0,24,45209,0.792,461.3574,120.4,68.1,0,,time limit
+freight-06-time-gulf,41014,15840,98607,15840,0,0,precedence 74%; set covering 23%; knapsack 2%; variable bound 1%,1.0,1.0,160,30527,0.248,169.0,0.5,57.4,0,221.0,time limit
+freight-06-time-havre,52491,21120,131937,21120,0,0,precedence 77%; set covering 17%; knapsack 6%,1.0,1.0,99,40335,0.217,138.5,0.8,5.1,1,146.0,closed
+freight-06-time-moffat,66711,24000,177067,24000,0,0,precedence 69%; set covering 25%; knapsack 6%,1.0,1.0,61,45709,0.292,160.25,1.4,37.4,0,186.0,time limit
+freight-06-time-pittsburg,40985,15840,99055,15840,0,0,precedence 74%; set covering 23%; knapsack 2%; variable bound 1%,1.0,1.0,112,30477,0.248,124.5,0.5,64.6,0,167.0,time limit
+freight-06-time-texas,107963,43200,341919,43200,0,0,precedence 76%; knapsack 20%; set covering 4%,1.0,1.0,24,26123,0.726,289.6,18.7,64.9,0,4.0,time limit
 freight-06-time-waynoka,51930,21120,151282,21120,0,0,precedence 77%; knapsack 15%; set covering 8%,1.0,1.0,32,11962,0.746,175.336,8.1,26.9,0,,time limit
 metro-05-time-station,46068,46879,182671,46879,0,0,equation knapsack 50%; precedence 46%; set packing 3%; aggregation 1%; set partitioning 1%,1.0,5121.0,259,22332,0.513,139732.2,0.8,0,1,,closed
 metro-06-time-line,10932,8694,90017,2898,0,5796,mixed binary 53%; set packing 26%; set covering 21%,920.0,960.0,2,5792,0.392,813934.5652,2.6,34.3,0,,time limit

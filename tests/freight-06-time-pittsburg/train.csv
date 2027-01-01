@@ -1,0 +1,13 @@
+train,direction,speed,ready_minute
+EB01M,out,normal,0
+WB01M,back,normal,17
+EB02M,out,normal,160
+WB02M,back,normal,177
+EB03Z,out,fast,320
+WB03Z,back,fast,337
+EB04G,out,slow,480
+WB04G,back,slow,497
+EB05M,out,normal,640
+WB05M,back,normal,657
+EB06Z,out,fast,800
+WB06Z,back,fast,817

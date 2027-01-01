@@ -55,214 +55,6 @@
    }
   },
   {
-   "name": "airport-gates-baltimore",
-   "number": "4103123-A09-4-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Baltimore airport",
-   "places": [
-    {
-     "id": "BWI",
-     "name": "Baltimore airport",
-     "lat": 39.1774,
-     "lon": -76.6684,
-     "s2": "89b7e2e4"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "407 flights, 245 stays at a gate",
-   "folder": "tests/airport-gates-baltimore",
-   "description": "tests/airport-gates-baltimore/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 28000,
-   "best": 27010,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 27010,
-   "lower_bound_reported": 27010.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-baltimore",
-    "gams": "python models/gams_source.py airport-gates-baltimore",
-    "rows": 1565,
-    "columns": 4478,
-    "whole_columns": 4478,
-    "entries": 32274
-   },
-   "sha256": {
-    "simple.csv": "50807e1d956052f5ce1804449e07407d19a4c4805decf20a0ed3f0bf969dcbcc",
-    "stay.csv": "b8efd2cce2bd09230a8f80ca3585bafbb0b8136dd0adfc329b96ed08932ef861"
-   }
-  },
-  {
-   "name": "airport-gates-boston",
-   "number": "4103301-A09-4-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Boston airport",
-   "places": [
-    {
-     "id": "BOS",
-     "name": "Boston airport",
-     "lat": 42.3656,
-     "lon": -71.0096,
-     "s2": "89e37024"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "223 flights, 161 stays at a gate",
-   "folder": "tests/airport-gates-boston",
-   "description": "tests/airport-gates-boston/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 23000,
-   "best": 19042,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 19042,
-   "lower_bound_reported": 19042.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-boston",
-    "gams": "python models/gams_source.py airport-gates-boston",
-    "rows": 1173,
-    "columns": 2454,
-    "whole_columns": 2454,
-    "entries": 19629
-   },
-   "sha256": {
-    "simple.csv": "ffab3b6d0a348e9b5ffb94cabddae030acec81ed2d79971e539cd57a6e50386b",
-    "stay.csv": "e0822a3f2c32de560e34a2cd4210db9d444acd4b94c2dc4856e933382717f341"
-   }
-  },
-  {
-   "name": "airport-gates-charlotte",
-   "number": "4100223-A09-4-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Charlotte airport",
-   "places": [
-    {
-     "id": "CLT",
-     "name": "Charlotte airport",
-     "lat": 35.2144,
-     "lon": -80.9473,
-     "s2": "88569864"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "705 flights, 442 stays at a gate",
-   "folder": "tests/airport-gates-charlotte",
-   "description": "tests/airport-gates-charlotte/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 51000,
-   "best": 50004,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 50004,
-   "lower_bound_reported": 50004.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-charlotte",
-    "gams": "python models/gams_source.py airport-gates-charlotte",
-    "rows": 1947,
-    "columns": 7756,
-    "whole_columns": 7756,
-    "entries": 58450
-   },
-   "sha256": {
-    "simple.csv": "1c98a7948457377b25adcaddd86ff208ec364cd7c670ca811d9e8a5936fbf201",
-    "stay.csv": "88f0f448c6e2f78b9e90a2419f779a9c0d99b728fed4d9cedfe045c9b66a5003"
-   }
-  },
-  {
-   "name": "airport-gates-chicago-american",
-   "number": "4100013-A09-4-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Chicago O'Hare airport",
-   "places": [
-    {
-     "id": "ORD",
-     "name": "Chicago O'Hare airport",
-     "lat": 41.9742,
-     "lon": -87.9073,
-     "s2": "880fb424"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "306 flights, 201 stays at a gate",
-   "folder": "tests/airport-gates-chicago-american",
-   "description": "tests/airport-gates-chicago-american/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 29000,
-   "best": 28009,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 28009,
-   "lower_bound_reported": 28009.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-chicago-american",
-    "gams": "python models/gams_source.py airport-gates-chicago-american",
-    "rows": 1146,
-    "columns": 3367,
-    "whole_columns": 3367,
-    "entries": 24075
-   },
-   "sha256": {
-    "simple.csv": "6253ce8e4f74976549fc90124266dd8c66276c15e522413782439f780b4f7983",
-    "stay.csv": "a22b93d82768132a828d81685272677bca65789caa196204837122711ba518b3"
-   }
-  },
-  {
    "name": "airport-gates-chicago-united",
    "number": "4100013-A09-4-02",
    "version": "0.8.0",
@@ -312,58 +104,6 @@
    "sha256": {
     "simple.csv": "048b6aab35b670abbdd940c16ff964a0e2207221d0633474321bb2decb33a492",
     "stay.csv": "7064d9a2d382c401c727314c8f944b9f417f3d69c282fa588b00c14c8c86e6db"
-   }
-  },
-  {
-   "name": "airport-gates-dallas",
-   "number": "4030212-A09-5-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Dallas Fort Worth airport",
-   "places": [
-    {
-     "id": "DFW",
-     "name": "Dallas Fort Worth airport",
-     "lat": 32.8998,
-     "lon": -97.0403,
-     "s2": "864c2a64"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "951 flights, 633 stays at a gate",
-   "folder": "tests/airport-gates-dallas",
-   "description": "tests/airport-gates-dallas/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 72000,
-   "best": 70035,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 70035,
-   "lower_bound_reported": 70035.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-dallas",
-    "gams": "python models/gams_source.py airport-gates-dallas",
-    "rows": 2380,
-    "columns": 10462,
-    "whole_columns": 10462,
-    "entries": 85023
-   },
-   "sha256": {
-    "simple.csv": "762f122aa9a26c4ed7c90cd6a6af4a6fbdcf52dab57445bf20ab90e3086192e9",
-    "stay.csv": "1ee9a8fcfcf4c8079406238f4740487c254f425d3c3a7ada3b5a14f3fe1e6409"
    }
   },
   {
@@ -419,58 +159,6 @@
    }
   },
   {
-   "name": "airport-gates-detroit",
-   "number": "4100131-A09-4-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Detroit airport",
-   "places": [
-    {
-     "id": "DTW",
-     "name": "Detroit airport",
-     "lat": 42.2162,
-     "lon": -83.3554,
-     "s2": "883b4f44"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "336 flights, 216 stays at a gate",
-   "folder": "tests/airport-gates-detroit",
-   "description": "tests/airport-gates-detroit/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 31000,
-   "best": 30001,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 30001,
-   "lower_bound_reported": 30001.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-detroit",
-    "gams": "python models/gams_source.py airport-gates-detroit",
-    "rows": 1277,
-    "columns": 3697,
-    "whole_columns": 3697,
-    "entries": 27177
-   },
-   "sha256": {
-    "simple.csv": "2cc0b9ce671ef2c5dee1dd4e2f395d7dec1c4b118d9468fbc5c90be74b0c740f",
-    "stay.csv": "39f465b5c906fb834f98530166d4241232a7c8ec11fb693cfc61af0fc6c0605e"
-   }
-  },
-  {
    "name": "airport-gates-houston",
    "number": "4030200-A09-4-01",
    "version": "0.8.0",
@@ -523,110 +211,6 @@
    }
   },
   {
-   "name": "airport-gates-las-vegas",
-   "number": "4001210-A09-4-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Las Vegas airport",
-   "places": [
-    {
-     "id": "LAS",
-     "name": "Las Vegas airport",
-     "lat": 36.084,
-     "lon": -115.1537,
-     "s2": "80c8c594"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "463 flights, 265 stays at a gate",
-   "folder": "tests/airport-gates-las-vegas",
-   "description": "tests/airport-gates-las-vegas/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 26000,
-   "best": 22165,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 22165,
-   "lower_bound_reported": 22165.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-las-vegas",
-    "gams": "python models/gams_source.py airport-gates-las-vegas",
-    "rows": 1683,
-    "columns": 5094,
-    "whole_columns": 5094,
-    "entries": 36733
-   },
-   "sha256": {
-    "simple.csv": "34a66bec628f82961843ddce51969add76306d07876d66a7c648ac4b47127fcf",
-    "stay.csv": "65d20d01206907f654992a4e20fbc3fa7da15a4ee9c712d9f66c7e2f0466b054"
-   }
-  },
-  {
-   "name": "airport-gates-minneapolis",
-   "number": "4033323-A09-4-01",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Minneapolis airport",
-   "places": [
-    {
-     "id": "MSP",
-     "name": "Minneapolis airport",
-     "lat": 44.8848,
-     "lon": -93.2223,
-     "s2": "87f628d4"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "444 flights, 278 stays at a gate",
-   "folder": "tests/airport-gates-minneapolis",
-   "description": "tests/airport-gates-minneapolis/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 36000,
-   "best": 35005,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 35005,
-   "lower_bound_reported": 35005.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-minneapolis",
-    "gams": "python models/gams_source.py airport-gates-minneapolis",
-    "rows": 1512,
-    "columns": 4885,
-    "whole_columns": 4885,
-    "entries": 35417
-   },
-   "sha256": {
-    "simple.csv": "9fb49a13836c06035e9199c2bd5ffb32fc1f840aca3022bde61b92a255ddf26d",
-    "stay.csv": "1b361826c0fd1aa0b93f602de95567bca89cce846b85666824af16eed6280785"
-   }
-  },
-  {
    "name": "airport-gates-new-york",
    "number": "4103201-A09-4-01",
    "version": "0.8.0",
@@ -676,58 +260,6 @@
    "sha256": {
     "simple.csv": "3df5f9f2c6c0e6d73f2f205674d998ef5b01891add14c89e1e313db1253f0bac",
     "stay.csv": "9f16de112cc695f477c157fbc10b12de58b778ad7ab08a0907321a5518820200"
-   }
-  },
-  {
-   "name": "airport-gates-newark",
-   "number": "4103201-A09-4-02",
-   "version": "0.8.0",
-   "question": "How few gates for 1 airline and 1 day?",
-   "mode": "air",
-   "place": "Newark airport",
-   "places": [
-    {
-     "id": "EWR",
-     "name": "Newark airport",
-     "lat": 40.6895,
-     "lon": -74.1745,
-     "s2": "89c252f4"
-    }
-   ],
-   "decision": "tracks",
-   "scale": "station",
-   "cell": "A09",
-   "also": [
-    "A05"
-   ],
-   "form": "intervals",
-   "judge": "gates",
-   "size": "361 flights, 271 stays at a gate",
-   "folder": "tests/airport-gates-newark",
-   "description": "tests/airport-gates-newark/test.json",
-   "value": "1000 for a gate, 1 for a minute moved",
-   "simple": 32000,
-   "best": 29026,
-   "by": [
-    "highs"
-   ],
-   "lower_bound_checked": 29026,
-   "lower_bound_reported": 29026.0,
-   "status": "solved, anybody can check it",
-   "papers": [
-    "10.1155/2014/923859"
-   ],
-   "model": {
-    "mps": "python models/write.py airport-gates-newark",
-    "gams": "python models/gams_source.py airport-gates-newark",
-    "rows": 1528,
-    "columns": 3972,
-    "whole_columns": 3972,
-    "entries": 34171
-   },
-   "sha256": {
-    "simple.csv": "8b9d6c75ba2b75dbb68f7a727abe47e31e6cf34e48f8233120d496cb3e5a715c",
-    "stay.csv": "ffa1e66e82985a1aa09ec7c7fdeb1bad9fa4b58a8b18641f2ae7dfe04bf62634"
    }
   },
   {
@@ -17111,6 +16643,110 @@
    }
   },
   {
+   "name": "freight-06-time-champaign",
+   "number": "4100-F06-5-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Illinois",
+   "places": [
+    {
+     "id": "1",
+     "name": "Champaign",
+     "lat": 40.1457,
+     "lon": -88.2285,
+     "s2": "880cd9ec"
+    },
+    {
+     "id": "4",
+     "name": "passing place at mile 23",
+     "lat": 39.823,
+     "lon": -88.2873,
+     "s2": "88732f9c"
+    },
+    {
+     "id": "6",
+     "name": "passing place at mile 38",
+     "lat": 39.6037,
+     "lon": -88.3209,
+     "s2": "8873182c"
+    },
+    {
+     "id": "10",
+     "name": "passing place at mile 61",
+     "lat": 39.2883,
+     "lon": -88.4674,
+     "s2": "8873a03c"
+    },
+    {
+     "id": "14",
+     "name": "passing place at mile 76",
+     "lat": 39.084,
+     "lon": -88.5568,
+     "s2": "88739134"
+    },
+    {
+     "id": "16",
+     "name": "passing place at mile 97",
+     "lat": 38.8357,
+     "lon": -88.7686,
+     "s2": "8873f7bc"
+    },
+    {
+     "id": "19",
+     "name": "passing place at mile 122",
+     "lat": 38.5902,
+     "lon": -89.0934,
+     "s2": "8876a1dc"
+    },
+    {
+     "id": "23",
+     "name": "Centralia",
+     "lat": 38.4774,
+     "lon": -89.1511,
+     "s2": "88769764"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "20 trains, 22 blocks, 6 passing places",
+   "folder": "tests/freight-06-time-champaign",
+   "description": "tests/freight-06-time-champaign/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 1054,
+   "best": 339,
+   "by": [
+    "train_state.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 339,
+   "status": "solved, 1 program says so",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-champaign",
+    "gams": "python models/gams_source.py freight-06-time-champaign",
+    "rows": 45641,
+    "columns": 16800,
+    "whole_columns": 16800,
+    "entries": 157942
+   },
+   "sha256": {
+    "block.csv": "d25145625b7873a1ea3743afbd9b8d7258b25d666fb69e3713ac7036c1b48f13",
+    "minutes.csv": "c66d14be5f95eed2632ac6571eaaa7569077ee55324e16b9961d635d6c7d13b8",
+    "place.csv": "4d05a9cebe379f5d376f6fed5d246bfc93533f94dbc0d45d8d72582ff99374f3",
+    "simple.csv": "a7ce63e1f0634552dea8c455ebbb77673a1128a242ebcd2b82d824800a89d283",
+    "train.csv": "4c330d6c6592e255031aa52e54a93463f20463832137793cd41ca9b0f1e36642"
+   }
+  },
+  {
    "name": "freight-06-time-clovis",
    "number": "4032-F06-5-01",
    "version": "0.7.0",
@@ -17247,6 +16883,1048 @@
     "place.csv": "026e4578b16e623d3d12921dfd5259efeee836d5407ec95aea34e5437c219e7b",
     "simple.csv": "cd28f8496c043dea746dab19aebeb6d87156d56cc3e66e199674d9a79fda1782",
     "train.csv": "c3d3aa87ccebb492e990c42a33b16b9c01d24681e1d111199fe05ee9cbdcd053"
+   }
+  },
+  {
+   "name": "freight-06-time-clovis-day",
+   "number": "4032-F06-6-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Eastern New Mexico",
+   "places": [
+    {
+     "id": "1",
+     "name": "Belen",
+     "lat": 34.6468,
+     "lon": -106.7689,
+     "s2": "8721f0d4"
+    },
+    {
+     "id": "3",
+     "name": "passing place at mile 20",
+     "lat": 34.4654,
+     "lon": -106.5106,
+     "s2": "871f5fa4"
+    },
+    {
+     "id": "7",
+     "name": "passing place at mile 40",
+     "lat": 34.5237,
+     "lon": -106.2278,
+     "s2": "871f410c"
+    },
+    {
+     "id": "9",
+     "name": "passing place at mile 65",
+     "lat": 34.6389,
+     "lon": -105.8553,
+     "s2": "871f2694"
+    },
+    {
+     "id": "10",
+     "name": "passing place at mile 75",
+     "lat": 34.6385,
+     "lon": -105.7198,
+     "s2": "871ed93c"
+    },
+    {
+     "id": "13",
+     "name": "passing place at mile 104",
+     "lat": 34.5943,
+     "lon": -105.2637,
+     "s2": "871e97d4"
+    },
+    {
+     "id": "16",
+     "name": "passing place at mile 116",
+     "lat": 34.5153,
+     "lon": -105.0884,
+     "s2": "871e9c34"
+    },
+    {
+     "id": "18",
+     "name": "passing place at mile 139",
+     "lat": 34.4326,
+     "lon": -104.7899,
+     "s2": "871c3104"
+    },
+    {
+     "id": "20",
+     "name": "passing place at mile 156",
+     "lat": 34.4186,
+     "lon": -104.5055,
+     "s2": "871c4dc4"
+    },
+    {
+     "id": "22",
+     "name": "passing place at mile 182",
+     "lat": 34.4501,
+     "lon": -104.1538,
+     "s2": "871cfc5c"
+    },
+    {
+     "id": "24",
+     "name": "passing place at mile 204",
+     "lat": 34.4271,
+     "lon": -103.7681,
+     "s2": "871d2784"
+    },
+    {
+     "id": "25",
+     "name": "passing place at mile 225",
+     "lat": 34.4099,
+     "lon": -103.4052,
+     "s2": "8702d6e4"
+    },
+    {
+     "id": "26",
+     "name": "Clovis",
+     "lat": 34.3975,
+     "lon": -103.2063,
+     "s2": "8702dddc"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "88 trains, 25 blocks, 11 passing places",
+   "folder": "tests/freight-06-time-clovis-day",
+   "description": "tests/freight-06-time-clovis-day/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 17461,
+   "best": 9477,
+   "by": [
+    "train_groups.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 1258,
+   "status": "open",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-clovis-day",
+    "gams": "python models/gams_source.py freight-06-time-clovis-day",
+    "rows": 1256285,
+    "columns": 633600,
+    "whole_columns": 633600,
+    "entries": 5064797
+   },
+   "sha256": {
+    "block.csv": "ac064154e338f9a167e0ba349d7547c809b893cb1cca9aa7dc9d0648f45d5c4e",
+    "minutes.csv": "21d60315acce00ff1aa0a83620beda8f1e9e045ce5c99e7a2cab3364ab4fb6d3",
+    "place.csv": "026e4578b16e623d3d12921dfd5259efeee836d5407ec95aea34e5437c219e7b",
+    "simple.csv": "0c740a45e30c4724bb50b48b56e889b7d83355a9200ce87c2aa5a17b996d2d5d",
+    "train.csv": "75be6b48da3a1905345614136871b9aeb38bee0eb15c922c4dc79af4b79a752f"
+   }
+  },
+  {
+   "name": "freight-06-time-columbia",
+   "number": "222103-F06-5-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Washington State",
+   "places": [
+    {
+     "id": "1",
+     "name": "Spokane",
+     "lat": 47.6696,
+     "lon": -117.3363,
+     "s2": "549e1f5c"
+    },
+    {
+     "id": "7",
+     "name": "passing place at mile 20",
+     "lat": 47.4826,
+     "lon": -117.5806,
+     "s2": "549e4764"
+    },
+    {
+     "id": "9",
+     "name": "passing place at mile 44",
+     "lat": 47.3015,
+     "lon": -117.9706,
+     "s2": "549ef86c"
+    },
+    {
+     "id": "11",
+     "name": "passing place at mile 59",
+     "lat": 47.2144,
+     "lon": -118.2556,
+     "s2": "549ee5d4"
+    },
+    {
+     "id": "14",
+     "name": "passing place at mile 77",
+     "lat": 47.0231,
+     "lon": -118.4884,
+     "s2": "549ed7fc"
+    },
+    {
+     "id": "18",
+     "name": "passing place at mile 104",
+     "lat": 46.7716,
+     "lon": -118.8263,
+     "s2": "5498dadc"
+    },
+    {
+     "id": "20",
+     "name": "passing place at mile 120",
+     "lat": 46.6002,
+     "lon": -118.9548,
+     "s2": "5498eb9c"
+    },
+    {
+     "id": "22",
+     "name": "passing place at mile 140",
+     "lat": 46.3501,
+     "lon": -119.0983,
+     "s2": "5498880c"
+    },
+    {
+     "id": "23",
+     "name": "Pasco",
+     "lat": 46.2684,
+     "lon": -119.0989,
+     "s2": "54987dd4"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "24 trains, 22 blocks, 7 passing places",
+   "folder": "tests/freight-06-time-columbia",
+   "description": "tests/freight-06-time-columbia/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 2453,
+   "best": 639,
+   "by": [
+    "train_state.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 639,
+   "status": "solved, 1 program says so",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-columbia",
+    "gams": "python models/gams_source.py freight-06-time-columbia",
+    "rows": 109327,
+    "columns": 46080,
+    "whole_columns": 46080,
+    "entries": 416634
+   },
+   "sha256": {
+    "block.csv": "654447a06b8ca634cadf52db056cc7385c7f22c95829fdbc03e78c633a11e313",
+    "minutes.csv": "aef315e8a6aa77ccb9e8466df3ebaa2012f899591044aed9a7086755199dbf4f",
+    "place.csv": "59c1f7c72569374938c469d9f7dbc649cdd6e2b68372dd94c59f6d9a6401d32d",
+    "simple.csv": "94607fb90502a1974dc60236ea52011addc8e4b0340f2ae2bad7baecbcbba907",
+    "train.csv": "a376108a514e175393cdee77d17a4e02f28c6e0f4d34a2a51c3fd84c9c640132"
+   }
+  },
+  {
+   "name": "freight-06-time-crescent",
+   "number": "410-F06-6-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Tennessee, Georgia and Alabama",
+   "places": [
+    {
+     "id": "1",
+     "name": "Knoxville",
+     "lat": 35.9709,
+     "lon": -83.9217,
+     "s2": "885c17d4"
+    },
+    {
+     "id": "4",
+     "name": "passing place at mile 24",
+     "lat": 35.788,
+     "lon": -84.2694,
+     "s2": "885c2aac"
+    },
+    {
+     "id": "6",
+     "name": "passing place at mile 41",
+     "lat": 35.609,
+     "lon": -84.4578,
+     "s2": "885e6fe4"
+    },
+    {
+     "id": "8",
+     "name": "passing place at mile 63",
+     "lat": 35.3787,
+     "lon": -84.6955,
+     "s2": "885e3c1c"
+    },
+    {
+     "id": "10",
+     "name": "passing place at mile 81",
+     "lat": 35.1655,
+     "lon": -84.8595,
+     "s2": "885e2b8c"
+    },
+    {
+     "id": "12",
+     "name": "passing place at mile 96",
+     "lat": 35.0788,
+     "lon": -85.0686,
+     "s2": "88607d04"
+    },
+    {
+     "id": "19",
+     "name": "passing place at mile 118",
+     "lat": 35.0084,
+     "lon": -85.3744,
+     "s2": "88605b94"
+    },
+    {
+     "id": "21",
+     "name": "passing place at mile 143",
+     "lat": 34.6943,
+     "lon": -85.5375,
+     "s2": "8860340c"
+    },
+    {
+     "id": "22",
+     "name": "passing place at mile 159",
+     "lat": 34.4972,
+     "lon": -85.6694,
+     "s2": "8861d43c"
+    },
+    {
+     "id": "23",
+     "name": "passing place at mile 174",
+     "lat": 34.3201,
+     "lon": -85.8189,
+     "s2": "888a7114"
+    },
+    {
+     "id": "25",
+     "name": "passing place at mile 199",
+     "lat": 34.0256,
+     "lon": -86.0828,
+     "s2": "888a3cc4"
+    },
+    {
+     "id": "26",
+     "name": "passing place at mile 214",
+     "lat": 33.8825,
+     "lon": -86.272,
+     "s2": "8889879c"
+    },
+    {
+     "id": "28",
+     "name": "passing place at mile 241",
+     "lat": 33.6213,
+     "lon": -86.6001,
+     "s2": "88890cdc"
+    },
+    {
+     "id": "30",
+     "name": "Birmingham",
+     "lat": 33.5621,
+     "lon": -86.684,
+     "s2": "888911c4"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "24 trains, 29 blocks, 12 passing places",
+   "folder": "tests/freight-06-time-crescent",
+   "description": "tests/freight-06-time-crescent/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 3604,
+   "best": 1445,
+   "by": [
+    "train_groups.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 1190,
+   "status": "open",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-crescent",
+    "gams": "python models/gams_source.py freight-06-time-crescent",
+    "rows": 260897,
+    "columns": 112320,
+    "whole_columns": 112320,
+    "entries": 915196
+   },
+   "sha256": {
+    "block.csv": "fa2ddf9df2d45216a1b860964acc2392dec96df1169d30c06191437bae2d23c9",
+    "minutes.csv": "a63900e5113b8cc31acd33d2cf204cbe63aea39622262bf0bbd0787c6a02fdf2",
+    "place.csv": "364e3dca940e7589280afa83332615814d88b6eead68a338620f3f232438010d",
+    "simple.csv": "3c5a02805ca66c5b062c2b295f649a3e6314208a4fdb04a15d767b2c9468650d",
+    "train.csv": "d533e154b21a8b63d44c7fd9c1cfc3c5b8b55259d4993bf8cebba183ef40438b"
+   }
+  },
+  {
+   "name": "freight-06-time-gulf",
+   "number": "4030-F06-5-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Texas",
+   "places": [
+    {
+     "id": "1",
+     "name": "Temple",
+     "lat": 31.109,
+     "lon": -97.3619,
+     "s2": "86456b84"
+    },
+    {
+     "id": "4",
+     "name": "passing place at mile 16",
+     "lat": 30.9263,
+     "lon": -97.2155,
+     "s2": "86450efc"
+    },
+    {
+     "id": "6",
+     "name": "passing place at mile 45",
+     "lat": 30.7075,
+     "lon": -96.8641,
+     "s2": "86444ccc"
+    },
+    {
+     "id": "7",
+     "name": "passing place at mile 60",
+     "lat": 30.541,
+     "lon": -96.7316,
+     "s2": "864437f4"
+    },
+    {
+     "id": "8",
+     "name": "passing place at mile 77",
+     "lat": 30.3637,
+     "lon": -96.543,
+     "s2": "8644187c"
+    },
+    {
+     "id": "10",
+     "name": "passing place at mile 94",
+     "lat": 30.1584,
+     "lon": -96.4025,
+     "s2": "8646a824"
+    },
+    {
+     "id": "12",
+     "name": "passing place at mile 125",
+     "lat": 29.7847,
+     "lon": -96.1556,
+     "s2": "8641442c"
+    },
+    {
+     "id": "15",
+     "name": "passing place at mile 137",
+     "lat": 29.6308,
+     "lon": -96.0629,
+     "s2": "8641154c"
+    },
+    {
+     "id": "18",
+     "name": "passing place at mile 156",
+     "lat": 29.575,
+     "lon": -95.7714,
+     "s2": "86411e7c"
+    },
+    {
+     "id": "21",
+     "name": "passing place at mile 176",
+     "lat": 29.5004,
+     "lon": -95.4643,
+     "s2": "8640edf4"
+    },
+    {
+     "id": "23",
+     "name": "passing place at mile 195",
+     "lat": 29.3996,
+     "lon": -95.1692,
+     "s2": "8640869c"
+    },
+    {
+     "id": "26",
+     "name": "Galveston",
+     "lat": 29.2952,
+     "lon": -94.84,
+     "s2": "863f9db4"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "12 trains, 25 blocks, 10 passing places",
+   "folder": "tests/freight-06-time-gulf",
+   "description": "tests/freight-06-time-gulf/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 716,
+   "best": 397,
+   "by": [
+    "train_state.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 397,
+   "status": "solved, 1 program says so",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-gulf",
+    "gams": "python models/gams_source.py freight-06-time-gulf",
+    "rows": 41014,
+    "columns": 15840,
+    "whole_columns": 15840,
+    "entries": 98607
+   },
+   "sha256": {
+    "block.csv": "19adf15682486ff5d5b268ed6845a8dbf449c5bd391ee956f9a81fa884e9e60c",
+    "minutes.csv": "adafc9197fda44ffe296aac563be0055b7fb1f9e9aa78b50ec176137d44ee269",
+    "place.csv": "01d29f8969cc0957be8ca6101568c2bfe100944265f418da696f106e3f2f7135",
+    "simple.csv": "b1056448f2f48c8c3c60d0708c9b7a490b28d6c042952605fba391e4519a9d27",
+    "train.csv": "39e9434a6061fce3b7c33d8a908eb7e30dedec5605eaa6a9f2e42fdd3a6a5fb0"
+   }
+  },
+  {
+   "name": "freight-06-time-havre",
+   "number": "2212-F06-5-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Montana",
+   "places": [
+    {
+     "id": "1",
+     "name": "Havre",
+     "lat": 48.5616,
+     "lon": -109.6642,
+     "s2": "536ab354"
+    },
+    {
+     "id": "4",
+     "name": "passing place at mile 16",
+     "lat": 48.5905,
+     "lon": -109.4024,
+     "s2": "531545ec"
+    },
+    {
+     "id": "6",
+     "name": "passing place at mile 44",
+     "lat": 48.5389,
+     "lon": -108.8051,
+     "s2": "53157c0c"
+    },
+    {
+     "id": "7",
+     "name": "passing place at mile 56",
+     "lat": 48.4745,
+     "lon": -108.5479,
+     "s2": "533e2a54"
+    },
+    {
+     "id": "8",
+     "name": "passing place at mile 71",
+     "lat": 48.3991,
+     "lon": -108.2509,
+     "s2": "533e24d4"
+    },
+    {
+     "id": "10",
+     "name": "passing place at mile 102",
+     "lat": 48.3927,
+     "lon": -107.6066,
+     "s2": "533e0a0c"
+    },
+    {
+     "id": "11",
+     "name": "passing place at mile 114",
+     "lat": 48.4705,
+     "lon": -107.3838,
+     "s2": "533def14"
+    },
+    {
+     "id": "14",
+     "name": "passing place at mile 138",
+     "lat": 48.3547,
+     "lon": -106.9116,
+     "s2": "533dbb64"
+    },
+    {
+     "id": "17",
+     "name": "passing place at mile 155",
+     "lat": 48.1934,
+     "lon": -106.6309,
+     "s2": "533dab9c"
+    },
+    {
+     "id": "19",
+     "name": "passing place at mile 179",
+     "lat": 48.0746,
+     "lon": -106.1721,
+     "s2": "533ce59c"
+    },
+    {
+     "id": "21",
+     "name": "passing place at mile 202",
+     "lat": 48.0859,
+     "lon": -105.6757,
+     "s2": "533ccdd4"
+    },
+    {
+     "id": "22",
+     "name": "Wolf Point",
+     "lat": 48.0913,
+     "lon": -105.6464,
+     "s2": "533ccdb4"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "16 trains, 21 blocks, 10 passing places",
+   "folder": "tests/freight-06-time-havre",
+   "description": "tests/freight-06-time-havre/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 621,
+   "best": 146,
+   "by": [
+    "train_state.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 146,
+   "status": "solved, 1 program says so",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-havre",
+    "gams": "python models/gams_source.py freight-06-time-havre",
+    "rows": 52491,
+    "columns": 21120,
+    "whole_columns": 21120,
+    "entries": 131937
+   },
+   "sha256": {
+    "block.csv": "4785604478469e889f73a5a2b3779f8d63b9a5359fb1da7e3380e6c4014585be",
+    "minutes.csv": "ba5937856346958ed9dd36a74355c246cdb0d7d57a2e10520bcba0d0fc591bc1",
+    "place.csv": "f3b8c607daef5df2efa2f89f5cfa1fc332a43cb6e5c209f31e909f3db3f40489",
+    "simple.csv": "13a4e9fa88b5770677db98dfd05ff9b4fa3474d9b873e83b767567ebb573f6b8",
+    "train.csv": "be3a74f5d2fd405ebe87a6754794ca625ae090956cfdc3c523c5425159fa635b"
+   }
+  },
+  {
+   "name": "freight-06-time-moffat",
+   "number": "4032-F06-5-02",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Colorado",
+   "places": [
+    {
+     "id": "1",
+     "name": "Denver",
+     "lat": 39.8145,
+     "lon": -104.9347,
+     "s2": "876c7a1c"
+    },
+    {
+     "id": "7",
+     "name": "passing place at mile 18",
+     "lat": 39.8611,
+     "lon": -105.2475,
+     "s2": "876b918c"
+    },
+    {
+     "id": "9",
+     "name": "passing place at mile 38",
+     "lat": 39.9372,
+     "lon": -105.4383,
+     "s2": "876bc06c"
+    },
+    {
+     "id": "11",
+     "name": "passing place at mile 62",
+     "lat": 39.9427,
+     "lon": -105.816,
+     "s2": "876a349c"
+    },
+    {
+     "id": "14",
+     "name": "passing place at mile 84",
+     "lat": 40.0854,
+     "lon": -106.0782,
+     "s2": "876a2144"
+    },
+    {
+     "id": "16",
+     "name": "passing place at mile 105",
+     "lat": 40.0493,
+     "lon": -106.4223,
+     "s2": "876a03c4"
+    },
+    {
+     "id": "17",
+     "name": "passing place at mile 119",
+     "lat": 39.9248,
+     "lon": -106.5796,
+     "s2": "8741fd2c"
+    },
+    {
+     "id": "20",
+     "name": "passing place at mile 141",
+     "lat": 39.8857,
+     "lon": -106.8565,
+     "s2": "8741f27c"
+    },
+    {
+     "id": "21",
+     "name": "passing place at mile 154",
+     "lat": 39.7755,
+     "lon": -106.999,
+     "s2": "87419404"
+    },
+    {
+     "id": "23",
+     "name": "passing place at mile 180",
+     "lat": 39.5596,
+     "lon": -107.2506,
+     "s2": "8741a724"
+    },
+    {
+     "id": "26",
+     "name": "Glenwood Springs",
+     "lat": 39.5557,
+     "lon": -107.3435,
+     "s2": "8741097c"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "10 trains, 25 blocks, 9 passing places",
+   "folder": "tests/freight-06-time-moffat",
+   "description": "tests/freight-06-time-moffat/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 1023,
+   "best": 256,
+   "by": [
+    "train_state.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 256,
+   "status": "solved, 1 program says so",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-moffat",
+    "gams": "python models/gams_source.py freight-06-time-moffat",
+    "rows": 66711,
+    "columns": 24000,
+    "whole_columns": 24000,
+    "entries": 177067
+   },
+   "sha256": {
+    "block.csv": "04f17f6d84c1d7caa4764288b82bd177c0124c393d0834814904f2e7901f6176",
+    "minutes.csv": "ead2ec4316d3f477ee291d81feec73b27d897b9b26b83e1da26e903ffc337e59",
+    "place.csv": "5f293e9a9a793103cc36af9f3a964a52b0756258ea0f4da95200ab33282668b4",
+    "simple.csv": "a25d29d45bc4348e78a3f420ac1b240a402652bfc1b6a202feb61358ef79482b",
+    "train.csv": "a6cb0ab7b5c09a3562e189cb3eeaf2205e63b9ea319589bf610b7271e93f3450"
+   }
+  },
+  {
+   "name": "freight-06-time-pittsburg",
+   "number": "40332-F06-5-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Kansas and Oklahoma",
+   "places": [
+    {
+     "id": "1",
+     "name": "Pittsburg",
+     "lat": 37.4363,
+     "lon": -94.6883,
+     "s2": "87c7c24c"
+    },
+    {
+     "id": "4",
+     "name": "passing place at mile 25",
+     "lat": 37.1092,
+     "lon": -94.5135,
+     "s2": "87c87bcc"
+    },
+    {
+     "id": "5",
+     "name": "passing place at mile 41",
+     "lat": 36.9419,
+     "lon": -94.3859,
+     "s2": "87c88a14"
+    },
+    {
+     "id": "7",
+     "name": "passing place at mile 64",
+     "lat": 36.6486,
+     "lon": -94.4468,
+     "s2": "87c856fc"
+    },
+    {
+     "id": "9",
+     "name": "passing place at mile 86",
+     "lat": 36.3786,
+     "lon": -94.4708,
+     "s2": "87c9a8cc"
+    },
+    {
+     "id": "10",
+     "name": "passing place at mile 96",
+     "lat": 36.2523,
+     "lon": -94.4947,
+     "s2": "87c9a3ec"
+    },
+    {
+     "id": "12",
+     "name": "passing place at mile 117",
+     "lat": 35.9895,
+     "lon": -94.5687,
+     "s2": "87c98ff4"
+    },
+    {
+     "id": "14",
+     "name": "passing place at mile 140",
+     "lat": 35.7347,
+     "lon": -94.7274,
+     "s2": "87ca2204"
+    },
+    {
+     "id": "16",
+     "name": "passing place at mile 163",
+     "lat": 35.4548,
+     "lon": -94.7954,
+     "s2": "87ca6b44"
+    },
+    {
+     "id": "17",
+     "name": "passing place at mile 179",
+     "lat": 35.3057,
+     "lon": -94.6248,
+     "s2": "87ca44b4"
+    },
+    {
+     "id": "19",
+     "name": "passing place at mile 205",
+     "lat": 34.9568,
+     "lon": -94.6279,
+     "s2": "87caf1e4"
+    },
+    {
+     "id": "21",
+     "name": "Heavener",
+     "lat": 34.8969,
+     "lon": -94.6013,
+     "s2": "87caef04"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "12 trains, 20 blocks, 10 passing places",
+   "folder": "tests/freight-06-time-pittsburg",
+   "description": "tests/freight-06-time-pittsburg/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 548,
+   "best": 352,
+   "by": [
+    "train_state.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 352,
+   "status": "solved, 1 program says so",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-pittsburg",
+    "gams": "python models/gams_source.py freight-06-time-pittsburg",
+    "rows": 40985,
+    "columns": 15840,
+    "whole_columns": 15840,
+    "entries": 99055
+   },
+   "sha256": {
+    "block.csv": "5c9a66826e0418e5f0ab73ba25fd2b11869ff833ae8f776a48a974f11c06b3cc",
+    "minutes.csv": "37fe3ad1ab9ed50c1ff6990ddbb404d1e606b4e8863d5d97066832d4d159e53f",
+    "place.csv": "c0dc83f0c32d6bd21a7909624b74f2690b8c88a6539733a9c0456b7713d2196a",
+    "simple.csv": "d0ae2130b383ebb4c7361c166fccd43138d93432854dac5c066bb276dc3fed25",
+    "train.csv": "33d37fdf88904406f006b29d6817f21667923e212ebc8dd6fe41606eef53bce5"
+   }
+  },
+  {
+   "name": "freight-06-time-texas",
+   "number": "40302-F06-5-01",
+   "version": "0.9.0",
+   "question": "Which train waits where, so that all trains together wait least?",
+   "mode": "freight rail",
+   "place": "Texas",
+   "places": [
+    {
+     "id": "1",
+     "name": "Hearne",
+     "lat": 30.8889,
+     "lon": -96.5981,
+     "s2": "8645cfec"
+    },
+    {
+     "id": "4",
+     "name": "passing place at mile 27",
+     "lat": 30.7075,
+     "lon": -96.8641,
+     "s2": "86444ccc"
+    },
+    {
+     "id": "5",
+     "name": "passing place at mile 41",
+     "lat": 30.6354,
+     "lon": -97.0806,
+     "s2": "86445594"
+    },
+    {
+     "id": "7",
+     "name": "passing place at mile 61",
+     "lat": 30.5674,
+     "lon": -97.4069,
+     "s2": "8644e714"
+    },
+    {
+     "id": "12",
+     "name": "passing place at mile 78",
+     "lat": 30.5122,
+     "lon": -97.6605,
+     "s2": "8644d1b4"
+    },
+    {
+     "id": "14",
+     "name": "passing place at mile 102",
+     "lat": 30.2197,
+     "lon": -97.7784,
+     "s2": "8644b4b4"
+    },
+    {
+     "id": "16",
+     "name": "passing place at mile 125",
+     "lat": 29.9107,
+     "lon": -97.9065,
+     "s2": "865ca9d4"
+    },
+    {
+     "id": "17",
+     "name": "passing place at mile 139",
+     "lat": 29.7682,
+     "lon": -98.0715,
+     "s2": "865ca30c"
+    },
+    {
+     "id": "19",
+     "name": "passing place at mile 165",
+     "lat": 29.5647,
+     "lon": -98.4187,
+     "s2": "865c8b0c"
+    },
+    {
+     "id": "22",
+     "name": "passing place at mile 181",
+     "lat": 29.3835,
+     "lon": -98.551,
+     "s2": "865c5974"
+    },
+    {
+     "id": "23",
+     "name": "San Antonio",
+     "lat": 29.3666,
+     "lon": -98.5657,
+     "s2": "865c5984"
+    }
+   ],
+   "decision": "timetable",
+   "scale": "line",
+   "cell": "F06",
+   "also": [],
+   "form": "path",
+   "judge": "line_trains",
+   "size": "24 trains, 22 blocks, 9 passing places",
+   "folder": "tests/freight-06-time-texas",
+   "description": "tests/freight-06-time-texas/test.json",
+   "value": "minutes that all trains wait",
+   "simple": 1608,
+   "best": 826,
+   "by": [
+    "train_state.py"
+   ],
+   "lower_bound_checked": null,
+   "lower_bound_reported": 826,
+   "status": "solved, 1 program says so",
+   "papers": [
+    "10.1016/j.trb.2006.05.003",
+    "10.1016/j.trb.2014.05.005",
+    "10.1016/j.sorms.2012.08.002"
+   ],
+   "model": {
+    "mps": "python models/write.py freight-06-time-texas",
+    "gams": "python models/gams_source.py freight-06-time-texas",
+    "rows": 107963,
+    "columns": 43200,
+    "whole_columns": 43200,
+    "entries": 341919
+   },
+   "sha256": {
+    "block.csv": "7b2c762f514662314fd323572acd0714f69c5197cc1ed7b94d8c705e059b300b",
+    "minutes.csv": "bd969e96d3991ec943508fb57e1b7dbd0832c0330d8d5f994cf8f350fdaf36e8",
+    "place.csv": "6799fcd7782d9b9ac6c33a2f165ef9bb1627a0b51cb33604373f98e63a624f73",
+    "simple.csv": "7c1dd7091439b4b4e82844a7443a69bb76283718f977e365f61e6ba4ff255e96",
+    "train.csv": "205a46f5ea740099240e8a740dd6d1e96e73566afa88f88e9a9a9443fd89c488"
    }
   },
   {

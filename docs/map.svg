@@ -125,8 +125,8 @@
 <text x="213.5" y="192" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">4</text>
 <rect x="228" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F04: open</title></rect>
 <rect x="268" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F05: open</title></rect>
-<rect x="294" y="176" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>F06: freight-06-time-bluefield, freight-06-time-clovis, freight-06-time-waynoka</title></rect>
-<text x="305.5" y="192" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">3</text>
+<rect x="294" y="176" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>F06: freight-06-time-bluefield, freight-06-time-champaign, freight-06-time-clovis, freight-06-time-clovis-day, freight-06-time-columbia, freight-06-time-crescent, freight-06-time-gulf, freight-06-time-havre, freight-06-time-moffat, freight-06-time-pittsburg, freight-06-time-texas, freight-06-time-waynoka</title></rect>
+<text x="305.5" y="192" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">12</text>
 <rect x="320" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F07: open</title></rect>
 <rect x="346" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F08: open</title></rect>
 <rect x="386" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F09: open</title></rect>
@@ -175,13 +175,13 @@
 <rect x="176" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A02: open</title></rect>
 <rect x="202" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A03: open</title></rect>
 <rect x="228" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A04: open</title></rect>
-<rect x="268" y="236" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>A05: also: airport-gates-atlanta, airport-gates-baltimore, airport-gates-boston, airport-gates-charlotte, airport-gates-chicago-american, airport-gates-chicago-united, airport-gates-dallas, airport-gates-denver, airport-gates-detroit, airport-gates-houston, airport-gates-las-vegas, airport-gates-minneapolis, airport-gates-new-york, airport-gates-newark, airport-gates-phoenix, airport-gates-san-francisco, airport-gates-seattle</title></rect>
-<text x="279.5" y="252" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">17</text>
+<rect x="268" y="236" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>A05: also: airport-gates-atlanta, airport-gates-chicago-united, airport-gates-denver, airport-gates-houston, airport-gates-new-york, airport-gates-phoenix, airport-gates-san-francisco, airport-gates-seattle</title></rect>
+<text x="279.5" y="252" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">8</text>
 <rect x="294" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A06: open</title></rect>
 <rect x="320" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A07: open</title></rect>
 <rect x="346" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A08: open</title></rect>
-<rect x="386" y="236" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>A09: airport-gates-atlanta, airport-gates-baltimore, airport-gates-boston, airport-gates-charlotte, airport-gates-chicago-american, airport-gates-chicago-united, airport-gates-dallas, airport-gates-denver, airport-gates-detroit, airport-gates-houston, airport-gates-las-vegas, airport-gates-minneapolis, airport-gates-new-york, airport-gates-newark, airport-gates-phoenix, airport-gates-san-francisco, airport-gates-seattle</title></rect>
-<text x="397.5" y="252" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">17</text>
+<rect x="386" y="236" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>A09: airport-gates-atlanta, airport-gates-chicago-united, airport-gates-denver, airport-gates-houston, airport-gates-new-york, airport-gates-phoenix, airport-gates-san-francisco, airport-gates-seattle</title></rect>
+<text x="397.5" y="252" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">8</text>
 <rect x="412" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A10: open</title></rect>
 <rect x="438" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A11: open</title></rect>
 <rect x="464" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A12: open</title></rect>

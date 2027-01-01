@@ -4,7 +4,7 @@ Scheduling questions from real timetables, streets, railways and airports, and a
 
 ![Four best plans, drawn from the data here: trains on one line, crews and their day, a traffic light, freight cars through the yards](pictures/banner.png)
 
-**[Goals](#what-we-are-after)** · **[Names](#how-a-test-is-named)** · **[Tests](#the-tests)** · **[One structure](#one-structure-behind-them)** · **[Heuristic and best plan](#how-far-apart-are-heuristic-best-plan-and-lower-bound)** · **[Lower bounds](#how-high-do-the-lower-bounds-reach)** · **[World map](#where-the-data-are)** · **[Try it](#try-it-in-a-minute)** · **[Take part](#take-part)** · **[Guide](docs/GUIDE.md)**
+**[Goals](#what-we-are-after)** · **[Names](#how-a-test-is-named)** · **[Tests](#the-tests)** · **[One structure](#one-structure-behind-them)** · **[Heuristic and best plan](#how-far-apart-are-heuristic-best-plan-and-lower-bound)** · **[What is hard](#what-makes-a-problem-hard)** · **[Lower bounds](#how-high-do-the-lower-bounds-reach)** · **[World map](#where-the-data-are)** · **[Try it](#try-it-in-a-minute)** · **[Take part](#take-part)** · **[Guide](docs/GUIDE.md)**
 
 ## What we are after
 
@@ -29,9 +29,9 @@ The place follows [Google's S2 squares](https://s2geometry.io): a square is cut 
 <!-- squares: written by grade.py build -->
 | Number begins with | Where | Tests | Modes |
 | --- | --- | --- | --- |
-| `4001` | San Francisco Bay Area | 11 | metro 8, air 2, sea 1 |
-| `4032` | Arizona, New Mexico, Colorado | 20 | road 17, air 2, freight rail 1 |
-| `410` | eastern United States | 11 | air 9, freight rail 1, rail 1 |
+| `4001` | San Francisco Bay Area | 10 | metro 8, air 1, sea 1 |
+| `4032` | Arizona, New Mexico, Colorado | 22 | road 17, freight rail 3, air 2 |
+| `410` | eastern United States | 7 | air 3, freight rail 3, rail 1 |
 | `1222` | Kyushu, Japan | 5 | bus 2, metro 1, rail 1, sea 1 |
 | `30000` | Tokyo and Ise Bay, Japan | 4 | metro 2, bus 1, sea 1 |
 | `2033` | France, from Normandy to the Alps | 12 | bus 6, metro 4, rail 2 |
@@ -52,14 +52,14 @@ The 99 tests ask 18 kinds of question under 14 sets of rules. These nineteen sta
 <!-- gallery: written by grade.py build -->
 <table>
 <tr>
-<td width="33%" valign="top"><a href="tests/freight-06-time-clovis"><img src="pictures/freight-06-time-clovis.png" alt="Which train waits where, so that all trains together wait least?"></a><br><a href="tests/freight-06-time-clovis"><b>Which train waits where, so that all trains together wait least?</b></a><br>32 trains, 25 blocks, 11 passing places<br><sub>best plan 375, lower bound 375</sub></td>
+<td width="33%" valign="top"><a href="tests/freight-06-time-clovis"><img src="pictures/freight-06-time-clovis.png" alt="Which train waits where, so that all trains together wait least?"></a><br><a href="tests/freight-06-time-clovis"><b>Which train waits where, so that all trains together wait least?</b></a><br>32 trains, 25 blocks, 11 passing places<br><sub>best plan 375, lower bound 375</sub><br><sub><a href="docs/TESTS.md#which-train-waits-where-on-a-shared-track">9 more of this kind</a></sub></td>
 <td width="33%" valign="top"><a href="tests/metro-06-time-line"><img src="pictures/metro-06-time-line.png" alt="When does each train leave a crowded line, so that riders wait least?"></a><br><a href="tests/metro-06-time-line"><b>When does each train leave a crowded line, so that riders wait least?</b></a><br>76,501 riders, 19 trains, 2 directions, 1,449 minutes<br><sub>best plan 1,239,075, lower bound 1,239,075</sub></td>
 <td width="33%" valign="top"><a href="tests/road-17-control-rural-southern"><img src="pictures/road-17-control-rural-southern.png" alt="Which light is green, and for how long?"></a><br><a href="tests/road-17-control-rural-southern"><b>Which light is green, and for how long?</b></a><br>8 phases, 1,344 cars in 15 minutes<br><sub>best plan 50,866, lower bound 41,058</sub><br><sub><a href="docs/TESTS.md#which-light-is-green-and-for-how-long">14 more of this kind</a></sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="tests/freight-03-blocks-ras2026-large"><img src="pictures/freight-03-blocks-ras2026-large.png" alt="Which blocks of cars does each yard build?"></a><br><a href="tests/freight-03-blocks-ras2026-large"><b>Which blocks of cars does each yard build?</b></a><br>233 groups, 174,658 cars, 41 yards<br><sub>best plan 20,023,671, lower bound 20,023,671</sub><br><sub><a href="docs/TESTS.md#which-freight-cars-travel-together">2 more of this kind</a></sub></td>
 <td width="33%" valign="top"><a href="tests/rail-23-crew-boston"><img src="pictures/rail-23-crew-boston.png" alt="How few crews can run this day, if every crew is home again in time?"></a><br><a href="tests/rail-23-crew-boston"><b>How few crews can run this day, if every crew is home again in time?</b></a><br>558 trains, 27 stations<br><sub>best plan 98, lower bound 98</sub><br><sub><a href="docs/TESTS.md#how-few-crews-run-the-trains-and-are-home-again">6 more train crews</a>, <a href="docs/TESTS.md#how-few-metro-and-tram-drivers-are-home-again-in-time">11 more metro and tram drivers</a>, <a href="docs/TESTS.md#how-few-bus-drivers-are-home-again-in-time">7 more bus drivers</a></sub></td>
-<td width="33%" valign="top"><a href="tests/airport-gates-san-francisco"><img src="pictures/airport-gates-san-francisco.png" alt="How few gates for 1 airline and 1 day?"></a><br><a href="tests/airport-gates-san-francisco"><b>How few gates for 1 airline and 1 day?</b></a><br>260 flights, 180 stays at a gate<br><sub>best plan 29,019, lower bound 29,019</sub><br><sub><a href="docs/TESTS.md#how-few-gates-for-one-airline-and-one-day">16 more of this kind</a></sub></td>
+<td width="33%" valign="top"><a href="tests/airport-gates-san-francisco"><img src="pictures/airport-gates-san-francisco.png" alt="How few gates for 1 airline and 1 day?"></a><br><a href="tests/airport-gates-san-francisco"><b>How few gates for 1 airline and 1 day?</b></a><br>260 flights, 180 stays at a gate<br><sub>best plan 29,019, lower bound 29,019</sub><br><sub><a href="docs/TESTS.md#how-few-gates-for-one-airline-and-one-day">7 more of this kind</a></sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="tests/bus-15-vehicle-phoenix"><img src="pictures/bus-15-vehicle-phoenix.png" alt="How few buses can run this day?"></a><br><a href="tests/bus-15-vehicle-phoenix"><b>How few buses can run this day?</b></a><br>7,440 trips, 229 terminals<br><sub>best plan 591,462, lower bound 591,462</sub><br><sub><a href="docs/TESTS.md#how-few-buses-run-the-day">16 more buses</a>, <a href="docs/TESTS.md#how-few-train-sets-run-the-day">4 more train sets</a>, <a href="docs/TESTS.md#how-few-ships-run-the-day">4 more ferries</a></sub></td>
@@ -115,6 +115,29 @@ This is also the question for a language model or a neural network: does it see 
 
 Every test is one thin line. On the right is what a [simple search](solvers/heuristic.py) reaches in ten seconds, in the middle the best plan that we know, on the left the lower bound. Where the orange line is long, a better method is worth the effort. Where a green line is left, nobody knows yet how good the best plan is. ([numbers](results/quick_heuristic.csv))
 
+## What makes a problem hard?
+
+Not its size. A day of buses in Tokyo has 15,043 trips, and the linear program gives the best plan by itself. The reason is the kind of constraint. Every trip is run once, and a bus goes from trip to trip: this is a network, and a linear program over a network has whole buses in its corners.
+
+**A second constraint can open a gap.** Take the same timetable and ask for drivers, whose day has a limit. Now the linear program may use half a day here and half a day there:
+
+| Same timetable | One constraint: every trip once | A second one: no day longer than allowed |
+| --- | --- | --- |
+| Blackpool, 775 bus trips | [buses](tests/bus-15-vehicle-blackpool): linear program 61,000, best plan 61,000 | [drivers](tests/bus-23-driver-blackpool): linear program 107.5, best plan 110 |
+| Provence, 661 trains | [train sets](tests/rail-15-vehicle-provence): linear program 116,162, best plan 116,162 | [crews](tests/rail-23-crew-provence): linear program 149.7, best plan 152 |
+
+Here the gap stays small, two or three people, because the limit belongs to one day at a time. It can be packed into the day, and then only whole days are left to choose.
+
+**The gap becomes wide when the second constraint stands between the pieces.** On a single track one train alone is a path through space and time, a network again. But a section holds one train at a time, and that ties every train to all others. The linear program gets around it with half trains:
+
+![The line from Pittsburg, Kansas, to Heavener, Oklahoma, twice: in the linear program every train is cut in halves and all together wait 124.5 minutes, whole trains wait 352 minutes](pictures/halves.png)
+
+Two halves that run against each other fit on the track in the same minute. So on the left nobody is asked the question that a dispatcher has to answer: **which of the two trains waits?** A price for a minute of the track cannot ask it either. A price for a pair of trains, *you first or I first*, or for a small group of trains, can. Here is how far the linear program gets on all twelve lines:
+
+![Twelve railway lines: the linear program, the lower bound that is proven with whole trains, and the best plan, as shares of the best plan](pictures/lines.png)
+
+But a wide gap is not enough to make a problem hard. From Denver to Glenwood Springs the gap is 37%, and a [walk along the clock](solvers/train_state.py) closes it in less than a second, because few trains are on the line at the same time. It gets hard when many trains are out at once. Then the walk has too many pictures of the line to remember, and the two lines at the top of the picture with an open part are waiting for a better idea.
+
 ## How high do the lower bounds reach?
 
 ![For each kind of question the lower bounds of its tests: from the linear program, from general solvers in one minute, and from our best effort, as a share of the best known plan](pictures/bounds.png)
@@ -123,9 +146,9 @@ A plan is a claim: "this is possible". A lower bound is the other half: "nothing
 
 **Gap** = (best plan − best lower bound) / best plan. It needs no perfect solution: it says how far the plan can be from the best possible value at most. Three things can be seen in the picture:
 
-- **About half of the tests are easy.** For gates, buses, ferries and train sets the linear program alone gives the best value. They are there for first attempts, for students and for language models.
+- **About half of the tests are easy.** For gates, buses, ferries and train sets the linear program alone gives the best value. They are there for first attempts, for students and for language models. [Why they are easy](#what-makes-a-problem-hard).
 - **Crews and drivers are nearly closed.** Whole days as columns leave one to four people between the plan and the lower bound in 12 of 26 networks.
-- **The widest gaps are at the traffic lights.** There the linear program reaches only 3% of the value. If the lanes are split into small teams, and prices for every second of green bring the teams to one plan, the bound rises: for [Rural Road at Southern Avenue](tests/road-17-control-rural-southern) from 27,148 to 41,058 seconds, where the best plan costs 50,866 ([how it works](solvers/light_prices.cpp)). Fourteen of the 17 lights are closed; the other three have gaps of 19% to 30%.
+- **The widest gaps are at the traffic lights and on single tracks.** At the lights the linear program reaches only 3% of the value. If the lanes are split into small teams, and prices for every second of green bring the teams to one plan, the bound rises: for [Rural Road at Southern Avenue](tests/road-17-control-rural-southern) from 27,148 to 41,058 seconds, where the best plan costs 50,866 ([how it works](solvers/light_prices.cpp)). Fourteen of the 17 lights are closed; the other three have gaps of 19% to 30%.
 
 On the side of the plans: eighteen of the tests, ten open programs, one minute each:
 
@@ -199,12 +222,12 @@ Who did what is in [PEOPLE.md](docs/PEOPLE.md), the papers behind each question 
 
 ## Limits today
 
-- 99 tests, but only 14 sets of rules. Gates, buses, drivers and traffic lights make up 70 of them. Trucks and robots have none, and for ships there are only ferries.
+- 99 tests, but only 14 sets of rules. Gates, buses, drivers and traffic lights make up 61 of them. Trucks and robots have none, and for ships there are only ferries.
 - Every kind of question has the same rules everywhere. Real rules of work, depots and gates differ from place to place.
 - The railway network comes from OpenStreetMap. We make no claim that it is accurate or complete. It is for the study of supply chains and planning methods; it is not operating data of any railroad and not for use in operations.
-- On the three freight lines the trains and their times are made up, and cars reach the traffic lights evenly. Every page says what is real.
+- On the twelve railway lines the trains and their times are made up, and cars reach the traffic lights evenly. Every page says what is real.
 - Most tests know the whole day in advance. A dispatcher does not, and knows more rules than we wrote.
-- For 61 tests anybody can check the proof of the lower bound with the judge. For the traffic lights and some others it is the word of one or two programs.
+- For 52 tests anybody can check the proof of the lower bound with the judge. For the traffic lights, the trains on one line and some others it is the word of one or two programs.
 - One lab keeps it ([who keeps it, and how it stays safe](SECURITY.md)). Nobody outside has repeated all results yet.
 
 This is an intermediate version. [REVIEW.md](docs/REVIEW.md) says what we ask of readers.

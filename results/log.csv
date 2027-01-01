@@ -38,19 +38,10 @@ date,number,test,test_version,value,lower_bound_checked,lower_bound_reported,pro
 2026-12-31,4032111-C17-4-02,road-17-control-rural-us60,0.3.0,5914,138.999999,3633.150673,highs,1.16.1,solver,300.1,2,"Transportation+AI Lab, Arizona State University",,road-17-control-rural-us60--highs.json
 2026-12-31,4032111-C17-4-02,road-17-control-rural-us60,0.3.0,5870,5870,5870,phase_time_walk.py,1,exact method,1.3,1,"Transportation+AI Lab, Arizona State University",,road-17-control-rural-us60--phase-time-walk.json
 2027-01-01,4101322-A09-5-01,airport-gates-atlanta,0.8.0,87116,87116,87116.0,highs,1.16.1,solver,0.7,1,"Transportation+AI Lab, Arizona State University",,airport-gates-atlanta--highs.json
-2027-01-01,4103123-A09-4-01,airport-gates-baltimore,0.8.0,27010,27010,27010.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-baltimore--highs.json
-2027-01-01,4103301-A09-4-01,airport-gates-boston,0.8.0,19042,19042,19042.0,highs,1.16.1,solver,0.1,1,"Transportation+AI Lab, Arizona State University",,airport-gates-boston--highs.json
-2027-01-01,4100223-A09-4-01,airport-gates-charlotte,0.8.0,50004,50004,50004.0,highs,1.16.1,solver,0.3,1,"Transportation+AI Lab, Arizona State University",,airport-gates-charlotte--highs.json
-2027-01-01,4100013-A09-4-01,airport-gates-chicago-american,0.8.0,28009,28009,28009.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-chicago-american--highs.json
 2027-01-01,4100013-A09-4-02,airport-gates-chicago-united,0.8.0,41010,41010,41010.0,highs,1.16.1,solver,0.3,1,"Transportation+AI Lab, Arizona State University",,airport-gates-chicago-united--highs.json
-2027-01-01,4030212-A09-5-01,airport-gates-dallas,0.8.0,70035,70035,70035.0,highs,1.16.1,solver,0.5,1,"Transportation+AI Lab, Arizona State University",,airport-gates-dallas--highs.json
 2027-01-01,4032312-A09-4-01,airport-gates-denver,0.8.0,52000,52000,52000.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-denver--highs.json
-2027-01-01,4100131-A09-4-01,airport-gates-detroit,0.8.0,30001,30001,30001.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-detroit--highs.json
 2027-01-01,4030200-A09-4-01,airport-gates-houston,0.8.0,43000,43000,43000.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-houston--highs.json
-2027-01-01,4001210-A09-4-01,airport-gates-las-vegas,0.8.0,22165,22165,22165.0,highs,1.16.1,solver,0.3,1,"Transportation+AI Lab, Arizona State University",,airport-gates-las-vegas--highs.json
-2027-01-01,4033323-A09-4-01,airport-gates-minneapolis,0.8.0,35005,35005,35005.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-minneapolis--highs.json
 2027-01-01,4103201-A09-4-01,airport-gates-new-york,0.8.0,16047,16047,16047.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-new-york--highs.json
-2027-01-01,4103201-A09-4-02,airport-gates-newark,0.8.0,29026,29026,29026.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,airport-gates-newark--highs.json
 2027-01-01,4032111-A09-4-01,airport-gates-phoenix,0.8.0,20095,20095,20095.0,highs,1.16.1,solver,0.3,1,"Transportation+AI Lab, Arizona State University",,airport-gates-phoenix--highs.json
 2027-01-01,2221020-A09-4-01,airport-gates-seattle,0.8.0,30055,30055,30055.0,highs,1.16.1,solver,0.3,1,"Transportation+AI Lab, Arizona State University",,airport-gates-seattle--highs.json
 2027-01-01,21000-T15-6-01,bus-15-vehicle-angers,0.8.0,240735,240735,240735.0,highs,1.16.1,solver,3.5,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-angers--highs.json
@@ -84,8 +75,17 @@ date,number,test,test_version,value,lower_bound_checked,lower_bound_reported,pro
 2027-01-01,9-F03-5-01,freight-03-blocks-west,0.8.0,22351330,19052130.5,21667485.318049,highs,1.16.1,solver,2700.8,1,"Transportation+AI Lab, Arizona State University",,freight-03-blocks-west--highs.json
 2027-01-01,41002-F06-5-01,freight-06-time-bluefield,0.7.0,428,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-bluefield--example-heuristic.json
 2027-01-01,41002-F06-5-01,freight-06-time-bluefield,0.7.0,285,,285,train_tree.py,1,exact method,660,4,"Transportation+AI Lab, Arizona State University",,freight-06-time-bluefield--train-runs.json
+2027-01-01,4100-F06-5-01,freight-06-time-champaign,0.9.0,339,,339,train_state.py,1,exact method,75,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-champaign--state-program.json
 2027-01-01,4032-F06-5-01,freight-06-time-clovis,0.7.0,519,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-clovis--example-heuristic.json
 2027-01-01,4032-F06-5-01,freight-06-time-clovis,0.7.0,375,,375,train_tree.py,1,exact method,4200,4,"Transportation+AI Lab, Arizona State University",,freight-06-time-clovis--train-runs.json
+2027-01-01,4032-F06-6-01,freight-06-time-clovis-day,0.9.0,9477,,1258,train_groups.py,1,heuristic,0,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-clovis-day--groups-of-trains.json
+2027-01-01,222103-F06-5-01,freight-06-time-columbia,0.9.0,639,,639,train_state.py,1,exact method,429,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-columbia--state-program.json
+2027-01-01,410-F06-6-01,freight-06-time-crescent,0.9.0,1445,,1190,train_groups.py,1,heuristic,0,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-crescent--groups-of-trains.json
+2027-01-01,4030-F06-5-01,freight-06-time-gulf,0.9.0,397,,397,train_state.py,1,exact method,36,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-gulf--state-program.json
+2027-01-01,2212-F06-5-01,freight-06-time-havre,0.9.0,146,,146,train_state.py,1,exact method,33,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-havre--state-program.json
+2027-01-01,4032-F06-5-02,freight-06-time-moffat,0.9.0,256,,256,train_state.py,1,exact method,33,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-moffat--state-program.json
+2027-01-01,40332-F06-5-01,freight-06-time-pittsburg,0.9.0,352,,352,train_state.py,1,exact method,32,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-pittsburg--state-program.json
+2027-01-01,40302-F06-5-01,freight-06-time-texas,0.9.0,826,,826,train_state.py,1,exact method,128,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-texas--state-program.json
 2027-01-01,403-F06-5-01,freight-06-time-waynoka,0.7.0,301,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-waynoka--example-heuristic.json
 2027-01-01,403-F06-5-01,freight-06-time-waynoka,0.7.0,240,,240,train_tree.py,1,exact method,720,4,"Transportation+AI Lab, Arizona State University",,freight-06-time-waynoka--train-runs.json
 2027-01-01,2033300-T23-0-01,metro-23-driver-rouen,0.8.0,47,46,46,crew_days.py,2,heuristic,81,1,"Transportation+AI Lab, Arizona State University",,metro-23-driver-rouen--whole-days.json

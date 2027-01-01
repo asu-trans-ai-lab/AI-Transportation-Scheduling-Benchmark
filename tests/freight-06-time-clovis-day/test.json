@@ -1,0 +1,309 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "freight-06-time-clovis-day",
+ "number": "4032-F06-6-01",
+ "version": "0.9.0",
+ "title": "88 trains on one line, Belen, New Mexico to Clovis, New Mexico",
+ "question": "Which train waits where, so that all trains together wait least?",
+ "story": "88 trains a day use a line of 237 miles between Belen, New Mexico and Clovis, New Mexico, 44 of them out and 44 back. Most of it has two tracks, but 4 short blocks have only one, and a train can wait only before it starts or at a passing place, about every 20 miles. When two trains meet, one of them has to stand there. Which one, and where, so that all trains together wait as little as possible?",
+ "mode": "freight rail",
+ "place": "Eastern New Mexico",
+ "places": [
+  {
+   "id": "1",
+   "name": "Belen",
+   "lat": 34.6468,
+   "lon": -106.7689,
+   "s2": "8721f0d4"
+  },
+  {
+   "id": "3",
+   "name": "passing place at mile 20",
+   "lat": 34.4654,
+   "lon": -106.5106,
+   "s2": "871f5fa4"
+  },
+  {
+   "id": "7",
+   "name": "passing place at mile 40",
+   "lat": 34.5237,
+   "lon": -106.2278,
+   "s2": "871f410c"
+  },
+  {
+   "id": "9",
+   "name": "passing place at mile 65",
+   "lat": 34.6389,
+   "lon": -105.8553,
+   "s2": "871f2694"
+  },
+  {
+   "id": "10",
+   "name": "passing place at mile 75",
+   "lat": 34.6385,
+   "lon": -105.7198,
+   "s2": "871ed93c"
+  },
+  {
+   "id": "13",
+   "name": "passing place at mile 104",
+   "lat": 34.5943,
+   "lon": -105.2637,
+   "s2": "871e97d4"
+  },
+  {
+   "id": "16",
+   "name": "passing place at mile 116",
+   "lat": 34.5153,
+   "lon": -105.0884,
+   "s2": "871e9c34"
+  },
+  {
+   "id": "18",
+   "name": "passing place at mile 139",
+   "lat": 34.4326,
+   "lon": -104.7899,
+   "s2": "871c3104"
+  },
+  {
+   "id": "20",
+   "name": "passing place at mile 156",
+   "lat": 34.4186,
+   "lon": -104.5055,
+   "s2": "871c4dc4"
+  },
+  {
+   "id": "22",
+   "name": "passing place at mile 182",
+   "lat": 34.4501,
+   "lon": -104.1538,
+   "s2": "871cfc5c"
+  },
+  {
+   "id": "24",
+   "name": "passing place at mile 204",
+   "lat": 34.4271,
+   "lon": -103.7681,
+   "s2": "871d2784"
+  },
+  {
+   "id": "25",
+   "name": "passing place at mile 225",
+   "lat": 34.4099,
+   "lon": -103.4052,
+   "s2": "8702d6e4"
+  },
+  {
+   "id": "26",
+   "name": "Clovis",
+   "lat": 34.3975,
+   "lon": -103.2063,
+   "s2": "8702dddc"
+  }
+ ],
+ "decision": "timetable",
+ "scale": "line",
+ "cell": "F06",
+ "also": [],
+ "form": "path",
+ "judge": "line_trains",
+ "size": "88 trains, 25 blocks, 11 passing places",
+ "rules": [
+  "Every train runs over the whole line, `out` from block 1 to the last one, `back` the other way round. It does not start before its `ready_minute`, and each block takes the `minutes` of its speed.",
+  "A train waits only before it starts or at a place where `trains_can_wait` is 1. There it stands clear of the line, and any number of trains can stand there.",
+  "A block holds as many trains as it has tracks, in both directions together. A train holds it from the minute it enters until `minutes_behind` minutes after it has left.",
+  "No train waits more than `most_wait` minutes in all. Minutes are whole."
+ ],
+ "numbers": {
+  "minutes_behind": {
+   "value": 2,
+   "unit": "minutes",
+   "meaning": "a block stays taken so long after a train has left it"
+  },
+  "most_wait": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest wait of a train, all its stops together"
+  }
+ },
+ "tables": [
+  {
+   "file": "train.csv",
+   "rows": 88,
+   "holds": "the trains",
+   "columns": [
+    {
+     "name": "train",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "direction",
+     "type": "text",
+     "meaning": "`out`: from block 1 on, `back`: from the last block on"
+    },
+    {
+     "name": "speed",
+     "type": "text",
+     "meaning": "fast, normal or slow"
+    },
+    {
+     "name": "ready_minute",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it can start then"
+    }
+   ]
+  },
+  {
+   "file": "block.csv",
+   "rows": 25,
+   "holds": "the blocks of the line, in order",
+   "columns": [
+    {
+     "name": "block",
+     "type": "integer",
+     "meaning": "number of the block"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "place at its beginning"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "place at its end"
+    },
+    {
+     "name": "miles",
+     "type": "number",
+     "unit": "miles",
+     "meaning": "its length"
+    },
+    {
+     "name": "miles_an_hour",
+     "type": "number",
+     "unit": "miles an hour",
+     "meaning": "speed of a normal train"
+    },
+    {
+     "name": "tracks",
+     "type": "integer",
+     "meaning": "trains that it holds at the same time"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 26,
+   "holds": "the places between the blocks",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "mile",
+     "type": "number",
+     "unit": "miles",
+     "meaning": "miles from the beginning of the line"
+    },
+    {
+     "name": "trains_can_wait",
+     "type": "integer",
+     "meaning": "1: a train can wait here"
+    }
+   ]
+  },
+  {
+   "file": "minutes.csv",
+   "rows": 75,
+   "holds": "running times",
+   "columns": [
+    {
+     "name": "block",
+     "type": "integer",
+     "meaning": "the block"
+    },
+    {
+     "name": "speed",
+     "type": "text",
+     "meaning": "fast, normal or slow"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "time for the block, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each train on each block",
+  "columns": [
+   {
+    "name": "train",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "block",
+    "type": "integer",
+    "meaning": "the block"
+   },
+   {
+    "name": "minute",
+    "type": "integer",
+    "unit": "minutes after midnight",
+    "meaning": "it enters the block in this minute"
+   }
+  ]
+ },
+ "value": {
+  "counts": "minutes that all trains wait",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 17461
+ },
+ "data": {
+  "real": "the line: its length, its speeds and where it has one track, from the open network of the RAS 2026 competition",
+  "chosen_or_made_up": [
+   "the trains: their number, speeds and starting times are made up, one after the other in both directions; this is not the traffic of any railroad",
+   "trains have no length, and starting and stopping take no time",
+   "passing places about every 20 miles, with room for any number of trains; the real ones are not known to us",
+   "blocks are pieces of line between two changes of the track, not signal blocks",
+   "2 minutes behind a train, and at most 600 minutes of waiting for each train"
+  ],
+  "sources": [
+   {
+    "text": "The line: INFORMS RAS 2026 Problem Solving Competition, rail network (Peiheng Li and Xuesong Zhou), made in part from OpenStreetMap, (c) OpenStreetMap contributors. `block.csv` and `place.csv` are under the Open Database License 1.0",
+    "license": "for research, education and the testing of algorithms; parts from OpenStreetMap: Open Database License 1.0",
+    "url": "https://github.com/asu-trans-ai-lab/RAS2026-PSC"
+   },
+   {
+    "text": "The trains, the passing places and the best plan: timetabling work of the Transportation+AI Lab, Arizona State University",
+    "license": "CC BY 4.0"
+   }
+  ],
+  "note": "The railway network comes from OpenStreetMap. We make no claim that it is accurate or complete. It is for the study of supply chains and planning methods; it is not operating data of any railroad and not for use in operations. This is a test of planning methods. It is not railroad operating data, and no railroad took part in it."
+ },
+ "papers": [
+  {
+   "text": "Zhou, Zhong (2007), Single-track train timetabling with guaranteed optimality: Branch-and-bound algorithms with enhanced lower bounds, Transportation Research Part B",
+   "doi": "10.1016/j.trb.2006.05.003"
+  },
+  {
+   "text": "Meng, Zhou (2014), Simultaneous train rerouting and rescheduling on an N-track network, Transportation Research Part B",
+   "doi": "10.1016/j.trb.2014.05.005"
+  },
+  {
+   "text": "Harrod (2012), A tutorial on fundamental model structures for railway timetable optimization, Surveys in Operations Research and Management Science",
+   "doi": "10.1016/j.sorms.2012.08.002"
+  }
+ ]
+}

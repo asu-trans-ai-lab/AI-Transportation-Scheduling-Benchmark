@@ -403,7 +403,105 @@ def banner():
     save(fig, "banner")
 
 
-PARTS = {"banner": banner, "world": world, "structure": structure, "apart": apart, "bounds": bounds, "names": names, "grid": grid, "cities": cities}
+def halves(name="freight-06-time-pittsburg"):
+    """one line twice: the trains of the linear program, which are cut in pieces, and the trains of the best plan"""
+    import highspy
+    h = highspy.Highs()
+    h.setOptionValue("output_flag", False)
+    h.readModel(str(ROOT / "models" / f"{name}.mps.gz"))
+    lp = h.getLp()
+    lp.integrality_ = [highspy.HighsVarType.kContinuous] * lp.num_col_
+    h.passModel(lp)
+    h.run()
+    value, level = h.getInfo().objective_function_value, defaultdict(list)   # z_i_s_k: share of train i that waited more than k minutes when it leaves into section s
+    for col, x in zip(lp.col_names_, h.getSolution().col_value):
+        if x > 1e-6:
+            level[tuple(map(int, col.split("_")[1:3]))].append(x)
+    places, blocks = {r["place"]: r for r in t(name, "place.csv")}, t(name, "block.csv")
+    run = {(r["block"], r["speed"]): r["minutes"] for r in t(name, "minutes.csv")}
+    enter = {(r["train"], r["block"]): r["minute"] for r in best(name)}
+    fig, axes = plt.subplots(1, 2, figsize=(13.2, 6.4), sharey=True, layout="constrained")
+    waited = 0
+    for i, tr in enumerate(t(name, "train.csv"), 1):
+        out = tr["direction"] == "out"
+        way = blocks if out else blocks[::-1]
+        cuts = sorted({round(x, 4) for (j, _), xs in level.items() if j == i for x in xs} | {1.0})
+        pieces = [(hi - lo, (hi + lo) / 2) for lo, hi in zip([0] + cuts, cuts)]   # a piece of the train for each step of the staircase
+        for ax, parts in ((axes[0], pieces), (axes[1], [(1.0, None)])):
+            for share, mark in parts:
+                xs, ys, now, section, before = [], [], tr["ready_minute"], 1, 0
+                for n, b in enumerate(way):
+                    a, z = (b["from_place"], b["to_place"]) if out else (b["to_place"], b["from_place"])
+                    if mark is None:
+                        start = enter[tr["train"], b["block"]]
+                    else:
+                        section += n > 0 and places[a]["trains_can_wait"] == 1
+                        wait = sum(x > mark for x in level[i, section])
+                        start, before = now + wait - before, wait
+                    if start > now:
+                        ax.plot([now, start], [places[a]["mile"]] * 2, color=ORANGE, lw=5, alpha=.45 if share < 1 else 1, solid_capstyle="round", zorder=4, clip_on=False)
+                        waited += (start - now) * share if mark is not None else 0
+                    now = start + run[b["block"], tr["speed"]]
+                    xs += [start, now]
+                    ys += [places[a]["mile"], places[z]["mile"]]
+                ax.plot(xs, ys, color="#84b9f3" if share < 1 else "#0e3d7e", lw=1.5 if share < 1 else 2, ls=(0, (4, 1.6)) if share < 1 else "-", zorder=3)
+    assert abs(waited - value) < .01                                      # the picture waits as long as the linear program says
+    whole = min(json.loads(p.read_text(encoding="utf-8"))["value"] for p in (ROOT / "results").glob(f"{name}--*.json"))
+    for ax, title in zip(axes, (f"Linear program: half trains, {value:g} minutes", f"Whole trains: {whole:g} minutes")):
+        for b in blocks:
+            if b["tracks"] == 1:
+                ax.axhspan(places[b["from_place"]]["mile"], places[b["to_place"]]["mile"], color=FAINT, lw=0)
+        ax.set_xlim(0, 960)
+        ax.set_ylim(0, max(p["mile"] for p in places.values()))
+        ax.set_xticks(range(0, 961, 120), [f"{h} h" for h in range(0, 17, 2)])
+        ax.set_title(title)
+    axes[0].set_ylabel("mile")
+    axes[0].plot([], [], color="#84b9f3", lw=1.8, ls=(0, (4, 1.6)), label="half a train")
+    axes[0].plot([], [], color="#0e3d7e", lw=2, label="a whole train")
+    axes[0].plot([], [], color=ORANGE, lw=5, label="waits")
+    fig.legend(frameon=False, loc="outside upper center", ncols=3, fontsize=15, columnspacing=2)
+    save(fig, "halves")
+
+
+def lines():
+    """the lines with trains, one row for each: linear program, lower bound, best plan"""
+    linear = {r["test"]: r["linear_program"] for r in table(ROOT / "results/passport.csv")}
+    rows = []
+    for c in catalog["tests"]:
+        if c["name"].startswith("freight-06-time-"):
+            blocks = t(c["name"], "block.csv")
+            single = sum(b["miles"] for b in blocks if b["tracks"] == 1) / sum(b["miles"] for b in blocks)
+            rows.append((c, single, linear.get(c["name"], ""), pages.floor_of(c), len(t(c["name"], "train.csv"))))
+    rows.sort(key=lambda r: ((r[2] or r[3] * .999) / r[0]["best"]))
+    fig, ax = plt.subplots(figsize=(13.2, 6.9), layout="constrained")
+    for y, (c, single, lp, low, n) in enumerate(rows):
+        ax.barh(y, 100, height=.56, color="#f9c5a8", zorder=1)
+        ax.barh(y, 100 * low / c["best"], height=.56, color="#cce3fd", zorder=2)
+        if lp != "":
+            ax.barh(y, 100 * lp / c["best"], height=.56, color=BLUE, zorder=3)
+            ax.text(100 * lp / c["best"] - 1, y, f"{lp:g}" if lp % 1 == 0 else f"{lp:.1f}", ha="right", va="center", color="white", fontsize=13, zorder=4)
+        ax.text(101.5, y, f"{c['best']:,.0f}", va="center", fontsize=14)
+        ax.text(112, y, f"{n}", va="center", ha="center", fontsize=14, color=SOFT)
+        ax.text(121, y, f"{100 * single:.0f}%", va="center", ha="center", fontsize=14, color=SOFT)
+    for x, text, side in ((101.5, "best\nplan", "left"), (112, "trains", "center"), (121, "single\ntrack", "center")):
+        ax.text(x, -.75, text, fontsize=13, color=SOFT, ha=side, va="bottom")
+    ax.set_yticks(range(len(rows)), [PLACES[r[0]["name"].split("-", 3)[3]] for r in rows], color=INK, fontsize=14)
+    ax.set_ylim(len(rows) - .5, -1.6)
+    ax.set_xlim(0, 126)
+    ax.set_xticks([0, 25, 50, 75, 100], ["0", "25%", "50%", "75%", "100%"])
+    for side in ("left", "bottom"):
+        ax.spines[side].set_visible(False)
+    ax.set_xlabel("minutes that all trains wait, as a share of the best plan", loc="left")
+    for color, text in ((BLUE, "linear program"), ("#cce3fd", "proven with whole trains"), ("#f9c5a8", "open")):
+        ax.barh([0], [0], color=color, label=text)
+    fig.legend(frameon=False, loc="outside upper center", ncols=3, fontsize=15, columnspacing=2)
+    save(fig, "lines")
+
+
+PLACES = {"moffat": "Denver, Glenwood Springs", "gulf": "Temple, Galveston", "champaign": "Champaign, Centralia", "havre": "Havre, Wolf Point", "pittsburg": "Pittsburg, Heavener",
+          "texas": "Hearne, San Antonio", "columbia": "Spokane, Pasco", "crescent": "Knoxville, Birmingham", "clovis-day": "Belen, Clovis, whole day", "clovis": "Belen, Clovis", "waynoka": "Amarillo, Waynoka", "bluefield": "Portsmouth, Bluefield"}
+
+PARTS = {"banner": banner, "world": world, "structure": structure, "apart": apart, "bounds": bounds, "halves": halves, "lines": lines, "names": names, "grid": grid, "cities": cities}
 
 if __name__ == "__main__":
     for part in sys.argv[1:] or PARTS:

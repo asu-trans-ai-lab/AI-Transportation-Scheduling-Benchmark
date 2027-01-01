@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "freight-06-time-clovis-day",
+ "test_version": "0.9.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "heuristic",
+ "method": "small groups of trains that follow each other are solved to the optimum; what they wait at least is a price on the group, and the prices give the lower bound of the whole line; the plan comes from the same search",
+ "program": "train_groups.py",
+ "program_version": "1",
+ "code": "solvers/train_groups.py",
+ "seconds": 0,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "a gap stays",
+ "value": 9477,
+ "answer": "answers/freight-06-time-clovis-day--groups-of-trains.csv",
+ "lower_bound": 1258,
+ "proof": null
+}

@@ -91,7 +91,11 @@ def area(A, groups):
 
 
 def relax(path, answer):
+    """the model without whole numbers; models with more than 100,000 rows go to the interior point method, which is much quicker there"""
     h = load(path, solve_relaxation=True)
+    if h.getLp().num_row_ > 100000:
+        h.setOptionValue("solver", "ipm")
+        h.setOptionValue("run_crossover", "off")
     clock = time.time()
     h.run()
     answer.put((h.getInfo().objective_function_value if "kOptimal" in str(h.getModelStatus()) else None, time.time() - clock))
@@ -148,7 +152,7 @@ def passport(name, path):
 if __name__ == "__main__":
     file = ROOT / "results" / "passport.csv"
     add = sys.argv[1:2] == ["--new"]
-    old = list(csv.DictReader(open(file, encoding="utf-8"))) if add and file.exists() else []
+    old = [r for r in csv.DictReader(open(file, encoding="utf-8")) if r["test"] in CATALOG] if add and file.exists() else []
     have = {r["test"] for r in old}
     only = tuple(sys.argv[2:] if add else ())                             # --new BEGIN ...: only tests whose names begin like this
     wanted = [n for n, t in CATALOG.items() if t.get("model") and n not in have and (not only or n.startswith(only))] if add or not sys.argv[1:] else sys.argv[1:]

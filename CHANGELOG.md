@@ -1,5 +1,14 @@
 # Changes
 
+## 0.9.0 (intermediate version, for review)
+
+Problems with a real gap between the linear program and whole trains.
+
+- **Nine lines with trains on one track**, `freight-06-time-moffat`, `-gulf`, `-champaign`, `-havre`, `-pittsburg`, `-texas`, `-columbia`, `-crescent` and `-clovis-day`. Eight of them have a single track on 73% to 99% of their length. The linear program is 5% to 68% below the best plan. Seven are closed; Knoxville to Birmingham and the whole day from Belen to Clovis are open. The lines are real, the trains are made up.
+- **They take the place of nine gate tests** (eight stay), where the linear program alone gave the best value. The set still has 99 tests.
+- **[What makes a problem hard](README.md#what-makes-a-problem-hard)**, a new part of the front page with two pictures: a line with half trains and with whole trains, and how far the linear program gets on each line.
+- **`solvers/train_state.py`**, an exact walk along the clock for trains on a line, and **`solvers/train_groups.py`**, prices for small groups of trains, which raise the lower bound and shorten the walk.
+
 ## 0.8.0 (intermediate version, for review)
 
 From 19 to 99 tests.

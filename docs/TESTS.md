@@ -18,12 +18,21 @@ Smaller is better in every test. The *best known* value is what a plan really co
 
 ## Which train waits where on a shared track?
 
-3 tests, 3 closed. Counted: minutes that all trains wait.
+12 tests, 10 closed, 2 open, gap 17.6% to 86.7%. Counted: minutes that all trains wait.
 
 | Number | Test | Place | Size | Example answer | Best known | Lower bound | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `41002-F06-5-01` | [freight-06-time-bluefield](../tests/freight-06-time-bluefield) | Ohio and West Virginia | 24 trains, 28 blocks, 10 passing places | 428 | 285 | 285 | solved, 1 program says so |
+| `4100-F06-5-01` | [freight-06-time-champaign](../tests/freight-06-time-champaign) | Illinois | 20 trains, 22 blocks, 6 passing places | 1,054 | 339 | 339 | solved, 1 program says so |
 | `4032-F06-5-01` | [freight-06-time-clovis](../tests/freight-06-time-clovis) | Eastern New Mexico | 32 trains, 25 blocks, 11 passing places | 761 | 375 | 375 | solved, 1 program says so |
+| `4032-F06-6-01` | [freight-06-time-clovis-day](../tests/freight-06-time-clovis-day) | Eastern New Mexico | 88 trains, 25 blocks, 11 passing places | 17,461 | 9,477 | 1,258 | open |
+| `222103-F06-5-01` | [freight-06-time-columbia](../tests/freight-06-time-columbia) | Washington State | 24 trains, 22 blocks, 7 passing places | 2,453 | 639 | 639 | solved, 1 program says so |
+| `410-F06-6-01` | [freight-06-time-crescent](../tests/freight-06-time-crescent) | Tennessee, Georgia and Alabama | 24 trains, 29 blocks, 12 passing places | 3,604 | 1,445 | 1,190 | open |
+| `4030-F06-5-01` | [freight-06-time-gulf](../tests/freight-06-time-gulf) | Texas | 12 trains, 25 blocks, 10 passing places | 716 | 397 | 397 | solved, 1 program says so |
+| `2212-F06-5-01` | [freight-06-time-havre](../tests/freight-06-time-havre) | Montana | 16 trains, 21 blocks, 10 passing places | 621 | 146 | 146 | solved, 1 program says so |
+| `4032-F06-5-02` | [freight-06-time-moffat](../tests/freight-06-time-moffat) | Colorado | 10 trains, 25 blocks, 9 passing places | 1,023 | 256 | 256 | solved, 1 program says so |
+| `40332-F06-5-01` | [freight-06-time-pittsburg](../tests/freight-06-time-pittsburg) | Kansas and Oklahoma | 12 trains, 20 blocks, 10 passing places | 548 | 352 | 352 | solved, 1 program says so |
+| `40302-F06-5-01` | [freight-06-time-texas](../tests/freight-06-time-texas) | Texas | 24 trains, 22 blocks, 9 passing places | 1,608 | 826 | 826 | solved, 1 program says so |
 | `403-F06-5-01` | [freight-06-time-waynoka](../tests/freight-06-time-waynoka) | The Panhandle of Texas and Oklahoma | 32 trains, 24 blocks, 10 passing places | 846 | 240 | 240 | solved, 1 program says so |
 
 ## How few crews run the trains and are home again?
@@ -184,24 +193,15 @@ Smaller is better in every test. The *best known* value is what a plan really co
 
 ## How few gates for one airline and one day?
 
-17 tests, 17 closed. Counted: 1000 for a gate, 1 for a minute moved.
+8 tests, 8 closed. Counted: 1000 for a gate, 1 for a minute moved.
 
 | Number | Test | Place | Size | Example answer | Best known | Lower bound | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `4101322-A09-5-01` | [airport-gates-atlanta](../tests/airport-gates-atlanta) | Atlanta airport | 1,301 flights, 798 stays at a gate | 97,000 | 87,116 | 87,116 | solved, anybody can check it |
-| `4103123-A09-4-01` | [airport-gates-baltimore](../tests/airport-gates-baltimore) | Baltimore airport | 407 flights, 245 stays at a gate | 28,000 | 27,010 | 27,010 | solved, anybody can check it |
-| `4103301-A09-4-01` | [airport-gates-boston](../tests/airport-gates-boston) | Boston airport | 223 flights, 161 stays at a gate | 23,000 | 19,042 | 19,042 | solved, anybody can check it |
-| `4100223-A09-4-01` | [airport-gates-charlotte](../tests/airport-gates-charlotte) | Charlotte airport | 705 flights, 442 stays at a gate | 51,000 | 50,004 | 50,004 | solved, anybody can check it |
-| `4100013-A09-4-01` | [airport-gates-chicago-american](../tests/airport-gates-chicago-american) | Chicago O'Hare airport | 306 flights, 201 stays at a gate | 29,000 | 28,009 | 28,009 | solved, anybody can check it |
 | `4100013-A09-4-02` | [airport-gates-chicago-united](../tests/airport-gates-chicago-united) | Chicago O'Hare airport | 492 flights, 322 stays at a gate | 42,000 | 41,010 | 41,010 | solved, anybody can check it |
-| `4030212-A09-5-01` | [airport-gates-dallas](../tests/airport-gates-dallas) | Dallas Fort Worth airport | 951 flights, 633 stays at a gate | 72,000 | 70,035 | 70,035 | solved, anybody can check it |
 | `4032312-A09-4-01` | [airport-gates-denver](../tests/airport-gates-denver) | Denver airport | 577 flights, 357 stays at a gate | 52,000 | 52,000 | 52,000 | solved, anybody can check it |
-| `4100131-A09-4-01` | [airport-gates-detroit](../tests/airport-gates-detroit) | Detroit airport | 336 flights, 216 stays at a gate | 31,000 | 30,001 | 30,001 | solved, anybody can check it |
 | `4030200-A09-4-01` | [airport-gates-houston](../tests/airport-gates-houston) | Houston airport | 383 flights, 282 stays at a gate | 43,000 | 43,000 | 43,000 | solved, anybody can check it |
-| `4001210-A09-4-01` | [airport-gates-las-vegas](../tests/airport-gates-las-vegas) | Las Vegas airport | 463 flights, 265 stays at a gate | 26,000 | 22,165 | 22,165 | solved, anybody can check it |
-| `4033323-A09-4-01` | [airport-gates-minneapolis](../tests/airport-gates-minneapolis) | Minneapolis airport | 444 flights, 278 stays at a gate | 36,000 | 35,005 | 35,005 | solved, anybody can check it |
 | `4103201-A09-4-01` | [airport-gates-new-york](../tests/airport-gates-new-york) | New York Kennedy airport | 199 flights, 156 stays at a gate | 18,000 | 16,047 | 16,047 | solved, anybody can check it |
-| `4103201-A09-4-02` | [airport-gates-newark](../tests/airport-gates-newark) | Newark airport | 361 flights, 271 stays at a gate | 32,000 | 29,026 | 29,026 | solved, anybody can check it |
 | `4032111-A09-4-01` | [airport-gates-phoenix](../tests/airport-gates-phoenix) | Phoenix airport | 369 flights, 223 stays at a gate | 23,000 | 20,095 | 20,095 | solved, anybody can check it |
 | `4001013-A09-4-01` | [airport-gates-san-francisco](../tests/airport-gates-san-francisco) | San Francisco International Airport | 260 flights, 180 stays at a gate | 31,000 | 29,019 | 29,019 | solved, anybody can check it |
 | `2221020-A09-4-01` | [airport-gates-seattle](../tests/airport-gates-seattle) | Seattle airport | 450 flights, 291 stays at a gate | 33,000 | 30,055 | 30,055 | solved, anybody can check it |
