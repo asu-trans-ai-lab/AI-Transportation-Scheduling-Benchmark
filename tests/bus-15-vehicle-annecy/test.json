@@ -1,0 +1,490 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-annecy",
+ "number": "2033011-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Sibra: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,834 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Annecy, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "TALLOIRES-M. ANGON",
+   "lat": 45.82386,
+   "lon": 6.22615,
+   "s2": "478b939c"
+  },
+  {
+   "id": "2",
+   "name": "BALMONT",
+   "lat": 45.83293,
+   "lon": 6.05634,
+   "s2": "478b9bcc"
+  },
+  {
+   "id": "3",
+   "name": "CAPITAINE ANJOT",
+   "lat": 45.89542,
+   "lon": 6.09829,
+   "s2": "478b854c"
+  },
+  {
+   "id": "4",
+   "name": "CAMPUS",
+   "lat": 45.91934,
+   "lon": 6.15871,
+   "s2": "478b8fac"
+  },
+  {
+   "id": "5",
+   "name": "CHAVANOD - FIER",
+   "lat": 45.88227,
+   "lon": 6.04958,
+   "s2": "478b9b44"
+  },
+  {
+   "id": "6",
+   "name": "COLMYR",
+   "lat": 45.89118,
+   "lon": 6.13929,
+   "s2": "478b901c"
+  },
+  {
+   "id": "7",
+   "name": "ST JORIOZ COLLEGE",
+   "lat": 45.83463,
+   "lon": 6.16224,
+   "s2": "478b9114"
+  },
+  {
+   "id": "8",
+   "name": "EGLISE DES BRESSIS",
+   "lat": 45.89291,
+   "lon": 6.10154,
+   "s2": "478b9ab4"
+  },
+  {
+   "id": "9",
+   "name": "DUINGT EGLISE",
+   "lat": 45.82737,
+   "lon": 6.20237,
+   "s2": "478b93e4"
+  },
+  {
+   "id": "10",
+   "name": "EPAGNY METZ-TESSY",
+   "lat": 45.93493,
+   "lon": 6.08517,
+   "s2": "478b85ac"
+  },
+  {
+   "id": "11",
+   "name": "GRAND EPAGNY",
+   "lat": 45.94025,
+   "lon": 6.07253,
+   "s2": "478b845c"
+  },
+  {
+   "id": "12",
+   "name": "GEVRIER",
+   "lat": 45.90064,
+   "lon": 6.09307,
+   "s2": "478b8534"
+  },
+  {
+   "id": "13",
+   "name": "GLAISINS",
+   "lat": 45.92979,
+   "lon": 6.16838,
+   "s2": "478b8f04"
+  },
+  {
+   "id": "14",
+   "name": "GROISY",
+   "lat": 46.01814,
+   "lon": 6.17023,
+   "s2": "478b8844"
+  },
+  {
+   "id": "15",
+   "name": "GDES VIGNES LA BALME",
+   "lat": 45.97485,
+   "lon": 6.03226,
+   "s2": "478b815c"
+  },
+  {
+   "id": "16",
+   "name": "LOVAGNY",
+   "lat": 45.90426,
+   "lon": 6.03354,
+   "s2": "478b84ac"
+  },
+  {
+   "id": "17",
+   "name": "LYCEE DE POISY",
+   "lat": 45.9259,
+   "lon": 6.07042,
+   "s2": "478b84fc"
+  },
+  {
+   "id": "18",
+   "name": "PONCHY",
+   "lat": 45.92511,
+   "lon": 6.15011,
+   "s2": "478b8fa4"
+  },
+  {
+   "id": "19",
+   "name": "PRINGY-GARE",
+   "lat": 45.93942,
+   "lon": 6.12239,
+   "s2": "478b8584"
+  },
+  {
+   "id": "20",
+   "name": "POISY COLLEGE",
+   "lat": 45.92098,
+   "lon": 6.05997,
+   "s2": "478b84ec"
+  },
+  {
+   "id": "21",
+   "name": "POISY",
+   "lat": 45.92188,
+   "lon": 6.06266,
+   "s2": "478b84ec"
+  },
+  {
+   "id": "22",
+   "name": "SEYNOD POLYNOME",
+   "lat": 45.88474,
+   "lon": 6.10413,
+   "s2": "478b9ab4"
+  },
+  {
+   "id": "23",
+   "name": "PISCINE-PATINOIRE",
+   "lat": 45.92162,
+   "lon": 6.12217,
+   "s2": "478b857c"
+  },
+  {
+   "id": "24",
+   "name": "PETITE JEANNE",
+   "lat": 45.88938,
+   "lon": 6.13229,
+   "s2": "478b901c"
+  },
+  {
+   "id": "25",
+   "name": "QUINTAL LA FRUITIERE",
+   "lat": 45.84073,
+   "lon": 6.08403,
+   "s2": "478b9a44"
+  },
+  {
+   "id": "26",
+   "name": "SEYNOD NEIGEOS",
+   "lat": 45.87925,
+   "lon": 6.0863,
+   "s2": "478b9ac4"
+  },
+  {
+   "id": "27",
+   "name": "SEYNOD PERIAZ",
+   "lat": 45.87455,
+   "lon": 6.0848,
+   "s2": "478b9aec"
+  },
+  {
+   "id": "28",
+   "name": "SEYNOD PISCINE",
+   "lat": 45.88579,
+   "lon": 6.09628,
+   "s2": "478b9ab4"
+  },
+  {
+   "id": "29",
+   "name": "SEYNOD VIEUGY",
+   "lat": 45.85952,
+   "lon": 6.08917,
+   "s2": "478b9af4"
+  },
+  {
+   "id": "30",
+   "name": "VIGNIERES",
+   "lat": 45.91524,
+   "lon": 6.14737,
+   "s2": "478b8fbc"
+  },
+  {
+   "id": "31",
+   "name": "CLINIQUE ARGONAY",
+   "lat": 45.94902,
+   "lon": 6.15039,
+   "s2": "478b8f44"
+  },
+  {
+   "id": "32",
+   "name": "LA SALLE PRINGY",
+   "lat": 45.93581,
+   "lon": 6.12315,
+   "s2": "478b8584"
+  },
+  {
+   "id": "33",
+   "name": "NOVEL",
+   "lat": 45.91809,
+   "lon": 6.13398,
+   "s2": "478b8f8c"
+  },
+  {
+   "id": "34",
+   "name": "POISY MOIRY",
+   "lat": 45.91336,
+   "lon": 6.05287,
+   "s2": "478b84bc"
+  },
+  {
+   "id": "35",
+   "name": "GRANDE FERME",
+   "lat": 45.95505,
+   "lon": 6.11021,
+   "s2": "478b85ec"
+  },
+  {
+   "id": "36",
+   "name": "VISITATION",
+   "lat": 45.89064,
+   "lon": 6.12789,
+   "s2": "478b9004"
+  },
+  {
+   "id": "37",
+   "name": "ALTAIS",
+   "lat": 45.89298,
+   "lon": 6.07842,
+   "s2": "478b9ad4"
+  },
+  {
+   "id": "38",
+   "name": "AVIERNOZ CHEF LIEU",
+   "lat": 45.97779,
+   "lon": 6.22198,
+   "s2": "478b895c"
+  },
+  {
+   "id": "39",
+   "name": "LE CHATELARD",
+   "lat": 45.68741,
+   "lon": 6.13482,
+   "s2": "478bbc44"
+  },
+  {
+   "id": "40",
+   "name": "ENTRELACS GARE ALB",
+   "lat": 45.78583,
+   "lon": 5.94819,
+   "s2": "478b9fb4"
+  },
+  {
+   "id": "41",
+   "name": "GARE QUAI EST",
+   "lat": 45.9014,
+   "lon": 6.12181,
+   "s2": "478b8ffc"
+  },
+  {
+   "id": "42",
+   "name": "GROISY GARE",
+   "lat": 46.01087,
+   "lon": 6.17566,
+   "s2": "478b885c"
+  },
+  {
+   "id": "43",
+   "name": "RUMILLY GARE SNCF",
+   "lat": 45.86275,
+   "lon": 5.94769,
+   "s2": "478b9d9c"
+  },
+  {
+   "id": "44",
+   "name": "CUSY - LACHAT",
+   "lat": 45.75549,
+   "lon": 6.00294,
+   "s2": "478b98ac"
+  },
+  {
+   "id": "45",
+   "name": "MEYTHET LE RABELAIS",
+   "lat": 45.9162,
+   "lon": 6.09004,
+   "s2": "478b851c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,834 trips, 45 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1834,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 45,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 1896,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 224000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Sibra, feed tdg-80100 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Database License (ODbL) 1.0; the tables here keep this license",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Sibra. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

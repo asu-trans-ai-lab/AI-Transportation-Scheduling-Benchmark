@@ -1,0 +1,8 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Baseline,east,through,3,1230,2
+2,Baseline,east,right,1,970,2
+3,I-10 EB on-ramp,south,left,2,141,1
+4,I-10 EB on-ramp,south,through,1,256,1
+5,I-10 EB on-ramp,south,right,1,471,1
+6,Baseline,west,left,2,251,3
+7,Baseline,west,through,3,1863,2 3

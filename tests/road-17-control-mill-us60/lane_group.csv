@@ -1,0 +1,8 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Mill Avenue,north,left,1,533,3
+2,Mill Avenue,north,through,2,1797,2 3
+3,Mill Avenue,south,through,2,726,2
+4,Mill Avenue,south,right,1,222,2
+5,US 60 WB,west,left,1,347,1
+6,US 60 WB,west,through,1,42,1
+7,US 60 WB,west,right,1,875,1

@@ -1,9 +1,206 @@
 {
+ "$schema": "../../schemas/test.schema.json",
+ "name": "metro-01-riders-station",
+ "number": "4001002-T01-0-01",
+ "version": "0.2.1",
+ "title": "One queue on 99 days",
  "question": "How bad does the queue on a platform get, on 99 days?",
+ "story": "Riders of the Antioch branch come to one platform. Trains come every 10 minutes. On each of 99 days: how many riders are left behind at worst, when is the platform empty again, and how long do all riders wait together?",
  "mode": "metro",
  "place": "San Francisco Bay Area",
- "cell": "riders x station",
+ "places": [
+  {
+   "id": "ANTC",
+   "name": "Antioch",
+   "lat": 37.9954,
+   "lon": -121.7804,
+   "s2": "808557a4"
+  },
+  {
+   "id": "PCTR",
+   "name": "Pittsburg Center",
+   "lat": 38.0169,
+   "lon": -121.889,
+   "s2": "80855be4"
+  },
+  {
+   "id": "PITT",
+   "name": "Pittsburg / Bay Point",
+   "lat": 38.0189,
+   "lon": -121.9442,
+   "s2": "80855c4c"
+  },
+  {
+   "id": "NCON",
+   "name": "North Concord / Martinez",
+   "lat": 38.0034,
+   "lon": -122.0246,
+   "s2": "8085670c"
+  },
+  {
+   "id": "CONC",
+   "name": "Concord",
+   "lat": 37.9738,
+   "lon": -122.0291,
+   "s2": "8085672c"
+  },
+  {
+   "id": "PHIL",
+   "name": "Pleasant Hill / Contra Costa Centre",
+   "lat": 37.9285,
+   "lon": -122.056,
+   "s2": "8085610c"
+  },
+  {
+   "id": "WCRK",
+   "name": "Walnut Creek",
+   "lat": 37.9058,
+   "lon": -122.0674,
+   "s2": "80856194"
+  },
+  {
+   "id": "LAFY",
+   "name": "Lafayette",
+   "lat": 37.8932,
+   "lon": -122.1246,
+   "s2": "80856254"
+  },
+  {
+   "id": "ORIN",
+   "name": "Orinda",
+   "lat": 37.8785,
+   "lon": -122.1837,
+   "s2": "80857d2c"
+  },
+  {
+   "id": "ROCK",
+   "name": "Rockridge",
+   "lat": 37.8448,
+   "lon": -122.2513,
+   "s2": "80857dc4"
+  }
+ ],
+ "decision": "riders",
+ "scale": "station",
+ "cell": "T01",
+ "also": [],
+ "form": "queue",
+ "judge": "platform_queue",
  "size": "99 days, 1,881 hours",
- "unit": "share of the 297 numbers that are wrong, in %",
- "simple": 58.585859
+ "rules": [
+  "Riders come evenly within each hour; the first hour starts at 5:00 (minute 300).",
+  "A train takes `places` riders at most, first come, first served. The first train leaves at `first_train_minute`, then one every `every_minutes`, until nobody waits.",
+  "Minutes count from midnight.",
+  "A number counts as right within the tolerance: `tolerance_riders` for the riders left behind, `tolerance_waiting_percent` for the waiting. The minute must be exact."
+ ],
+ "numbers": {
+  "places": {
+   "value": 1150,
+   "unit": "riders",
+   "meaning": "places in a train"
+  },
+  "every_minutes": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "time between two trains"
+  },
+  "first_train_minute": {
+   "value": 310,
+   "unit": "minutes after midnight",
+   "meaning": "the first train leaves"
+  },
+  "tolerance_riders": {
+   "value": 1,
+   "unit": "riders",
+   "meaning": "most_left_behind may be off by this much"
+  },
+  "tolerance_waiting_percent": {
+   "value": 0.1,
+   "unit": "%",
+   "meaning": "waiting_rider_minutes may be off by this much"
+  }
+ },
+ "tables": [
+  {
+   "file": "riders_by_hour.csv",
+   "rows": 1881,
+   "holds": "riders who come to the platform, by day and hour",
+   "columns": [
+    {
+     "name": "date",
+     "type": "text",
+     "meaning": "the day"
+    },
+    {
+     "name": "hour",
+     "type": "integer",
+     "unit": "5 to 23",
+     "meaning": "the hour that starts then"
+    },
+    {
+     "name": "riders",
+     "type": "integer",
+     "unit": "riders",
+     "meaning": "riders who come in this hour"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each of the 99 days",
+  "columns": [
+   {
+    "name": "date",
+    "type": "text",
+    "meaning": "the day"
+   },
+   {
+    "name": "most_left_behind",
+    "type": "number",
+    "unit": "riders",
+    "meaning": "most riders still on the platform right after a train has left"
+   },
+   {
+    "name": "last_minute_with_riders_left",
+    "type": "integer",
+    "unit": "minutes after midnight",
+    "meaning": "minute of the last train that left riders behind, 0 if there was none"
+   },
+   {
+    "name": "waiting_rider_minutes",
+    "type": "number",
+    "unit": "rider-minutes",
+    "meaning": "waiting of all riders together"
+   }
+  ]
+ },
+ "value": {
+  "counts": "share of the 297 numbers that are wrong, in %",
+  "better": "smaller",
+  "least_possible": 0
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 58.585859
+ },
+ "data": {
+  "real": "the riders by hour, 62 days of 2019 and 37 of 2020",
+  "chosen_or_made_up": [
+   "one place for the whole branch, 1,150 places in a train, a train every 10 minutes"
+  ],
+  "sources": [
+   {
+    "text": "Riders: hourly counts between stations of the San Francisco Bay Area Rapid Transit District",
+    "license": "Creative Commons Attribution License",
+    "url": "https://www.bart.gov/about/reports/ridership"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Ceder (1984), Bus frequency determination using passenger count data, Transportation Research Part A",
+   "doi": "10.1016/0191-2607(84)90019-0"
+  }
+ ]
 }

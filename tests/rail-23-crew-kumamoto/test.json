@@ -1,0 +1,171 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-23-crew-kumamoto",
+ "number": "1222200-R23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the train crews of Kumamoto Electric Railway",
+ "question": "How few crews can run this day, if every crew is home again in time?",
+ "story": "151 trains run on 2027-01-13, a Wednesday. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. Which crew is on which trains, so that as few crews as possible come to work?",
+ "mode": "rail",
+ "place": "Kumamoto, Japan",
+ "places": [
+  {
+   "id": "1",
+   "name": "上熊本",
+   "lat": 32.81842,
+   "lon": 130.69986,
+   "s2": "3540f41c"
+  },
+  {
+   "id": "19",
+   "name": "御代志",
+   "lat": 32.88326,
+   "lon": 130.74997,
+   "s2": "3540fa7c"
+  },
+  {
+   "id": "6",
+   "name": "藤崎宮前",
+   "lat": 32.80933,
+   "lon": 130.71327,
+   "s2": "3540f404"
+  },
+  {
+   "id": "8",
+   "name": "北熊本",
+   "lat": 32.82749,
+   "lon": 130.72198,
+   "s2": "3540f14c"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "R23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "151 trains, 4 stations",
+ "rules": [
+  "Every train of `run.csv` gets at least one crew. If a train has several crews, one runs it and the others ride along; for them it is work too.",
+  "The next train of a crew starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A crew ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the crew has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains of a crew"
+  },
+  "sign_on_and_off": {
+   "value": 45,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first train and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 720,
+   "unit": "minutes",
+   "meaning": "longest day of a crew, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 240,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 960,
+   "unit": "minutes",
+   "meaning": "longest day of a crew that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 151,
+   "holds": "the trains of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each crew on each train",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the crew"
+   }
+  ]
+ },
+ "value": {
+  "counts": "crews",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 25
+ },
+ "data": {
+  "real": "trains, times and stations of the timetable; the 12 hours and the rest of 4 hours follow the federal rules for passenger train crews, 49 CFR 228.405, in a short form",
+  "chosen_or_made_up": [
+   "10 minutes between two trains, 45 minutes for signing on and off",
+   "a crew may begin at any station where a train starts; a railway has fixed home stations",
+   "one crew for each train; the number of people in it, days off, labor agreements, spare crews and trips by road are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Kumamoto Electric Railway, feed jbda-kumamotodentetsu-kumamotodentetsu in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC0 1.0, public domain",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+   },
+   {
+    "text": "Hours of passenger train crews: Code of Federal Regulations, title 49, section 228.405. Used here for every railway, so that the tests can be compared; other countries have other rules",
+    "license": "public law; only the numbers are used"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Kumamoto Electric Railway. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

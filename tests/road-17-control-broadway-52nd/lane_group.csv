@@ -1,0 +1,10 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,52nd Street,north,left,1,219,3
+2,52nd Street,north,through,1,371,3
+3,52nd Street,north,right,1,86,3
+4,52nd Street,south,left,1,43,4
+5,52nd Street,south,right,2,299,1
+6,Broadway Road,west,through,3,1754,2
+7,Broadway Road,west,right,1,225,2
+8,Broadway Road,east,left,1,311,1
+9,Broadway Road,east,through,3,1304,1 2

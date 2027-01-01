@@ -1,0 +1,168 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "tram-23-driver-besancon",
+ "number": "2033012-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the tram drivers of Ginko",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "454 tram trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "metro",
+ "place": "Besançon, France",
+ "places": [
+  {
+   "id": "t_brula1",
+   "name": "Brulard",
+   "lat": 47.22847,
+   "lon": 6.00591,
+   "s2": "478d6374"
+  },
+  {
+   "id": "t_chal",
+   "name": "Chalezeule - Chalezeule",
+   "lat": 47.26131,
+   "lon": 6.06095,
+   "s2": "478d7d3c"
+  },
+  {
+   "id": "t_gvio1",
+   "name": "Gare Viotte",
+   "lat": 47.24635,
+   "lon": 6.02199,
+   "s2": "478d631c"
+  },
+  {
+   "id": "t_hdc1",
+   "name": "Hauts du Chazal",
+   "lat": 47.2216,
+   "lon": 5.95155,
+   "s2": "478d63fc"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "454 trips, 4 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 454,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 47
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "2 of the 456 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Ginko, feed tdg-80590 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Ginko. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

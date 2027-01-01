@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "rail-23-crew-warsaw",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "exact method",
+ "method": "whole days as columns, with rides on other trips and long rests at home; prices of the trips, dearest day by a walk along the clock, then days fixed one after the other",
+ "program": "crew_days.py",
+ "program_version": "2",
+ "code": "solvers/crew_days.py",
+ "seconds": 3,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "plan and lower bound meet",
+ "value": 22,
+ "answer": "answers/rail-23-crew-warsaw--whole-days.csv",
+ "lower_bound": 22,
+ "proof": "proofs/rail-23-crew-warsaw--whole-days.csv"
+}

@@ -1,0 +1,16 @@
+row,price
+trip_1,1000
+trip_2,1000
+trip_3,990
+trip_4,1000
+trip_6,990
+trip_5,1000
+trip_7,20
+trip_8,10
+trip_9,20
+trip_11,20
+after_1,-1000
+after_2,-990
+after_3,-980
+after_4,-990
+after_6,-10

@@ -1,0 +1,21 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "road-17-control-rural-southern",
+ "test_version": "0.3.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "heuristic",
+ "method": "walk through the phase-time network that keeps the best 2,000 plans of each node; the floor is the sum over small teams of lane groups",
+ "program": "phase_time_walk.cpp",
+ "program_version": "1",
+ "code": "solvers/phase_time_walk.cpp",
+ "seconds": 502,
+ "threads": 2,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "walk finished, not every plan covered",
+ "value": 50866,
+ "answer": "answers/road-17-control-rural-southern--phase-time-walk.csv",
+ "lower_bound": 27148,
+ "proof": null,
+ "note": "floor from the teams 3,5,9 1,6,8 2,7 0,4 (numbers of lane groups from 0); the teams that the starter picks give 26,610"
+}

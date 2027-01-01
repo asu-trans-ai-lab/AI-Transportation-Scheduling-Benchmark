@@ -1,0 +1,1274 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-besancon",
+ "number": "20330-T15-6-01",
+ "version": "0.8.0",
+ "title": "One day of Ginko: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "2,063 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Besançon, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "Amagney - Malmaison",
+   "lat": 47.29879,
+   "lon": 6.15883,
+   "s2": "479281f4"
+  },
+  {
+   "id": "2",
+   "name": "Fontain - Vierge",
+   "lat": 47.19321,
+   "lon": 6.00012,
+   "s2": "478d64f4"
+  },
+  {
+   "id": "3",
+   "name": "Les Auxons - Le Mont",
+   "lat": 47.29235,
+   "lon": 5.9525,
+   "s2": "478d61fc"
+  },
+  {
+   "id": "4",
+   "name": "Les Auxons - Les Chênes",
+   "lat": 47.30153,
+   "lon": 5.96826,
+   "s2": "47929dfc"
+  },
+  {
+   "id": "5",
+   "name": "Les Auxons - Village",
+   "lat": 47.30157,
+   "lon": 5.97152,
+   "s2": "47929dfc"
+  },
+  {
+   "id": "6",
+   "name": "Les Auxons - Maupommier",
+   "lat": 47.30101,
+   "lon": 5.96316,
+   "s2": "47929e04"
+  },
+  {
+   "id": "7",
+   "name": "Avanne-Aveney - Pépinières",
+   "lat": 47.20185,
+   "lon": 5.95793,
+   "s2": "478d6414"
+  },
+  {
+   "id": "8",
+   "name": "Avanne-Aveney - Mairie",
+   "lat": 47.20229,
+   "lon": 5.96494,
+   "s2": "478d6414"
+  },
+  {
+   "id": "9",
+   "name": "Battant",
+   "lat": 47.2403,
+   "lon": 6.02001,
+   "s2": "478d6314"
+  },
+  {
+   "id": "10",
+   "name": "Diderot (devant gymnase)",
+   "lat": 47.22062,
+   "lon": 5.97066,
+   "s2": "478d63f4"
+  },
+  {
+   "id": "11",
+   "name": "Beure - Escale",
+   "lat": 47.21074,
+   "lon": 6.00106,
+   "s2": "478d6484"
+  },
+  {
+   "id": "12",
+   "name": "Bois",
+   "lat": 47.21123,
+   "lon": 5.94839,
+   "s2": "478d6404"
+  },
+  {
+   "id": "13",
+   "name": "Bois St Paul",
+   "lat": 47.25134,
+   "lon": 6.05794,
+   "s2": "478d7d2c"
+  },
+  {
+   "id": "14",
+   "name": "Bonnay - Fontaine",
+   "lat": 47.33409,
+   "lon": 6.05138,
+   "s2": "47929cdc"
+  },
+  {
+   "id": "15",
+   "name": "Boussières - Papeteries",
+   "lat": 47.15955,
+   "lon": 5.88803,
+   "s2": "478d67cc"
+  },
+  {
+   "id": "16",
+   "name": "Boussières - Chemin de Chaux",
+   "lat": 47.15671,
+   "lon": 5.90767,
+   "s2": "478d663c"
+  },
+  {
+   "id": "17",
+   "name": "Boussières - Maroc",
+   "lat": 47.15487,
+   "lon": 5.8861,
+   "s2": "478d67cc"
+  },
+  {
+   "id": "18",
+   "name": "Bregille",
+   "lat": 47.24379,
+   "lon": 6.05205,
+   "s2": "478d7cd4"
+  },
+  {
+   "id": "19",
+   "name": "Busy - Moulinot",
+   "lat": 47.17336,
+   "lon": 5.95186,
+   "s2": "478d65cc"
+  },
+  {
+   "id": "20",
+   "name": "Busy - Rue Principale",
+   "lat": 47.16829,
+   "lon": 5.948,
+   "s2": "478d65d4"
+  },
+  {
+   "id": "21",
+   "name": "Byans-sur-Doubs - Gare",
+   "lat": 47.1184,
+   "lon": 5.85228,
+   "s2": "478d683c"
+  },
+  {
+   "id": "22",
+   "name": "Byans-sur-Doubs - Primaire",
+   "lat": 47.11751,
+   "lon": 5.85722,
+   "s2": "478d683c"
+  },
+  {
+   "id": "23",
+   "name": "St Claude (Collège Camus)",
+   "lat": 47.2587,
+   "lon": 6.00994,
+   "s2": "478d62fc"
+  },
+  {
+   "id": "24",
+   "name": "Chaffanjon",
+   "lat": 47.2461,
+   "lon": 6.04789,
+   "s2": "478d7cd4"
+  },
+  {
+   "id": "25",
+   "name": "Chalèze - Haut",
+   "lat": 47.26348,
+   "lon": 6.09114,
+   "s2": "478d7d0c"
+  },
+  {
+   "id": "26",
+   "name": "Chamars",
+   "lat": 47.23342,
+   "lon": 6.02004,
+   "s2": "478d6314"
+  },
+  {
+   "id": "27",
+   "name": "Chapelle",
+   "lat": 47.21817,
+   "lon": 6.04591,
+   "s2": "478d7cac"
+  },
+  {
+   "id": "28",
+   "name": "Châteaufarine",
+   "lat": 47.21579,
+   "lon": 5.94916,
+   "s2": "478d6404"
+  },
+  {
+   "id": "29",
+   "name": "Châtillon-le-Duc - Collège",
+   "lat": 47.31744,
+   "lon": 6.00267,
+   "s2": "47929dbc"
+  },
+  {
+   "id": "30",
+   "name": "Châtillon-le-Duc - Chemin des Tilles",
+   "lat": 47.29289,
+   "lon": 5.99597,
+   "s2": "47929d8c"
+  },
+  {
+   "id": "31",
+   "name": "Chaucenne - Trois Charmes",
+   "lat": 47.28618,
+   "lon": 5.89623,
+   "s2": "478d603c"
+  },
+  {
+   "id": "32",
+   "name": "Chaucenne - Abribus",
+   "lat": 47.28319,
+   "lon": 5.89809,
+   "s2": "478d603c"
+  },
+  {
+   "id": "33",
+   "name": "Marchaux-Chaudefontaine - Fontaine du Haut",
+   "lat": 47.33915,
+   "lon": 6.15977,
+   "s2": "47928164"
+  },
+  {
+   "id": "34",
+   "name": "Marchaux-Chaudefontaine - La Ruchotte",
+   "lat": 47.3397,
+   "lon": 6.17091,
+   "s2": "4792816c"
+  },
+  {
+   "id": "35",
+   "name": "Chemaudin et Vaux - Longeaige",
+   "lat": 47.22621,
+   "lon": 5.90053,
+   "s2": "478d60d4"
+  },
+  {
+   "id": "36",
+   "name": "Chemaudin et Vaux - Village",
+   "lat": 47.22386,
+   "lon": 5.89147,
+   "s2": "478d60cc"
+  },
+  {
+   "id": "37",
+   "name": "La Chevillotte - Mairie",
+   "lat": 47.21991,
+   "lon": 6.1656,
+   "s2": "478d7ec4"
+  },
+  {
+   "id": "38",
+   "name": "CHU Minjoz",
+   "lat": 47.22708,
+   "lon": 5.96506,
+   "s2": "478d63ec"
+  },
+  {
+   "id": "39",
+   "name": "Clairière",
+   "lat": 47.25023,
+   "lon": 5.97628,
+   "s2": "478d63cc"
+  },
+  {
+   "id": "40",
+   "name": "Clairs Soleils (Collège PU)",
+   "lat": 47.25324,
+   "lon": 6.05941,
+   "s2": "478d7d24"
+  },
+  {
+   "id": "41",
+   "name": "Collège Lumière",
+   "lat": 47.24005,
+   "lon": 6.02936,
+   "s2": "478d633c"
+  },
+  {
+   "id": "42",
+   "name": "Collège Proudhon",
+   "lat": 47.26656,
+   "lon": 6.04676,
+   "s2": "478d62cc"
+  },
+  {
+   "id": "43",
+   "name": "Combe Saragosse",
+   "lat": 47.2616,
+   "lon": 6.03168,
+   "s2": "478d62c4"
+  },
+  {
+   "id": "44",
+   "name": "Crous Université",
+   "lat": 47.24838,
+   "lon": 5.98683,
+   "s2": "478d63b4"
+  },
+  {
+   "id": "45",
+   "name": "Cussey-sur-l'Ognon - Ecole",
+   "lat": 47.33689,
+   "lon": 5.94006,
+   "s2": "47929ef4"
+  },
+  {
+   "id": "46",
+   "name": "Cussey-sur-l'Ognon - Eglise",
+   "lat": 47.33973,
+   "lon": 5.93836,
+   "s2": "47929efc"
+  },
+  {
+   "id": "47",
+   "name": "Dannemarie-sur-Crète - Gare",
+   "lat": 47.20322,
+   "lon": 5.87357,
+   "s2": "478d6744"
+  },
+  {
+   "id": "48",
+   "name": "Dannemarie-sur-Crète - Vieilles Perrières",
+   "lat": 47.20508,
+   "lon": 5.8647,
+   "s2": "478d675c"
+  },
+  {
+   "id": "49",
+   "name": "Dannemarie-sur-Crète - Eglise",
+   "lat": 47.20694,
+   "lon": 5.86315,
+   "s2": "478d675c"
+  },
+  {
+   "id": "50",
+   "name": "Dannemarie-sur-Crète - Ecole Maternelle",
+   "lat": 47.20475,
+   "lon": 5.87019,
+   "s2": "478d6744"
+  },
+  {
+   "id": "51",
+   "name": "Deluz - Fretille",
+   "lat": 47.29601,
+   "lon": 6.19447,
+   "s2": "479281cc"
+  },
+  {
+   "id": "52",
+   "name": "Devecey - Centre Commercial",
+   "lat": 47.32723,
+   "lon": 6.01264,
+   "s2": "47929dac"
+  },
+  {
+   "id": "53",
+   "name": "EREA Simone Veil",
+   "lat": 47.23922,
+   "lon": 5.97233,
+   "s2": "478d63c4"
+  },
+  {
+   "id": "54",
+   "name": "École-Valentin - Espace Valentin",
+   "lat": 47.28683,
+   "lon": 5.99296,
+   "s2": "478d6274"
+  },
+  {
+   "id": "55",
+   "name": "Flore",
+   "lat": 47.24607,
+   "lon": 6.02815,
+   "s2": "478d6324"
+  },
+  {
+   "id": "56",
+   "name": "Fontain - Le Croc",
+   "lat": 47.19968,
+   "lon": 6.05138,
+   "s2": "478d7b44"
+  },
+  {
+   "id": "57",
+   "name": "Fontain - Ecole",
+   "lat": 47.20005,
+   "lon": 6.02846,
+   "s2": "478d64b4"
+  },
+  {
+   "id": "58",
+   "name": "Fontain - Fontaine",
+   "lat": 47.19952,
+   "lon": 6.01957,
+   "s2": "478d64bc"
+  },
+  {
+   "id": "59",
+   "name": "Fontain - Château Rose",
+   "lat": 47.19346,
+   "lon": 6.03522,
+   "s2": "478d7b4c"
+  },
+  {
+   "id": "60",
+   "name": "Fort de Chaudanne",
+   "lat": 47.22514,
+   "lon": 6.02062,
+   "s2": "478d6344"
+  },
+  {
+   "id": "61",
+   "name": "Founottes",
+   "lat": 47.26104,
+   "lon": 5.99599,
+   "s2": "478d6254"
+  },
+  {
+   "id": "62",
+   "name": "Franois - Quatre Journaux",
+   "lat": 47.21915,
+   "lon": 5.94211,
+   "s2": "478d6154"
+  },
+  {
+   "id": "63",
+   "name": "Franois - La Vierge",
+   "lat": 47.22921,
+   "lon": 5.92516,
+   "s2": "478d613c"
+  },
+  {
+   "id": "64",
+   "name": "Franois - Z.I.",
+   "lat": 47.22966,
+   "lon": 5.93231,
+   "s2": "478d6144"
+  },
+  {
+   "id": "65",
+   "name": "Franois - Gare SNCF",
+   "lat": 47.22791,
+   "lon": 5.93786,
+   "s2": "478d6144"
+  },
+  {
+   "id": "66",
+   "name": "Gare Viotte",
+   "lat": 47.24618,
+   "lon": 6.02217,
+   "s2": "478d631c"
+  },
+  {
+   "id": "67",
+   "name": "Geneuille - Poste",
+   "lat": 47.32343,
+   "lon": 5.97063,
+   "s2": "47929dd4"
+  },
+  {
+   "id": "68",
+   "name": "Geneuille - Maupommet",
+   "lat": 47.32005,
+   "lon": 5.96236,
+   "s2": "47929e74"
+  },
+  {
+   "id": "69",
+   "name": "Geneuille - Salines",
+   "lat": 47.31072,
+   "lon": 5.98785,
+   "s2": "47929dec"
+  },
+  {
+   "id": "70",
+   "name": "Gennes - Mairie",
+   "lat": 47.24485,
+   "lon": 6.12325,
+   "s2": "478d7c34"
+  },
+  {
+   "id": "71",
+   "name": "Gennes - Litonière",
+   "lat": 47.24236,
+   "lon": 6.1236,
+   "s2": "478d7c34"
+  },
+  {
+   "id": "72",
+   "name": "Grandfontaine - Z.A.",
+   "lat": 47.20349,
+   "lon": 5.90224,
+   "s2": "478d66dc"
+  },
+  {
+   "id": "73",
+   "name": "Le Gratteris - Le Gratteris",
+   "lat": 47.18334,
+   "lon": 6.13739,
+   "s2": "478d796c"
+  },
+  {
+   "id": "74",
+   "name": "Gravirot",
+   "lat": 47.24206,
+   "lon": 6.0434,
+   "s2": "478d632c"
+  },
+  {
+   "id": "75",
+   "name": "Hauts du Chazal",
+   "lat": 47.22203,
+   "lon": 5.95172,
+   "s2": "478d63fc"
+  },
+  {
+   "id": "76",
+   "name": "8 Septembre",
+   "lat": 47.2378,
+   "lon": 6.02428,
+   "s2": "478d633c"
+  },
+  {
+   "id": "77",
+   "name": "Lycée Jules Haag",
+   "lat": 47.24133,
+   "lon": 6.01423,
+   "s2": "478d6314"
+  },
+  {
+   "id": "78",
+   "name": "Montfaucon - Ruisseau",
+   "lat": 47.24958,
+   "lon": 6.07557,
+   "s2": "478d7d1c"
+  },
+  {
+   "id": "79",
+   "name": "Larnod - Lotissement",
+   "lat": 47.18792,
+   "lon": 5.96841,
+   "s2": "478d6444"
+  },
+  {
+   "id": "80",
+   "name": "La Vèze - Lavoir",
+   "lat": 47.21051,
+   "lon": 6.06793,
+   "s2": "478d7c9c"
+  },
+  {
+   "id": "81",
+   "name": "La Vèze - Ecole",
+   "lat": 47.21367,
+   "lon": 6.06642,
+   "s2": "478d7c9c"
+  },
+  {
+   "id": "82",
+   "name": "Lycée Ledoux",
+   "lat": 47.25353,
+   "lon": 6.00121,
+   "s2": "478d6254"
+  },
+  {
+   "id": "83",
+   "name": "Lycée St Paul",
+   "lat": 47.24586,
+   "lon": 6.03533,
+   "s2": "478d632c"
+  },
+  {
+   "id": "84",
+   "name": "Mamirolle - Place",
+   "lat": 47.19721,
+   "lon": 6.16061,
+   "s2": "478d7934"
+  },
+  {
+   "id": "85",
+   "name": "Mazerolles-le-Salin - Place du Village",
+   "lat": 47.24106,
+   "lon": 5.86969,
+   "s2": "478d609c"
+  },
+  {
+   "id": "86",
+   "name": "Mazerolles-le-Salin - Cimetière",
+   "lat": 47.24447,
+   "lon": 5.87286,
+   "s2": "478d609c"
+  },
+  {
+   "id": "87",
+   "name": "Mérey-Vieilley - RD 14",
+   "lat": 47.33622,
+   "lon": 6.06098,
+   "s2": "47929cd4"
+  },
+  {
+   "id": "88",
+   "name": "Micropolis",
+   "lat": 47.22039,
+   "lon": 5.97792,
+   "s2": "478d638c"
+  },
+  {
+   "id": "89",
+   "name": "Miserey-Salines - Ancienne Gare",
+   "lat": 47.28499,
+   "lon": 5.96268,
+   "s2": "478d6204"
+  },
+  {
+   "id": "90",
+   "name": "Miserey-Salines - Les Nuelles",
+   "lat": 47.28113,
+   "lon": 5.97755,
+   "s2": "478d6214"
+  },
+  {
+   "id": "91",
+   "name": "Montarmots",
+   "lat": 47.27267,
+   "lon": 6.03038,
+   "s2": "478d62bc"
+  },
+  {
+   "id": "92",
+   "name": "Montfaucon - Jonquilles",
+   "lat": 47.23505,
+   "lon": 6.08473,
+   "s2": "478d7cf4"
+  },
+  {
+   "id": "93",
+   "name": "Montfaucon - La Vierge",
+   "lat": 47.23215,
+   "lon": 6.08186,
+   "s2": "478d7cf4"
+  },
+  {
+   "id": "94",
+   "name": "Montfaucon - Institut Rural",
+   "lat": 47.2257,
+   "lon": 6.07818,
+   "s2": "478d7c8c"
+  },
+  {
+   "id": "95",
+   "name": "Montferrand-le-Château - Stade",
+   "lat": 47.17615,
+   "lon": 5.91118,
+   "s2": "478d665c"
+  },
+  {
+   "id": "96",
+   "name": "Montferrand-le-Château - Les Deux Mares",
+   "lat": 47.17812,
+   "lon": 5.92199,
+   "s2": "478d6664"
+  },
+  {
+   "id": "97",
+   "name": "Montjoux",
+   "lat": 47.24927,
+   "lon": 6.01518,
+   "s2": "478d631c"
+  },
+  {
+   "id": "98",
+   "name": "Morre - Mairie",
+   "lat": 47.22635,
+   "lon": 6.06534,
+   "s2": "478d7c94"
+  },
+  {
+   "id": "99",
+   "name": "Morre - Charade",
+   "lat": 47.22944,
+   "lon": 6.06722,
+   "s2": "478d7c94"
+  },
+  {
+   "id": "100",
+   "name": "Morre - Bellevue",
+   "lat": 47.21468,
+   "lon": 6.05686,
+   "s2": "478d7ca4"
+  },
+  {
+   "id": "101",
+   "name": "Nancray - Les Pins",
+   "lat": 47.24503,
+   "lon": 6.18986,
+   "s2": "478d7fac"
+  },
+  {
+   "id": "102",
+   "name": "Nancray - Maisons Comtoises",
+   "lat": 47.23943,
+   "lon": 6.18491,
+   "s2": "478d7f04"
+  },
+  {
+   "id": "103",
+   "name": "Noironte - Place",
+   "lat": 47.27244,
+   "lon": 5.87712,
+   "s2": "478d6074"
+  },
+  {
+   "id": "104",
+   "name": "Notre Dame",
+   "lat": 47.2501,
+   "lon": 6.00423,
+   "s2": "478d6304"
+  },
+  {
+   "id": "105",
+   "name": "Novillars - Hôpital",
+   "lat": 47.28363,
+   "lon": 6.12615,
+   "s2": "478d7df4"
+  },
+  {
+   "id": "106",
+   "name": "Osselle-Routelle - Plage",
+   "lat": 47.13926,
+   "lon": 5.85265,
+   "s2": "478d680c"
+  },
+  {
+   "id": "107",
+   "name": "Osselle-Routelle - Eglise",
+   "lat": 47.14274,
+   "lon": 5.8556,
+   "s2": "478d680c"
+  },
+  {
+   "id": "108",
+   "name": "Palente Espace Industriel",
+   "lat": 47.265,
+   "lon": 6.05106,
+   "s2": "478d7d34"
+  },
+  {
+   "id": "109",
+   "name": "Pelousey - Chêne Béni",
+   "lat": 47.2799,
+   "lon": 5.93268,
+   "s2": "478d61c4"
+  },
+  {
+   "id": "110",
+   "name": "Pelousey - Vert Village",
+   "lat": 47.27441,
+   "lon": 5.9133,
+   "s2": "478d604c"
+  },
+  {
+   "id": "111",
+   "name": "Pelousey - Champ Pusy",
+   "lat": 47.27052,
+   "lon": 5.91954,
+   "s2": "478d61b4"
+  },
+  {
+   "id": "112",
+   "name": "Pillot",
+   "lat": 47.27103,
+   "lon": 6.01029,
+   "s2": "478d62f4"
+  },
+  {
+   "id": "113",
+   "name": "Pirey - Cartannaz",
+   "lat": 47.25411,
+   "lon": 5.95397,
+   "s2": "478d617c"
+  },
+  {
+   "id": "114",
+   "name": "Planoise",
+   "lat": 47.21755,
+   "lon": 5.96646,
+   "s2": "478d63f4"
+  },
+  {
+   "id": "115",
+   "name": "Port Douvot",
+   "lat": 47.20706,
+   "lon": 5.9933,
+   "s2": "478d6484"
+  },
+  {
+   "id": "116",
+   "name": "Pouilley-les-Vignes - Collège Pompidou",
+   "lat": 47.25645,
+   "lon": 5.92765,
+   "s2": "478d610c"
+  },
+  {
+   "id": "117",
+   "name": "Parking Piscine",
+   "lat": 47.24373,
+   "lon": 5.9992,
+   "s2": "478d63ac"
+  },
+  {
+   "id": "118",
+   "name": "Prés de Vaux",
+   "lat": 47.22965,
+   "lon": 6.05361,
+   "s2": "478d7cb4"
+  },
+  {
+   "id": "119",
+   "name": "Pugey - Les Clairons",
+   "lat": 47.17487,
+   "lon": 5.97964,
+   "s2": "478d65ac"
+  },
+  {
+   "id": "120",
+   "name": "Rancenay - Village",
+   "lat": 47.18744,
+   "lon": 5.94945,
+   "s2": "478d6424"
+  },
+  {
+   "id": "121",
+   "name": "République",
+   "lat": 47.24107,
+   "lon": 6.02659,
+   "s2": "478d633c"
+  },
+  {
+   "id": "122",
+   "name": "Rivotte",
+   "lat": 47.23035,
+   "lon": 6.037,
+   "s2": "478d634c"
+  },
+  {
+   "id": "123",
+   "name": "Roche-lez-Beaupré - Carrefour Vaufressons",
+   "lat": 47.28046,
+   "lon": 6.11493,
+   "s2": "478d7d8c"
+  },
+  {
+   "id": "124",
+   "name": "Roche-lez-Beaupré - Rosiers",
+   "lat": 47.27449,
+   "lon": 6.10651,
+   "s2": "478d7d9c"
+  },
+  {
+   "id": "125",
+   "name": "Roche-lez-Beaupré - Centre Commercial",
+   "lat": 47.27202,
+   "lon": 6.1025,
+   "s2": "478d7d9c"
+  },
+  {
+   "id": "126",
+   "name": "Saône - Loupiots",
+   "lat": 47.22479,
+   "lon": 6.11811,
+   "s2": "478d7c14"
+  },
+  {
+   "id": "127",
+   "name": "Saône - Collège de Saône",
+   "lat": 47.22662,
+   "lon": 6.11384,
+   "s2": "478d7c14"
+  },
+  {
+   "id": "128",
+   "name": "Saône - Etoile",
+   "lat": 47.22652,
+   "lon": 6.12428,
+   "s2": "478d7c1c"
+  },
+  {
+   "id": "129",
+   "name": "Serre-les-Sapins - La Faye",
+   "lat": 47.24633,
+   "lon": 5.93258,
+   "s2": "478d616c"
+  },
+  {
+   "id": "130",
+   "name": "St Amour",
+   "lat": 47.23923,
+   "lon": 6.02685,
+   "s2": "478d633c"
+  },
+  {
+   "id": "131",
+   "name": "Saint-Vit - Bois Murie",
+   "lat": 47.20271,
+   "lon": 5.82198,
+   "s2": "478d5dbc"
+  },
+  {
+   "id": "132",
+   "name": "Saint-Vit - Collège Jaurès",
+   "lat": 47.1839,
+   "lon": 5.81822,
+   "s2": "478d5d0c"
+  },
+  {
+   "id": "133",
+   "name": "Saint-Vit - Ougney",
+   "lat": 47.18261,
+   "lon": 5.79939,
+   "s2": "478d5cfc"
+  },
+  {
+   "id": "134",
+   "name": "Saint-Vit - Poudrière",
+   "lat": 47.1804,
+   "lon": 5.8042,
+   "s2": "478d5d04"
+  },
+  {
+   "id": "135",
+   "name": "Saint-Vit - La Faucine",
+   "lat": 47.17709,
+   "lon": 5.79157,
+   "s2": "478d5cfc"
+  },
+  {
+   "id": "136",
+   "name": "Temis",
+   "lat": 47.2533,
+   "lon": 5.99728,
+   "s2": "478d6254"
+  },
+  {
+   "id": "137",
+   "name": "Thise - Egraffeux",
+   "lat": 47.27254,
+   "lon": 6.0581,
+   "s2": "478d7d4c"
+  },
+  {
+   "id": "138",
+   "name": "Thise - Charmilles",
+   "lat": 47.28673,
+   "lon": 6.07259,
+   "s2": "478d7d5c"
+  },
+  {
+   "id": "139",
+   "name": "Thise - Horizon",
+   "lat": 47.28141,
+   "lon": 6.08283,
+   "s2": "478d7d64"
+  },
+  {
+   "id": "140",
+   "name": "Thise - Bruyères",
+   "lat": 47.27168,
+   "lon": 6.06201,
+   "s2": "478d7d4c"
+  },
+  {
+   "id": "141",
+   "name": "Thise - Centre Bourg",
+   "lat": 47.28289,
+   "lon": 6.07628,
+   "s2": "478d7d5c"
+  },
+  {
+   "id": "142",
+   "name": "Thoraise - Surotte",
+   "lat": 47.17437,
+   "lon": 5.90222,
+   "s2": "478d6654"
+  },
+  {
+   "id": "143",
+   "name": "Tilleroyes",
+   "lat": 47.23553,
+   "lon": 5.96174,
+   "s2": "478d63dc"
+  },
+  {
+   "id": "144",
+   "name": "Torpes - Gare",
+   "lat": 47.16608,
+   "lon": 5.8913,
+   "s2": "478d664c"
+  },
+  {
+   "id": "145",
+   "name": "Trey",
+   "lat": 47.25655,
+   "lon": 6.02203,
+   "s2": "478d62e4"
+  },
+  {
+   "id": "146",
+   "name": "UFR Santé",
+   "lat": 47.22321,
+   "lon": 5.956,
+   "s2": "478d63fc"
+  },
+  {
+   "id": "147",
+   "name": "Vaire - Village",
+   "lat": 47.28291,
+   "lon": 6.15307,
+   "s2": "478d7e04"
+  },
+  {
+   "id": "148",
+   "name": "Chemaudin et Vaux - Zone de l'Echange",
+   "lat": 47.23398,
+   "lon": 5.89923,
+   "s2": "478d60dc"
+  },
+  {
+   "id": "149",
+   "name": "Velesmes-Essarts - Mairie",
+   "lat": 47.19092,
+   "lon": 5.87439,
+   "s2": "478d670c"
+  },
+  {
+   "id": "150",
+   "name": "Velesmes-Essarts - Zone Artisanale",
+   "lat": 47.1981,
+   "lon": 5.87579,
+   "s2": "478d6714"
+  },
+  {
+   "id": "151",
+   "name": "Velotte",
+   "lat": 47.21915,
+   "lon": 6.01109,
+   "s2": "478d6364"
+  },
+  {
+   "id": "152",
+   "name": "Venise - Fontaine Centrale",
+   "lat": 47.34749,
+   "lon": 6.10873,
+   "s2": "47928374"
+  },
+  {
+   "id": "153",
+   "name": "Venise - Jean Moulin",
+   "lat": 47.34493,
+   "lon": 6.10421,
+   "s2": "4792830c"
+  },
+  {
+   "id": "154",
+   "name": "Vieilley - Grand Sauçois",
+   "lat": 47.3572,
+   "lon": 6.08254,
+   "s2": "4792835c"
+  },
+  {
+   "id": "155",
+   "name": "Villars-Saint-Georges - Ecole",
+   "lat": 47.12561,
+   "lon": 5.82816,
+   "s2": "478d42a4"
+  },
+  {
+   "id": "156",
+   "name": "Voltaire (Collège PU)",
+   "lat": 47.22156,
+   "lon": 5.96043,
+   "s2": "478d63f4"
+  },
+  {
+   "id": "157",
+   "name": "Vorges-les-Pins - Riette",
+   "lat": 47.16024,
+   "lon": 5.93104,
+   "s2": "478d6674"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "2,063 trips, 157 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 2063,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 157,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 23608,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 380000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Ginko, feed tdg-80590 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Ginko. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

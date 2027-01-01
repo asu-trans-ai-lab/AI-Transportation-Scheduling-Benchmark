@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "bus-15-vehicle-dunedin",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "solver",
+ "method": "the model file",
+ "program": "highs",
+ "program_version": "1.16.1",
+ "code": "solvers/solve_model.py",
+ "seconds": 1.0,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "optimal",
+ "value": 81460,
+ "answer": "answers/bus-15-vehicle-dunedin--highs.csv",
+ "lower_bound": 81460.0,
+ "proof": "proofs/bus-15-vehicle-dunedin--highs.csv"
+}

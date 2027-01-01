@@ -1,0 +1,655 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-23-crew-brittany",
+ "number": "2-R23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the train crews of the regional trains BreizhGo",
+ "question": "How few crews can run this day, if every crew is home again in time?",
+ "story": "1,263 trains run on 2027-01-13, a Wednesday. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. Which crew is on which trains, so that as few crews as possible come to work?",
+ "mode": "rail",
+ "place": "Brittany, France",
+ "places": [
+  {
+   "id": "87286005",
+   "name": "Gare de Lille Flandres",
+   "lat": 50.63658,
+   "lon": 3.06987,
+   "s2": "47c2d58c"
+  },
+  {
+   "id": "87313510",
+   "name": "Gare de Beauvais",
+   "lat": 49.42652,
+   "lon": 2.08861,
+   "s2": "47e7012c"
+  },
+  {
+   "id": "87313874",
+   "name": "Gare de Amiens",
+   "lat": 49.89058,
+   "lon": 2.30828,
+   "s2": "47e7844c"
+  },
+  {
+   "id": "87317529",
+   "name": "Gare de Le Tréport - Mers-les-Bains",
+   "lat": 50.06272,
+   "lon": 1.37608,
+   "s2": "47de016c"
+  },
+  {
+   "id": "87321992",
+   "name": "Gare de Le Mont-Saint-Michel",
+   "lat": 48.55276,
+   "lon": -1.50565,
+   "s2": "480eafd4"
+  },
+  {
+   "id": "87381509",
+   "name": "Gare de Mantes-la-Jolie",
+   "lat": 48.98984,
+   "lon": 1.70337,
+   "s2": "47e6bf04"
+  },
+  {
+   "id": "87384008",
+   "name": "Gare de Paris Saint-Lazare",
+   "lat": 48.87624,
+   "lon": 2.32533,
+   "s2": "47e66e34"
+  },
+  {
+   "id": "87387001",
+   "name": "Gare de Évreux Normandie",
+   "lat": 49.01875,
+   "lon": 1.14963,
+   "s2": "47e14744"
+  },
+  {
+   "id": "87391003",
+   "name": "Gare de Paris Montparnasse Hall 1 - 2",
+   "lat": 48.84117,
+   "lon": 2.32051,
+   "s2": "47e67034"
+  },
+  {
+   "id": "87394007",
+   "name": "Gare de Chartres",
+   "lat": 48.4482,
+   "lon": 1.48131,
+   "s2": "47e40c44"
+  },
+  {
+   "id": "87394296",
+   "name": "Gare de Nogent-le-Rotrou",
+   "lat": 48.32576,
+   "lon": 0.81031,
+   "s2": "47e3b72c"
+  },
+  {
+   "id": "87396002",
+   "name": "Gare de Le Mans",
+   "lat": 47.99562,
+   "lon": 0.19261,
+   "s2": "47e28f34"
+  },
+  {
+   "id": "87396408",
+   "name": "Gare de Sablé-sur-Sarthe",
+   "lat": 47.84176,
+   "lon": -0.342,
+   "s2": "480840b4"
+  },
+  {
+   "id": "87411017",
+   "name": "Gare de Rouen Rive Droite",
+   "lat": 49.44866,
+   "lon": 1.0941,
+   "s2": "47e0ddd4"
+  },
+  {
+   "id": "87411173",
+   "name": "Gare de Elbeuf - Saint-Aubin",
+   "lat": 49.30277,
+   "lon": 1.00993,
+   "s2": "47e11f1c"
+  },
+  {
+   "id": "87413013",
+   "name": "Gare de Le Havre",
+   "lat": 49.49262,
+   "lon": 0.12464,
+   "s2": "47e02f04"
+  },
+  {
+   "id": "87413344",
+   "name": "Gare de Bréauté - Beuzeville",
+   "lat": 49.6034,
+   "lon": 0.41749,
+   "s2": "47e046cc"
+  },
+  {
+   "id": "87413385",
+   "name": "Gare de Yvetot",
+   "lat": 49.62212,
+   "lon": 0.75014,
+   "s2": "47e0f5cc"
+  },
+  {
+   "id": "87413542",
+   "name": "Gare de Fécamp",
+   "lat": 49.75928,
+   "lon": 0.37529,
+   "s2": "47e06b44"
+  },
+  {
+   "id": "87415018",
+   "name": "Gare de Dieppe",
+   "lat": 49.92179,
+   "lon": 1.08113,
+   "s2": "47e0a204"
+  },
+  {
+   "id": "87444000",
+   "name": "Gare de Caen",
+   "lat": 49.17635,
+   "lon": -0.34761,
+   "s2": "480a429c"
+  },
+  {
+   "id": "87444265",
+   "name": "Gare de Lisieux",
+   "lat": 49.1383,
+   "lon": 0.23114,
+   "s2": "47e1c46c"
+  },
+  {
+   "id": "87444315",
+   "name": "Gare de Serquigny",
+   "lat": 49.10775,
+   "lon": 0.71929,
+   "s2": "47e10a3c"
+  },
+  {
+   "id": "87444372",
+   "name": "Gare de Trouville - Deauville",
+   "lat": 49.36001,
+   "lon": 0.08417,
+   "s2": "47e1d4ac"
+  },
+  {
+   "id": "87444539",
+   "name": "Gare de Argentan",
+   "lat": 48.73855,
+   "lon": -0.02529,
+   "s2": "480a003c"
+  },
+  {
+   "id": "87444711",
+   "name": "Gare de Alençon",
+   "lat": 48.43388,
+   "lon": 0.09853,
+   "s2": "47e20c8c"
+  },
+  {
+   "id": "87444877",
+   "name": "Gare de Cherbourg",
+   "lat": 49.63352,
+   "lon": -1.62149,
+   "s2": "480c9774"
+  },
+  {
+   "id": "87447003",
+   "name": "Gare de Saint-Lô",
+   "lat": 49.11697,
+   "lon": -1.09953,
+   "s2": "480b9684"
+  },
+  {
+   "id": "87447110",
+   "name": "Gare de Coutances",
+   "lat": 49.04293,
+   "lon": -1.44173,
+   "s2": "480c74dc"
+  },
+  {
+   "id": "87447680",
+   "name": "Gare de Granville",
+   "lat": 48.83832,
+   "lon": -1.58755,
+   "s2": "480c1ae4"
+  },
+  {
+   "id": "87447698",
+   "name": "Gare de Villedieu-les-Poêles",
+   "lat": 48.83415,
+   "lon": -1.22542,
+   "s2": "480bfadc"
+  },
+  {
+   "id": "87471003",
+   "name": "Gare de Rennes",
+   "lat": 48.10352,
+   "lon": -1.67274,
+   "s2": "480edfb4"
+  },
+  {
+   "id": "87471094",
+   "name": "Gare de La Brohinière",
+   "lat": 48.21347,
+   "lon": -2.11045,
+   "s2": "480e5764"
+  },
+  {
+   "id": "87471185",
+   "name": "Gare de Messac - Guipry",
+   "lat": 47.82225,
+   "lon": -1.81822,
+   "s2": "480f122c"
+  },
+  {
+   "id": "87471300",
+   "name": "Gare de Redon",
+   "lat": 47.652,
+   "lon": -2.08777,
+   "s2": "480f9c0c"
+  },
+  {
+   "id": "87471359",
+   "name": "Gare de Retiers",
+   "lat": 47.91326,
+   "lon": -1.38963,
+   "s2": "480f327c"
+  },
+  {
+   "id": "87471508",
+   "name": "Gare de Vitré",
+   "lat": 48.12267,
+   "lon": -1.21175,
+   "s2": "480928f4"
+  },
+  {
+   "id": "87473009",
+   "name": "Gare de Saint-Brieuc",
+   "lat": 48.50758,
+   "lon": -2.765,
+   "s2": "480e1d44"
+  },
+  {
+   "id": "87473181",
+   "name": "Gare de Plouaret Trégor",
+   "lat": 48.60642,
+   "lon": -3.46698,
+   "s2": "48118174"
+  },
+  {
+   "id": "87473207",
+   "name": "Gare de Guingamp",
+   "lat": 48.55566,
+   "lon": -3.14334,
+   "s2": "4811f2d4"
+  },
+  {
+   "id": "87473223",
+   "name": "Gare de Lannion",
+   "lat": 48.72764,
+   "lon": -3.46035,
+   "s2": "48122bec"
+  },
+  {
+   "id": "87473504",
+   "name": "Gare de Carhaix",
+   "lat": 48.278,
+   "lon": -3.56222,
+   "s2": "48110bf4"
+  },
+  {
+   "id": "87473868",
+   "name": "Gare de Paimpol",
+   "lat": 48.77694,
+   "lon": -3.0461,
+   "s2": "48121b9c"
+  },
+  {
+   "id": "87474007",
+   "name": "Gare de Brest",
+   "lat": 48.38762,
+   "lon": -4.48031,
+   "s2": "4816b95c"
+  },
+  {
+   "id": "87474098",
+   "name": "Gare de Quimper",
+   "lat": 47.99446,
+   "lon": -4.0921,
+   "s2": "4810d5ec"
+  },
+  {
+   "id": "87474239",
+   "name": "Gare de Landerneau",
+   "lat": 48.45357,
+   "lon": -4.25653,
+   "s2": "4816b2c4"
+  },
+  {
+   "id": "87474338",
+   "name": "Gare de Morlaix",
+   "lat": 48.57797,
+   "lon": -3.83251,
+   "s2": "4811612c"
+  },
+  {
+   "id": "87476002",
+   "name": "Gare de Lorient",
+   "lat": 47.7556,
+   "lon": -3.36622,
+   "s2": "48105efc"
+  },
+  {
+   "id": "87476606",
+   "name": "Gare de Vannes",
+   "lat": 47.66517,
+   "lon": -2.75245,
+   "s2": "48101e8c"
+  },
+  {
+   "id": "87478032",
+   "name": "Gare de Montreuil-sur-Ille",
+   "lat": 48.30729,
+   "lon": -1.67416,
+   "s2": "480ec184"
+  },
+  {
+   "id": "87478073",
+   "name": "Gare de Dol-de-Bretagne",
+   "lat": 48.54425,
+   "lon": -1.75054,
+   "s2": "480e978c"
+  },
+  {
+   "id": "87478107",
+   "name": "Gare de Saint-Malo",
+   "lat": 48.64686,
+   "lon": -2.00416,
+   "s2": "480e8164"
+  },
+  {
+   "id": "87478164",
+   "name": "Gare de Dinan",
+   "lat": 48.45672,
+   "lon": -2.05342,
+   "s2": "480e8a1c"
+  },
+  {
+   "id": "87478404",
+   "name": "Gare de Laval",
+   "lat": 48.07626,
+   "lon": -0.76093,
+   "s2": "4808fdfc"
+  },
+  {
+   "id": "87481002",
+   "name": "Gare de Nantes",
+   "lat": 47.21749,
+   "lon": -1.54208,
+   "s2": "4805eebc"
+  },
+  {
+   "id": "87481192",
+   "name": "Gare de Ancenis",
+   "lat": 47.36933,
+   "lon": -1.17776,
+   "s2": "48060364"
+  },
+  {
+   "id": "87481226",
+   "name": "Gare de Sainte-Pazanne",
+   "lat": 47.10539,
+   "lon": -1.81368,
+   "s2": "4805a2b4"
+  },
+  {
+   "id": "87481283",
+   "name": "Gare de Pornic",
+   "lat": 47.11441,
+   "lon": -2.09802,
+   "s2": "48050cd4"
+  },
+  {
+   "id": "87481440",
+   "name": "Gare de Clisson",
+   "lat": 47.08602,
+   "lon": -1.28629,
+   "s2": "4806759c"
+  },
+  {
+   "id": "87481648",
+   "name": "Gare de Châteaubriant",
+   "lat": 47.71752,
+   "lon": -1.37152,
+   "s2": "480f4afc"
+  },
+  {
+   "id": "87481705",
+   "name": "Gare de Saint-Nazaire",
+   "lat": 47.28649,
+   "lon": -2.21108,
+   "s2": "48056594"
+  },
+  {
+   "id": "87481788",
+   "name": "Gare de Le Croisic",
+   "lat": 47.28989,
+   "lon": -2.50734,
+   "s2": "4805506c"
+  },
+  {
+   "id": "87481838",
+   "name": "Gare de Savenay",
+   "lat": 47.3586,
+   "lon": -1.95101,
+   "s2": "48058184"
+  },
+  {
+   "id": "87484006",
+   "name": "Gare de Angers Saint-Laud",
+   "lat": 47.46465,
+   "lon": -0.55677,
+   "s2": "480878bc"
+  },
+  {
+   "id": "87484303",
+   "name": "Gare de Cholet",
+   "lat": 47.0657,
+   "lon": -0.8699,
+   "s2": "48064694"
+  },
+  {
+   "id": "87486019",
+   "name": "Gare de La Roche-sur-Yon",
+   "lat": 46.67207,
+   "lon": -1.43566,
+   "s2": "48042fec"
+  },
+  {
+   "id": "87486332",
+   "name": "Gare de Chantonnay",
+   "lat": 46.69007,
+   "lon": -1.05432,
+   "s2": "48068e6c"
+  },
+  {
+   "id": "87486449",
+   "name": "Gare de Les Sables-d'Olonne",
+   "lat": 46.50003,
+   "lon": -1.78112,
+   "s2": "480467f4"
+  },
+  {
+   "id": "87486571",
+   "name": "Gare de Saint-Gilles-Croix-de-Vie",
+   "lat": 46.69635,
+   "lon": -1.94125,
+   "s2": "4804562c"
+  },
+  {
+   "id": "87487603",
+   "name": "Gare de Saumur",
+   "lat": 47.26899,
+   "lon": -0.0714,
+   "s2": "4807f734"
+  },
+  {
+   "id": "87543009",
+   "name": "Gare de Orléans",
+   "lat": 47.90789,
+   "lon": 1.90424,
+   "s2": "47e4fb2c"
+  },
+  {
+   "id": "87571000",
+   "name": "Gare de Tours",
+   "lat": 47.38987,
+   "lon": 0.69283,
+   "s2": "47fcd5b4"
+  },
+  {
+   "id": "87744177",
+   "name": "Gare de Ancenis Bis",
+   "lat": 47.36933,
+   "lon": -1.17776,
+   "s2": "48060364"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "R23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "1,263 trains, 73 stations",
+ "rules": [
+  "Every train of `run.csv` gets at least one crew. If a train has several crews, one runs it and the others ride along; for them it is work too.",
+  "The next train of a crew starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A crew ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the crew has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains of a crew"
+  },
+  "sign_on_and_off": {
+   "value": 45,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first train and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 720,
+   "unit": "minutes",
+   "meaning": "longest day of a crew, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 240,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 960,
+   "unit": "minutes",
+   "meaning": "longest day of a crew that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 1263,
+   "holds": "the trains of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each crew on each train",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the crew"
+   }
+  ]
+ },
+ "value": {
+  "counts": "crews",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 447
+ },
+ "data": {
+  "real": "trains, times and stations of the timetable; the 12 hours and the rest of 4 hours follow the federal rules for passenger train crews, 49 CFR 228.405, in a short form",
+  "chosen_or_made_up": [
+   "10 minutes between two trains, 45 minutes for signing on and off",
+   "a crew may begin at any station where a train starts; a railway has fixed home stations",
+   "one crew for each train; the number of people in it, days off, labor agreements, spare crews and trips by road are left out",
+   "31 of the 1294 trains cannot be reached, or not be left again, on a legal day with the trains of this timetable; they are left out. A railway sends the crew by road or with an empty train"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of the regional trains BreizhGo, feed tdg-81474 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Database License (ODbL) 1.0; the tables here keep this license",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/"
+   },
+   {
+    "text": "Hours of passenger train crews: Code of Federal Regulations, title 49, section 228.405. Used here for every railway, so that the tests can be compared; other countries have other rules",
+    "license": "public law; only the numbers are used"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the regional trains BreizhGo. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

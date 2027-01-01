@@ -1,0 +1,571 @@
+trip_id,line,origin,destination,departure_min,arrival_min
+6904954,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,5,39
+6905523,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,13,46
+6905527,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,14,54
+6904955,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,20,52
+6904993,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,29,60
+6905528,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,29,69
+6905526,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,36,71
+6905529,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,44,77
+6905525,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,52,84
+6905532,Monplaisir - Belle-Beille Campus,1MONP,1STSE,60,74
+6905530,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,60,100
+6905536,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,67,83
+6905531,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,75,104
+6905537,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,81,97
+6905533,Monplaisir - Belle-Beille Campus,1MONP,1STSE,92,106
+6904975,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,309,340
+6904985,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,313,331
+6904964,Monplaisir - Belle-Beille Campus,1STSE,1MONP,316,332
+6904978,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,321,351
+6904986,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,329,345
+6904982,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,329,372
+6904981,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,331,361
+6904987,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,337,353
+6904965,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,338,372
+6904983,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,340,378
+6904968,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,344,385
+6904972,Monplaisir - Belle-Beille Campus,1STSE,1MONP,346,360
+6904961,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,347,392
+6904976,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,350,383
+6905291,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,351,392
+6904988,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,353,369
+6904979,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,359,392
+6904971,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,362,398
+6904967,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,364,405
+6905027,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,366,382
+6904973,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,369,411
+6904974,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,370,402
+6905037,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,371,387
+6904970,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,372,405
+6904984,Monplaisir - Belle-Beille Campus,1STSE,1MONP,375,389
+6904980,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,379,412
+6905021,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,381,411
+6904966,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,382,418
+6905032,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,383,424
+6905038,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,384,400
+6905034,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,389,421
+6904963,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,389,431
+6904977,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,390,422
+6904969,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,394,428
+6905122,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,394,435
+6905099,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,398,428
+6905031,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,398,432
+6905129,Monplaisir - Belle-Beille Campus,1STSE,1MONP,399,413
+6905039,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,399,415
+6905040,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,400,432
+6905120,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,403,419
+6905105,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,403,435
+6905088,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,403,444
+6905033,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,404,445
+6905102,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,407,442
+6904962,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,411,444
+6905106,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,412,445
+6905048,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,412,446
+6905087,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,413,455
+6905035,Monplaisir - Belle-Beille Campus,1STSE,1MONP,414,428
+6905060,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,417,452
+6905101,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,418,460
+6905116,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,419,452
+6905107,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,422,454
+6905036,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,423,439
+6905049,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,423,457
+6905086,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,425,468
+6905061,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,427,462
+6905100,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,427,470
+6905117,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,429,462
+6905108,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,431,464
+6905050,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,432,467
+6905082,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,434,477
+6905076,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,435,478
+6905062,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,436,472
+6905118,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,437,471
+6905109,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,441,474
+6905051,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,442,477
+6905083,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,443,487
+6905075,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,444,488
+6905119,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,446,480
+6905063,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,447,482
+6905052,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,451,486
+6905110,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,452,485
+6905073,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,454,497
+6905084,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,454,497
+6905096,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,456,490
+6905064,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,457,492
+6905053,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,461,496
+6905111,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,462,495
+6905071,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,463,507
+6905094,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,465,499
+6905085,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,466,508
+6905065,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,467,503
+6905521,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,468,500
+6905054,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,471,506
+6905112,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,472,505
+6905091,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,476,518
+6905077,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,476,519
+6905066,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,477,513
+6905095,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,478,511
+6905055,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,481,516
+6905113,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,482,516
+6905097,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,486,528
+6905078,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,486,530
+6905093,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,487,521
+6905067,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,487,523
+6905056,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,491,526
+6905114,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,492,526
+6905092,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,496,538
+6905068,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,497,533
+6905079,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,497,540
+6905098,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,498,531
+6905519,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,500,517
+6905057,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,502,536
+6905115,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,502,536
+6905126,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,506,548
+6905069,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,507,542
+6905080,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,507,551
+6905090,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,509,542
+6905162,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,513,546
+6905058,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,513,548
+6905127,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,516,558
+6905070,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,517,552
+6905081,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,519,562
+6905124,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,520,554
+6905163,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,523,555
+6905059,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,524,559
+6905183,Monplaisir - Belle-Beille Campus,1MONP,1STSE,527,542
+6905125,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,527,558
+6905147,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,527,569
+6905139,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,528,563
+6905128,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,532,575
+6905173,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,533,566
+6905164,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,534,567
+6905133,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,536,570
+6905148,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,538,580
+6905140,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,539,574
+6905155,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,542,585
+6905174,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,544,576
+6905165,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,545,578
+6905134,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,547,581
+6905149,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,549,591
+6905184,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,550,580
+6905141,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,551,586
+6905175,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,555,588
+6905156,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,555,597
+6905166,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,557,589
+6905135,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,560,594
+6905428,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,561,603
+6905142,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,562,597
+6905399,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,565,607
+6905176,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,567,599
+6905456,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,568,600
+6905371,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,571,605
+6905429,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,572,614
+6905344,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,574,608
+6905400,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,577,619
+6905484,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,578,611
+6905457,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,579,612
+6905372,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,582,616
+6905430,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,584,625
+6905345,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,585,620
+6905401,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,588,630
+6905485,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,589,622
+6905458,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,590,623
+6905373,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,593,627
+6905431,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,595,637
+6905346,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,596,631
+6905402,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,599,641
+6905486,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,601,633
+6905459,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,602,634
+6905374,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,605,639
+6905432,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,606,648
+6905347,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,608,642
+6905403,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,611,653
+6905487,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,612,645
+6905460,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,613,646
+6905375,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,616,650
+6905433,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,618,659
+6905348,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,619,654
+6905404,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,622,664
+6905488,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,623,656
+6905461,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,624,657
+6905376,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,627,661
+6905434,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,629,671
+6905349,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,630,665
+6905405,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,633,675
+6905489,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,635,667
+6905462,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,636,668
+6905377,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,639,673
+6905435,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,640,682
+6905350,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,642,676
+6905406,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,645,687
+6905490,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,646,679
+6905463,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,647,680
+6905378,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,650,684
+6905436,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,652,693
+6905351,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,653,688
+6905407,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,656,698
+6905491,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,657,690
+6905464,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,658,691
+6905379,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,661,695
+6905437,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,663,705
+6905352,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,664,699
+6905408,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,667,709
+6905492,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,669,701
+6905465,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,670,702
+6905380,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,673,707
+6905438,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,674,716
+6905353,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,676,710
+6905409,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,679,721
+6905493,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,680,713
+6905466,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,681,714
+6905381,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,684,718
+6905439,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,686,727
+6905354,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,687,722
+6905410,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,690,732
+6905494,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,691,724
+6905467,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,692,725
+6905382,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,695,729
+6905440,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,697,739
+6905355,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,698,733
+6905411,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,701,743
+6905495,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,703,735
+6905468,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,704,736
+6905383,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,707,741
+6905441,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,708,750
+6905356,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,710,744
+6905412,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,713,755
+6905496,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,714,747
+6905469,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,715,748
+6905384,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,718,752
+6905442,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,719,761
+6905357,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,721,756
+6905413,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,724,766
+6905497,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,725,758
+6905470,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,726,759
+6905385,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,729,763
+6905443,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,731,773
+6905358,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,732,767
+6905414,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,735,777
+6905498,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,737,769
+6905471,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,738,770
+6905386,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,741,775
+6905444,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,742,784
+6905359,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,744,779
+6905415,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,747,789
+6905499,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,748,780
+6905472,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,749,782
+6905387,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,752,786
+6905445,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,753,795
+6905360,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,755,790
+6905416,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,758,800
+6905500,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,759,792
+6905473,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,760,793
+6905388,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,763,797
+6905446,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,765,807
+6905361,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,766,801
+6905417,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,769,811
+6905501,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,771,803
+6905474,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,772,804
+6905389,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,775,809
+6905447,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,776,818
+6905362,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,778,812
+6905418,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,781,823
+6905502,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,782,815
+6905475,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,783,816
+6905390,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,786,820
+6905448,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,787,829
+6905363,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,789,824
+6905419,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,792,834
+6905503,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,793,826
+6905476,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,794,827
+6905391,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,797,831
+6905449,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,799,841
+6905364,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,800,835
+6905420,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,803,845
+6905504,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,805,837
+6905477,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,806,838
+6905392,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,809,843
+6905450,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,810,852
+6905365,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,812,846
+6905421,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,815,857
+6905505,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,816,849
+6905478,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,817,850
+6905393,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,820,854
+6905451,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,822,863
+6905366,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,823,858
+6905422,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,826,868
+6905506,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,827,860
+6905479,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,828,861
+6905394,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,831,865
+6905452,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,833,875
+6905367,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,834,869
+6905423,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,837,879
+6905507,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,839,871
+6905480,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,840,872
+6905395,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,843,877
+6905453,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,844,886
+6905368,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,846,880
+6905424,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,849,891
+6905508,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,850,883
+6905481,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,851,884
+6905396,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,854,888
+6905454,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,856,897
+6905369,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,857,892
+6905425,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,860,902
+6905509,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,861,894
+6905482,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,862,895
+6905397,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,865,899
+6905455,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,867,909
+6905370,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,868,903
+6905426,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,871,913
+6905510,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,873,905
+6905483,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,874,906
+6905398,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,877,911
+6905514,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,878,920
+6905516,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,880,914
+6905427,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,883,925
+6905511,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,884,917
+6905512,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,885,918
+6905513,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,888,922
+6905515,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,889,931
+6905517,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,891,926
+6905518,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,894,936
+6905177,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,895,928
+6905167,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,896,929
+6905150,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,898,939
+6905136,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,899,933
+6905143,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,902,936
+6905157,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,905,947
+6905178,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,906,939
+6905168,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,908,940
+6905137,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,911,945
+6905151,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,912,954
+6905204,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,914,944
+6905144,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,914,948
+6905158,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,917,959
+6905179,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,918,950
+6905169,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,919,952
+6905138,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,922,956
+6905152,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,924,966
+6905145,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,925,960
+6905159,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,928,970
+6905180,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,929,962
+6905170,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,931,963
+6905130,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,933,967
+6905146,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,936,971
+6905153,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,937,979
+6905160,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,939,981
+6905171,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,940,973
+6905181,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,940,973
+6905276,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,943,974
+6905131,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,945,979
+6905154,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,946,989
+6905132,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,947,982
+6905161,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,950,992
+6905182,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,951,984
+6905172,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,953,986
+6905185,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,954,988
+6905520,Monplaisir - Belle-Beille Campus,1MOLIE,1BBCA,956,972
+6905214,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,956,999
+6905195,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,959,994
+6905205,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,959,1002
+6905293,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,961,993
+6905319,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,963,996
+6905316,Monplaisir - Belle-Beille Campus,1STSE,1MONP,964,979
+6905186,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,964,998
+6905215,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,965,1008
+6905196,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,968,1003
+6905206,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,969,1011
+6905294,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,970,1003
+6905320,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,973,1006
+6905187,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,974,1008
+6905216,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,975,1018
+6905197,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,978,1013
+6905207,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,978,1021
+6905295,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,980,1013
+6905321,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,983,1016
+6905188,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,983,1018
+6905217,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,984,1028
+6905198,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,987,1023
+6905208,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,988,1031
+6905296,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,989,1022
+6905322,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,992,1026
+6905189,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,993,1027
+6905218,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,993,1038
+6905199,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,997,1033
+6905209,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,998,1041
+6905297,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,999,1032
+6905219,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1000,1045
+6905323,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1001,1036
+6905190,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1002,1037
+6905200,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1006,1042
+6905210,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1007,1050
+6905298,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1009,1042
+6905220,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1009,1054
+6905324,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1011,1045
+6905191,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1012,1047
+6905223,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,1016,1050
+6905201,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1016,1052
+6905211,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1017,1060
+6905299,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1019,1052
+6905221,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1019,1064
+6905325,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1021,1055
+6905192,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1022,1056
+6905225,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1024,1069
+6905224,Roseraie - Avrillé-Ardenne,1VERN,1ANRO,1025,1059
+6905202,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1026,1062
+6905212,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1026,1070
+6905300,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1028,1061
+6905326,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1030,1065
+6905193,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1032,1066
+6905222,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1033,1076
+6905203,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1035,1071
+6905213,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1036,1080
+6905301,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1038,1071
+6905327,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1040,1074
+6905194,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1041,1076
+6905240,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1043,1086
+6905228,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1045,1081
+6905229,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1045,1088
+6905302,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1047,1080
+6905227,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1050,1084
+6905328,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1050,1084
+6905241,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1053,1095
+6905232,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1053,1096
+6905238,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1055,1091
+6905303,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1056,1089
+6905233,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1058,1101
+6905329,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1060,1094
+6905230,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1060,1095
+6905242,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1061,1104
+6905235,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1063,1105
+6905239,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1065,1101
+6905304,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1066,1099
+6905243,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1066,1109
+6905234,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1067,1110
+6905231,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1069,1104
+6905330,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1070,1104
+6905236,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,1073,1104
+6905244,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1075,1111
+6905246,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1075,1117
+6905305,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1076,1109
+6905237,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1078,1120
+6905251,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1080,1114
+6905331,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1082,1115
+6905247,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1086,1128
+6905307,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1087,1120
+6905280,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1087,1129
+6905245,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1088,1123
+6905252,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1091,1126
+6905340,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1092,1109
+6905332,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1094,1127
+6905248,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1094,1136
+6905341,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1098,1115
+6905306,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1098,1131
+6905253,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1099,1142
+6905259,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1100,1135
+6905281,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1101,1143
+6905277,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1104,1138
+6905333,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1108,1141
+6905308,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1109,1142
+6905249,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1109,1151
+6905278,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1113,1147
+6905317,Monplaisir - Belle-Beille Campus,1MONP,1STSE,1116,1131
+6905258,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1116,1151
+6905282,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1116,1157
+6905250,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,1120,1150
+6905309,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1123,1156
+6905334,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1123,1156
+6905279,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1125,1167
+6905342,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1126,1143
+6905270,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1127,1161
+6905289,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,1130,1160
+6905275,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1130,1165
+6905283,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1131,1173
+6905343,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1135,1152
+6905310,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1136,1168
+6905335,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1138,1171
+6905290,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1139,1180
+6905269,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1143,1177
+6905274,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1146,1181
+6905284,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1147,1188
+6905311,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1151,1183
+6905263,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1151,1192
+6905336,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1153,1186
+6905268,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1158,1192
+6905273,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1161,1196
+6905285,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1162,1203
+6905257,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1165,1206
+6905312,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1166,1198
+6905337,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1168,1201
+6905267,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1173,1206
+6905272,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1176,1211
+6905286,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1178,1219
+6905261,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1180,1221
+6905314,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1182,1214
+6905338,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1184,1216
+6905339,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1188,1204
+6905266,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1188,1222
+6905271,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1193,1227
+6905256,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1196,1237
+6905315,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1197,1229
+6905041,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1198,1239
+6905046,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1200,1216
+6905265,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1203,1237
+6905045,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1204,1237
+6905262,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1211,1252
+6905313,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1213,1245
+6905254,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1214,1248
+6904949,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1217,1259
+6905255,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1221,1254
+6904944,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1223,1255
+6904946,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1229,1270
+6904942,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1232,1264
+6904939,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1234,1268
+6904948,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1238,1279
+6904943,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1240,1272
+6904938,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1241,1274
+6905029,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1247,1263
+6904945,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1247,1288
+6904941,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1255,1287
+6904940,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1256,1290
+6904960,Roseraie - Avrillé-Ardenne,1ANRO,1VERN,1257,1286
+6904959,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1263,1279
+6904937,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1265,1298
+6905024,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1265,1306
+6905318,Monplaisir - Belle-Beille Campus,1MONP,1STSE,1269,1284
+6905026,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1272,1304
+6905025,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1275,1316
+6904947,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1281,1313
+6904950,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1284,1325
+6905023,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1288,1322
+6905047,Monplaisir - Belle-Beille Campus,1BBCA,1MOLIE,1295,1311
+6905022,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1296,1329
+6905017,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1297,1338
+6905018,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1304,1336
+6905020,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1313,1345
+6905019,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1313,1353
+6905015,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1320,1354
+6905016,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1328,1361
+6905012,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1330,1370
+6905011,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1336,1368
+6905014,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1344,1385
+6905013,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1345,1377
+6905009,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1351,1385
+6905010,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1360,1393
+6905006,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1361,1401
+6905005,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1367,1399
+6905008,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1376,1408
+6905007,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1376,1416
+6905003,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1382,1417
+6905004,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1391,1424
+6905000,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1392,1432
+6904999,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1398,1430
+6905001,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1407,1439
+6905002,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1407,1447
+6904996,Roseraie - Belle-Beille Campus,1BBCA,1ANRO,1414,1448
+6904998,Roseraie - Belle-Beille Campus,1ANRO,1BBCA,1422,1455
+6905524,Roseraie - Avrillé-Ardenne,1AARD,1ANRO,1423,1463
+6904994,Monplaisir - Belle-Beille Campus,1BBCA,1MONP,1429,1461
+6904997,Monplaisir - Belle-Beille Campus,1MONP,1BBCA,1438,1470
+6904995,Roseraie - Avrillé-Ardenne,1ANRO,1AARD,1438,1478

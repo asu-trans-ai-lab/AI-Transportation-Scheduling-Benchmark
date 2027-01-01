@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-09-track-yard",
+ "test_version": "0.2.1",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-30",
+ "kind": "solver",
+ "method": "own model, a constraint program",
+ "program": "cp-sat",
+ "program_version": "9.15.6755",
+ "code": "solvers/yard_constraints.py",
+ "seconds": 2,
+ "threads": 4,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "optimal",
+ "value": 130,
+ "answer": "answers/metro-09-track-yard--cp-sat.csv",
+ "lower_bound": 130,
+ "proof": null
+}

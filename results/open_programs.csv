@@ -1,0 +1,115 @@
+test,program,version,plan,lower_bound,gap,seconds,ended,best_known,above_best
+airport-gates-san-francisco,highs,1.16.1,29019.0,29019.0,0.0,0.1,optimal,29019.0,0.0
+airport-gates-san-francisco,scip,10.01,29019.0,29019.0,0.0,0.1,optimal,29019.0,0.0
+airport-gates-san-francisco,cbc,devel,29019.0,29019.0,0.0,0.1,optimal,29019.0,0.0
+airport-gates-san-francisco,glpk,5.0,29019.0,29019.0,0.0,0.0,optimal,29019.0,0.0
+airport-gates-san-francisco,cpsat,9.15.6755,29019.0,29019.0,0.0,0.4,optimal,29019.0,0.0
+airport-gates-san-francisco,heuristic,1,29025.0,,,54.0,done,29019.0,0.00020676108756332058
+bus-15-vehicle-phoenix,highs,1.16.1,591462.0,591462.0,0.0,6.2,optimal,591462.0,0.0
+bus-15-vehicle-phoenix,scip,10.01,591462.0,591462.0,0.0,32.5,optimal,591462.0,0.0
+bus-15-vehicle-phoenix,cbc,devel,591462.0,591462.0,0.0,19.3,optimal,591462.0,0.0
+bus-15-vehicle-phoenix,glpk,5.0,,,,60.4,time limit,591462.0,
+bus-15-vehicle-phoenix,cpsat,9.15.6755,,,,60.7,not solved,591462.0,
+bus-15-vehicle-phoenix,heuristic,1,637716.0,,,0.1,done,591462.0,0.0782028262170689
+freight-03-blocks-ras2026,highs,1.16.1,7691879.0,7691879.000000002,0.0,13.5,optimal,7691879.0,0.0
+freight-03-blocks-ras2026,scip,10.01,7691879.0,7691879.0,0.0,21.4,optimal,7691879.0,0.0
+freight-03-blocks-ras2026,cbc,devel,7691879.0,7691879.0,0.0,57.0,optimal,7691879.0,0.0
+freight-03-blocks-ras2026,glpk,5.0,8307287.6,4713019.816024646,0.4326644215345757,60.6,time limit,7691879.0,0.08000757682225626
+freight-03-blocks-ras2026,cpsat,9.15.6755,8711827.6,-981689.5999999642,1.1126846908678454,60.3,feasible,7691879.0,0.13260070783744773
+freight-03-blocks-ras2026,heuristic,1,15636892.4,,,54.0,done,7691879.0,1.0329093060356254
+freight-03-blocks-ras2026-large,highs,1.16.1,20072450.9,19715970.900575936,0.01775966478632974,60.1,time limit reached,20023671.0,0.0024361117399501076
+freight-03-blocks-ras2026-large,scip,10.01,20433011.8,19780880.188140105,0.03191558925541732,60.2,timelimit,20023671.0,0.02044284487095302
+freight-03-blocks-ras2026-large,cbc,devel,20128741.8,19504400.0,0.031017428024239485,60.2,stopped on time,20023671.0,0.005247329523142922
+freight-03-blocks-ras2026-large,glpk,5.0,24077948.1,17782700.64812584,0.2614528208852715,87.7,time limit,20023671.0,0.20247421664089474
+freight-03-blocks-ras2026-large,cpsat,9.15.6755,40630682.5,-63438549.8000164,2.5613459065083735,60.3,feasible,20023671.0,1.0291325451761568
+freight-03-blocks-ras2026-large,heuristic,1,33366768.4,,,54.0,done,20023671.0,0.6663661922931114
+freight-06-time-bluefield,highs,1.16.1,307.0,221.0,0.28013029315960913,60.7,time limit reached,285.0,0.07719298245614035
+freight-06-time-bluefield,scip,10.01,,220.89392054793848,,60.2,timelimit,285.0,
+freight-06-time-bluefield,cbc,devel,294.0,218.373,0.25723469387755105,60.3,stopped on time,285.0,0.031578947368421054
+freight-06-time-bluefield,glpk,5.0,,,,79.4,time limit,285.0,
+freight-06-time-bluefield,cpsat,9.15.6755,347.0,3.0,0.9913544668587896,60.3,feasible,285.0,0.21754385964912282
+freight-06-time-bluefield,heuristic,1,428.0,,,54.1,done,285.0,0.5017543859649123
+freight-06-time-clovis,highs,1.16.1,439.0,306.0,0.30296127562642367,86.3,time limit reached,375.0,0.17066666666666666
+freight-06-time-clovis,scip,10.01,,304.2701263180624,,64.2,timelimit,375.0,
+freight-06-time-clovis,cbc,devel,,304.27,,60.4,stopped on time,375.0,
+freight-06-time-clovis,glpk,5.0,,,,117.9,time limit,375.0,
+freight-06-time-clovis,cpsat,9.15.6755,514.0,0.0,1.0,60.4,feasible,375.0,0.37066666666666664
+freight-06-time-clovis,heuristic,1,466.0,,,54.0,done,375.0,0.24266666666666667
+freight-06-time-waynoka,highs,1.16.1,280.0,179.0,0.3607142857142857,60.2,time limit reached,240.0,0.16666666666666666
+freight-06-time-waynoka,scip,10.01,,178.9029318673339,,60.9,timelimit,240.0,
+freight-06-time-waynoka,cbc,devel,257.0,175.897,0.31557587548638133,60.5,stopped on time,240.0,0.07083333333333333
+freight-06-time-waynoka,glpk,5.0,,,,77.2,time limit,240.0,
+freight-06-time-waynoka,cpsat,9.15.6755,263.0,4.0,0.9847908745247148,60.4,feasible,240.0,0.09583333333333334
+freight-06-time-waynoka,heuristic,1,262.0,,,54.1,done,240.0,0.09166666666666666
+metro-05-time-station,highs,1.16.1,139732.2,139732.2,0.0,4.8,optimal,139732.2,0.0
+metro-05-time-station,scip,10.01,139732.2,139732.2,0.0,9.5,optimal,139732.2,0.0
+metro-05-time-station,cbc,devel,139732.2,139732.2,0.0,2.6,optimal,139732.2,0.0
+metro-05-time-station,glpk,5.0,,,,60.2,time limit,139732.2,
+metro-05-time-station,cpsat,9.15.6755,185847.1,129323.00000000004,0.3041430294042789,60.6,feasible,139732.2,0.3300234305335491
+metro-05-time-station,heuristic,1,139732.2,,,54.0,done,139732.2,0.0
+metro-06-time-line,highs,1.16.1,6347202.0,1181393.202753035,0.8138718126895859,60.4,time limit reached,1239075.0,4.122532534350221
+metro-06-time-line,scip,10.01,2210713.0,996592.4584653123,0.5491986257531791,60.2,timelimit,1239075.0,0.7841639933014547
+metro-06-time-line,cbc,devel,2378736.0,,,53.3,"optimal; its lower bound cannot be right: a plan of 1,239,075 is stored",1239075.0,0.9197675685491193
+metro-06-time-line,glpk,5.0,,,,62.4,time limit,1239075.0,
+metro-06-time-line,cpsat,9.15.6755,,,,60.4,not solved,1239075.0,
+metro-06-time-line,heuristic,1,1249445.0,,,54.4,done,1239075.0,0.008369146339002886
+metro-06-time-line,crowded line,1,1239075.0,1239075.0,0.0,6.8,done,1239075.0,0.0
+metro-09-track-yard,highs,1.16.1,130.0,130.0,0.0,37.4,optimal,130.0,0.0
+metro-09-track-yard,scip,10.01,131.0,129.66666666666697,0.010178117048343741,60.2,timelimit,130.0,0.007692307692307693
+metro-09-track-yard,cbc,devel,130.0,130.0,0.0,40.5,optimal,130.0,0.0
+metro-09-track-yard,glpk,5.0,,,,60.8,time limit,130.0,
+metro-09-track-yard,cpsat,9.15.6755,130.0,130.0,0.0,1.8,optimal,130.0,0.0
+metro-09-track-yard,heuristic,1,130.0,,,54.0,done,130.0,0.0
+metro-13-vehicle-station,highs,1.16.1,1023.0,1023.0,0.0,3.2,optimal,1023.0,0.0
+metro-13-vehicle-station,scip,10.01,1023.0,1023.0,0.0,1.3,optimal,1023.0,0.0
+metro-13-vehicle-station,cbc,devel,1023.0,1023.0,0.0,6.5,optimal,1023.0,0.0
+metro-13-vehicle-station,glpk,5.0,1029.0,991.1237373737375,0.036808807216970336,60.0,time limit,1023.0,0.005865102639296188
+metro-13-vehicle-station,cpsat,9.15.6755,1023.0,1023.0,0.0,12.0,optimal,1023.0,0.0
+metro-13-vehicle-station,heuristic,1,1023.0,,,54.0,done,1023.0,0.0
+metro-17-control-station,highs,1.16.1,79431.4195,79431.4195,0.0,0.1,optimal,79431.4195,0.0
+metro-17-control-station,scip,10.01,79431.4195,79431.4195,0.0,0.2,optimal,79431.4195,0.0
+metro-17-control-station,cbc,devel,79431.4195,79431.4195,0.0,0.1,optimal,79431.4195,0.0
+metro-17-control-station,glpk,5.0,79431.4195,79431.41949999999,1.8320099678398484e-16,0.1,optimal,79431.4195,0.0
+metro-17-control-station,cpsat,9.15.6755,79431.4195,79431.41949999996,5.496029903519546e-16,1.6,optimal,79431.4195,0.0
+metro-17-control-station,heuristic,1,79439.4275,,,0.0,done,79431.4195,0.00010081652890518505
+metro-21-driver-station,highs,1.16.1,58.0,58.0,0.0,0.1,optimal,58.0,0.0
+metro-21-driver-station,scip,10.01,58.0,58.0,0.0,0.1,optimal,58.0,0.0
+metro-21-driver-station,cbc,devel,58.0,58.0,0.0,0.0,optimal,58.0,0.0
+metro-21-driver-station,glpk,5.0,58.0,58.0,0.0,0.0,optimal,58.0,0.0
+metro-21-driver-station,cpsat,9.15.6755,58.0,58.0,0.0,0.2,optimal,58.0,0.0
+metro-21-driver-station,heuristic,1,58.0,,,0.0,done,58.0,0.0
+metro-23-driver-network,highs,1.16.1,632.0,100.0,0.8417721518987342,60.3,time limit reached,116.0,4.448275862068965
+metro-23-driver-network,scip,10.01,563.0,-17320.0,31.763765541740675,60.5,timelimit,116.0,3.853448275862069
+metro-23-driver-network,cbc,devel,139.0,99.4411,0.2845964028776978,61.0,stopped on time,116.0,0.19827586206896552
+metro-23-driver-network,glpk,5.0,,,,86.9,time limit,116.0,
+metro-23-driver-network,cpsat,9.15.6755,,,,60.5,not solved,116.0,
+metro-23-driver-network,heuristic,1,119.0,,,54.0,done,116.0,0.02586206896551724
+metro-23-driver-network,whole days,1,116.0,116.0,0.0,9.9,done,116.0,0.0
+rail-23-crew-boston,highs,1.16.1,100.0,,,60.1,"time limit reached; best among the days in the file, which are not all legal days",98.0,0.02040816326530612
+rail-23-crew-boston,scip,10.01,101.0,,,60.3,"timelimit; best among the days in the file, which are not all legal days",98.0,0.030612244897959183
+rail-23-crew-boston,cbc,devel,100.0,,,60.1,"stopped on time; best among the days in the file, which are not all legal days",98.0,0.02040816326530612
+rail-23-crew-boston,glpk,5.0,103.0,,,60.1,"time limit; best among the days in the file, which are not all legal days",98.0,0.05102040816326531
+rail-23-crew-boston,cpsat,9.15.6755,151.0,,,60.4,"feasible; best among the days in the file, which are not all legal days",98.0,0.5408163265306123
+rail-23-crew-boston,heuristic,1,124.0,,,54.0,done,98.0,0.2653061224489796
+rail-23-crew-boston,crew days,1,98.0,98.0,0.0,3.4,done,98.0,0.0
+road-17-control-mill-us60,highs,1.16.1,52872.0,13231.837044250988,0.7497382916430059,60.1,time limit reached,33218.0,0.5916671684026733
+road-17-control-mill-us60,scip,10.01,52722.0,13933.847262333158,0.7357109506025348,60.1,timelimit,33218.0,0.5871515443434283
+road-17-control-mill-us60,cbc,devel,48736.0,907.826,0.9813725787918581,60.2,stopped on time,33218.0,0.46715636100909147
+road-17-control-mill-us60,glpk,5.0,51622.0,881.2759235209242,0.9829282878710448,61.6,time limit,33218.0,0.5540369679089651
+road-17-control-mill-us60,cpsat,9.15.6755,52494.0,96.0,0.9981712195679506,60.2,feasible,33218.0,0.5802877957733759
+road-17-control-mill-us60,heuristic,1,33672.0,,,54.0,done,33218.0,0.01366728881931483
+road-17-control-mill-us60,phase-time walk,1,33218.0,27094.0,0.18435787825877537,58.1,done,33218.0,0.0
+road-17-control-rural-southern,highs,1.16.1,,0.0,,60.5,time limit reached,50866.0,
+road-17-control-rural-southern,scip,10.01,,0.0,,60.5,timelimit,50866.0,
+road-17-control-rural-southern,cbc,devel,,,,60.4,stopped on time,50866.0,
+road-17-control-rural-southern,glpk,5.0,,,,60.5,time limit,50866.0,
+road-17-control-rural-southern,cpsat,9.15.6755,,,,60.7,not solved,50866.0,
+road-17-control-rural-southern,heuristic,1,58032.0,,,54.0,done,50866.0,0.1408799591082452
+road-17-control-rural-southern,phase-time walk,1,51260.0,26610.0,0.480881779165041,58.1,done,50866.0,0.007745842016278064
+road-17-control-rural-us60,highs,1.16.1,5978.0,2982.7175791186287,0.5010509235331836,60.1,time limit reached,5870.0,0.018398637137989778
+road-17-control-rural-us60,scip,10.01,5914.0,2252.334608430493,0.6191520783851043,60.1,timelimit,5870.0,0.007495741056218058
+road-17-control-rural-us60,cbc,devel,5992.0,1233.06,0.7942156208277704,60.1,stopped on time,5870.0,0.020783645655877342
+road-17-control-rural-us60,glpk,5.0,6234.0,139.0,0.977702919473853,60.1,time limit,5870.0,0.06201022146507666
+road-17-control-rural-us60,cpsat,9.15.6755,6200.0,1028.0,0.8341935483870968,60.2,feasible,5870.0,0.056218057921635436
+road-17-control-rural-us60,heuristic,1,5948.0,,,54.0,done,5870.0,0.013287904599659284
+road-17-control-rural-us60,phase-time walk,1,5870.0,5870.0,0.0,3.0,done,5870.0,0.0

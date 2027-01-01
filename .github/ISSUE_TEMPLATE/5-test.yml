@@ -1,0 +1,22 @@
+name: "A new test, or my city"
+description: "Another city, another day, another question"
+title: "[test] "
+labels: [test]
+body:
+  - type: input
+    id: question
+    attributes: {label: The question in one sentence, placeholder: "How few trams can run this day in Porto?"}
+    validations: {required: true}
+  - type: textarea
+    id: data
+    attributes: {label: Data, description: "source, address, terms of use. A timetable in GTFS form is enough for the vehicles question: python grade.py city FEED NAME"}
+    validations: {required: true}
+  - type: textarea
+    id: madeup
+    attributes: {label: What has to be chosen or made up}
+  - type: input
+    id: size
+    attributes: {label: How large, placeholder: "600 trips, 12 terminals"}
+  - type: dropdown
+    id: can
+    attributes: {label: Can you make the folder yourself, options: ["yes, I open a pull request", "I send the data, please help", "it is only an idea"]}

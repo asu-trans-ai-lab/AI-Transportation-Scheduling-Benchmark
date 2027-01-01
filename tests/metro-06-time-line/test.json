@@ -1,0 +1,207 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "metro-06-time-line",
+ "number": "4001002-T06-4-01",
+ "version": "0.7.0",
+ "title": "A timetable for a crowded line, both directions, one whole day",
+ "question": "When does each train leave a crowded line, so that riders wait least?",
+ "story": "76,501 riders travel on one branch of a metro on a day in December 2019. In the morning more of them come than the trains can take, so queues build up and trains leave riders behind. 19 trains go back and forth. At which minutes do trains leave from each end, all day, so that riders wait as little as possible and no run is made for nothing?",
+ "mode": "metro",
+ "place": "San Francisco Bay Area",
+ "places": [
+  {
+   "id": "ANTC",
+   "name": "Antioch",
+   "lat": 37.9954,
+   "lon": -121.7804,
+   "s2": "808557a4"
+  },
+  {
+   "id": "PITT",
+   "name": "Pittsburg / Bay Point",
+   "lat": 38.0189,
+   "lon": -121.9442,
+   "s2": "80855c4c"
+  },
+  {
+   "id": "CONC",
+   "name": "Concord",
+   "lat": 37.9738,
+   "lon": -122.0291,
+   "s2": "8085672c"
+  },
+  {
+   "id": "WCRK",
+   "name": "Walnut Creek",
+   "lat": 37.9058,
+   "lon": -122.0674,
+   "s2": "80856194"
+  },
+  {
+   "id": "ORIN",
+   "name": "Orinda",
+   "lat": 37.8785,
+   "lon": -122.1837,
+   "s2": "80857d2c"
+  },
+  {
+   "id": "ROCK",
+   "name": "Rockridge",
+   "lat": 37.8448,
+   "lon": -122.2513,
+   "s2": "80857dc4"
+  }
+ ],
+ "decision": "timetable",
+ "scale": "line",
+ "cell": "T06",
+ "also": [],
+ "form": "path",
+ "judge": "crowded_line",
+ "size": "76,501 riders, 19 trains, 2 directions, 1,449 minutes",
+ "rules": [
+  "Riders come minute by minute and board first come, first served. A train of minute t takes riders who came until t, at most `places`. Nobody is left at the end of the day.",
+  "Two trains of a direction leave at least `min_gap` minutes apart. From the first to the last rider of a direction no time without a train is longer than `max_gap` minutes.",
+  "A train needs `minutes_to_other_end` to reach the other end, turning included. It can leave only where a train stands: the trains of the morning, plus arrivals, minus departures. At the same minute arrivals come first.",
+  "Minutes are whole and count from midnight on the clock of the train: all stations of one trip share one departure time, so the whole branch is one queue in each direction."
+ ],
+ "numbers": {
+  "places": {
+   "value": 920,
+   "unit": "riders",
+   "meaning": "places in a train"
+  },
+  "cost_of_a_run": {
+   "value": 960,
+   "unit": "rider-minutes",
+   "meaning": "a run counts like so many minutes of waiting"
+  },
+  "min_gap": {
+   "value": 4,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains of a direction"
+  },
+  "max_gap": {
+   "value": 26,
+   "unit": "minutes",
+   "meaning": "longest time without a train"
+  },
+  "last_minute": {
+   "value": 1448,
+   "unit": "minutes after midnight",
+   "meaning": "the day ends here"
+  }
+ },
+ "tables": [
+  {
+   "file": "riders.csv",
+   "rows": 2232,
+   "holds": "riders who come, minute by minute",
+   "columns": [
+    {
+     "name": "direction",
+     "type": "integer",
+     "meaning": "1: toward San Francisco, 2: toward Antioch"
+    },
+    {
+     "name": "minute",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "they come in this minute"
+    },
+    {
+     "name": "riders",
+     "type": "integer",
+     "meaning": "how many"
+    }
+   ]
+  },
+  {
+   "file": "end.csv",
+   "rows": 2,
+   "holds": "the two ends of the line",
+   "columns": [
+    {
+     "name": "direction",
+     "type": "integer",
+     "meaning": "trains of this direction leave here"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "its name"
+    },
+    {
+     "name": "minutes_to_other_end",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "running time and turning"
+    },
+    {
+     "name": "trains_standing_here_in_the_morning",
+     "type": "integer",
+     "meaning": "trains that stand here when the day begins"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each departure",
+  "columns": [
+   {
+    "name": "direction",
+    "type": "integer",
+    "meaning": "1 or 2"
+   },
+   {
+    "name": "minute",
+    "type": "integer",
+    "meaning": "the train leaves in this minute"
+   }
+  ]
+ },
+ "value": {
+  "counts": "minutes that all riders wait, plus 960 for every run",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 2107284
+ },
+ "data": {
+  "real": "the riders by hour of 17 December 2019, the running times of January 2024",
+  "chosen_or_made_up": [
+   "riders are counted by the hour; here they come evenly within it, as whole persons",
+   "920 places in a train of 8 cars; 19 trains, 16 of them at the outer end in the morning; a run counts like 960 minutes of waiting",
+   "the branch is seen from its busiest point: every rider counts as if he rode through it",
+   "riders do not turn to other ways of travel, and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Riders: hourly counts between stations of the San Francisco Bay Area Rapid Transit District",
+    "license": "Creative Commons Attribution License",
+    "url": "https://www.bart.gov/about/reports/ridership"
+   },
+   {
+    "text": "Running times: schedule feed of the San Francisco Bay Area Rapid Transit District, January 2024",
+    "license": "developer license of the agency",
+    "url": "https://www.bart.gov/schedules/developers/developer-license-agreement"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Niu, Zhou (2013), Optimizing urban rail timetable under time-dependent demand and oversaturated conditions, Transportation Research Part C",
+   "doi": "10.1016/j.trc.2013.08.016"
+  },
+  {
+   "text": "Barrena, Canca, Coelho, Laporte (2014), Exact formulations and algorithm for the train timetabling problem with dynamic demand, Computers & Operations Research",
+   "doi": "10.1016/j.cor.2013.11.003"
+  },
+  {
+   "text": "Murota (2003), Discrete Convex Analysis, SIAM",
+   "doi": "10.1137/1.9780898718508"
+  }
+ ]
+}

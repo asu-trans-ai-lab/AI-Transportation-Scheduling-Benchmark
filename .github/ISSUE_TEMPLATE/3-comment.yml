@@ -1,0 +1,24 @@
+name: "Comment on a test, a rule or the whole benchmark"
+description: "One remark is enough. The most useful one: which rule makes a test useless for you?"
+title: "[comment] "
+labels: [comment]
+body:
+  - type: input
+    id: about
+    attributes: {label: About, description: "a test, a page, or: all of it", placeholder: metro-23-driver-network}
+    validations: {required: true}
+  - type: dropdown
+    id: who
+    attributes:
+      label: You are
+      options: [planner at an agency or a railroad, researcher in transportation, researcher in optimization, solver maker or tester, researcher in AI, student, somebody else]
+  - type: textarea
+    id: remark
+    attributes: {label: Your remark}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: What you would change first}
+  - type: checkboxes
+    id: name
+    attributes: {label: Credit, options: [{label: You may name me in the list of changes}]}

@@ -1,0 +1,34 @@
+# One click: Actions -> replicate -> Run workflow. Everything is graded again, the open programs solve every test again, and the page with the outcome
+# is shown under "Summary". The plans are there to download. It works in a fork too, and nobody has to install anything.
+name: replicate
+on:
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: seconds for each program and test
+        default: "60"
+      only:
+        description: only tests with this in their name (empty is all)
+        default: ""
+permissions:
+  contents: read
+jobs:
+  replicate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python replicate.py --install --seconds "$SECONDS_EACH" --only "$ONLY"
+        env:
+          SECONDS_EACH: ${{ inputs.seconds }}
+          ONLY: ${{ inputs.only }}
+      - if: always()
+        run: cat replicated/README.md >> "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: replicated
+          path: replicated

@@ -1,0 +1,455 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-23-driver-troyes",
+ "number": "2033313-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the bus drivers of TCAT",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "988 bus trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "bus",
+ "place": "Troyes, France",
+ "places": [
+  {
+   "id": "0:14J01",
+   "name": "14 JUILLET",
+   "lat": 48.29476,
+   "lon": 4.0799,
+   "s2": "47ee98fc"
+  },
+  {
+   "id": "0:1RA01",
+   "name": "1ER RAM",
+   "lat": 48.2918,
+   "lon": 4.07187,
+   "s2": "47ee9854"
+  },
+  {
+   "id": "0:ALA01",
+   "name": "ALAGIRAUDE",
+   "lat": 48.30805,
+   "lon": 4.06308,
+   "s2": "47ee986c"
+  },
+  {
+   "id": "0:ASC01",
+   "name": "ST P. ASCLEPIADE",
+   "lat": 48.29351,
+   "lon": 4.13615,
+   "s2": "47ee9f24"
+  },
+  {
+   "id": "0:BEU01",
+   "name": "BEURNONVILLE",
+   "lat": 48.29316,
+   "lon": 4.07464,
+   "s2": "47ee98fc"
+  },
+  {
+   "id": "0:BEr01",
+   "name": "BERTHELIN ROSIERES",
+   "lat": 48.25391,
+   "lon": 4.05271,
+   "s2": "47ee998c"
+  },
+  {
+   "id": "0:BRA01",
+   "name": "CHANTEREIGNE",
+   "lat": 48.30204,
+   "lon": 4.03382,
+   "s2": "47ee9824"
+  },
+  {
+   "id": "0:BRo02",
+   "name": "BROSSOLETTE",
+   "lat": 48.30526,
+   "lon": 4.03206,
+   "s2": "47ee9824"
+  },
+  {
+   "id": "0:Bar01",
+   "name": "C CIAL BARBEREY",
+   "lat": 48.33407,
+   "lon": 4.02358,
+   "s2": "47eebd54"
+  },
+  {
+   "id": "0:BpL01",
+   "name": "BUCHERES PARC LOG.",
+   "lat": 48.22726,
+   "lon": 4.10929,
+   "s2": "47ee9c0c"
+  },
+  {
+   "id": "0:CAM01",
+   "name": "CAMPUS HERRIOT",
+   "lat": 48.29315,
+   "lon": 4.02579,
+   "s2": "47ee9784"
+  },
+  {
+   "id": "0:CEN02",
+   "name": "CENTRE ADMINISTRATIF",
+   "lat": 48.28636,
+   "lon": 4.02833,
+   "s2": "47ee99d4"
+  },
+  {
+   "id": "0:CHA01",
+   "name": "CHARTREUX",
+   "lat": 48.26686,
+   "lon": 4.08673,
+   "s2": "47ee9914"
+  },
+  {
+   "id": "0:CHu01",
+   "name": "CHURCHILL",
+   "lat": 48.29377,
+   "lon": 4.01227,
+   "s2": "47ee979c"
+  },
+  {
+   "id": "0:COM01",
+   "name": "COMTE",
+   "lat": 48.26956,
+   "lon": 4.03987,
+   "s2": "47ee99c4"
+  },
+  {
+   "id": "0:CUR01",
+   "name": "CURIE",
+   "lat": 48.27122,
+   "lon": 4.07434,
+   "s2": "47ee990c"
+  },
+  {
+   "id": "0:ChT01",
+   "name": "CRENEY CHATAIGNIER",
+   "lat": 48.33219,
+   "lon": 4.1171,
+   "s2": "47eea204"
+  },
+  {
+   "id": "0:DEM01",
+   "name": "DEMI LUNE",
+   "lat": 48.31493,
+   "lon": 4.0748,
+   "s2": "47ee9864"
+  },
+  {
+   "id": "0:DEP01",
+   "name": "TCAT",
+   "lat": 48.30695,
+   "lon": 4.08929,
+   "s2": "47ee9894"
+  },
+  {
+   "id": "0:EREK1",
+   "name": "PT. STE MARIE EUREKA",
+   "lat": 48.3243,
+   "lon": 4.09558,
+   "s2": "47ee989c"
+  },
+  {
+   "id": "0:FOU01",
+   "name": "FOUCHY",
+   "lat": 48.32043,
+   "lon": 4.06451,
+   "s2": "47ee9874"
+  },
+  {
+   "id": "0:FUT01",
+   "name": "FUTAIES",
+   "lat": 48.21978,
+   "lon": 4.16663,
+   "s2": "47ee9dbc"
+  },
+  {
+   "id": "0:FoN01",
+   "name": "FONTAINE",
+   "lat": 48.29954,
+   "lon": 4.07321,
+   "s2": "47ee985c"
+  },
+  {
+   "id": "0:GAN01",
+   "name": "GANNE",
+   "lat": 48.27295,
+   "lon": 4.09601,
+   "s2": "47ee993c"
+  },
+  {
+   "id": "0:GAR01",
+   "name": "GARE JARDINS",
+   "lat": 48.29664,
+   "lon": 4.06693,
+   "s2": "47ee9854"
+  },
+  {
+   "id": "0:HAM01",
+   "name": "LE HAMELET-DULOU",
+   "lat": 48.29618,
+   "lon": 4.03349,
+   "s2": "47ee982c"
+  },
+  {
+   "id": "0:LIS01",
+   "name": "LISIERE",
+   "lat": 48.2648,
+   "lon": 4.0877,
+   "s2": "47ee996c"
+  },
+  {
+   "id": "0:LYC01",
+   "name": "LYCEE TECHNIQUE",
+   "lat": 48.2745,
+   "lon": 4.07311,
+   "s2": "47ee990c"
+  },
+  {
+   "id": "0:MOL01",
+   "name": "MOLINE",
+   "lat": 48.28272,
+   "lon": 4.09975,
+   "s2": "47ee9924"
+  },
+  {
+   "id": "0:MOr01",
+   "name": "MORZYNSKI",
+   "lat": 48.29819,
+   "lon": 4.04279,
+   "s2": "47ee983c"
+  },
+  {
+   "id": "0:PEG01",
+   "name": "PEGAZ",
+   "lat": 48.29572,
+   "lon": 4.16368,
+   "s2": "47ee9f0c"
+  },
+  {
+   "id": "0:POC01",
+   "name": "POCHINOT",
+   "lat": 48.30241,
+   "lon": 4.10184,
+   "s2": "47ee98c4"
+  },
+  {
+   "id": "0:POM01",
+   "name": "POMPIDOU",
+   "lat": 48.28737,
+   "lon": 4.07711,
+   "s2": "47ee98fc"
+  },
+  {
+   "id": "0:PaL01",
+   "name": "ST LEGER PARC LOG.",
+   "lat": 48.22844,
+   "lon": 4.08509,
+   "s2": "47ee9bc4"
+  },
+  {
+   "id": "0:PaR01",
+   "name": "PARC DU GRAND TROYES",
+   "lat": 48.29771,
+   "lon": 4.00498,
+   "s2": "47ee979c"
+  },
+  {
+   "id": "0:Pal02",
+   "name": "LAVAU PALIS",
+   "lat": 48.33746,
+   "lon": 4.09843,
+   "s2": "47eea26c"
+  },
+  {
+   "id": "0:QUe01",
+   "name": "QUENNEDEY",
+   "lat": 48.29062,
+   "lon": 4.08901,
+   "s2": "47ee98e4"
+  },
+  {
+   "id": "0:ROB01",
+   "name": "ECOLES ROBIN NOIR",
+   "lat": 48.27574,
+   "lon": 4.091,
+   "s2": "47ee9914"
+  },
+  {
+   "id": "0:SAL01",
+   "name": "SALENGRO",
+   "lat": 48.31274,
+   "lon": 4.04858,
+   "s2": "47ee9814"
+  },
+  {
+   "id": "0:SIL01",
+   "name": "SILLONS DE LYS",
+   "lat": 48.28309,
+   "lon": 4.10498,
+   "s2": "47ee9924"
+  },
+  {
+   "id": "0:STG01",
+   "name": "ST GERMAIN COURC.",
+   "lat": 48.25117,
+   "lon": 4.03185,
+   "s2": "47ee99fc"
+  },
+  {
+   "id": "0:VIl01",
+   "name": "VILLEPART",
+   "lat": 48.2598,
+   "lon": 4.10558,
+   "s2": "47ee994c"
+  },
+  {
+   "id": "0:WEI01",
+   "name": "WEIL",
+   "lat": 48.31019,
+   "lon": 4.04086,
+   "s2": "47ee981c"
+  },
+  {
+   "id": "0:ecIG01",
+   "name": "ECOLE D'INGENIEURS",
+   "lat": 48.27028,
+   "lon": 4.0631,
+   "s2": "47ee99a4"
+  },
+  {
+   "id": "0:pre01",
+   "name": "PRES DE LYON",
+   "lat": 48.31067,
+   "lon": 4.02597,
+   "s2": "47ee97f4"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "988 trips, 45 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 988,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 176
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "52 of the 1040 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of TCAT, feed tdg-79847 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Database License (ODbL) 1.0; the tables here keep this license",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to TCAT. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

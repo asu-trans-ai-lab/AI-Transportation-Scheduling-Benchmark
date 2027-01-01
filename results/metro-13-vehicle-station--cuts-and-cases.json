@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-13-vehicle-station",
+ "test_version": "0.2.1",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-30",
+ "kind": "exact method",
+ "method": "the plan of HiGHS; proof with cuts over 3 riders and cases",
+ "program": "van_proof.py",
+ "program_version": "1",
+ "code": "solvers/van_proof.py",
+ "seconds": 7,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "optimal",
+ "value": 1023,
+ "answer": "answers/metro-13-vehicle-station--cuts-and-cases.csv",
+ "lower_bound": 1023,
+ "proof": "proofs/metro-13-vehicle-station--cuts-and-cases.json.gz"
+}

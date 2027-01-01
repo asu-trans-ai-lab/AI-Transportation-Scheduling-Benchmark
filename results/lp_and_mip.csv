@@ -1,0 +1,13 @@
+test,linear_program,linear_seconds,plan,plan_seconds,lower_bound,ended,best_known
+airport-gates-san-francisco,29019.0,0.0,29019,0.1,29019.0,optimal,29019
+bus-15-vehicle-phoenix,591462.0,7.7,591462,5.7,591462.0,optimal,591462
+freight-03-blocks-ras2026,4713019.816,0.2,7691879,13.4,7691879.0,optimal,7691879
+freight-03-blocks-ras2026-large,17782700.648,0.7,20072450.9,60.1,19715970.901,time limit reached,20023671
+metro-05-time-station,139732.2,2.5,139732.2,3.7,139732.2,optimal,139732.2
+metro-09-track-yard,23.187,0.3,130,39.8,130.0,optimal,130
+metro-13-vehicle-station,991.124,0.0,1023,3.3,1023.0,optimal,1023
+metro-17-control-station,79431.42,0.1,79431.4195,0.1,79431.42,optimal,79431.4195
+metro-21-driver-station,58.0,0.0,58,0.0,58.0,optimal,58
+road-17-control-mill-us60,881.276,1.0,52872,60.1,13231.837,time limit reached,33218
+road-17-control-rural-southern,1255.557,14.2,,60.4,1255.557,time limit reached,50866
+road-17-control-rural-us60,139.0,0.1,5978,60.1,2982.718,time limit reached,5870

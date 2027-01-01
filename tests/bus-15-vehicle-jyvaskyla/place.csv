@@ -1,0 +1,122 @@
+place,name,lat,lon
+1,Kintauden koulu,62.2734,25.33389
+2,Laurinkylän koulu,62.25929,26.2007
+3,Laukaa linja-autoasema,62.41491,25.95225
+4,Sohlberginkatu I,62.18962,25.70862
+5,Sääkslahti P,62.18015,25.72964
+6,Rutalahti E,61.99648,25.97447
+7,Hanhimäentie E,62.18334,25.97181
+8,Hepoperä E,62.37379,25.32598
+9,Mestarinkatu I,62.38822,25.64687
+10,"Koulukatu, Tikkakoski I",62.38812,25.62746
+11,Korkeakoskentie P,62.54661,25.91788
+12,Nokkatie L,62.10308,25.64389
+13,Virastotie P,62.13077,25.67179
+14,Vesmanninmäki L,62.248,25.86754
+15,Vesangantie th  P,62.26062,25.61772
+16,Palokanorsi 838 L,62.28866,25.7134
+17,Kokkomäentie P,62.31155,25.60971
+18,Vasaramäki I,62.31679,25.62379
+19,Puuppolantie E,62.30686,25.69748
+20,Mannila 1,62.26996,25.72497
+21,Kätkänmäki I,62.3411,25.56231
+22,Vertaalantie th I,62.33919,25.49749
+23,Nyrölä P,62.35463,25.47255
+24,Tikkakoski koulu I,62.39349,25.63959
+25,Palokan terveyskeskus 2,62.2881,25.74315
+26,Jokela th P,62.29531,25.7342
+27,Lehtoniemi th E,62.32646,25.72986
+28,Kaipiontie E,62.50511,25.79491
+29,Kalaniemi E,62.87078,25.82262
+30,Kolkkapolku,62.12697,25.64589
+31,Jaakkola,62.12344,25.68216
+32,Jyväskylä Matkakeskus,62.24251,25.75515
+33,Petäjävesi th E,62.25142,25.19164
+34,Toivakka,62.09828,26.08452
+35,Hirvaskangas L,62.51644,25.69094
+36,Makkarajoentie I,62.34366,25.69906
+37,Valio E,62.28363,25.80665
+38,Vaajakosken yläkoulu,62.24994,25.87295
+39,Peurunka Kuntoutuskeskus 1,62.43363,25.89798
+40,Vihtavuorenkoulu E,62.37117,25.90236
+41,Mestarintie 1,62.31086,25.84164
+42,Tiituspohjan TH 22,62.30887,25.83388
+43,Lievestuore,62.26093,26.19647
+44,Koulutie I,62.25817,25.18595
+45,Kulmapolku,62.12875,25.65705
+46,Virastotalo  Muurame,62.12922,25.67488
+47,Suolahti,62.56403,25.85324
+48,Poke E,62.61362,25.71737
+49,Kaarikuja,62.20332,25.75337
+50,Kulottajantie,62.27661,25.81156
+51,Seitikintie 1,62.23395,25.67679
+52,Sairaala 1,62.26724,25.80135
+53,Karhunrinne 1,62.24384,25.81296
+54,Kortemäki,62.24975,25.69007
+55,Kuokkala 1,62.22708,25.77297
+56,Nenäinniemi,62.20521,25.78297
+57,Pupuhuhta,62.26745,25.79481
+58,Sammaltie,62.28093,25.77341
+59,Ohjelmakaari,62.22708,25.74582
+60,Muuratsalo,62.11786,25.75433
+61,Linkkikeskus 1,62.24087,25.74806
+62,Kaakkolampi,62.26952,25.82224
+63,Kauppatori 8,62.24501,25.74658
+64,Keskussairaala 1,62.23089,25.71084
+65,Prisma 1,62.25773,25.77804
+66,Ammattikoulu 1,62.24813,25.73062
+67,Ammattikoulu 2,62.2464,25.72877
+68,Ss-Säynätsalo 1,62.13834,25.76771
+69,Taitoniekantie,62.24811,25.71509
+70,Kisällintie 2,62.29022,25.8115
+71,Könkkölä 2,62.24922,25.65392
+72,Laajavuori 2,62.26088,25.69697
+73,Mattilanniemi,62.23174,25.73623
+74,Myllypolku 2,62.21952,25.70347
+75,Myllysuo 2,62.21838,25.69441
+76,Viherlandia 1,62.23317,25.81172
+77,Haapaniemi päätepysäkki,62.2204,25.85098
+78,Kirkkokatu 2,62.39024,25.64792
+79,Kotamäentie kp,62.27107,25.90324
+80,Väinöläntie 1,62.23565,25.82079
+81,Vaajakummun koulu 2,62.24419,25.86594
+82,Rauhanyhdistyksen piha,62.65634,25.71855
+83,Parantalan vanha koulu,62.64076,25.51524
+84,Konginkangas,62.78021,25.80666
+85,Hankasalmi kk (MH)  Riukulantie 3,62.38962,26.4376
+86,Sumiainen,62.65765,26.04971
+87,Telakkakadun koulu,62.56332,25.86916
+88,Mammensalmi kp,62.62892,25.72716
+89,Äänekoski (Nelostielle),62.60231,25.7264
+90,Terveysasema,62.59869,25.72394
+91,Niinitie 2,62.26581,25.73002
+92,Luola,62.39707,25.56345
+93,Hiidenjärventie KP,62.37006,25.77879
+94,Syystie P,62.29189,25.69212
+95,Mustalampi,62.23613,25.64627
+96,Konginkankaan koulu,62.77842,25.80783
+97,Kirrinkuja 1,62.30149,25.70965
+98,Korpilahden keskusta 1,62.01574,25.56046
+99,Nova 2,62.23079,25.70416
+100,Kauramäki 1,62.19731,25.69889
+101,KEKO,62.60734,25.71995
+102,Parolantie kääntöpaikka,62.39707,25.60784
+103,Tikkalan kääntöpaikka,62.15019,25.47281
+104,Konttisentie I,62.24495,25.87849
+105,Hovila E,62.48593,25.67637
+106,Perälänraitti E,61.95569,25.36667
+107,Summakoskentie E,62.65426,25.48527
+108,Kuohu I,62.26586,25.44954
+109,Kalliosaari I,62.24048,25.07257
+110,Tervamäki L,62.24542,25.10956
+111,Rannilantie E,62.32816,25.67856
+112,Tikantie th E,62.36229,25.65981
+113,Syväoja E,62.39383,25.54627
+114,Laajalahdentie P,62.42182,25.93284
+115,Korkeakoski I,62.49681,26.02268
+116,Äijälä E,62.52506,26.05175
+117,Heinäaho E,62.55425,26.06083
+118,Sumiainen kirkko E,62.65516,26.04829
+119,Hakolanpelto E,62.6607,26.04691
+120,Panda E,62.24855,25.87603
+121,Nojosniemi th P,62.28941,25.89032

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.answer.csv
+*.log
+.venv/
+*.replay.csv
+# model files are written when somebody needs them; one example is kept
+models/*.mps.gz
+models/*.gms
+models/*.part
+!models/road-17-control-rural-us60.mps.gz
+!models/road-17-control-rural-us60.gms
+replicated/

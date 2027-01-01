@@ -1,0 +1,8 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Elliot,east,through,3,470,2
+2,Elliot,east,right,1,160,2
+3,Price Freeway SB,south,left,1,251,1
+4,Price Freeway SB,south,through,2,234,1
+5,Price Freeway SB,south,right,1,714,1
+6,Elliot,west,left,2,298,3
+7,Elliot,west,through,3,1044,2 3

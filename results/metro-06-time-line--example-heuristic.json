@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-06-time-line",
+ "test_version": "0.7.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "heuristic",
+ "method": "simulated annealing: move trains by some minutes, take a run out, put a run in",
+ "program": "heuristic.py",
+ "program_version": "1",
+ "code": "solvers/heuristic.py",
+ "seconds": 54,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "time limit",
+ "value": 1250754,
+ "answer": "answers/metro-06-time-line--example-heuristic.csv",
+ "lower_bound": null,
+ "proof": null
+}

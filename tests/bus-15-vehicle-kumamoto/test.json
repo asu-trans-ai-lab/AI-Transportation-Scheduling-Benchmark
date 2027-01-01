@@ -1,0 +1,406 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-kumamoto",
+ "number": "1222200-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Kumamoto City Bus: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,073 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Kumamoto, Japan",
+ "places": [
+  {
+   "id": "1",
+   "name": "桜町バスターミナル",
+   "lat": 32.79956,
+   "lon": 130.70341,
+   "s2": "3540f46c"
+  },
+  {
+   "id": "2",
+   "name": "通町筋",
+   "lat": 32.80267,
+   "lon": 130.71098,
+   "s2": "3540f40c"
+  },
+  {
+   "id": "3",
+   "name": "水道町",
+   "lat": 32.80209,
+   "lon": 130.71408,
+   "s2": "3540f40c"
+  },
+  {
+   "id": "4",
+   "name": "健軍電停前",
+   "lat": 32.77831,
+   "lon": 130.76082,
+   "s2": "3540f24c"
+  },
+  {
+   "id": "5",
+   "name": "画図橋",
+   "lat": 32.77413,
+   "lon": 130.74483,
+   "s2": "3540f3a4"
+  },
+  {
+   "id": "6",
+   "name": "済生会病院",
+   "lat": 32.76518,
+   "lon": 130.70128,
+   "s2": "3540f4bc"
+  },
+  {
+   "id": "7",
+   "name": "熊本駅前",
+   "lat": 32.79032,
+   "lon": 130.6893,
+   "s2": "3540f45c"
+  },
+  {
+   "id": "8",
+   "name": "南熊本駅前",
+   "lat": 32.7854,
+   "lon": 130.71118,
+   "s2": "3540f47c"
+  },
+  {
+   "id": "9",
+   "name": "東本町",
+   "lat": 32.78163,
+   "lon": 130.77081,
+   "s2": "3540f23c"
+  },
+  {
+   "id": "10",
+   "name": "長嶺団地",
+   "lat": 32.81038,
+   "lon": 130.77168,
+   "s2": "3540f194"
+  },
+  {
+   "id": "11",
+   "name": "県会議事堂前",
+   "lat": 32.78937,
+   "lon": 130.7461,
+   "s2": "3540f3c4"
+  },
+  {
+   "id": "12",
+   "name": "小峯",
+   "lat": 32.80596,
+   "lon": 130.77702,
+   "s2": "3540f1ec"
+  },
+  {
+   "id": "13",
+   "name": "上熊本駅前",
+   "lat": 32.81795,
+   "lon": 130.69939,
+   "s2": "3540f41c"
+  },
+  {
+   "id": "14",
+   "name": "上熊本営業所",
+   "lat": 32.82321,
+   "lon": 130.69954,
+   "s2": "3540f6a4"
+  },
+  {
+   "id": "15",
+   "name": "柿原公民館前",
+   "lat": 32.82809,
+   "lon": 130.68723,
+   "s2": "3540f69c"
+  },
+  {
+   "id": "16",
+   "name": "小峯営業所",
+   "lat": 32.80196,
+   "lon": 130.77145,
+   "s2": "3540f18c"
+  },
+  {
+   "id": "17",
+   "name": "県立劇場前",
+   "lat": 32.802,
+   "lon": 130.72699,
+   "s2": "3540f3ec"
+  },
+  {
+   "id": "18",
+   "name": "三山荘",
+   "lat": 32.80387,
+   "lon": 130.79355,
+   "s2": "3540f1e4"
+  },
+  {
+   "id": "19",
+   "name": "城西校北",
+   "lat": 32.80818,
+   "lon": 130.6852,
+   "s2": "3540f44c"
+  },
+  {
+   "id": "20",
+   "name": "水前寺鳥居前",
+   "lat": 32.79142,
+   "lon": 130.73207,
+   "s2": "3540f3ec"
+  },
+  {
+   "id": "21",
+   "name": "水前寺駅北口",
+   "lat": 32.79749,
+   "lon": 130.72955,
+   "s2": "3540f3ec"
+  },
+  {
+   "id": "22",
+   "name": "託麻南",
+   "lat": 32.81789,
+   "lon": 130.77966,
+   "s2": "3540f1c4"
+  },
+  {
+   "id": "23",
+   "name": "長溝団地",
+   "lat": 32.77715,
+   "lon": 130.72232,
+   "s2": "3540f384"
+  },
+  {
+   "id": "24",
+   "name": "長嶺小学校前",
+   "lat": 32.81157,
+   "lon": 130.77953,
+   "s2": "3540f1c4"
+  },
+  {
+   "id": "25",
+   "name": "野越団地",
+   "lat": 32.75411,
+   "lon": 130.6925,
+   "s2": "3540f4cc"
+  },
+  {
+   "id": "26",
+   "name": "変電所前",
+   "lat": 32.7975,
+   "lon": 130.72726,
+   "s2": "3540f3ec"
+  },
+  {
+   "id": "27",
+   "name": "本山営業所",
+   "lat": 32.78995,
+   "lon": 130.69505,
+   "s2": "3540f45c"
+  },
+  {
+   "id": "28",
+   "name": "若葉小学校前",
+   "lat": 32.77363,
+   "lon": 130.76219,
+   "s2": "3540f24c"
+  },
+  {
+   "id": "29",
+   "name": "山の神",
+   "lat": 32.79473,
+   "lon": 130.76878,
+   "s2": "3540f224"
+  },
+  {
+   "id": "30",
+   "name": "トラックターミナル前",
+   "lat": 32.82551,
+   "lon": 130.78894,
+   "s2": "3540f02c"
+  },
+  {
+   "id": "31",
+   "name": "免許センター",
+   "lat": 32.84208,
+   "lon": 130.80939,
+   "s2": "3540efec"
+  },
+  {
+   "id": "32",
+   "name": "昭和町（市道）",
+   "lat": 32.77971,
+   "lon": 130.77087,
+   "s2": "3540f23c"
+  },
+  {
+   "id": "33",
+   "name": "国立病院（構内）",
+   "lat": 32.80413,
+   "lon": 130.70143,
+   "s2": "3540f414"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,073 trips, 33 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1073,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 33,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 1056,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 122000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Kumamoto City Bus, feed jbda-kumamoto-toshibus-kumamoto-toshibus in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.ja"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Kumamoto City Bus. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

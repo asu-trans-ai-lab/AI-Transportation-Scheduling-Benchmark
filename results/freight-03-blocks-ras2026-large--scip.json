@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "freight-03-blocks-ras2026-large",
+ "test_version": "0.5.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "solver",
+ "method": "the model file",
+ "program": "scip",
+ "program_version": "10.01",
+ "code": "solvers/solve_model.py",
+ "seconds": 181.5,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "optimal",
+ "value": 20023671,
+ "answer": "answers/freight-03-blocks-ras2026-large--scip.csv",
+ "lower_bound": 20023671.0,
+ "proof": null
+}

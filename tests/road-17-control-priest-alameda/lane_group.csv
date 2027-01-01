@@ -1,0 +1,9 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Priest Drive,south,left,1,63,2 4
+2,Priest Drive,south,through+right,2,590,4 5
+3,Priest Drive,north,left,1,174,2 3
+4,Priest Drive,north,through+right,2,1295,3 5
+5,Alameda Dr,east,left,1,19,1
+6,Alameda Dr,east,through+right,2,21,1
+7,Alameda Dr,west,left,1,36,1
+8,Alameda Dr,west,through+right,2,90,1

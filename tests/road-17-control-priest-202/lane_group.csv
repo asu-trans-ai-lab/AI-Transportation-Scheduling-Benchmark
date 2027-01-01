@@ -1,0 +1,8 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,Priest Drive,south,left,2,69,4
+2,Priest Drive,south,through,3,1041,2 3 4
+3,202 EB,east,left,1,294,1
+4,202 EB,east,through,2,32,1
+5,202 EB,east,right,1,853,1
+6,Priest Drive,north,through,3,853,2 3
+7,Priest Drive,north,right,1,237,2

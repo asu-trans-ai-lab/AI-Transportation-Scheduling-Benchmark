@@ -1,9 +1,140 @@
 {
+ "$schema": "../../schemas/test.schema.json",
+ "name": "metro-13-vehicle-station",
+ "number": "4001013-T13-4-01",
+ "version": "0.2.1",
+ "title": "Vans that bring riders to the train",
  "question": "Which van picks up which rider?",
+ "story": "Riders around Dublin/Pleasanton want to reach a certain train in the morning. Which van picks up whom, in which order?",
  "mode": "metro",
  "place": "San Francisco Bay Area",
- "cell": "vehicle x station",
+ "places": [
+  {
+   "id": "DUBL",
+   "name": "Dublin / Pleasanton",
+   "lat": 37.7017,
+   "lon": -121.8992,
+   "s2": "808feeac"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "station",
+ "cell": "T13",
+ "also": [
+  "D13",
+  "X13"
+ ],
+ "form": "choose columns",
+ "judge": "small_vehicles",
  "size": "3 trains, 108 riders",
- "unit": "minutes of all vans",
- "simple": 2323
+ "rules": [
+  "A van starts at the station, picks up at most `places` riders of one train and brings them back.",
+  "From the first pick-up to the station it takes `longest_ride_min` at most: `stop_min` at every rider plus the driving times.",
+  "A tour takes the way to the first rider + the ride + `tour_min`."
+ ],
+ "numbers": {
+  "places": {
+   "value": 6,
+   "unit": "riders",
+   "meaning": "places in a van"
+  },
+  "longest_ride_min": {
+   "value": 18,
+   "unit": "minutes",
+   "meaning": "longest ride of the first rider"
+  },
+  "stop_min": {
+   "value": 1,
+   "unit": "minutes",
+   "meaning": "stop at every rider"
+  },
+  "tour_min": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "added to every tour"
+  }
+ },
+ "tables": [
+  {
+   "file": "minutes.csv",
+   "rows": 3996,
+   "holds": "driving times between the riders of one train; 0 is the station",
+   "columns": [
+    {
+     "name": "train",
+     "type": "text",
+     "meaning": "the train that the riders want"
+    },
+    {
+     "name": "from_rider",
+     "type": "integer",
+     "meaning": "from here; 0 is the station"
+    },
+    {
+     "name": "to_rider",
+     "type": "integer",
+     "meaning": "to here; 0 is the station"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes to drive"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each of the 108 riders",
+  "columns": [
+   {
+    "name": "train",
+    "type": "text",
+    "meaning": "the train they want"
+   },
+   {
+    "name": "tour",
+    "type": "text",
+    "meaning": "number of the tour, new for every train"
+   },
+   {
+    "name": "position",
+    "type": "integer",
+    "meaning": "1, 2, 3 ... in the order of the pick-ups"
+   },
+   {
+    "name": "rider",
+    "type": "integer",
+    "meaning": "number of the rider"
+   }
+  ]
+ },
+ "value": {
+  "counts": "minutes of all vans",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 2323
+ },
+ "data": {
+  "real": "the street network of the San Francisco Bay Area",
+  "chosen_or_made_up": [
+   "the riders and their homes are made up"
+  ],
+  "sources": [
+   {
+    "text": "`minutes.csv`: worked out on the Bay Area street network of GMNS Plus (Apache 2.0), https://github.com/HanZhengIntelliTransport/GMNS_Plus_Dataset, which is made from OpenStreetMap, (c) OpenStreetMap contributors",
+    "license": "Open Database License (ODbL) 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Cordeau (2006), A branch-and-cut algorithm for the dial-a-ride problem, Operations Research",
+   "doi": "10.1287/opre.1060.0283"
+  }
+ ]
 }

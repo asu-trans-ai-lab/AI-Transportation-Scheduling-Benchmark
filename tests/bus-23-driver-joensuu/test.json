@@ -1,0 +1,455 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-23-driver-joensuu",
+ "number": "203103-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the bus drivers of Joensuu city transport",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "657 bus trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "bus",
+ "place": "Joensuu, Finland",
+ "places": [
+  {
+   "id": "111750",
+   "name": "Reijola E",
+   "lat": 62.54346,
+   "lon": 29.83992,
+   "s2": "469b8f3c"
+  },
+  {
+   "id": "112186",
+   "name": "Nepenmäki E",
+   "lat": 62.58852,
+   "lon": 29.78355,
+   "s2": "469b8674"
+  },
+  {
+   "id": "114449",
+   "name": "Petäikkölänkatu P",
+   "lat": 62.5794,
+   "lon": 29.78997,
+   "s2": "469b85e4"
+  },
+  {
+   "id": "114456",
+   "name": "Laiduntie P",
+   "lat": 62.57685,
+   "lon": 29.81021,
+   "s2": "469b8604"
+  },
+  {
+   "id": "114535",
+   "name": "Kupluskylä E",
+   "lat": 62.62825,
+   "lon": 29.88838,
+   "s2": "469b87dc"
+  },
+  {
+   "id": "114566",
+   "name": "Koillisportti  L",
+   "lat": 62.62668,
+   "lon": 29.85287,
+   "s2": "469b87cc"
+  },
+  {
+   "id": "115164",
+   "name": "Koskikatu  I",
+   "lat": 62.60047,
+   "lon": 29.75895,
+   "s2": "469b8664"
+  },
+  {
+   "id": "161924",
+   "name": "Lampitie L",
+   "lat": 62.61565,
+   "lon": 29.51426,
+   "s2": "469b8244"
+  },
+  {
+   "id": "161935",
+   "name": "Jyrinlenkki",
+   "lat": 62.6362,
+   "lon": 29.5464,
+   "s2": "469b8224"
+  },
+  {
+   "id": "173035",
+   "name": "Harivaara E",
+   "lat": 62.99963,
+   "lon": 29.74609,
+   "s2": "469c8eac"
+  },
+  {
+   "id": "173435",
+   "name": "Kuusjärvi L",
+   "lat": 62.70112,
+   "lon": 28.92418,
+   "s2": "469b65dc"
+  },
+  {
+   "id": "175105",
+   "name": "Sammallahti (Rääkkyläntie) P",
+   "lat": 62.39006,
+   "lon": 29.85471,
+   "s2": "469b93bc"
+  },
+  {
+   "id": "175275",
+   "name": "Kiihtelysvaara koulu E",
+   "lat": 62.48177,
+   "lon": 30.26067,
+   "s2": "469bf464"
+  },
+  {
+   "id": "178114",
+   "name": "Sammontie P",
+   "lat": 62.43334,
+   "lon": 29.96919,
+   "s2": "469b9284"
+  },
+  {
+   "id": "179464",
+   "name": "Viinijärvi koulunpysäkki",
+   "lat": 62.64483,
+   "lon": 29.23357,
+   "s2": "469b7a34"
+  },
+  {
+   "id": "179585",
+   "name": "Lonkapellon th E",
+   "lat": 62.62955,
+   "lon": 29.73559,
+   "s2": "469b86c4"
+  },
+  {
+   "id": "208215",
+   "name": "Lieksa linja-autoasema E",
+   "lat": 63.31869,
+   "lon": 30.02092,
+   "s2": "469cfb24"
+  },
+  {
+   "id": "211052",
+   "name": "Kontiolahden yläkoulun ja lukion pysäkki",
+   "lat": 62.76807,
+   "lon": 29.85234,
+   "s2": "469c7eac"
+  },
+  {
+   "id": "211074",
+   "name": "Paiholan sairaala",
+   "lat": 62.68492,
+   "lon": 29.93367,
+   "s2": "469c783c"
+  },
+  {
+   "id": "211075",
+   "name": "Kulho L",
+   "lat": 62.62181,
+   "lon": 29.92535,
+   "s2": "469b886c"
+  },
+  {
+   "id": "212129",
+   "name": "Outokumpu linja-autoasema",
+   "lat": 62.72872,
+   "lon": 29.01348,
+   "s2": "469b6444"
+  },
+  {
+   "id": "230667",
+   "name": "Kuurnantie P",
+   "lat": 62.70555,
+   "lon": 29.89255,
+   "s2": "469c78fc"
+  },
+  {
+   "id": "23516",
+   "name": "Sairaala PKKS E",
+   "lat": 62.59247,
+   "lon": 29.78075,
+   "s2": "469b8674"
+  },
+  {
+   "id": "23556",
+   "name": "JOENSUU",
+   "lat": 62.6009,
+   "lon": 29.77702,
+   "s2": "469b8664"
+  },
+  {
+   "id": "23575",
+   "name": "Joensuun pääkirjasto I",
+   "lat": 62.60204,
+   "lon": 29.75114,
+   "s2": "469b868c"
+  },
+  {
+   "id": "23619",
+   "name": "Tulliportinkatu E",
+   "lat": 62.61394,
+   "lon": 29.73972,
+   "s2": "469b8694"
+  },
+  {
+   "id": "300071",
+   "name": "Urheilupuisto L",
+   "lat": 62.59947,
+   "lon": 29.73984,
+   "s2": "469b8684"
+  },
+  {
+   "id": "300105",
+   "name": "Hirsitie P",
+   "lat": 62.62907,
+   "lon": 29.77129,
+   "s2": "469b86fc"
+  },
+  {
+   "id": "300107",
+   "name": "Sateenkaari I",
+   "lat": 62.63299,
+   "lon": 29.64604,
+   "s2": "469b8144"
+  },
+  {
+   "id": "300115",
+   "name": "Kurkihirrentie I",
+   "lat": 62.51263,
+   "lon": 29.81603,
+   "s2": "469b8fa4"
+  },
+  {
+   "id": "300407",
+   "name": "Kitee linja-autoasema",
+   "lat": 62.0954,
+   "lon": 30.14615,
+   "s2": "469bdc64"
+  },
+  {
+   "id": "300420",
+   "name": "Polvijärvi linja-autoasema",
+   "lat": 62.85454,
+   "lon": 29.36749,
+   "s2": "469c833c"
+  },
+  {
+   "id": "300641",
+   "name": "Joensuu Lentoasema",
+   "lat": 62.65762,
+   "lon": 29.6135,
+   "s2": "469b810c"
+  },
+  {
+   "id": "300663",
+   "name": "Arvinsalmi",
+   "lat": 62.39438,
+   "lon": 29.57143,
+   "s2": "469b99dc"
+  },
+  {
+   "id": "301185",
+   "name": "Kontioniemi",
+   "lat": 62.74423,
+   "lon": 29.80541,
+   "s2": "469c7edc"
+  },
+  {
+   "id": "301406",
+   "name": "Paloaukea koulu",
+   "lat": 62.62951,
+   "lon": 29.55056,
+   "s2": "469b822c"
+  },
+  {
+   "id": "301424",
+   "name": "Uimaharju Asemankaari 5",
+   "lat": 62.91566,
+   "lon": 30.25916,
+   "s2": "469c663c"
+  },
+  {
+   "id": "307400",
+   "name": "Lahdenperä",
+   "lat": 62.74311,
+   "lon": 29.61693,
+   "s2": "469c800c"
+  },
+  {
+   "id": "309602",
+   "name": "Liperin terveyskeskus E",
+   "lat": 62.53447,
+   "lon": 29.37175,
+   "s2": "469b9d74"
+  },
+  {
+   "id": "331527",
+   "name": "Pohjatuulentie pää",
+   "lat": 62.69089,
+   "lon": 29.82337,
+   "s2": "469c78bc"
+  },
+  {
+   "id": "335118",
+   "name": "Peltola E",
+   "lat": 62.59189,
+   "lon": 29.76883,
+   "s2": "469b867c"
+  },
+  {
+   "id": "348520",
+   "name": "Koulukeskus",
+   "lat": 62.6218,
+   "lon": 29.55184,
+   "s2": "469b8234"
+  },
+  {
+   "id": "360120",
+   "name": "Koillispuiston kenttä",
+   "lat": 62.62647,
+   "lon": 29.81816,
+   "s2": "469b87b4"
+  },
+  {
+   "id": "470818",
+   "name": "Kitee rautatieasema",
+   "lat": 62.14284,
+   "lon": 30.04767,
+   "s2": "469bc324"
+  },
+  {
+   "id": "53325",
+   "name": "Ilomantsi linja-autoasema",
+   "lat": 62.67186,
+   "lon": 30.93389,
+   "s2": "469c1a5c"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "657 trips, 45 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 657,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 175
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "45 of the 702 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Joensuu city transport, feed mdb-1227 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Joensuu city transport. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

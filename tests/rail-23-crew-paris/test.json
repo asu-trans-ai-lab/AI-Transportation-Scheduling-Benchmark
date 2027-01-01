@@ -1,0 +1,256 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-23-crew-paris",
+ "number": "2033303-R23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the train crews of Transilien lines J and L",
+ "question": "How few crews can run this day, if every crew is home again in time?",
+ "story": "1,059 trains run on 2027-01-13, a Wednesday. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. Which crew is on which trains, so that as few crews as possible come to work?",
+ "mode": "rail",
+ "place": "Paris, France",
+ "places": [
+  {
+   "id": "IDFM:64021",
+   "name": "Versailles Rive Droite",
+   "lat": 48.81015,
+   "lon": 2.13538,
+   "s2": "47e67dac"
+  },
+  {
+   "id": "IDFM:64382",
+   "name": "Saint-Nom-la-Bretèche - Forêt de Marly",
+   "lat": 48.8673,
+   "lon": 2.05091,
+   "s2": "47e68884"
+  },
+  {
+   "id": "IDFM:65048",
+   "name": "Maisons-Laffitte",
+   "lat": 48.94574,
+   "lon": 2.14432,
+   "s2": "47e66184"
+  },
+  {
+   "id": "IDFM:65063",
+   "name": "Argenteuil",
+   "lat": 48.94699,
+   "lon": 2.25681,
+   "s2": "47e66674"
+  },
+  {
+   "id": "IDFM:65669",
+   "name": "Ermont - Eaubonne",
+   "lat": 48.98035,
+   "lon": 2.27076,
+   "s2": "47e667cc"
+  },
+  {
+   "id": "IDFM:65931",
+   "name": "Mantes-la-Jolie",
+   "lat": 48.98905,
+   "lon": 1.70342,
+   "s2": "47e6bf04"
+  },
+  {
+   "id": "IDFM:65994",
+   "name": "Les Mureaux",
+   "lat": 48.99193,
+   "lon": 1.91323,
+   "s2": "47e6928c"
+  },
+  {
+   "id": "IDFM:66095",
+   "name": "Conflans-Sainte-Honorine",
+   "lat": 48.99707,
+   "lon": 2.09825,
+   "s2": "47e68a9c"
+  },
+  {
+   "id": "IDFM:66816",
+   "name": "Pontoise",
+   "lat": 49.04673,
+   "lon": 2.09579,
+   "s2": "47e6f56c"
+  },
+  {
+   "id": "IDFM:66834",
+   "name": "Cergy le Haut",
+   "lat": 49.04778,
+   "lon": 2.01088,
+   "s2": "47e6f364"
+  },
+  {
+   "id": "IDFM:67056",
+   "name": "Boissy-l'Aillerie",
+   "lat": 49.07527,
+   "lon": 2.02669,
+   "s2": "47e6f474"
+  },
+  {
+   "id": "IDFM:70956",
+   "name": "Nanterre Université",
+   "lat": 48.90078,
+   "lon": 2.21371,
+   "s2": "47e6645c"
+  },
+  {
+   "id": "IDFM:71370",
+   "name": "Gare Saint-Lazare",
+   "lat": 48.87595,
+   "lon": 2.32535,
+   "s2": "47e66e34"
+  },
+  {
+   "id": "IDFM:71517",
+   "name": "La Défense",
+   "lat": 48.89161,
+   "lon": 2.2396,
+   "s2": "47e66504"
+  },
+  {
+   "id": "IDFM:74127",
+   "name": "Vernon - Giverny",
+   "lat": 49.09109,
+   "lon": 1.47847,
+   "s2": "47e6cbdc"
+  },
+  {
+   "id": "IDFM:74348",
+   "name": "Gisors",
+   "lat": 49.28534,
+   "lon": 1.78477,
+   "s2": "47e6e0bc"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "R23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "1,059 trains, 16 stations",
+ "rules": [
+  "Every train of `run.csv` gets at least one crew. If a train has several crews, one runs it and the others ride along; for them it is work too.",
+  "The next train of a crew starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A crew ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the crew has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains of a crew"
+  },
+  "sign_on_and_off": {
+   "value": 45,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first train and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 720,
+   "unit": "minutes",
+   "meaning": "longest day of a crew, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 240,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 960,
+   "unit": "minutes",
+   "meaning": "longest day of a crew that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 1059,
+   "holds": "the trains of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each crew on each train",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the crew"
+   }
+  ]
+ },
+ "value": {
+  "counts": "crews",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 183
+ },
+ "data": {
+  "real": "trains, times and stations of the timetable; the 12 hours and the rest of 4 hours follow the federal rules for passenger train crews, 49 CFR 228.405, in a short form",
+  "chosen_or_made_up": [
+   "10 minutes between two trains, 45 minutes for signing on and off",
+   "a crew may begin at any station where a train starts; a railway has fixed home stations",
+   "one crew for each train; the number of people in it, days off, labor agreements, spare crews and trips by road are left out",
+   "8 of the 1067 trains cannot be reached, or not be left again, on a legal day with the trains of this timetable; they are left out. A railway sends the crew by road or with an empty train"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Transilien lines J and L, feed tdg-67595 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Database License (ODbL) 1.0; the tables here keep this license",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/"
+   },
+   {
+    "text": "Hours of passenger train crews: Code of Federal Regulations, title 49, section 228.405. Used here for every railway, so that the tests can be compared; other countries have other rules",
+    "license": "public law; only the numbers are used"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Transilien lines J and L. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

@@ -1,9 +1,150 @@
 {
+ "$schema": "../../schemas/test.schema.json",
+ "name": "metro-17-control-station",
+ "number": "4001002-T17-4-01",
+ "version": "0.2.1",
+ "title": "Hold a train to even out the gaps",
  "question": "How long to hold each train to even out the gaps?",
+ "story": "Yellow Line trains reach Pittsburg/Bay Point, some of them late, so that a crowd meets one train and the next one runs half empty. How long is each of the 108 trains toward San Francisco held there?",
  "mode": "metro",
  "place": "San Francisco Bay Area",
- "cell": "control x station",
+ "places": [
+  {
+   "id": "PITT",
+   "name": "Pittsburg / Bay Point",
+   "lat": 38.0189,
+   "lon": -121.9442,
+   "s2": "80855c4c"
+  }
+ ],
+ "decision": "control",
+ "scale": "station",
+ "cell": "T17",
+ "also": [
+  "T05"
+ ],
+ "form": "path",
+ "judge": "hold",
  "size": "108 trains",
- "unit": "minutes lost by all riders",
- "simple": 83623.5585
+ "rules": [
+  "A train leaves `hold_minutes` after `ready_minute`: whole minutes, 0 to `longest_hold`.",
+  "Two trains leave at least `minutes_between_trains` apart, in the order of the table.",
+  "Riders on board lose the minutes of the hold.",
+  "Riders further on come evenly: for every train they wait `riders_a_minute_further_on` x (gap to the train before)² / 2. The gap of the first train is `first_gap` plus its hold."
+ ],
+ "numbers": {
+  "longest_hold": {
+   "value": 8,
+   "unit": "minutes",
+   "meaning": "longest hold"
+  },
+  "minutes_between_trains": {
+   "value": 2,
+   "unit": "minutes",
+   "meaning": "shortest gap between two trains"
+  },
+  "first_gap": {
+   "value": 20,
+   "unit": "minutes",
+   "meaning": "gap in front of the first train, without its hold"
+  }
+ },
+ "tables": [
+  {
+   "file": "train.csv",
+   "rows": 108,
+   "holds": "the trains, in the order in which they leave",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "planned_minute",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it should leave then"
+    },
+    {
+     "name": "ready_minute",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it can leave then"
+    },
+    {
+     "name": "riders_on_board",
+     "type": "number",
+     "unit": "riders",
+     "meaning": "riders on the train"
+    },
+    {
+     "name": "riders_a_minute_further_on",
+     "type": "number",
+     "unit": "riders a minute",
+     "meaning": "riders who come to the stations further on"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each of the 108 trains",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "hold_minutes",
+    "type": "integer",
+    "unit": "minutes",
+    "meaning": "0 to 8"
+   }
+  ]
+ },
+ "value": {
+  "counts": "minutes lost by all riders",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 83623.5585
+ },
+ "data": {
+  "real": "the weekday timetable of January 2024, the riders of 14 November 2024",
+  "chosen_or_made_up": [
+   "30% of the trains are 1 to 12 minutes late, made up (fixed seed)",
+   "riders on board are simulated",
+   "every gap at this station stays the same further on"
+  ],
+  "sources": [
+   {
+    "text": "Trains and times: schedule feed of the San Francisco Bay Area Rapid Transit District, January 2024",
+    "license": "developer license of the agency",
+    "url": "https://www.bart.gov/schedules/developers/developer-license-agreement"
+   },
+   {
+    "text": "Riders: hourly counts between stations of the San Francisco Bay Area Rapid Transit District",
+    "license": "Creative Commons Attribution License",
+    "url": "https://www.bart.gov/about/reports/ridership"
+   },
+   {
+    "text": "Riders on board are simulated: the agency publishes no loads by train",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Daganzo (2009), A headway-based approach to eliminate bus bunching, Transportation Research Part B",
+   "doi": "10.1016/j.trb.2009.04.002"
+  },
+  {
+   "text": "Cats, Larijani, Koutsopoulos, Burghout (2011), Impacts of holding control strategies on transit performance, Transportation Research Record",
+   "doi": "10.3141/2216-06"
+  }
+ ]
 }

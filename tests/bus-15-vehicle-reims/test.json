@@ -1,0 +1,497 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-reims",
+ "number": "203331-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Grand Reims Mobilités: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "2,024 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Reims, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "BLANCS MONTS",
+   "lat": 49.216,
+   "lon": 4.05781,
+   "s2": "47e97404"
+  },
+  {
+   "id": "2",
+   "name": "RENAULT",
+   "lat": 49.22209,
+   "lon": 4.00828,
+   "s2": "47e97484"
+  },
+  {
+   "id": "3",
+   "name": "CORMICY",
+   "lat": 49.36944,
+   "lon": 3.89282,
+   "s2": "47e9a6b4"
+  },
+  {
+   "id": "4",
+   "name": "SAINT-SYMPHORIEN",
+   "lat": 49.25518,
+   "lon": 4.0361,
+   "s2": "47e975ac"
+  },
+  {
+   "id": "5",
+   "name": "ISLES/S. MAIRIE",
+   "lat": 49.35514,
+   "lon": 4.19976,
+   "s2": "47e98344"
+  },
+  {
+   "id": "6",
+   "name": "WARMERIVILLE",
+   "lat": 49.34732,
+   "lon": 4.21849,
+   "s2": "47e9830c"
+  },
+  {
+   "id": "7",
+   "name": "BETHENIVILLE",
+   "lat": 49.29314,
+   "lon": 4.3678,
+   "s2": "47ea2aa4"
+  },
+  {
+   "id": "8",
+   "name": "PRUNAY",
+   "lat": 49.19646,
+   "lon": 4.18369,
+   "s2": "47e97a3c"
+  },
+  {
+   "id": "9",
+   "name": "VAL-DE-VESLE",
+   "lat": 49.17514,
+   "lon": 4.22257,
+   "s2": "47e97ba4"
+  },
+  {
+   "id": "10",
+   "name": "BEAUMONT/VESLE",
+   "lat": 49.17351,
+   "lon": 4.18603,
+   "s2": "47e97a5c"
+  },
+  {
+   "id": "11",
+   "name": "VILLE-TARDENOIS",
+   "lat": 49.18217,
+   "lon": 3.80283,
+   "s2": "47e90f0c"
+  },
+  {
+   "id": "12",
+   "name": "ROSNAY",
+   "lat": 49.25351,
+   "lon": 3.86238,
+   "s2": "47e90974"
+  },
+  {
+   "id": "13",
+   "name": "GUEUX",
+   "lat": 49.2504,
+   "lon": 3.91007,
+   "s2": "47e90bb4"
+  },
+  {
+   "id": "14",
+   "name": "FISMES GARE",
+   "lat": 49.31061,
+   "lon": 3.68246,
+   "s2": "47e9aa0c"
+  },
+  {
+   "id": "15",
+   "name": "GARE CLAIRMARAIS",
+   "lat": 49.25876,
+   "lon": 4.02201,
+   "s2": "47e97504"
+  },
+  {
+   "id": "16",
+   "name": "ST-ETIENNE/SUI.",
+   "lat": 49.38516,
+   "lon": 4.09687,
+   "s2": "47e99be4"
+  },
+  {
+   "id": "17",
+   "name": "P+R THILLOIS",
+   "lat": 49.25503,
+   "lon": 3.96393,
+   "s2": "47e90b24"
+  },
+  {
+   "id": "18",
+   "name": "BRULART",
+   "lat": 49.19705,
+   "lon": 4.13267,
+   "s2": "47e970c4"
+  },
+  {
+   "id": "19",
+   "name": "BOUTREAUX",
+   "lat": 49.25407,
+   "lon": 3.98083,
+   "s2": "47e974d4"
+  },
+  {
+   "id": "20",
+   "name": "C.C. CERNAY",
+   "lat": 49.26,
+   "lon": 4.06407,
+   "s2": "47e975d4"
+  },
+  {
+   "id": "21",
+   "name": "C.C. CHAMPFLEURY",
+   "lat": 49.20397,
+   "lon": 4.01281,
+   "s2": "47e97374"
+  },
+  {
+   "id": "22",
+   "name": "COUBERTIN",
+   "lat": 49.21963,
+   "lon": 4.03543,
+   "s2": "47e97474"
+  },
+  {
+   "id": "23",
+   "name": "C.C. CORMONTREUIL",
+   "lat": 49.21437,
+   "lon": 4.0512,
+   "s2": "47e9740c"
+  },
+  {
+   "id": "24",
+   "name": "LA COUTURELLE",
+   "lat": 49.2925,
+   "lon": 4.05846,
+   "s2": "47e975f4"
+  },
+  {
+   "id": "25",
+   "name": "CROIX BLANDIN",
+   "lat": 49.23995,
+   "lon": 4.08539,
+   "s2": "47e97694"
+  },
+  {
+   "id": "26",
+   "name": "CROIX DU SUD",
+   "lat": 49.22352,
+   "lon": 4.01411,
+   "s2": "47e97484"
+  },
+  {
+   "id": "27",
+   "name": "DANEMARK",
+   "lat": 49.2623,
+   "lon": 4.01024,
+   "s2": "47e9751c"
+  },
+  {
+   "id": "28",
+   "name": "PARC EXPOSITIONS",
+   "lat": 49.23472,
+   "lon": 4.06213,
+   "s2": "47e97424"
+  },
+  {
+   "id": "29",
+   "name": "TROIS FONTAINES",
+   "lat": 49.27634,
+   "lon": 4.01163,
+   "s2": "47e9756c"
+  },
+  {
+   "id": "30",
+   "name": "ST BRICE GARE",
+   "lat": 49.26483,
+   "lon": 3.98756,
+   "s2": "47e9752c"
+  },
+  {
+   "id": "31",
+   "name": "GARE CENTRE",
+   "lat": 49.25752,
+   "lon": 4.02541,
+   "s2": "47e975ac"
+  },
+  {
+   "id": "32",
+   "name": "HARANG",
+   "lat": 49.26836,
+   "lon": 3.99266,
+   "s2": "47e9753c"
+  },
+  {
+   "id": "33",
+   "name": "HOPITAL DEBRE",
+   "lat": 49.22566,
+   "lon": 4.01728,
+   "s2": "47e9748c"
+  },
+  {
+   "id": "34",
+   "name": "MOULIN HOUSSE",
+   "lat": 49.24259,
+   "lon": 4.06022,
+   "s2": "47e97424"
+  },
+  {
+   "id": "35",
+   "name": "MAURENCIENNE",
+   "lat": 49.28363,
+   "lon": 4.00213,
+   "s2": "47e97544"
+  },
+  {
+   "id": "36",
+   "name": "MELIES",
+   "lat": 49.21366,
+   "lon": 4.02665,
+   "s2": "47e97384"
+  },
+  {
+   "id": "37",
+   "name": "NEUVIL. MAIRIE",
+   "lat": 49.28877,
+   "lon": 4.00582,
+   "s2": "47e97564"
+  },
+  {
+   "id": "38",
+   "name": "ST BRICE MAIRIE",
+   "lat": 49.26053,
+   "lon": 3.98607,
+   "s2": "47e9752c"
+  },
+  {
+   "id": "39",
+   "name": "ORGEVAL",
+   "lat": 49.28784,
+   "lon": 4.02399,
+   "s2": "47e9757c"
+  },
+  {
+   "id": "40",
+   "name": "BERTHELOT",
+   "lat": 49.27092,
+   "lon": 4.0704,
+   "s2": "47e975dc"
+  },
+  {
+   "id": "41",
+   "name": "FAC DES SCIENCES",
+   "lat": 49.24654,
+   "lon": 4.06244,
+   "s2": "47e9742c"
+  },
+  {
+   "id": "42",
+   "name": "GARE CHAMP. TGV",
+   "lat": 49.2148,
+   "lon": 3.99536,
+   "s2": "47e97364"
+  },
+  {
+   "id": "43",
+   "name": "CHAMPEA",
+   "lat": 49.26303,
+   "lon": 3.96548,
+   "s2": "47e90adc"
+  },
+  {
+   "id": "44",
+   "name": "ZI POMPELLE",
+   "lat": 49.21896,
+   "lon": 4.11726,
+   "s2": "47e9772c"
+  },
+  {
+   "id": "45",
+   "name": "ODILE MADELIN",
+   "lat": 49.26444,
+   "lon": 4.12047,
+   "s2": "47e977b4"
+  },
+  {
+   "id": "46",
+   "name": "CLOVIS",
+   "lat": 49.24287,
+   "lon": 4.04296,
+   "s2": "47e97444"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "2,024 trips, 46 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 2024,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 46,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 1892,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 132000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Grand Reims Mobilités, feed tdg-80594 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Grand Reims Mobilités. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

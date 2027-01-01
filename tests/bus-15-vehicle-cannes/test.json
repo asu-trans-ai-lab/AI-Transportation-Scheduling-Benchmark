@@ -1,0 +1,567 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-cannes",
+ "number": "021121-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Palmbus: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,705 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Cannes, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "Alfred de Musset",
+   "lat": 43.5693,
+   "lon": 6.96617,
+   "s2": "12ce827c"
+  },
+  {
+   "id": "2",
+   "name": "Place des Arcades",
+   "lat": 43.5872,
+   "lon": 7.04003,
+   "s2": "12cc2a64"
+  },
+  {
+   "id": "3",
+   "name": "Avenue Morgon",
+   "lat": 43.56734,
+   "lon": 7.02387,
+   "s2": "12ce81e4"
+  },
+  {
+   "id": "4",
+   "name": "Balcon d'Azur",
+   "lat": 43.52143,
+   "lon": 6.93925,
+   "s2": "12ce8344"
+  },
+  {
+   "id": "5",
+   "name": "Boulevard du Midi",
+   "lat": 43.53878,
+   "lon": 6.95663,
+   "s2": "12ce8304"
+  },
+  {
+   "id": "6",
+   "name": "Blanchisserie",
+   "lat": 43.58008,
+   "lon": 6.99864,
+   "s2": "12cc29fc"
+  },
+  {
+   "id": "7",
+   "name": "Parc Montfleury",
+   "lat": 43.55412,
+   "lon": 7.03363,
+   "s2": "12ce81bc"
+  },
+  {
+   "id": "8",
+   "name": "Collège Les Mimosas",
+   "lat": 43.56462,
+   "lon": 6.93982,
+   "s2": "12ce82bc"
+  },
+  {
+   "id": "9",
+   "name": "Collège Albert Camus",
+   "lat": 43.53913,
+   "lon": 6.92028,
+   "s2": "12ce9cd4"
+  },
+  {
+   "id": "10",
+   "name": "Mairie Annexe de l'Aubarède",
+   "lat": 43.57433,
+   "lon": 6.98503,
+   "s2": "12ce8274"
+  },
+  {
+   "id": "11",
+   "name": "Centre Commercial Minelle",
+   "lat": 43.53331,
+   "lon": 6.93166,
+   "s2": "12ce8324"
+  },
+  {
+   "id": "12",
+   "name": "Centre Hélio Marin",
+   "lat": 43.57895,
+   "lon": 7.03415,
+   "s2": "12cc2a74"
+  },
+  {
+   "id": "13",
+   "name": "Le Colombier",
+   "lat": 43.58042,
+   "lon": 7.00665,
+   "s2": "12cc29fc"
+  },
+  {
+   "id": "14",
+   "name": "Coubertin",
+   "lat": 43.55005,
+   "lon": 6.96544,
+   "s2": "12ce8254"
+  },
+  {
+   "id": "15",
+   "name": "Collège Eganaude",
+   "lat": 43.62407,
+   "lon": 7.05714,
+   "s2": "12cc2b0c"
+  },
+  {
+   "id": "16",
+   "name": "Fournas",
+   "lat": 43.57394,
+   "lon": 7.05748,
+   "s2": "12cc2a84"
+  },
+  {
+   "id": "17",
+   "name": "Gabians",
+   "lat": 43.5419,
+   "lon": 6.9565,
+   "s2": "12ce82fc"
+  },
+  {
+   "id": "18",
+   "name": "Le Galion",
+   "lat": 43.5579,
+   "lon": 6.98138,
+   "s2": "12ce8244"
+  },
+  {
+   "id": "19",
+   "name": "Gare Routière de Mandelieu",
+   "lat": 43.54717,
+   "lon": 6.93977,
+   "s2": "12ce82dc"
+  },
+  {
+   "id": "20",
+   "name": "Gare SNCF de Cannes",
+   "lat": 43.55378,
+   "lon": 7.01999,
+   "s2": "12ce8194"
+  },
+  {
+   "id": "21",
+   "name": "La Roquette Hameau Saint Jean",
+   "lat": 43.58002,
+   "lon": 6.94801,
+   "s2": "12cc2824"
+  },
+  {
+   "id": "22",
+   "name": "Hôtel de Ville Pantiero",
+   "lat": 43.5511,
+   "lon": 7.01326,
+   "s2": "12ce818c"
+  },
+  {
+   "id": "23",
+   "name": "Hôpital de Cannes",
+   "lat": 43.5622,
+   "lon": 7.00517,
+   "s2": "12ce821c"
+  },
+  {
+   "id": "24",
+   "name": "Impasse des Cabrières",
+   "lat": 43.58731,
+   "lon": 6.99629,
+   "s2": "12cc29f4"
+  },
+  {
+   "id": "25",
+   "name": "L'Islette du Riou",
+   "lat": 43.52719,
+   "lon": 6.93854,
+   "s2": "12ce833c"
+  },
+  {
+   "id": "26",
+   "name": "Les Bastides",
+   "lat": 43.57258,
+   "lon": 6.95852,
+   "s2": "12ce8284"
+  },
+  {
+   "id": "27",
+   "name": "Gare SNCF Le Bosquet",
+   "lat": 43.55144,
+   "lon": 6.98217,
+   "s2": "12ce8244"
+  },
+  {
+   "id": "28",
+   "name": "Lycée Carnot",
+   "lat": 43.56409,
+   "lon": 7.01659,
+   "s2": "12ce81f4"
+  },
+  {
+   "id": "29",
+   "name": "Les Collines",
+   "lat": 43.58095,
+   "lon": 7.03044,
+   "s2": "12cc2a74"
+  },
+  {
+   "id": "30",
+   "name": "Les Mirandoles II",
+   "lat": 43.56714,
+   "lon": 6.98417,
+   "s2": "12ce826c"
+  },
+  {
+   "id": "31",
+   "name": "La Palestre",
+   "lat": 43.5696,
+   "lon": 6.98525,
+   "s2": "12ce8274"
+  },
+  {
+   "id": "32",
+   "name": "Les Pins Parasols",
+   "lat": 43.56298,
+   "lon": 6.97719,
+   "s2": "12ce826c"
+  },
+  {
+   "id": "33",
+   "name": "Maillan",
+   "lat": 43.59771,
+   "lon": 6.98356,
+   "s2": "12cc29bc"
+  },
+  {
+   "id": "34",
+   "name": "Mairie du Cannet",
+   "lat": 43.57627,
+   "lon": 7.01911,
+   "s2": "12cc2a0c"
+  },
+  {
+   "id": "35",
+   "name": "Méditerranée",
+   "lat": 43.54876,
+   "lon": 7.01249,
+   "s2": "12ce818c"
+  },
+  {
+   "id": "36",
+   "name": "Gare Routière Valbonne Sophia Antipolis",
+   "lat": 43.62405,
+   "lon": 7.03752,
+   "s2": "12cc2bbc"
+  },
+  {
+   "id": "37",
+   "name": "Mas Grand Vallon",
+   "lat": 43.58682,
+   "lon": 6.96922,
+   "s2": "12cc29d4"
+  },
+  {
+   "id": "38",
+   "name": "Mouans Sartoux Centre",
+   "lat": 43.61837,
+   "lon": 6.97216,
+   "s2": "12cc2904"
+  },
+  {
+   "id": "39",
+   "name": "Mougins Village",
+   "lat": 43.60112,
+   "lon": 6.99744,
+   "s2": "12cc298c"
+  },
+  {
+   "id": "40",
+   "name": "L'Olivet",
+   "lat": 43.57328,
+   "lon": 6.9997,
+   "s2": "12ce8204"
+  },
+  {
+   "id": "41",
+   "name": "Palm Beach",
+   "lat": 43.53707,
+   "lon": 7.03669,
+   "s2": "12ce81a4"
+  },
+  {
+   "id": "42",
+   "name": "P.A de Saint Martin",
+   "lat": 43.59888,
+   "lon": 6.969,
+   "s2": "12cc29b4"
+  },
+  {
+   "id": "43",
+   "name": "Les Pins Bleus",
+   "lat": 43.57108,
+   "lon": 6.95522,
+   "s2": "12ce8284"
+  },
+  {
+   "id": "44",
+   "name": "Parc Saint Paul",
+   "lat": 43.5531,
+   "lon": 7.05494,
+   "s2": "12ce804c"
+  },
+  {
+   "id": "45",
+   "name": "Penh Chaï",
+   "lat": 43.57029,
+   "lon": 7.02524,
+   "s2": "12ce81e4"
+  },
+  {
+   "id": "46",
+   "name": "Pont des Gabres",
+   "lat": 43.55064,
+   "lon": 7.03063,
+   "s2": "12ce81bc"
+  },
+  {
+   "id": "47",
+   "name": "Polyclinique",
+   "lat": 43.56386,
+   "lon": 7.02833,
+   "s2": "12ce81ec"
+  },
+  {
+   "id": "48",
+   "name": "Maison de retraite",
+   "lat": 43.57594,
+   "lon": 6.97171,
+   "s2": "12ce827c"
+  },
+  {
+   "id": "49",
+   "name": "Sévigné",
+   "lat": 43.56769,
+   "lon": 7.01522,
+   "s2": "12ce81fc"
+  },
+  {
+   "id": "50",
+   "name": "Stade Maurice Jeanpierre",
+   "lat": 43.57652,
+   "lon": 7.0066,
+   "s2": "12cc29fc"
+  },
+  {
+   "id": "51",
+   "name": "Saint Michel Collines",
+   "lat": 43.55192,
+   "lon": 7.04958,
+   "s2": "12ce81b4"
+  },
+  {
+   "id": "52",
+   "name": "Canardière Tassigny",
+   "lat": 43.55059,
+   "lon": 6.9481,
+   "s2": "12ce82e4"
+  },
+  {
+   "id": "53",
+   "name": "Théoule Plages",
+   "lat": 43.5072,
+   "lon": 6.94201,
+   "s2": "12ce835c"
+  },
+  {
+   "id": "54",
+   "name": "Tournamy",
+   "lat": 43.6045,
+   "lon": 6.98714,
+   "s2": "12cc2994"
+  },
+  {
+   "id": "55",
+   "name": "Le Trayas Notre Dame",
+   "lat": 43.48091,
+   "lon": 6.93014,
+   "s2": "12ce84cc"
+  },
+  {
+   "id": "56",
+   "name": "Villa Font Veyre",
+   "lat": 43.55386,
+   "lon": 6.98572,
+   "s2": "12ce823c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,705 trips, 56 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1705,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 56,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 3080,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 127000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Palmbus, feed tdg-79420 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Palmbus. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

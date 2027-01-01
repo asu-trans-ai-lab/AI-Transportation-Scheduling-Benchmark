@@ -1,13 +1,16 @@
-AI Transportation Scheduling Benchmark
+SchedulingNet: the AI Transportation Scheduling Benchmark
 Copyright 2026 Transportation+AI Lab, Arizona State University
 
-The tests (text, tables, rules and judges) and the programs in this repository
-are licensed under the Creative Commons Attribution 4.0 International License
-(CC BY 4.0).
-Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+Two licenses, one for what you read and one for what you run.
 
-You may share and change them, also for commercial use, if you give credit,
-link to the license and say what you changed.
+1. Text, tables, rules, models, plans and results: Creative Commons Attribution
+   4.0 International (CC BY 4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+   You may share and change them, also for commercial use, if you give credit,
+   link to the license and say what you changed.
 
-The license claims no right in the source records. The page of each test names
-where its records come from.
+2. Programs: MIT License, in LICENSE-CODE.txt. Programs are all files that end
+   in .py, .cpp, .gms, .ipynb or .yml.
+
+The source records keep the terms of their owners. LICENSE-DATA.md names them
+for every test, and also the tables that are under the Open Database License.

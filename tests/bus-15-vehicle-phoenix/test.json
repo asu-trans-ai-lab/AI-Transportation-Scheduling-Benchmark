@@ -1,0 +1,1779 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-phoenix",
+ "number": "40-T15-6-01",
+ "version": "0.5.0",
+ "title": "One day of all buses in Phoenix",
+ "question": "How few buses can run this day?",
+ "story": "7,440 bus trips run in the Phoenix area on a Wednesday, 15 November 2023. After a trip the vehicle waits for the next one, or it drives empty to another place. Which vehicle runs which trip, so that the day needs as few vehicles as possible and little empty driving?",
+ "mode": "bus",
+ "place": "Phoenix metropolitan area, Arizona",
+ "places": [
+  {
+   "id": "1",
+   "name": "27th Av/Baseline PNR",
+   "lat": 33.37754,
+   "lon": -112.11801,
+   "s2": "872b10ec"
+  },
+  {
+   "id": "2",
+   "name": "Baseline Rd & 48th St",
+   "lat": 33.37803,
+   "lon": -111.97773,
+   "s2": "872b0f64"
+  },
+  {
+   "id": "3",
+   "name": "Chandler PNR",
+   "lat": 33.27538,
+   "lon": -111.83323,
+   "s2": "872baa64"
+  },
+  {
+   "id": "4",
+   "name": "Manistee Manor",
+   "lat": 33.55258,
+   "lon": -112.17196,
+   "s2": "872b6b0c"
+  },
+  {
+   "id": "5",
+   "name": "Bell Rd & 19th Av",
+   "lat": 33.63995,
+   "lon": -112.09878,
+   "s2": "872b6ef4"
+  },
+  {
+   "id": "6",
+   "name": "Bell Rd & 51st Av",
+   "lat": 33.63885,
+   "lon": -112.16858,
+   "s2": "872b691c"
+  },
+  {
+   "id": "7",
+   "name": "Bethany Home Rd & 43rd Av",
+   "lat": 33.52378,
+   "lon": -112.15067,
+   "s2": "872b6b54"
+  },
+  {
+   "id": "8",
+   "name": "Broadway Rd & 48th St",
+   "lat": 33.40719,
+   "lon": -111.9775,
+   "s2": "872b0f14"
+  },
+  {
+   "id": "9",
+   "name": "Buckeye Rd & 59th Av",
+   "lat": 33.43683,
+   "lon": -112.18458,
+   "s2": "872b1434"
+  },
+  {
+   "id": "10",
+   "name": "Dunlap Av & 19th Av",
+   "lat": 33.56747,
+   "lon": -112.099,
+   "s2": "872b6c54"
+  },
+  {
+   "id": "11",
+   "name": "Dunlap Av & 43rd Av",
+   "lat": 33.5674,
+   "lon": -112.15121,
+   "s2": "872b6b84"
+  },
+  {
+   "id": "12",
+   "name": "Elliot Rd & Priest Dr",
+   "lat": 33.34894,
+   "lon": -111.96253,
+   "s2": "872b05dc"
+  },
+  {
+   "id": "13",
+   "name": "Glendale Av & 19th Av",
+   "lat": 33.53845,
+   "lon": -112.09867,
+   "s2": "872b6cdc"
+  },
+  {
+   "id": "14",
+   "name": "Glendale Av & 43rd Av",
+   "lat": 33.53834,
+   "lon": -112.15088,
+   "s2": "872b6b64"
+  },
+  {
+   "id": "15",
+   "name": "Glenn Dr & 59th Av",
+   "lat": 33.53975,
+   "lon": -112.18516,
+   "s2": "872b6b1c"
+  },
+  {
+   "id": "16",
+   "name": "12th St & Jefferson St",
+   "lat": 33.44678,
+   "lon": -112.05633,
+   "s2": "872b11fc"
+  },
+  {
+   "id": "17",
+   "name": "Deer Valley Rd & 19th Av",
+   "lat": 33.68394,
+   "lon": -112.10069,
+   "s2": "872b6f7c"
+  },
+  {
+   "id": "18",
+   "name": "Desert Botanical Gardens",
+   "lat": 33.4635,
+   "lon": -111.94422,
+   "s2": "872b0954"
+  },
+  {
+   "id": "19",
+   "name": "75th Av & Lower Buckeye Rd",
+   "lat": 33.4222,
+   "lon": -112.22104,
+   "s2": "872b15e4"
+  },
+  {
+   "id": "20",
+   "name": "Indian School Rd & 59th Av",
+   "lat": 33.4949,
+   "lon": -112.18592,
+   "s2": "872b14dc"
+  },
+  {
+   "id": "21",
+   "name": "Indian School Rd & 83rd Av",
+   "lat": 33.49413,
+   "lon": -112.23699,
+   "s2": "872b1554"
+  },
+  {
+   "id": "22",
+   "name": "Jefferson St & 1700 West",
+   "lat": 33.44691,
+   "lon": -112.09683,
+   "s2": "872b13d4"
+  },
+  {
+   "id": "23",
+   "name": "McDowell Rd & 43rd Av",
+   "lat": 33.46583,
+   "lon": -112.15122,
+   "s2": "872b147c"
+  },
+  {
+   "id": "24",
+   "name": "Northern Av & 43rd Av",
+   "lat": 33.55298,
+   "lon": -112.15108,
+   "s2": "872b6b7c"
+  },
+  {
+   "id": "25",
+   "name": "Peoria Av & 43rd Av",
+   "lat": 33.58181,
+   "lon": -112.1508,
+   "s2": "872b6bf4"
+  },
+  {
+   "id": "26",
+   "name": "Peoria Av & 99th Av",
+   "lat": 33.58023,
+   "lon": -112.27208,
+   "s2": "872b4224"
+  },
+  {
+   "id": "27",
+   "name": "Peoria Av & 83rd Av",
+   "lat": 33.58248,
+   "lon": -112.23691,
+   "s2": "872b6a04"
+  },
+  {
+   "id": "28",
+   "name": "23rd Av & Rose Garden Ln",
+   "lat": 33.67597,
+   "lon": -112.10872,
+   "s2": "872b6f6c"
+  },
+  {
+   "id": "29",
+   "name": "Southern Av & 48th St",
+   "lat": 33.39262,
+   "lon": -111.97785,
+   "s2": "872b0f6c"
+  },
+  {
+   "id": "30",
+   "name": "Thomas Rd & 35th Av",
+   "lat": 33.48033,
+   "lon": -112.13392,
+   "s2": "872b137c"
+  },
+  {
+   "id": "31",
+   "name": "Thomas Rd & 51st Av",
+   "lat": 33.48036,
+   "lon": -112.1684,
+   "s2": "872b14ec"
+  },
+  {
+   "id": "32",
+   "name": "Union Hills Dr & 51st Av",
+   "lat": 33.65432,
+   "lon": -112.16814,
+   "s2": "872b68ec"
+  },
+  {
+   "id": "33",
+   "name": "Desert Sky TC",
+   "lat": 33.47901,
+   "lon": -112.22881,
+   "s2": "872b155c"
+  },
+  {
+   "id": "34",
+   "name": "83rd Av & Van Buren St",
+   "lat": 33.45218,
+   "lon": -112.23814,
+   "s2": "872b1584"
+  },
+  {
+   "id": "35",
+   "name": "University Dr & 52nd St",
+   "lat": 33.42181,
+   "lon": -111.96911,
+   "s2": "872b0edc"
+  },
+  {
+   "id": "36",
+   "name": "Van Buren St & 19th Av",
+   "lat": 33.45116,
+   "lon": -112.0996,
+   "s2": "872b13cc"
+  },
+  {
+   "id": "37",
+   "name": "Van Buren St & 35th Av",
+   "lat": 33.4513,
+   "lon": -112.1339,
+   "s2": "872b13f4"
+  },
+  {
+   "id": "38",
+   "name": "24th St/Baseline PNR",
+   "lat": 33.37955,
+   "lon": -112.02942,
+   "s2": "872b0fec"
+  },
+  {
+   "id": "39",
+   "name": "83rd Av & Camelback Rd",
+   "lat": 33.50823,
+   "lon": -112.23789,
+   "s2": "872b6aac"
+  },
+  {
+   "id": "40",
+   "name": "75th Av & Camelback Rd",
+   "lat": 33.50839,
+   "lon": -112.22063,
+   "s2": "872b6ab4"
+  },
+  {
+   "id": "41",
+   "name": "16th St & Van Buren St",
+   "lat": 33.45193,
+   "lon": -112.04753,
+   "s2": "872b0dfc"
+  },
+  {
+   "id": "42",
+   "name": "19th Av & Camelback Rd",
+   "lat": 33.51002,
+   "lon": -112.09966,
+   "s2": "872b1324"
+  },
+  {
+   "id": "43",
+   "name": "51st St & Elliot Rd",
+   "lat": 33.3486,
+   "lon": -111.97601,
+   "s2": "872b05c4"
+  },
+  {
+   "id": "44",
+   "name": "40th St & Baseline Rd",
+   "lat": 33.3787,
+   "lon": -111.99544,
+   "s2": "872b0f7c"
+  },
+  {
+   "id": "45",
+   "name": "51st Av & Southern Av",
+   "lat": 33.39138,
+   "lon": -112.1685,
+   "s2": "872b16e4"
+  },
+  {
+   "id": "46",
+   "name": "51st Av & Baseline Rd",
+   "lat": 33.3782,
+   "lon": -112.16804,
+   "s2": "872b171c"
+  },
+  {
+   "id": "47",
+   "name": "Thunderbird Rd & 32nd St",
+   "lat": 33.61163,
+   "lon": -112.01372,
+   "s2": "872b723c"
+  },
+  {
+   "id": "48",
+   "name": "7th St & Baseline Rd",
+   "lat": 33.37714,
+   "lon": -112.06478,
+   "s2": "872b1014"
+  },
+  {
+   "id": "49",
+   "name": "Thomas Rd & 93rd Av",
+   "lat": 33.47975,
+   "lon": -112.26014,
+   "s2": "872b3fec"
+  },
+  {
+   "id": "50",
+   "name": "43rd Av & Lower Buckeye Rd",
+   "lat": 33.42305,
+   "lon": -112.15169,
+   "s2": "872b16ac"
+  },
+  {
+   "id": "51",
+   "name": "Lower Buckeye Rd & 99th Av",
+   "lat": 33.42096,
+   "lon": -112.2716,
+   "s2": "872b3e6c"
+  },
+  {
+   "id": "52",
+   "name": "24th St & Van Buren St",
+   "lat": 33.45185,
+   "lon": -112.03003,
+   "s2": "872b0e0c"
+  },
+  {
+   "id": "53",
+   "name": "27th Av & Camelback Rd",
+   "lat": 33.50977,
+   "lon": -112.11684,
+   "s2": "872b133c"
+  },
+  {
+   "id": "54",
+   "name": "43rd Av & Van Buren St",
+   "lat": 33.45218,
+   "lon": -112.15162,
+   "s2": "872b1474"
+  },
+  {
+   "id": "55",
+   "name": "59th Av & Camelback Rd",
+   "lat": 33.51037,
+   "lon": -112.18617,
+   "s2": "872b6b2c"
+  },
+  {
+   "id": "56",
+   "name": "59th Av & Van Buren St",
+   "lat": 33.45229,
+   "lon": -112.18506,
+   "s2": "872b144c"
+  },
+  {
+   "id": "57",
+   "name": "67th Av & Camelback Rd",
+   "lat": 33.50991,
+   "lon": -112.20295,
+   "s2": "872b6acc"
+  },
+  {
+   "id": "58",
+   "name": "Camelback Rd & 24th St",
+   "lat": 33.50915,
+   "lon": -112.02947,
+   "s2": "872b0d6c"
+  },
+  {
+   "id": "59",
+   "name": "45th Av & Tanner Terrace",
+   "lat": 33.5415,
+   "lon": -112.15584,
+   "s2": "872b6b6c"
+  },
+  {
+   "id": "60",
+   "name": "7th St & Dunlap Av",
+   "lat": 33.56867,
+   "lon": -112.06506,
+   "s2": "872b6d74"
+  },
+  {
+   "id": "61",
+   "name": "Camelback Rd & 44th St",
+   "lat": 33.50935,
+   "lon": -111.98618,
+   "s2": "872b0cf4"
+  },
+  {
+   "id": "62",
+   "name": "Mustang TC",
+   "lat": 33.57773,
+   "lon": -111.88577,
+   "s2": "872b753c"
+  },
+  {
+   "id": "63",
+   "name": "Van Buren St & 1st St",
+   "lat": 33.45148,
+   "lon": -112.07226,
+   "s2": "872b1224"
+  },
+  {
+   "id": "64",
+   "name": "Alma School Rd & Southern Av",
+   "lat": 33.39368,
+   "lon": -111.857,
+   "s2": "872b07fc"
+  },
+  {
+   "id": "65",
+   "name": "Holmes Bl & Bell Rd",
+   "lat": 33.64042,
+   "lon": -112.12112,
+   "s2": "872b6edc"
+  },
+  {
+   "id": "66",
+   "name": "Kyrene Rd & Elliot Rd",
+   "lat": 33.34874,
+   "lon": -111.94552,
+   "s2": "872b067c"
+  },
+  {
+   "id": "67",
+   "name": "Sunnyslope TC",
+   "lat": 33.56702,
+   "lon": -112.06869,
+   "s2": "872b6d74"
+  },
+  {
+   "id": "68",
+   "name": "Ray Rd & Gilbert Rd",
+   "lat": 33.32108,
+   "lon": -111.79057,
+   "s2": "872babdc"
+  },
+  {
+   "id": "69",
+   "name": "Gilbert Rd & Ryan Rd",
+   "lat": 33.27064,
+   "lon": -111.78941,
+   "s2": "872bab14"
+  },
+  {
+   "id": "70",
+   "name": "67th Av & Union Hills Dr",
+   "lat": 33.65323,
+   "lon": -112.20275,
+   "s2": "872b6844"
+  },
+  {
+   "id": "71",
+   "name": "Indian School Rd & Granite Reef Rd",
+   "lat": 33.49474,
+   "lon": -111.89992,
+   "s2": "872b0a34"
+  },
+  {
+   "id": "72",
+   "name": "Priest Dr & Washington St",
+   "lat": 33.44286,
+   "lon": -111.95581,
+   "s2": "872b0ecc"
+  },
+  {
+   "id": "73",
+   "name": "Tempe TC",
+   "lat": 33.42572,
+   "lon": -111.93632,
+   "s2": "872b08dc"
+  },
+  {
+   "id": "74",
+   "name": "Gilbert Rd/Main St TC",
+   "lat": 33.415,
+   "lon": -111.7903,
+   "s2": "872ba624"
+  },
+  {
+   "id": "75",
+   "name": "Rural Rd & Ray Rd",
+   "lat": 33.32101,
+   "lon": -111.92799,
+   "s2": "872b06c4"
+  },
+  {
+   "id": "76",
+   "name": "La Montana Dr & Fountain Hills Library",
+   "lat": 33.60339,
+   "lon": -111.7222,
+   "s2": "872b9884"
+  },
+  {
+   "id": "77",
+   "name": "Granite Reef Senior Center",
+   "lat": 33.46712,
+   "lon": -111.90092,
+   "s2": "872b0984"
+  },
+  {
+   "id": "78",
+   "name": "Via Linda Senior Center",
+   "lat": 33.57591,
+   "lon": -111.85537,
+   "s2": "872b9ffc"
+  },
+  {
+   "id": "79",
+   "name": "Scottsdale CC East",
+   "lat": 33.51225,
+   "lon": -111.88035,
+   "s2": "872b0a64"
+  },
+  {
+   "id": "80",
+   "name": "Chandler Fashion Center TC",
+   "lat": 33.29792,
+   "lon": -111.89981,
+   "s2": "872b00d4"
+  },
+  {
+   "id": "81",
+   "name": "Sycamore/Main St TC",
+   "lat": 33.4159,
+   "lon": -111.87044,
+   "s2": "872b0814"
+  },
+  {
+   "id": "82",
+   "name": "Superstition Springs TC",
+   "lat": 33.38767,
+   "lon": -111.68927,
+   "s2": "872bafcc"
+  },
+  {
+   "id": "83",
+   "name": "Spence Av & Rural Rd",
+   "lat": 33.41281,
+   "lon": -111.92484,
+   "s2": "872b08ec"
+  },
+  {
+   "id": "84",
+   "name": "Concorda Dr & River Dr",
+   "lat": 33.40394,
+   "lon": -111.8979,
+   "s2": "872b0864"
+  },
+  {
+   "id": "85",
+   "name": "Tempe Marketplace",
+   "lat": 33.43126,
+   "lon": -111.90463,
+   "s2": "872b08fc"
+  },
+  {
+   "id": "86",
+   "name": "15th Av & Pima St",
+   "lat": 33.43337,
+   "lon": -112.09113,
+   "s2": "872b1184"
+  },
+  {
+   "id": "87",
+   "name": "16th St & Baseline Rd",
+   "lat": 33.3783,
+   "lon": -112.04722,
+   "s2": "872b0fe4"
+  },
+  {
+   "id": "88",
+   "name": "35th Av & Lower Buckeye Rd",
+   "lat": 33.42311,
+   "lon": -112.1344,
+   "s2": "872b1154"
+  },
+  {
+   "id": "89",
+   "name": "7th St & Dobbins Rd",
+   "lat": 33.36377,
+   "lon": -112.06587,
+   "s2": "872b100c"
+  },
+  {
+   "id": "90",
+   "name": "Central Av & Baseline Rd",
+   "lat": 33.37882,
+   "lon": -112.0731,
+   "s2": "872b106c"
+  },
+  {
+   "id": "91",
+   "name": "Central Av & Dobbins Rd",
+   "lat": 33.36367,
+   "lon": -112.07305,
+   "s2": "872b1074"
+  },
+  {
+   "id": "92",
+   "name": "Dobson Rd & Baseline Rd",
+   "lat": 33.37894,
+   "lon": -111.87743,
+   "s2": "872b07ec"
+  },
+  {
+   "id": "93",
+   "name": "Gilbert Rd & Williams Field Rd",
+   "lat": 33.30709,
+   "lon": -111.7895,
+   "s2": "872babc4"
+  },
+  {
+   "id": "94",
+   "name": "Kyrene Rd & Warner Rd",
+   "lat": 33.33508,
+   "lon": -111.94547,
+   "s2": "872b0684"
+  },
+  {
+   "id": "95",
+   "name": "McClintock Dr & Southern Av",
+   "lat": 33.39324,
+   "lon": -111.90891,
+   "s2": "872b0884"
+  },
+  {
+   "id": "96",
+   "name": "Price Rd & Baseline Rd",
+   "lat": 33.37899,
+   "lon": -111.89233,
+   "s2": "872b07c4"
+  },
+  {
+   "id": "97",
+   "name": "Price Rd & Broadway Rd",
+   "lat": 33.40801,
+   "lon": -111.89025,
+   "s2": "872b086c"
+  },
+  {
+   "id": "98",
+   "name": "Priest Dr & Baseline Rd",
+   "lat": 33.37884,
+   "lon": -111.96288,
+   "s2": "872b05fc"
+  },
+  {
+   "id": "99",
+   "name": "Rural Rd & Terrace Rd",
+   "lat": 33.42048,
+   "lon": -111.92614,
+   "s2": "872b08e4"
+  },
+  {
+   "id": "100",
+   "name": "Phoenix Zoo",
+   "lat": 33.45334,
+   "lon": -111.94802,
+   "s2": "872b094c"
+  },
+  {
+   "id": "101",
+   "name": "Frank Lloyd Wright Bl & Scottsdale Rd",
+   "lat": 33.63776,
+   "lon": -111.92462,
+   "s2": "872b7424"
+  },
+  {
+   "id": "102",
+   "name": "Dreamy Draw PNR",
+   "lat": 33.58124,
+   "lon": -112.01128,
+   "s2": "872b72fc"
+  },
+  {
+   "id": "103",
+   "name": "Metrocenter TC",
+   "lat": 33.57278,
+   "lon": -112.12325,
+   "s2": "872b6c64"
+  },
+  {
+   "id": "104",
+   "name": "16th St & Winter Dr",
+   "lat": 33.55299,
+   "lon": -112.0481,
+   "s2": "872b6d5c"
+  },
+  {
+   "id": "105",
+   "name": "19th Av & Thunderbird Rd",
+   "lat": 33.61064,
+   "lon": -112.0998,
+   "s2": "872b6e84"
+  },
+  {
+   "id": "106",
+   "name": "28th St & Meadowbrook Av",
+   "lat": 33.50364,
+   "lon": -112.02173,
+   "s2": "872b0d0c"
+  },
+  {
+   "id": "107",
+   "name": "28th St & Camelback Rd",
+   "lat": 33.50907,
+   "lon": -112.02171,
+   "s2": "872b0d14"
+  },
+  {
+   "id": "108",
+   "name": "32nd St & Roosevelt St",
+   "lat": 33.45811,
+   "lon": -112.01302,
+   "s2": "872b0ddc"
+  },
+  {
+   "id": "109",
+   "name": "35th Av & Union Hills Dr",
+   "lat": 33.65386,
+   "lon": -112.13465,
+   "s2": "872b6f2c"
+  },
+  {
+   "id": "110",
+   "name": "Evergreen Rd & Southern Av (Flag Zone)",
+   "lat": 33.39229,
+   "lon": -111.8832,
+   "s2": "872b07dc"
+  },
+  {
+   "id": "111",
+   "name": "12th St & Liberty Ln (Flag Zone)",
+   "lat": 33.29538,
+   "lon": -112.05776,
+   "s2": "872b1b4c"
+  },
+  {
+   "id": "112",
+   "name": "Cholla St & 19th Av (Flag Zone)",
+   "lat": 33.58928,
+   "lon": -112.09885,
+   "s2": "872b6c34"
+  },
+  {
+   "id": "113",
+   "name": "Cinnabar Av & 15th St (Flag Zone)",
+   "lat": 33.57663,
+   "lon": -112.05025,
+   "s2": "872b6d84"
+  },
+  {
+   "id": "114",
+   "name": "43rd Av & Camelback Rd",
+   "lat": 33.50871,
+   "lon": -112.15178,
+   "s2": "872b14ac"
+  },
+  {
+   "id": "115",
+   "name": "Indian School Rd & 32nd St",
+   "lat": 33.49512,
+   "lon": -112.0126,
+   "s2": "872b0da4"
+  },
+  {
+   "id": "116",
+   "name": "43rd Av & Union Hills Dr",
+   "lat": 33.65403,
+   "lon": -112.15208,
+   "s2": "872b68cc"
+  },
+  {
+   "id": "117",
+   "name": "Indian School Rd & 56th St",
+   "lat": 33.48896,
+   "lon": -111.95987,
+   "s2": "872b0c74"
+  },
+  {
+   "id": "118",
+   "name": "59th Av & Van Buren St",
+   "lat": 33.45034,
+   "lon": -112.18666,
+   "s2": "872b144c"
+  },
+  {
+   "id": "119",
+   "name": "59th Av & Olive Av",
+   "lat": 33.56711,
+   "lon": -112.18643,
+   "s2": "872b6bb4"
+  },
+  {
+   "id": "120",
+   "name": "Indian School Rd & Central Av",
+   "lat": 33.49463,
+   "lon": -112.07307,
+   "s2": "872b12f4"
+  },
+  {
+   "id": "121",
+   "name": "67th Av & Olive Av",
+   "lat": 33.56674,
+   "lon": -112.20313,
+   "s2": "872b6a44"
+  },
+  {
+   "id": "122",
+   "name": "7th St & Camelback Rd",
+   "lat": 33.50885,
+   "lon": -112.06513,
+   "s2": "872b1294"
+  },
+  {
+   "id": "123",
+   "name": "Center St & McKellips Rd",
+   "lat": 33.45092,
+   "lon": -111.83128,
+   "s2": "872ba70c"
+  },
+  {
+   "id": "124",
+   "name": "Gilbert Rd & Baseline Rd",
+   "lat": 33.37851,
+   "lon": -111.78859,
+   "s2": "872ba8e4"
+  },
+  {
+   "id": "125",
+   "name": "48th St & Chandler Bl",
+   "lat": 33.30484,
+   "lon": -111.98055,
+   "s2": "872b046c"
+  },
+  {
+   "id": "126",
+   "name": "48th St & Roeser Rd",
+   "lat": 33.39913,
+   "lon": -111.97843,
+   "s2": "872b0f14"
+  },
+  {
+   "id": "127",
+   "name": "McDowell Rd & 44th St",
+   "lat": 33.46553,
+   "lon": -111.9866,
+   "s2": "872b0c24"
+  },
+  {
+   "id": "128",
+   "name": "7th St & Roeser Rd",
+   "lat": 33.3992,
+   "lon": -112.06475,
+   "s2": "872b1034"
+  },
+  {
+   "id": "129",
+   "name": "McDowell Rd & 52nd St",
+   "lat": 33.46535,
+   "lon": -111.96897,
+   "s2": "872b0c1c"
+  },
+  {
+   "id": "130",
+   "name": "Lewis & Coury Av",
+   "lat": 33.38222,
+   "lon": -111.82846,
+   "s2": "872ba844"
+  },
+  {
+   "id": "131",
+   "name": "McClintock Dr & Apache Bl",
+   "lat": 33.41434,
+   "lon": -111.90927,
+   "s2": "872b08f4"
+  },
+  {
+   "id": "132",
+   "name": "McClintock Dr & Campus Dr",
+   "lat": 33.39806,
+   "lon": -111.90926,
+   "s2": "872b0884"
+  },
+  {
+   "id": "133",
+   "name": "River Pkwy & Technology Cir",
+   "lat": 33.34511,
+   "lon": -111.89742,
+   "s2": "872b0704"
+  },
+  {
+   "id": "134",
+   "name": "Rural Rd & Tempe Library PNR",
+   "lat": 33.38997,
+   "lon": -111.92659,
+   "s2": "872b089c"
+  },
+  {
+   "id": "135",
+   "name": "McKellips Rd & Stapley Dr",
+   "lat": 33.45134,
+   "lon": -111.80385,
+   "s2": "872ba6fc"
+  },
+  {
+   "id": "136",
+   "name": "Paradise Valley CC",
+   "lat": 33.65167,
+   "lon": -112.01268,
+   "s2": "872b71bc"
+  },
+  {
+   "id": "137",
+   "name": "Bell Rd & Cave Creek Rd",
+   "lat": 33.64068,
+   "lon": -112.03134,
+   "s2": "872b71ec"
+  },
+  {
+   "id": "138",
+   "name": "Chandler Bl & McQueen Rd",
+   "lat": 33.30637,
+   "lon": -111.82503,
+   "s2": "872baa3c"
+  },
+  {
+   "id": "139",
+   "name": "Guadalupe Rd & Lakeshore Dr",
+   "lat": 33.36389,
+   "lon": -111.92031,
+   "s2": "872b0644"
+  },
+  {
+   "id": "140",
+   "name": "Indian School Rd & Hayden Rd",
+   "lat": 33.49504,
+   "lon": -111.90945,
+   "s2": "872b0bcc"
+  },
+  {
+   "id": "141",
+   "name": "Ray Rd & 48th St",
+   "lat": 33.31965,
+   "lon": -111.97989,
+   "s2": "872b0444"
+  },
+  {
+   "id": "142",
+   "name": "Orange St & Lola Ln",
+   "lat": 33.4185,
+   "lon": -111.89356,
+   "s2": "872b085c"
+  },
+  {
+   "id": "143",
+   "name": "Roosevelt St & 16th St",
+   "lat": 33.45879,
+   "lon": -112.0482,
+   "s2": "872b1204"
+  },
+  {
+   "id": "144",
+   "name": "Shea Bl & 64th St",
+   "lat": 33.58227,
+   "lon": -111.94417,
+   "s2": "872b749c"
+  },
+  {
+   "id": "145",
+   "name": "Southern Av & George Dr",
+   "lat": 33.39311,
+   "lon": -111.88794,
+   "s2": "872b0874"
+  },
+  {
+   "id": "146",
+   "name": "Thomas Rd & 44th St",
+   "lat": 33.48039,
+   "lon": -111.98766,
+   "s2": "872b0c3c"
+  },
+  {
+   "id": "147",
+   "name": "Thomas Rd & 56th St",
+   "lat": 33.48013,
+   "lon": -111.96154,
+   "s2": "872b0c0c"
+  },
+  {
+   "id": "148",
+   "name": "Van Buren St & 44th St",
+   "lat": 33.45134,
+   "lon": -111.98797,
+   "s2": "872b0e9c"
+  },
+  {
+   "id": "149",
+   "name": "Van Buren St & Priest Dr",
+   "lat": 33.45106,
+   "lon": -111.95655,
+   "s2": "872b0eb4"
+  },
+  {
+   "id": "150",
+   "name": "Adams St & 18th Av",
+   "lat": 33.4493,
+   "lon": -112.09862,
+   "s2": "872b13d4"
+  },
+  {
+   "id": "151",
+   "name": "Sky Harbor West",
+   "lat": 33.43649,
+   "lon": -112.01386,
+   "s2": "872b0e6c"
+  },
+  {
+   "id": "152",
+   "name": "McDowell Rd & 83rd Av",
+   "lat": 33.46549,
+   "lon": -112.23853,
+   "s2": "872b3fd4"
+  },
+  {
+   "id": "153",
+   "name": "McDowell Rd & Central Av",
+   "lat": 33.46589,
+   "lon": -112.07452,
+   "s2": "872b1244"
+  },
+  {
+   "id": "154",
+   "name": "Santa Fe Dr & 105th Dr",
+   "lat": 33.60391,
+   "lon": -112.28625,
+   "s2": "872b43b4"
+  },
+  {
+   "id": "155",
+   "name": "19th Av & Roeser Rd",
+   "lat": 33.40002,
+   "lon": -112.09918,
+   "s2": "872b1104"
+  },
+  {
+   "id": "156",
+   "name": "19th Av & Broadway Rd",
+   "lat": 33.40637,
+   "lon": -112.09958,
+   "s2": "872b1104"
+  },
+  {
+   "id": "157",
+   "name": "22nd Av & Lower Buckeye Rd",
+   "lat": 33.42315,
+   "lon": -112.10614,
+   "s2": "872b1174"
+  },
+  {
+   "id": "158",
+   "name": "Thomas Rd & Dayton St",
+   "lat": 33.48008,
+   "lon": -112.05878,
+   "s2": "872b127c"
+  },
+  {
+   "id": "159",
+   "name": "49th Av & Thunderbird Rd",
+   "lat": 33.61017,
+   "lon": -112.16431,
+   "s2": "872b6944"
+  },
+  {
+   "id": "160",
+   "name": "Marriott Dr & Desert Ridge Marriott",
+   "lat": 33.68307,
+   "lon": -111.97073,
+   "s2": "872b70dc"
+  },
+  {
+   "id": "161",
+   "name": "40th St/Pecos PNR",
+   "lat": 33.29347,
+   "lon": -111.99819,
+   "s2": "872b047c"
+  },
+  {
+   "id": "162",
+   "name": "3rd St & Taylor St",
+   "lat": 33.45312,
+   "lon": -112.07008,
+   "s2": "872b121c"
+  },
+  {
+   "id": "163",
+   "name": "Washington St & 4th Av",
+   "lat": 33.44835,
+   "lon": -112.07854,
+   "s2": "872b1224"
+  },
+  {
+   "id": "164",
+   "name": "5th St & Van Buren St",
+   "lat": 33.45167,
+   "lon": -112.06736,
+   "s2": "872b121c"
+  },
+  {
+   "id": "165",
+   "name": "Bell Rd/SR51 PNR",
+   "lat": 33.63901,
+   "lon": -112.00425,
+   "s2": "872b719c"
+  },
+  {
+   "id": "166",
+   "name": "Indian School Rd & 107th Av",
+   "lat": 33.49374,
+   "lon": -112.29066,
+   "s2": "872b4084"
+  },
+  {
+   "id": "167",
+   "name": "Northern Av & 59th Av",
+   "lat": 33.55295,
+   "lon": -112.18572,
+   "s2": "872b6bac"
+  },
+  {
+   "id": "168",
+   "name": "Ruby Dr & IKEA",
+   "lat": 33.33996,
+   "lon": -111.96915,
+   "s2": "872b05cc"
+  },
+  {
+   "id": "169",
+   "name": "27th Av & Deer Valley Rd",
+   "lat": 33.68334,
+   "lon": -112.11752,
+   "s2": "872b6f64"
+  },
+  {
+   "id": "170",
+   "name": "Gilbert PNR",
+   "lat": 33.35527,
+   "lon": -111.79262,
+   "s2": "872ba914"
+  },
+  {
+   "id": "171",
+   "name": "Raintree Dr & Northsight Bl",
+   "lat": 33.61837,
+   "lon": -111.89837,
+   "s2": "872b75b4"
+  },
+  {
+   "id": "172",
+   "name": "La Canada Bl & 4th St",
+   "lat": 33.4463,
+   "lon": -112.34799,
+   "s2": "872b38c4"
+  },
+  {
+   "id": "173",
+   "name": "Inverness Av & Stapley Dr",
+   "lat": 33.38264,
+   "lon": -111.80704,
+   "s2": "872ba8f4"
+  },
+  {
+   "id": "174",
+   "name": "Happy Valley Rd & 23rd Av",
+   "lat": 33.71267,
+   "lon": -112.10809,
+   "s2": "872b6594"
+  },
+  {
+   "id": "175",
+   "name": "Cave Creek Rd & Rose Garden Ln",
+   "lat": 33.6764,
+   "lon": -112.03123,
+   "s2": "872b703c"
+  },
+  {
+   "id": "176",
+   "name": "Butherus Dr & Scottsdale Rd",
+   "lat": 33.62256,
+   "lon": -111.92471,
+   "s2": "872b743c"
+  },
+  {
+   "id": "177",
+   "name": "Greenway Pkwy & 19th Av",
+   "lat": 33.62542,
+   "lon": -112.09896,
+   "s2": "872b6e8c"
+  },
+  {
+   "id": "178",
+   "name": "51st Av & Greenway Rd",
+   "lat": 33.62589,
+   "lon": -112.16817,
+   "s2": "872b6914"
+  },
+  {
+   "id": "179",
+   "name": "Mayo Bl & Scottsdale Rd",
+   "lat": 33.65536,
+   "lon": -111.92617,
+   "s2": "872b7694"
+  },
+  {
+   "id": "180",
+   "name": "Deer Valley Rd & Marriott Dr",
+   "lat": 33.67849,
+   "lon": -111.96953,
+   "s2": "872b70dc"
+  },
+  {
+   "id": "181",
+   "name": "Dobson Rd & Pecos Rd",
+   "lat": 33.29192,
+   "lon": -111.87602,
+   "s2": "872b00bc"
+  },
+  {
+   "id": "182",
+   "name": "Basha Rd & Snedigar Park",
+   "lat": 33.23944,
+   "lon": -111.85854,
+   "s2": "872b000c"
+  },
+  {
+   "id": "183",
+   "name": "McDowell Rd & 99th Av",
+   "lat": 33.46488,
+   "lon": -112.27456,
+   "s2": "872b3fa4"
+  },
+  {
+   "id": "184",
+   "name": "Bethany Home Rd & 83rd Av",
+   "lat": 33.52219,
+   "lon": -112.2371,
+   "s2": "872b6a9c"
+  },
+  {
+   "id": "185",
+   "name": "University Dr & Price Rd",
+   "lat": 33.42181,
+   "lon": -111.89234,
+   "s2": "872b0844"
+  },
+  {
+   "id": "186",
+   "name": "Montebello/19th Av TC",
+   "lat": 33.51948,
+   "lon": -112.09863,
+   "s2": "872b132c"
+  },
+  {
+   "id": "187",
+   "name": "South Mountain CC North",
+   "lat": 33.38357,
+   "lon": -112.03348,
+   "s2": "872b0fec"
+  },
+  {
+   "id": "188",
+   "name": "Camelback Rd & 107th Av",
+   "lat": 33.50803,
+   "lon": -112.2894,
+   "s2": "872b408c"
+  },
+  {
+   "id": "189",
+   "name": "Goodyear PNR",
+   "lat": 33.45999,
+   "lon": -112.34375,
+   "s2": "872b38b4"
+  },
+  {
+   "id": "190",
+   "name": "Surprise PNR",
+   "lat": 33.63808,
+   "lon": -112.34621,
+   "s2": "872b44b4"
+  },
+  {
+   "id": "191",
+   "name": "Lone Butte Casino",
+   "lat": 33.28881,
+   "lon": -111.94462,
+   "s2": "872b0154"
+  },
+  {
+   "id": "192",
+   "name": "Happy Valley PNR",
+   "lat": 33.71034,
+   "lon": -112.11866,
+   "s2": "872b6594"
+  },
+  {
+   "id": "193",
+   "name": "Dobson Rd & Rio Salado Pkwy",
+   "lat": 33.43072,
+   "lon": -111.87445,
+   "s2": "872b0834"
+  },
+  {
+   "id": "194",
+   "name": "Mesa Riverview North",
+   "lat": 33.43638,
+   "lon": -111.86276,
+   "s2": "872b082c"
+  },
+  {
+   "id": "195",
+   "name": "Luke AFB Lightning Gate",
+   "lat": 33.54382,
+   "lon": -112.35794,
+   "s2": "872b4694"
+  },
+  {
+   "id": "196",
+   "name": "Pima Park",
+   "lat": 33.4806,
+   "lon": -111.89452,
+   "s2": "872b0a2c"
+  },
+  {
+   "id": "197",
+   "name": "Mesa Riverview Dr & Home Depot",
+   "lat": 33.43113,
+   "lon": -111.86921,
+   "s2": "872b0834"
+  },
+  {
+   "id": "198",
+   "name": "75th Av & Baseline Rd",
+   "lat": 33.37774,
+   "lon": -112.21957,
+   "s2": "872b1634"
+  },
+  {
+   "id": "199",
+   "name": "Buckeye PNR",
+   "lat": 33.46852,
+   "lon": -112.47987,
+   "s2": "872b49cc"
+  },
+  {
+   "id": "200",
+   "name": "West Mesa PNR",
+   "lat": 33.38173,
+   "lon": -111.84238,
+   "s2": "872ba814"
+  },
+  {
+   "id": "201",
+   "name": "Gilbert Rd/McDowell Rd PNR",
+   "lat": 33.46751,
+   "lon": -111.78633,
+   "s2": "872ba6ec"
+  },
+  {
+   "id": "202",
+   "name": "Power Rd PNR",
+   "lat": 33.47067,
+   "lon": -111.6834,
+   "s2": "872ba524"
+  },
+  {
+   "id": "203",
+   "name": "Southern Av & Greenfield Rd",
+   "lat": 33.39397,
+   "lon": -111.73723,
+   "s2": "872baf14"
+  },
+  {
+   "id": "204",
+   "name": "Hardy Dr & Tempe Sports Complex",
+   "lat": 33.33663,
+   "lon": -111.95424,
+   "s2": "872b042c"
+  },
+  {
+   "id": "205",
+   "name": "Buckeye Rd & 75th Av",
+   "lat": 33.43729,
+   "lon": -112.22168,
+   "s2": "872b15ec"
+  },
+  {
+   "id": "206",
+   "name": "Lower Buckeye Rd & 27th Av",
+   "lat": 33.42246,
+   "lon": -112.11679,
+   "s2": "872b116c"
+  },
+  {
+   "id": "207",
+   "name": "67th Av & Pioneer St",
+   "lat": 33.41806,
+   "lon": -112.20415,
+   "s2": "872b1674"
+  },
+  {
+   "id": "208",
+   "name": "McDowell Rd & 99th Av",
+   "lat": 33.4646,
+   "lon": -112.27037,
+   "s2": "872b3fbc"
+  },
+  {
+   "id": "209",
+   "name": "44th St Sky Train Station",
+   "lat": 33.44719,
+   "lon": -111.99003,
+   "s2": "872b0e8c"
+  },
+  {
+   "id": "210",
+   "name": "Morelos St & Hamilton St",
+   "lat": 33.29408,
+   "lon": -111.83321,
+   "s2": "872baa6c"
+  },
+  {
+   "id": "211",
+   "name": "Pecos Rd & 51st Av",
+   "lat": 33.29056,
+   "lon": -112.16865,
+   "s2": "872b190c"
+  },
+  {
+   "id": "212",
+   "name": "Centennial Cir & River Pkwy",
+   "lat": 33.33985,
+   "lon": -111.89913,
+   "s2": "872b0704"
+  },
+  {
+   "id": "213",
+   "name": "Del Rio Dr & Los Feliz Dr",
+   "lat": 33.39652,
+   "lon": -111.90443,
+   "s2": "872b087c"
+  },
+  {
+   "id": "214",
+   "name": "Tiburon Av & Innovation Wy",
+   "lat": 33.30889,
+   "lon": -111.68025,
+   "s2": "872bad9c"
+  },
+  {
+   "id": "215",
+   "name": "McDowell Rd & Pebble Creek Pkwy",
+   "lat": 33.46491,
+   "lon": -112.39318,
+   "s2": "872b387c"
+  },
+  {
+   "id": "216",
+   "name": "University Dr & Power Rd",
+   "lat": 33.42277,
+   "lon": -111.68345,
+   "s2": "872baff4"
+  },
+  {
+   "id": "217",
+   "name": "Avondale PNR",
+   "lat": 33.45618,
+   "lon": -112.30425,
+   "s2": "872b3f14"
+  },
+  {
+   "id": "218",
+   "name": "Thmpson Peak Pkwy & Scottsdle Healthcare",
+   "lat": 33.6699,
+   "lon": -111.92141,
+   "s2": "872b76ec"
+  },
+  {
+   "id": "219",
+   "name": "McDowell Rd & Pima Rd",
+   "lat": 33.466,
+   "lon": -111.89257,
+   "s2": "872b0994"
+  },
+  {
+   "id": "220",
+   "name": "Glendale PNR",
+   "lat": 33.53895,
+   "lon": -112.27162,
+   "s2": "872b41b4"
+  },
+  {
+   "id": "221",
+   "name": "59th Av & Beardsley Rd",
+   "lat": 33.66689,
+   "lon": -112.1869,
+   "s2": "872b688c"
+  },
+  {
+   "id": "222",
+   "name": "Scottsdale PNR",
+   "lat": 33.61045,
+   "lon": -111.92484,
+   "s2": "872b7444"
+  },
+  {
+   "id": "223",
+   "name": "Centennial Wy & Main St",
+   "lat": 33.41599,
+   "lon": -111.82905,
+   "s2": "872ba7c4"
+  },
+  {
+   "id": "224",
+   "name": "8th St & Fitch Park",
+   "lat": 33.42953,
+   "lon": -111.82746,
+   "s2": "872ba7bc"
+  },
+  {
+   "id": "225",
+   "name": "Yuma Rd & Dean Rd",
+   "lat": 33.43451,
+   "lon": -112.5173,
+   "s2": "872b360c"
+  },
+  {
+   "id": "226",
+   "name": "Centre Av & Buckeye Senior Center",
+   "lat": 33.36677,
+   "lon": -112.58882,
+   "s2": "872b3494"
+  },
+  {
+   "id": "227",
+   "name": "Arrowhead Mall South",
+   "lat": 33.64098,
+   "lon": -112.22417,
+   "s2": "872b683c"
+  },
+  {
+   "id": "228",
+   "name": "2nd Av & 5th St",
+   "lat": 32.38271,
+   "lon": -112.87219,
+   "s2": "80d558ec"
+  },
+  {
+   "id": "229",
+   "name": "Arrowhead Mall TC North",
+   "lat": 33.64315,
+   "lon": -112.22499,
+   "s2": "872b683c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "7,440 trips, 229 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 7440,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 229,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 4672,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 751000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a bus may leave at the minute in which it arrives; drivers want more",
+   "empty runs go at 30 km/h over 1.3 times the straight line, and none is longer than 20 minutes",
+   "every bus can run every line; in reality several cities, contractors, garages and sizes of buses share the region, so a real fleet is usually larger",
+   "garages, fuel, chargers, spare buses and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Valley Metro and Phoenix Sky Harbor International Airport, version 3.9 of 12 September 2023, published by the City of Phoenix; read from https://github.com/asu-trans-ai-lab/GTFS2GMNS",
+    "license": "Open Data Commons Attribution License (ODC-By) 1.0, as Transitland lists it (https://www.transit.land/feeds/f-9tb-valleymetro)",
+    "url": "https://phoenixopendata.com/dataset/valley-metro-bus-schedule"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to an agency. Neither Valley Metro nor the City of Phoenix took part in it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

@@ -1,9 +1,139 @@
 {
+ "$schema": "../../schemas/test.schema.json",
+ "name": "metro-05-time-station",
+ "number": "4001013-T05-5-01",
+ "version": "0.2.1",
+ "title": "Which train goes first into the tube",
  "question": "Which train goes first into the tunnel?",
+ "story": "Two branches of a metro meet in front of the tunnel under a bay (the tube). Some trains are late. In which order and when does each of the 259 trains of the day pass West Oakland?",
  "mode": "metro",
  "place": "San Francisco Bay Area",
- "cell": "timetable x station",
+ "places": [
+  {
+   "id": "WOAK",
+   "name": "West Oakland",
+   "lat": 37.8049,
+   "lon": -122.2951,
+   "s2": "808f809c"
+  }
+ ],
+ "decision": "timetable",
+ "scale": "station",
+ "cell": "T05",
+ "also": [
+  "T17"
+ ],
+ "form": "time steps",
+ "judge": "merge",
  "size": "259 trains",
- "unit": "riders on board x minutes behind the timetable, summed",
- "simple": 142350.6
+ "rules": [
+  "No train passes before `ready_minute`.",
+  "At least `minutes_between_trains` between two trains.",
+  "Trains of the same branch keep the order of the table."
+ ],
+ "numbers": {
+  "minutes_between_trains": {
+   "value": 2,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains"
+  }
+ },
+ "tables": [
+  {
+   "file": "train.csv",
+   "rows": 259,
+   "holds": "the trains of the day, in the order of the timetable",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "branch",
+     "type": "text",
+     "meaning": "north (Yellow, Red) or south (Green, Blue)"
+    },
+    {
+     "name": "planned_minute",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it should pass then"
+    },
+    {
+     "name": "ready_minute",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it is there and can pass"
+    },
+    {
+     "name": "riders_on_board",
+     "type": "number",
+     "unit": "riders",
+     "meaning": "riders on the train"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each of the 259 trains",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "minute",
+    "type": "number",
+    "unit": "minutes after midnight",
+    "meaning": "when it passes; part minutes are allowed"
+   }
+  ]
+ },
+ "value": {
+  "counts": "riders on board x minutes behind the timetable, summed",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 142350.6
+ },
+ "data": {
+  "real": "the weekday timetable of January 2024",
+  "chosen_or_made_up": [
+   "the delays are made up: 30% of the trains are 1 to 12 minutes late (fixed seed)",
+   "riders on board are simulated"
+  ],
+  "sources": [
+   {
+    "text": "Trains and times: schedule feed of the San Francisco Bay Area Rapid Transit District, January 2024",
+    "license": "developer license of the agency",
+    "url": "https://www.bart.gov/schedules/developers/developer-license-agreement"
+   },
+   {
+    "text": "Riders on board are simulated: the agency publishes no loads by train",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "days": {
+  "table": "train.csv",
+  "share_late": 0.3,
+  "latest_minutes": 12,
+  "says": "each train is late with a chance of 30%, by 1 to 12 whole minutes"
+ },
+ "papers": [
+  {
+   "text": "D'Ariano, Pacciarelli, Pranzo (2007), A branch and bound algorithm for scheduling trains in a railway network, European Journal of Operational Research",
+   "doi": "10.1016/j.ejor.2006.10.034"
+  }
+ ]
 }

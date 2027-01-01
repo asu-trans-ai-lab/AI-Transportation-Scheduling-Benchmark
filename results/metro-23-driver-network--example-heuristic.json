@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-23-driver-network",
+ "test_version": "0.6.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "heuristic",
+ "method": "along the clock, who began first goes first, then again with a little luck",
+ "program": "heuristic.py",
+ "program_version": "1",
+ "code": "solvers/heuristic.py",
+ "seconds": 54,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "time limit",
+ "value": 119,
+ "answer": "answers/metro-23-driver-network--example-heuristic.csv",
+ "lower_bound": null,
+ "proof": null
+}

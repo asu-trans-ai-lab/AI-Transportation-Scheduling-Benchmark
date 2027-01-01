@@ -1,9 +1,223 @@
 {
+ "$schema": "../../schemas/test.schema.json",
+ "name": "metro-09-track-yard",
+ "number": "40010-T09-4-01",
+ "version": "0.2.1",
+ "title": "55 trains, four yards, one night",
  "question": "Which train sleeps on which track of 4 yards?",
+ "story": "The trains of the evening sleep on the storage tracks that were read from aerial photos. Which train stands on which track, and which departure of the morning does it take?",
  "mode": "metro",
  "place": "San Francisco Bay Area",
- "cell": "track x station",
+ "places": [
+  {
+   "id": "Concord",
+   "name": "Concord Yard",
+   "lat": 37.9576,
+   "lon": -122.027,
+   "s2": "808560dc"
+  },
+  {
+   "id": "Daly City",
+   "name": "Daly City Yard",
+   "lat": 37.6844,
+   "lon": -122.4669,
+   "s2": "808f7c0c"
+  },
+  {
+   "id": "Hayward",
+   "name": "Hayward Yard",
+   "lat": 37.6143,
+   "lon": -122.0407,
+   "s2": "808f95ac"
+  },
+  {
+   "id": "Richmond",
+   "name": "Richmond Yard",
+   "lat": 37.9446,
+   "lon": -122.3572,
+   "s2": "80859d54"
+  }
+ ],
+ "decision": "tracks",
+ "scale": "station",
+ "cell": "T09",
+ "also": [
+  "T13"
+ ],
+ "form": "assignment",
+ "judge": "yard",
  "size": "55 trains, 66 tracks",
- "unit": "tracks used + 100 for each train without a track",
- "simple": 946
+ "rules": [
+  "Every train of `arrival.csv` takes one departure of `departure.csv`: same yard, same number of cars.",
+  "A track is a dead end: of two trains on it, the one that came first cannot leave first. The cars on a track are never more than `cars`.",
+  "A train stands at least `shortest_stay_minutes`.",
+  "A train may stay without a track (leave `track` empty). It then counts like `value_of_a_train_without_a_track` tracks and has no shortest stay."
+ ],
+ "numbers": {
+  "shortest_stay_minutes": {
+   "value": 240,
+   "unit": "minutes",
+   "meaning": "a train stands at least this long"
+  },
+  "value_of_a_train_without_a_track": {
+   "value": 100,
+   "unit": "tracks",
+   "meaning": "what a train without a track counts"
+  }
+ },
+ "tables": [
+  {
+   "file": "arrival.csv",
+   "rows": 55,
+   "holds": "the trains of the evening",
+   "columns": [
+    {
+     "name": "arrival_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "yard",
+     "type": "text",
+     "meaning": "its yard"
+    },
+    {
+     "name": "minute",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "when it comes; 1440 = midnight, later is after midnight"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "cars",
+     "type": "integer",
+     "unit": "cars",
+     "meaning": "its length"
+    }
+   ]
+  },
+  {
+   "file": "departure.csv",
+   "rows": 55,
+   "holds": "the departures of the next morning",
+   "columns": [
+    {
+     "name": "departure_id",
+     "type": "text",
+     "meaning": "the departure"
+    },
+    {
+     "name": "yard",
+     "type": "text",
+     "meaning": "its yard"
+    },
+    {
+     "name": "minute",
+     "type": "integer",
+     "unit": "minutes after midnight of the next morning",
+     "meaning": "when it leaves"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "cars",
+     "type": "integer",
+     "unit": "cars",
+     "meaning": "its length"
+    }
+   ]
+  },
+  {
+   "file": "track.csv",
+   "rows": 66,
+   "holds": "the storage tracks",
+   "columns": [
+    {
+     "name": "yard",
+     "type": "text",
+     "meaning": "its yard"
+    },
+    {
+     "name": "track",
+     "type": "integer",
+     "meaning": "number of the track"
+    },
+    {
+     "name": "cars",
+     "type": "integer",
+     "unit": "cars",
+     "meaning": "cars that fit"
+    },
+    {
+     "name": "clear_m",
+     "type": "integer",
+     "unit": "meters",
+     "meaning": "length that can be used"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each of the 55 trains",
+  "columns": [
+   {
+    "name": "arrival_id",
+    "type": "text",
+    "meaning": "the train of the evening"
+   },
+   {
+    "name": "track",
+    "type": "integer",
+    "empty": true,
+    "meaning": "its track, or empty"
+   },
+   {
+    "name": "departure_id",
+    "type": "text",
+    "meaning": "its departure in the morning"
+   }
+  ]
+ },
+ "value": {
+  "counts": "tracks used + 100 for each train without a track",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 946
+ },
+ "data": {
+  "real": "the yards, from aerial photos of 2022 and OpenStreetMap, and the trains of a weekday in January 2024",
+  "chosen_or_made_up": [
+   "every storage track is open at one end only",
+   "4 hours of shortest stay",
+   "trains keep their length"
+  ],
+  "sources": [
+   {
+    "text": "Trains and times: schedule feed of the San Francisco Bay Area Rapid Transit District, January 2024",
+    "license": "developer license of the agency",
+    "url": "https://www.bart.gov/schedules/developers/developer-license-agreement"
+   },
+   {
+    "text": "`track.csv` and the positions of the yards: read from aerial photos of the USGS National Map (public domain) and from OpenStreetMap, (c) OpenStreetMap contributors",
+    "license": "Open Database License (ODbL) 1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Freling, Lentink, Kroon, Huisman (2005), Shunting of passenger train units in a railway station, Transportation Science",
+   "doi": "10.1287/trsc.1030.0076"
+  }
+ ]
 }

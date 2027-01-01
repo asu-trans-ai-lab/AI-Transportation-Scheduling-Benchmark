@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "rail-15-vehicle-eurostar",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "solver",
+ "method": "the model file",
+ "program": "highs",
+ "program_version": "1.16.1",
+ "code": "solvers/solve_model.py",
+ "seconds": 0.1,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "optimal",
+ "value": 29000,
+ "answer": "answers/rail-15-vehicle-eurostar--highs.csv",
+ "lower_bound": 29000.0,
+ "proof": "proofs/rail-15-vehicle-eurostar--highs.csv"
+}

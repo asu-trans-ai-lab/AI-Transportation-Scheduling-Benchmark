@@ -1,0 +1,812 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-15-vehicle-paris",
+ "number": "20333-R15-6-01",
+ "version": "0.8.0",
+ "title": "One day of the RER and Transilien trains of SNCF: how few train sets?",
+ "question": "How few train sets can run this day?",
+ "story": "5,019 rail trips run on 2027-01-13, a Wednesday. After a trip the train set waits for the next one, or it goes empty to another place. Which train set runs which trip, so that the day needs as few train sets as possible and little empty running?",
+ "mode": "rail",
+ "place": "Paris, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "La Ferté-Milon",
+   "lat": 49.17963,
+   "lon": 3.12068,
+   "s2": "47e88e0c"
+  },
+  {
+   "id": "2",
+   "name": "Château-Thierry",
+   "lat": 49.03793,
+   "lon": 3.40952,
+   "s2": "47e8e634"
+  },
+  {
+   "id": "3",
+   "name": "Crépy-en-Valois",
+   "lat": 49.23109,
+   "lon": 2.8881,
+   "s2": "47e8823c"
+  },
+  {
+   "id": "4",
+   "name": "Orry-la-Ville - Coye",
+   "lat": 49.13841,
+   "lon": 2.48986,
+   "s2": "47e6387c"
+  },
+  {
+   "id": "5",
+   "name": "Creil",
+   "lat": 49.26419,
+   "lon": 2.46893,
+   "s2": "47e64a24"
+  },
+  {
+   "id": "6",
+   "name": "Montargis",
+   "lat": 48.0067,
+   "lon": 2.7432,
+   "s2": "47ef8084"
+  },
+  {
+   "id": "7",
+   "name": "Malesherbes",
+   "lat": 48.29363,
+   "lon": 2.40104,
+   "s2": "47e5bdfc"
+  },
+  {
+   "id": "8",
+   "name": "Dreux",
+   "lat": 48.73111,
+   "lon": 1.37043,
+   "s2": "47e1553c"
+  },
+  {
+   "id": "9",
+   "name": "Rambouillet",
+   "lat": 48.64385,
+   "lon": 1.83221,
+   "s2": "47e426bc"
+  },
+  {
+   "id": "10",
+   "name": "Aulnay-sous-Bois",
+   "lat": 48.93215,
+   "lon": 2.4956,
+   "s2": "47e61364"
+  },
+  {
+   "id": "11",
+   "name": "Gare d'Austerlitz",
+   "lat": 48.84032,
+   "lon": 2.36782,
+   "s2": "47e6721c"
+  },
+  {
+   "id": "12",
+   "name": "Orsay - Ville",
+   "lat": 48.69751,
+   "lon": 2.18081,
+   "s2": "47e5d604"
+  },
+  {
+   "id": "13",
+   "name": "Boissy-Saint-Léger",
+   "lat": 48.75227,
+   "lon": 2.5045,
+   "s2": "47e60b94"
+  },
+  {
+   "id": "14",
+   "name": "Brétigny",
+   "lat": 48.60665,
+   "lon": 2.30196,
+   "s2": "47e5dbd4"
+  },
+  {
+   "id": "15",
+   "name": "Cergy le Haut",
+   "lat": 49.04823,
+   "lon": 2.01158,
+   "s2": "47e6f364"
+  },
+  {
+   "id": "16",
+   "name": "Corbeil-Essonnes",
+   "lat": 48.61324,
+   "lon": 2.47247,
+   "s2": "47e5e0d4"
+  },
+  {
+   "id": "17",
+   "name": "Coulommiers",
+   "lat": 48.80806,
+   "lon": 3.08126,
+   "s2": "47e8b0d4"
+  },
+  {
+   "id": "18",
+   "name": "Dourdan",
+   "lat": 48.53376,
+   "lon": 2.00876,
+   "s2": "47e43274"
+  },
+  {
+   "id": "19",
+   "name": "La Plaine Stade de France",
+   "lat": 48.91808,
+   "lon": 2.36246,
+   "s2": "47e66ea4"
+  },
+  {
+   "id": "20",
+   "name": "La Verrière",
+   "lat": 48.75517,
+   "lon": 1.94306,
+   "s2": "47e68314"
+  },
+  {
+   "id": "21",
+   "name": "Mantes-la-Jolie",
+   "lat": 48.9893,
+   "lon": 1.70384,
+   "s2": "47e6bf04"
+  },
+  {
+   "id": "22",
+   "name": "Meaux",
+   "lat": 48.95662,
+   "lon": 2.87331,
+   "s2": "47e8a0fc"
+  },
+  {
+   "id": "23",
+   "name": "Mitry - Claye",
+   "lat": 48.97575,
+   "lon": 2.64223,
+   "s2": "47e61784"
+  },
+  {
+   "id": "24",
+   "name": "Montigny - Beauchamp",
+   "lat": 49.00774,
+   "lon": 2.19652,
+   "s2": "47e660b4"
+  },
+  {
+   "id": "25",
+   "name": "Montsoult - Maffliers",
+   "lat": 49.06616,
+   "lon": 2.32282,
+   "s2": "47e6431c"
+  },
+  {
+   "id": "26",
+   "name": "Nanterre - Préfecture",
+   "lat": 48.89589,
+   "lon": 2.22299,
+   "s2": "47e664f4"
+  },
+  {
+   "id": "27",
+   "name": "Nanterre Université",
+   "lat": 48.90113,
+   "lon": 2.21354,
+   "s2": "47e6645c"
+  },
+  {
+   "id": "28",
+   "name": "Persan - Beaumont",
+   "lat": 49.14758,
+   "lon": 2.2778,
+   "s2": "47e65ae4"
+  },
+  {
+   "id": "29",
+   "name": "Robinson",
+   "lat": 48.78024,
+   "lon": 2.28136,
+   "s2": "47e670ac"
+  },
+  {
+   "id": "30",
+   "name": "Sarcelles - Saint-Brice",
+   "lat": 48.9962,
+   "lon": 2.36869,
+   "s2": "47e6698c"
+  },
+  {
+   "id": "31",
+   "name": "Saint-Germain-en-Laye",
+   "lat": 48.89875,
+   "lon": 2.09504,
+   "s2": "47e6882c"
+  },
+  {
+   "id": "32",
+   "name": "Stade de France Saint-Denis",
+   "lat": 48.9177,
+   "lon": 2.35044,
+   "s2": "47e66ebc"
+  },
+  {
+   "id": "33",
+   "name": "Torcy",
+   "lat": 48.83971,
+   "lon": 2.65517,
+   "s2": "47e6054c"
+  },
+  {
+   "id": "34",
+   "name": "Tournan",
+   "lat": 48.73945,
+   "lon": 2.7589,
+   "s2": "47e6010c"
+  },
+  {
+   "id": "35",
+   "name": "Trappes",
+   "lat": 48.77479,
+   "lon": 2.00659,
+   "s2": "47e68154"
+  },
+  {
+   "id": "36",
+   "name": "Vaires - Torcy",
+   "lat": 48.87517,
+   "lon": 2.63771,
+   "s2": "47e61074"
+  },
+  {
+   "id": "37",
+   "name": "Versailles Chantiers",
+   "lat": 48.79526,
+   "lon": 2.13491,
+   "s2": "47e67dcc"
+  },
+  {
+   "id": "38",
+   "name": "Versailles Château Rive Gauche",
+   "lat": 48.79991,
+   "lon": 2.13015,
+   "s2": "47e67dcc"
+  },
+  {
+   "id": "39",
+   "name": "Villiers-le-Bel - Gonesse - Arnouville",
+   "lat": 48.99377,
+   "lon": 2.41625,
+   "s2": "47e66a5c"
+  },
+  {
+   "id": "40",
+   "name": "Villiers-sur-Marne - Le Plessis-Trévise",
+   "lat": 48.82325,
+   "lon": 2.54264,
+   "s2": "47e60ddc"
+  },
+  {
+   "id": "41",
+   "name": "Le Vésinet - Le Pecq",
+   "lat": 48.89795,
+   "lon": 2.12213,
+   "s2": "47e6628c"
+  },
+  {
+   "id": "42",
+   "name": "Gare Montparnasse",
+   "lat": 48.83841,
+   "lon": 2.31639,
+   "s2": "47e67034"
+  },
+  {
+   "id": "43",
+   "name": "Marne-la-Vallée - Chessy",
+   "lat": 48.8698,
+   "lon": 2.78248,
+   "s2": "47e61d1c"
+  },
+  {
+   "id": "44",
+   "name": "Laplace",
+   "lat": 48.80836,
+   "lon": 2.33434,
+   "s2": "47e6710c"
+  },
+  {
+   "id": "45",
+   "name": "Pontoise",
+   "lat": 49.04673,
+   "lon": 2.09579,
+   "s2": "47e6f56c"
+  },
+  {
+   "id": "46",
+   "name": "Porte de Clichy",
+   "lat": 48.89426,
+   "lon": 2.31594,
+   "s2": "47e66fac"
+  },
+  {
+   "id": "47",
+   "name": "Versailles Rive Droite",
+   "lat": 48.80949,
+   "lon": 2.13689,
+   "s2": "47e67db4"
+  },
+  {
+   "id": "48",
+   "name": "Châtelet - Les Halles",
+   "lat": 48.86175,
+   "lon": 2.34698,
+   "s2": "47e66e1c"
+  },
+  {
+   "id": "49",
+   "name": "Bibliothèque François Mitterrand",
+   "lat": 48.82888,
+   "lon": 2.37776,
+   "s2": "47e6723c"
+  },
+  {
+   "id": "50",
+   "name": "Javel",
+   "lat": 48.84716,
+   "lon": 2.27804,
+   "s2": "47e6700c"
+  },
+  {
+   "id": "51",
+   "name": "Avenue Henri Martin",
+   "lat": 48.86546,
+   "lon": 2.27224,
+   "s2": "47e66554"
+  },
+  {
+   "id": "52",
+   "name": "Juvisy",
+   "lat": 48.68971,
+   "lon": 2.38333,
+   "s2": "47e5df64"
+  },
+  {
+   "id": "53",
+   "name": "Combs-la-Ville - Quincy",
+   "lat": 48.66782,
+   "lon": 2.5477,
+   "s2": "47e5e23c"
+  },
+  {
+   "id": "54",
+   "name": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux",
+   "lat": 48.78748,
+   "lon": 2.04462,
+   "s2": "47e686d4"
+  },
+  {
+   "id": "55",
+   "name": "Gare du Nord",
+   "lat": 48.88231,
+   "lon": 2.35669,
+   "s2": "47e66e6c"
+  },
+  {
+   "id": "56",
+   "name": "Aéroport CDG 1 (Terminal 3) - RER",
+   "lat": 49.00979,
+   "lon": 2.56141,
+   "s2": "47e61604"
+  },
+  {
+   "id": "57",
+   "name": "Boissy-l'Aillerie",
+   "lat": 49.07572,
+   "lon": 2.02539,
+   "s2": "47e6f474"
+  },
+  {
+   "id": "58",
+   "name": "Gare de Lyon",
+   "lat": 48.8434,
+   "lon": 2.37637,
+   "s2": "47e6721c"
+  },
+  {
+   "id": "59",
+   "name": "Gare de l'Est",
+   "lat": 48.87857,
+   "lon": 2.36031,
+   "s2": "47e66e74"
+  },
+  {
+   "id": "60",
+   "name": "Invalides",
+   "lat": 48.86271,
+   "lon": 2.31266,
+   "s2": "47e66fd4"
+  },
+  {
+   "id": "61",
+   "name": "La Défense",
+   "lat": 48.89223,
+   "lon": 2.23842,
+   "s2": "47e66504"
+  },
+  {
+   "id": "62",
+   "name": "Dourdan la Forêt",
+   "lat": 48.53542,
+   "lon": 1.99601,
+   "s2": "47e43204"
+  },
+  {
+   "id": "63",
+   "name": "Saint-Martin d'Étampes",
+   "lat": 48.42749,
+   "lon": 2.14526,
+   "s2": "47e5cbd4"
+  },
+  {
+   "id": "64",
+   "name": "Provins",
+   "lat": 48.55553,
+   "lon": 3.30233,
+   "s2": "47ef31b4"
+  },
+  {
+   "id": "65",
+   "name": "Maisons-Laffitte",
+   "lat": 48.94574,
+   "lon": 2.14467,
+   "s2": "47e66184"
+  },
+  {
+   "id": "66",
+   "name": "Aéroport Charles de Gaulle 2 (Terminal 2)",
+   "lat": 49.00415,
+   "lon": 2.57098,
+   "s2": "47e61604"
+  },
+  {
+   "id": "67",
+   "name": "Denfert-Rochereau",
+   "lat": 48.83319,
+   "lon": 2.33322,
+   "s2": "47e671bc"
+  },
+  {
+   "id": "68",
+   "name": "Conflans-Sainte-Honorine",
+   "lat": 48.99692,
+   "lon": 2.09872,
+   "s2": "47e68a9c"
+  },
+  {
+   "id": "69",
+   "name": "Luzarches",
+   "lat": 49.1171,
+   "lon": 2.42004,
+   "s2": "47e646ec"
+  },
+  {
+   "id": "70",
+   "name": "Valmondois",
+   "lat": 49.09094,
+   "lon": 2.20192,
+   "s2": "47e65ea4"
+  },
+  {
+   "id": "71",
+   "name": "Poissy",
+   "lat": 48.93325,
+   "lon": 2.0408,
+   "s2": "47e68964"
+  },
+  {
+   "id": "72",
+   "name": "Argenteuil",
+   "lat": 48.9469,
+   "lon": 2.25791,
+   "s2": "47e66674"
+  },
+  {
+   "id": "73",
+   "name": "Goussainville",
+   "lat": 49.02341,
+   "lon": 2.46257,
+   "s2": "47e64004"
+  },
+  {
+   "id": "74",
+   "name": "Les Mureaux",
+   "lat": 48.99259,
+   "lon": 1.91347,
+   "s2": "47e6928c"
+  },
+  {
+   "id": "75",
+   "name": "Chaville - Vélizy",
+   "lat": 48.79968,
+   "lon": 2.18342,
+   "s2": "47e67b8c"
+  },
+  {
+   "id": "76",
+   "name": "Plaisir - Grignon",
+   "lat": 48.83193,
+   "lon": 1.94354,
+   "s2": "47e6851c"
+  },
+  {
+   "id": "77",
+   "name": "Saint-Rémy-lès-Chevreuse",
+   "lat": 48.70273,
+   "lon": 2.07139,
+   "s2": "47e6801c"
+  },
+  {
+   "id": "78",
+   "name": "Ermont - Eaubonne",
+   "lat": 48.9805,
+   "lon": 2.27075,
+   "s2": "47e667cc"
+  },
+  {
+   "id": "79",
+   "name": "Pont de Rungis Aéroport d'Orly",
+   "lat": 48.74835,
+   "lon": 2.37321,
+   "s2": "47e6743c"
+  },
+  {
+   "id": "80",
+   "name": "Melun",
+   "lat": 48.52749,
+   "lon": 2.6547,
+   "s2": "47e5f084"
+  },
+  {
+   "id": "81",
+   "name": "Montereau",
+   "lat": 48.3796,
+   "lon": 2.94254,
+   "s2": "47ef5d4c"
+  },
+  {
+   "id": "82",
+   "name": "Saint-Nom-la-Bretèche - Forêt de Marly",
+   "lat": 48.8671,
+   "lon": 2.0513,
+   "s2": "47e68884"
+  },
+  {
+   "id": "83",
+   "name": "Nanterre-La-Folie",
+   "lat": 48.89758,
+   "lon": 2.22657,
+   "s2": "47e664fc"
+  },
+  {
+   "id": "84",
+   "name": "Saint-Leu-la-Forêt",
+   "lat": 49.01524,
+   "lon": 2.24289,
+   "s2": "47e6677c"
+  },
+  {
+   "id": "85",
+   "name": "Gare Saint-Lazare",
+   "lat": 48.87748,
+   "lon": 2.32444,
+   "s2": "47e66e4c"
+  },
+  {
+   "id": "86",
+   "name": "Magenta",
+   "lat": 48.88081,
+   "lon": 2.3587,
+   "s2": "47e66e74"
+  },
+  {
+   "id": "87",
+   "name": "Massy - Palaiseau",
+   "lat": 48.72552,
+   "lon": 2.25877,
+   "s2": "47e67824"
+  },
+  {
+   "id": "88",
+   "name": "Rueil-Malmaison",
+   "lat": 48.88767,
+   "lon": 2.17237,
+   "s2": "47e6636c"
+  },
+  {
+   "id": "89",
+   "name": "Chelles - Gournay",
+   "lat": 48.87412,
+   "lon": 2.58338,
+   "s2": "47e611b4"
+  },
+  {
+   "id": "90",
+   "name": "Vernon - Giverny",
+   "lat": 49.09163,
+   "lon": 1.47778,
+   "s2": "47e6cbdc"
+  },
+  {
+   "id": "91",
+   "name": "Gisors",
+   "lat": 49.2855,
+   "lon": 1.78477,
+   "s2": "47e6e0bc"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "R15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "5,019 trips, 91 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 5019,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 91,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 2612,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 571000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of the RER and Transilien trains of SNCF, feed tdg-67595 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Database License (ODbL) 1.0; the tables here keep this license",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the RER and Transilien trains of SNCF. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

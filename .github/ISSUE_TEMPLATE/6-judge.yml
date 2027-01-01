@@ -1,0 +1,16 @@
+name: "The judge is wrong, or a rule is not clear"
+description: "A legal plan is refused, a broken one is accepted, or a rule can be read in two ways"
+title: "[judge] "
+labels: [judge]
+body:
+  - type: input
+    id: test
+    attributes: {label: Test}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happens, and what should happen, description: "the command, what it prints, and the rule that says so"}
+    validations: {required: true}
+  - type: textarea
+    id: plan
+    attributes: {label: Smallest plan that shows it, render: csv}

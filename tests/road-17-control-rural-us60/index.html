@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase-time network</title>
+<meta name="claude:search" content="An interactive page that draws a traffic light as a path through a phase-time network and shows the queues that follow from it. You change the green times by hand, compare with the morning plan, and let the page walk through all plans to find the best one. Drawn as rows of dots for the phases with a green and amber path and small queue charts below.">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101a1d);--ink:light-dark(#14211f,#eef3f2);--soft:light-dark(#edf2f1,#1a282c);--rule:light-dark(#cbd6d4,#34474c);--or:#b8351c;--or2:light-dark(#b8351c,#ff8a6e);--bay:light-dark(#14596a,#5fb3c4);--mid:light-dark(#55676a,#a3b5b8);--go:light-dark(#178a4c,#3ccf7e);--amber:light-dark(#d98a00,#ffb938)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2{line-height:1.08;margin:0 0 .5em;font-weight:800}h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(22px,2.6vw,30px)}p{max-width:68ch;margin:0 0 1em}
+.top{background:var(--or);color:#fff;padding-bottom:22px}.top p{font-size:19px;line-height:1.45;margin:0}
+.score{display:flex;flex-wrap:wrap;gap:4px 30px;align-items:baseline;margin:0 0 10px}.score b{font-size:32px;line-height:1.1;font-weight:800;color:var(--or2)}.score span{white-space:nowrap}
+#msg{flex:1 1 260px;margin:0;color:var(--mid)}#msg.bad{color:var(--or2);font-weight:600}
+button{font:600 16px Overpass,Arial;min-height:44px;padding:9px 16px;border:2px solid var(--or2);background:none;color:var(--or2);border-radius:4px;cursor:pointer}button.go{background:var(--or);border-color:var(--or);color:#fff}button:disabled{opacity:.35;cursor:default}
+.btn{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}:focus-visible{outline:3px solid var(--bay);outline-offset:2px}
+svg{display:block;width:100%;touch-action:pan-y}svg text{font:13px Overpass,Arial;fill:var(--ink)}svg .m{fill:var(--mid)}
+#tip{min-height:3.1em;margin:8px 0 0;font-size:15px;max-width:none}
+.edit{background:var(--soft)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 48px}
+#rows{list-style:none;margin:0 0 12px;padding:0}#rows li{display:grid;grid-template-columns:minmax(0,1fr) 44px 66px 44px 44px;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid var(--rule)}
+#rows button{padding:0;font-size:20px;width:44px}#rows span{text-align:center;font-size:14px;line-height:1.2}select{font:16px Overpass,Arial;min-height:44px;width:100%;padding:4px 6px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+pre{overflow-x:auto;font:14px/1.45 ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:12px;margin:0 0 12px}
+ol{padding-left:1.2em;margin:0}li{margin:0 0 .5em;max-width:68ch}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;margin:0}dt{font-weight:800;text-align:right;color:var(--or2)}dd{margin:0}
+</style></head><body>
+<header class="band top"><div class="in"><h1>A light plan is a path</h1><p>Rural Road at the US 60 ramps in Tempe, Arizona. 231 cars come in three minutes. Every two seconds the light stays or changes. The morning plan lets the cars wait 6,960 seconds in all. How low can you get?</p></div></header>
+
+<section class="band"><div class="in">
+<div class="score"><span><b id="v">6,960</b> seconds of waiting</span><span><b id="c">30.1</b> per car</span><span><b id="n">7</b> greens</span><p id="msg" role="status">The morning plan of the signal file.</p></div>
+<div class="btn"><button id="mor">Morning plan</button><button class="go" id="walk">Walk through all plans</button></div>
+<svg id="net" role="img" aria-label="Three rows of dots, one for each phase, over 240 seconds. The plan is a path from left to right: green while a phase is green, amber during a change. Below, the queue of each lane group."></svg>
+<p id="tip" aria-live="polite"></p>
+</div></section>
+
+<section class="band edit"><div class="in"><h2>Change the greens yourself</h2><div class="two">
+<div><ol id="rows"></ol><div class="btn"><button id="add">Add a green</button><button id="undo" disabled>Undo</button></div><p>A longer green moves everything after it. The last green lasts to the end of the plan. All cars must be gone at second 240.</p></div>
+<div><p>Your plan as a file for the judge, <code>answer.csv</code>:</p><pre id="csv"></pre><button id="copy">Copy</button></div>
+</div></div></section>
+
+<section class="band"><div class="in"><div class="two">
+<div><h2>How the walk finds the best plan</h2><ol>
+<li>A dot is a phase that is green at this second and has served its shortest green.</li>
+<li>From a dot, the light stays two more seconds, or it changes: clearance, then the shortest green of the next phase. Tap a dot to see its arcs.</li>
+<li>Each plan carries its queues along. If two plans meet at a dot, and one has waited no longer and has no longer queue in any lane group, the other can never win. It is dropped.</li>
+<li>Whatever is left at second 240 with all queues empty and the least waiting is the best plan. Nothing else was dropped, so this is a proof.</li>
+</ol></div>
+<div><h2>The same light for a solver</h2><p>The path and the queues together are a mixed-integer program: 1,167 rows and 1,821 columns, as an MPS file and as GAMS source.</p><p><b>The model.</b> Keep the sum of all queues small. Rule 1: the light follows one path from the first second to the last. Rule 2, for every lane group and step: queue now &ge; queue before + cars that come &minus; lanes &times; green, and never below 0.</p>
+<dl><dt>139</dt><dd>the linear program, solved in a tenth of a second: no plan is below it, but it says almost nothing</dd><dt>6,960</dt><dd>the morning plan</dd><dt>5,914</dt><dd>HiGHS after 5 minutes on 2 threads; it can only show that no plan is below 3,633</dd><dt>5,870</dt><dd>the walk, in about a second, with proof</dd></dl>
+<p style="margin-top:1em">Two larger lights are in the benchmark: Mill Avenue at US 60 (758 cars) and Rural Road at Southern Avenue (8 phases, 1,344 cars). For the last one we do not know the best plan yet.</p></div>
+</div></div></section>
+
+<section class="band edit"><div class="in"><p style="margin:0">Lanes, cars an hour, clearances and the morning plan come from the signal file of Tempe in the open tool utdf2gmns (MIT License). Chosen by us: cars come evenly, one car leaves a lane every two seconds, and any phase may follow any other. This is a test of planning methods, not advice to a city; the City of Tempe took no part in it. The network follows Li, Mirchandani and Zhou (2015). Transportation+AI Lab, Arizona State University, CC BY 4.0.</p></div></section>
+
+<script>{
+const D={"step":2,"minutes":3,"last":240,"names":{"1":"US 60 ramp","2":"Rural Road, both directions","3":"Rural Road north, with its left turn"},"groups":[{"id":"1","name":"Rural Road, northbound left","lanes":2,"hour":533,"phases":[3]},{"id":"2","name":"Rural Road, northbound through","lanes":3,"hour":1797,"phases":[2,3]},{"id":"3","name":"Rural Road, southbound through","lanes":3,"hour":790,"phases":[2]},{"id":"4","name":"Rural Road, southbound right","lanes":1,"hour":222,"phases":[2]},{"id":"5","name":"US 60 ramp, left","lanes":1,"hour":347,"phases":[1]},{"id":"6","name":"US 60 ramp, through","lanes":1,"hour":42,"phases":[1]},{"id":"7","name":"US 60 ramp, right","lanes":1,"hour":875,"phases":[1]}],"change":[[0,1,0,40],[0,2,0,17],[0,3,0,10],[1,2,6,17],[1,3,6,10],[2,1,6,40],[2,3,6,10],[3,1,6,40],[3,2,6,17]],"morning":[[1,0,40],[2,46,68],[3,74,100],[1,106,150],[2,156,178],[3,184,210],[1,216,240]]},$=i=>document.getElementById(i),S=D.step,T=D.last/S,P=Object.keys(D.names).map(Number),clear={},short={};
+for(const [a,b,c,s] of D.change){clear[a+'-'+b]=Math.ceil(c/S);short[a+'-'+b]=Math.ceil(s/S)}
+for(const g of D.groups){const n=Math.floor(g.hour*D.minutes/60+.5);g.cars=n;g.come=Array(T).fill(0);for(let j=0;j<n;j++)g.come[Math.floor((2*j+1)*D.minutes*30/(n*S))]++}
+const G=D.groups,CARS=G.reduce((s,g)=>s+g.cars,0),fmt=x=>x.toLocaleString('en-US');
+const green={};for(const p of P)for(const r of P)green[p+'-'+r]=G.map(g=>g.phases.includes(p)&&g.phases.includes(r));
+// a plan here: [phase, steps of green] ...; greens() puts it on the clock
+function greens(way){const out=[];let t=0,was=0;for(const [p,k] of way){const a=t+clear[was+'-'+p];if(a>=T)break;t=Math.min(T,a+k);out.push([p,a,t]);was=p}out[out.length-1][2]=T;return out}
+function count(rows){let wait=0;const q=G.map(g=>{let x=0;const line=[],lit=Array(T).fill(false);rows.forEach(([p,a,b],i)=>{if(g.phases.includes(p))lit.fill(true,i&&g.phases.includes(rows[i-1][0])?rows[i-1][2]:a,b)});for(let t=0;t<T;t++){x+=g.come[t];if(lit[t])x-=Math.min(x,g.lanes);wait+=x;line.push(x)}return{line,lit}});return{wait:wait*S,q}}
+let way=D.morning.map(([p,a,b])=>[p,(b-a)/S]),old=[],kept=null,shown=T,pick=null,best=null;
+function change(w){old.push(JSON.stringify(way));way=w;pick=null;draw()}
+function walk(){const at=new Map(),key=(t,p)=>t*8+p,n=Array.from({length:T},()=>({}));let end=null,made=0;
+ const move=(q,w,a,b,on)=>{q=q.slice();for(let t=a;t<Math.min(b,T);t++)for(let i=0;i<G.length;i++){q[i]+=G[i].come[t];if(on[i])q[i]-=Math.min(q[i],G[i].lanes);w+=q[i]}return[q,w]};
+ const put=(t,p,[q,w],back)=>{if(t>=T){if(!q.some(x=>x)&&(!end||w<end.w))end={w,p,back};return}const k=key(t,p);let m=at.get(k);if(!m)at.set(k,m=new Map());const s=q.join(),h=m.get(s);if(!h||w<h.w)m.set(s,{q,w,back})};
+ for(const p of P)put(short['0-'+p],p,move(G.map(()=>0),0,0,short['0-'+p],green[p+'-'+p]),[p,0,null]);
+ for(let t=0;t<T;t++)for(const p of P){const m=at.get(key(t,p));if(!m)continue;at.delete(key(t,p));const keep=[];
+  for(const x of [...m.values()].sort((a,b)=>{if(a.w!==b.w)return a.w-b.w;const i=a.q.findIndex((v,i)=>v!==b.q[i]);return i<0?0:a.q[i]-b.q[i]})){if(keep.some(y=>y.q.every((v,i)=>v<=x.q[i])))continue;keep.push(x);
+   put(t+1,p,move(x.q,x.w,t,t+1,green[p+'-'+p]),x.back);
+   for(const r of P)if(r!==p){const a=t+clear[p+'-'+r],b=a+short[p+'-'+r];if(a>=T)continue;const[q,w]=move(x.q,x.w,t,a,green[p+'-'+r]);put(b,r,move(q,w,a,b,green[r+'-'+r]),[r,a,[...x.back,t]])}}
+  n[t][p]=keep.length;made+=keep.length}
+ const rows=[];let b=end.back,until=T;while(b){rows.unshift([b[0],b[1],until]);b=b[2];if(b)until=b[3]}
+ return{value:end.w*S,rows:rows.map(([p,a,e])=>[p,Math.min(T,e)-a]),made,n}}
+const ns='http://www.w3.org/2000/svg',svg=$('net'),el=(k,a,x)=>{const e=document.createElementNS(ns,k);for(const i in a)e.setAttribute(i,a[i]);if(x!=null)e.textContent=x;svg.append(e);return e};
+let W=0,X,Y;
+function draw(){const rows=greens(way),{wait,q}=count(rows),left=q.map((x,i)=>[x.line[T-1],G[i]]).filter(x=>x[0]),ok=!left.length;
+ $('v').textContent=fmt(wait);$('c').textContent=(wait/CARS).toFixed(1);$('n').textContent=rows.length;
+ const m=$('msg');m.className=ok?'':'bad';
+ m.textContent=!ok?`Not legal: ${left.map(([n,g])=>`${n} car${n>1?'s':''} (${g.name}) still there at second 240`).join('; ')}.`:best&&wait===best?'This is the best plan. No other plan is better.':wait===6960&&!old.length?'The morning plan of the signal file.':best?`${fmt(wait-best)} more than the best plan.`:wait<6960?`${fmt(6960-wait)} less than the morning plan.`:`${fmt(wait-6960)} more than the morning plan.`;
+ W=svg.clientWidth||700;const L=8,R=10,rh=54,qh=54,y0=26,top=y0+P.length*rh+30;X=t=>L+t*(W-L-R)/T;Y=p=>y0+(P.indexOf(p)+.62)*rh;
+ const H=top+G.length*qh+26;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';svg.replaceChildren();
+ for(const p of P){
+  for(let t=short['0-'+p];t<T;t++){const k=kept&&t<=shown?kept.n[t][p]||0:0;el('circle',{cx:X(t),cy:Y(p),r:k?Math.min(6.5,1.6+Math.sqrt(k)/3.2):1.3,fill:k?'var(--bay)':'var(--rule)','fill-opacity':k?.55:1})}}
+ if(pick){const[t,p]=pick,a=[[p,t+1,'']];for(const r of P)if(r!==p)a.push([r,t+clear[p+'-'+r]+short[p+'-'+r],t+clear[p+'-'+r]]);
+  for(const[r,b,c]of a)el('path',{d:r===p?`M${X(t)} ${Y(p)}H${X(Math.min(T,b))}`:`M${X(t)} ${Y(p)}L${X(Math.min(T,c))} ${Y(r)}H${X(Math.min(T,b))}`,fill:'none',stroke:'var(--ink)','stroke-width':2,'stroke-dasharray':'4 3'});
+  el('circle',{cx:X(t),cy:Y(p),r:7,fill:'none',stroke:'var(--ink)','stroke-width':2})}
+ rows.forEach(([p,a,b],i)=>{if(i){const[o,,e]=rows[i-1];el('path',{d:`M${X(e)} ${Y(o)}L${X(a)} ${Y(p)}`,stroke:'var(--amber)','stroke-width':4,'stroke-linecap':'round'})}});
+ rows.forEach(([p,a,b])=>{el('path',{d:`M${X(a)} ${Y(p)}H${X(b)}`,stroke:'var(--go)','stroke-width':7,'stroke-linecap':'round'});if(X(b)-X(a)>24)el('text',{x:(X(a)+X(b))/2,y:Y(p)+20,'text-anchor':'middle',style:'fill:var(--go);font-weight:600'},(b-a)*S+(X(b)-X(a)>40?' s':''))});
+ for(const p of P)el('text',{x:L,y:Y(p)-17,class:'m',style:'paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round'},`Phase ${p}: ${D.names[p]}`);
+ const most=Math.max(...q.map(x=>Math.max(...x.line)));
+ el('text',{x:L,y:top-8,style:'font-weight:600'},'Cars that wait, and when they have green');
+ q.forEach(({line,lit},i)=>{const y=top+(i+1)*qh-8,h=v=>y-v*(qh-26)/most;let d=`M${X(0)} ${y}`;line.forEach((v,t)=>d+=`L${X(t)} ${h(v)}L${X(t+1)} ${h(v)}`);el('path',{d:d+`L${X(T)} ${y}Z`,fill:'var(--bay)','fill-opacity':.75});
+  let t=0;while(t<T){let e=t;while(e<T&&lit[e]===lit[t])e++;el('rect',{x:X(t),y:y+1,width:X(e)-X(t),height:4,fill:lit[t]?'var(--go)':'var(--rule)'});t=e}
+  el('text',{x:L,y:y-qh+22,class:'m'},`${G[i].name}, ${G[i].lanes} lane${G[i].lanes>1?'s':''}: at most ${Math.max(...line)}`)});
+ for(let s=0;s<=D.last;s+=60)el('text',{x:X(s/S),y:H-4,'text-anchor':s?s===D.last?'end':'middle':'start',class:'m'},s?s+(W>500?' seconds':' s'):'0');
+ const ul=$('rows');ul.replaceChildren();rows.forEach(([p,a,b],i)=>{const li=document.createElement('li'),s=document.createElement('select'),last=i===rows.length-1,min=short[(i?rows[i-1][0]:0)+'-'+p];
+  s.setAttribute('aria-label','Phase of green '+(i+1));for(const r of P){const o=new Option(`${r}: ${D.names[r]}`,r,false,r===p);o.disabled=i&&rows[i-1][0]===r||!last&&rows[i+1][0]===r;s.add(o)}
+  const now=()=>rows.map(([p,a,b])=>[p,b-a]);
+  s.onchange=()=>{const w=now();w[i][0]=+s.value;change(fit(w))};
+  const bt=(x,n,f,off)=>{const e=document.createElement('button');e.textContent=x;e.setAttribute('aria-label',n);e.disabled=!!off;e.onclick=f;return e},sp=document.createElement('span');sp.textContent=`${(b-a)*S} s`;const br=document.createElement('br');sp.append(br,`${a*S}–${b*S}`);
+  li.append(s,bt('−','Green '+(i+1)+' 2 seconds shorter',()=>{const w=now();w[i][1]--;change(fit(w))},last||b-a<=min),sp,bt('+','Green '+(i+1)+' 2 seconds longer',()=>{const w=now();w[i][1]++;change(fit(w))},last),bt('×','Remove green '+(i+1),()=>{const w=now();w.splice(i,1);if(i&&i<w.length&&w[i][0]===w[i-1][0]){w[i-1][1]+=w[i][1];w.splice(i,1)}change(fit(w))},rows.length<2));ul.append(li)});
+ $('undo').disabled=!old.length;
+ $('csv').textContent='phase,green_from,green_until\n'+rows.map(([p,a,b])=>[p,a*S,b*S].join()).join('\n');
+ if(!pick&&!kept)$('tip').textContent='Green: the light. Amber: clearance on the way to the next phase. Tap a dot to see where the light can go from there.'}
+const fit=w=>w.map(([p,k],i)=>[p,Math.max(k,short[(i?w[i-1][0]:0)+'-'+p])]);
+$('mor').onclick=()=>change(D.morning.map(([p,a,b])=>[p,(b-a)/S]));
+$('undo').onclick=()=>{way=JSON.parse(old.pop());pick=null;draw()};
+$('add').onclick=()=>{const rows=greens(way),w=rows.map(([p,a,b])=>[p,b-a]),l=w[w.length-1],was=w.length>1?w[w.length-2][0]:0,p=P.find(r=>r!==l[0]&&r!==was)||P.find(r=>r!==l[0]);l[1]=Math.max(short[was+'-'+l[0]],Math.min(l[1]-8,Math.ceil(l[1]/2)));w.push([p,short[l[0]+'-'+p]]);const f=fit(w);if(greens(f).length>rows.length)change(f);else $('msg').textContent='There is no room for another green. Remove one or make one shorter first.'};
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('csv').textContent);b.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents($('csv'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selected: copy it'}setTimeout(()=>b.textContent='Copy',1600)};
+$('walk').onclick=()=>{const t0=performance.now();kept=walk();const ms=performance.now()-t0;best=kept.value;old.push(JSON.stringify(way));pick=null;
+ const done=()=>{shown=T;way=kept.rows;draw();$('tip').textContent=`${fmt(kept.made)} plans were carried along side by side, in ${ms<1000?Math.round(ms)+' ms':(ms/1000).toFixed(1)+' s'} on this device. A larger dot: more plans meet there. The best one waits ${fmt(best)} seconds, and no plan can be better.`};
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return done();
+ const b=$('walk');b.disabled=true;const st=performance.now(),go=()=>{shown=Math.floor((performance.now()-st)/2200*T);if(shown>=T){b.disabled=false;done()}else{draw();$('tip').textContent=`Second ${shown*S}: ${fmt(P.reduce((s,p)=>s+(kept.n[shown][p]||0),0))} plans side by side.`;requestAnimationFrame(go)}};go()};
+svg.onclick=e=>{const b=svg.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,p=P.find(p=>Math.abs(Y(p)-y)<24);if(!p)return;const t=Math.max(short['0-'+p],Math.min(T-1,Math.round((x-X(0))/(X(1)-X(0)))));pick=[t,p];draw();
+ $('tip').textContent=`Second ${t*S}, phase ${p} is green. It can stay 2 more seconds, or change: `+P.filter(r=>r!==p).map(r=>{const c=clear[p+'-'+r]*S,g=short[p+'-'+r]*S;return`to phase ${r} with ${c} seconds of clearance and at least ${g} of green${t*S+c>=D.last?' (too late now)':''}`}).join(', or ')+'.'+(kept&&kept.n[t][p]?` ${fmt(kept.n[t][p])} plans side by side here.`:'')};
+draw();const ro=new ResizeObserver(()=>{if(svg.clientWidth!==W)draw()});ro.observe(svg)
+}</script></body></html>

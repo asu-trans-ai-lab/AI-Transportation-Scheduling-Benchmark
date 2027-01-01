@@ -1,0 +1,441 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-15-vehicle-provence",
+ "number": "9-R15-4-01",
+ "version": "0.8.0",
+ "title": "One day of the regional trains ZOU!: how few train sets?",
+ "question": "How few train sets can run this day?",
+ "story": "661 rail trips run on 2027-01-13, a Wednesday. After a trip the train set waits for the next one, or it goes empty to another place. Which train set runs which trip, so that the day needs as few train sets as possible and little empty running?",
+ "mode": "rail",
+ "place": "Provence, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "Marseille-Saint-Charles",
+   "lat": 43.30267,
+   "lon": 5.38041,
+   "s2": "12c9c094"
+  },
+  {
+   "id": "2",
+   "name": "Nice-Ville",
+   "lat": 43.70456,
+   "lon": 7.2619,
+   "s2": "12cdd004"
+  },
+  {
+   "id": "3",
+   "name": "Carnoules",
+   "lat": 43.29751,
+   "lon": 6.18619,
+   "s2": "12c9388c"
+  },
+  {
+   "id": "4",
+   "name": "Cannes La Bocca",
+   "lat": 43.54887,
+   "lon": 6.98666,
+   "s2": "12ce823c"
+  },
+  {
+   "id": "5",
+   "name": "Hyères",
+   "lat": 43.1089,
+   "lon": 6.12421,
+   "s2": "12c923bc"
+  },
+  {
+   "id": "6",
+   "name": "Les Arcs - Draguignan",
+   "lat": 43.45573,
+   "lon": 6.48242,
+   "s2": "12ceadfc"
+  },
+  {
+   "id": "7",
+   "name": "Toulon",
+   "lat": 43.12835,
+   "lon": 5.9294,
+   "s2": "12c91b1c"
+  },
+  {
+   "id": "8",
+   "name": "Grenoble",
+   "lat": 45.19149,
+   "lon": 5.71455,
+   "s2": "478af484"
+  },
+  {
+   "id": "9",
+   "name": "Aubagne",
+   "lat": 43.29607,
+   "lon": 5.56632,
+   "s2": "12c9a334"
+  },
+  {
+   "id": "10",
+   "name": "Pertuis",
+   "lat": 43.68458,
+   "lon": 5.50372,
+   "s2": "12ca2714"
+  },
+  {
+   "id": "11",
+   "name": "Monaco-Monte-Carlo",
+   "lat": 43.73841,
+   "lon": 7.41975,
+   "s2": "12cdc28c"
+  },
+  {
+   "id": "12",
+   "name": "VENTIMIGLIA",
+   "lat": 43.79257,
+   "lon": 7.61023,
+   "s2": "12cded8c"
+  },
+  {
+   "id": "13",
+   "name": "Narbonne",
+   "lat": 43.19062,
+   "lon": 3.00567,
+   "s2": "12b1ac6c"
+  },
+  {
+   "id": "14",
+   "name": "Montpellier Saint-Roch",
+   "lat": 43.60474,
+   "lon": 3.88067,
+   "s2": "12b6afa4"
+  },
+  {
+   "id": "15",
+   "name": "Carpentras",
+   "lat": 44.04848,
+   "lon": 5.04444,
+   "s2": "12b58a14"
+  },
+  {
+   "id": "16",
+   "name": "Avignon Centre",
+   "lat": 43.94192,
+   "lon": 4.80527,
+   "s2": "12b5eb8c"
+  },
+  {
+   "id": "17",
+   "name": "Die",
+   "lat": 44.75824,
+   "lon": 5.36322,
+   "s2": "12cab7b4"
+  },
+  {
+   "id": "18",
+   "name": "Valence Ville",
+   "lat": 44.92808,
+   "lon": 4.89329,
+   "s2": "47f5582c"
+  },
+  {
+   "id": "19",
+   "name": "Briançon",
+   "lat": 44.88984,
+   "lon": 6.63297,
+   "s2": "4789e484"
+  },
+  {
+   "id": "20",
+   "name": "Veynes Dévoluy",
+   "lat": 44.53202,
+   "lon": 5.81581,
+   "s2": "12cb18cc"
+  },
+  {
+   "id": "21",
+   "name": "Gap",
+   "lat": 44.56371,
+   "lon": 6.08567,
+   "s2": "12cb406c"
+  },
+  {
+   "id": "22",
+   "name": "Romans - Bourg-de-Péage",
+   "lat": 45.04886,
+   "lon": 5.04957,
+   "s2": "47f54d74"
+  },
+  {
+   "id": "23",
+   "name": "Annecy",
+   "lat": 45.90205,
+   "lon": 6.12183,
+   "s2": "478b8ffc"
+  },
+  {
+   "id": "24",
+   "name": "Menton",
+   "lat": 43.77443,
+   "lon": 7.49321,
+   "s2": "12cdebdc"
+  },
+  {
+   "id": "25",
+   "name": "Miramas",
+   "lat": 43.58074,
+   "lon": 4.99956,
+   "s2": "12b603bc"
+  },
+  {
+   "id": "26",
+   "name": "Chambéry - Challes-les-Eaux",
+   "lat": 45.5713,
+   "lon": 5.91955,
+   "s2": "478ba8f4"
+  },
+  {
+   "id": "27",
+   "name": "Sisteron",
+   "lat": 44.19022,
+   "lon": 5.94658,
+   "s2": "12cba6f4"
+  },
+  {
+   "id": "28",
+   "name": "Clelles - Mens",
+   "lat": 44.82727,
+   "lon": 5.60503,
+   "s2": "12cad304"
+  },
+  {
+   "id": "29",
+   "name": "Lyon Part Dieu",
+   "lat": 45.7606,
+   "lon": 4.85941,
+   "s2": "47f4ea64"
+  },
+  {
+   "id": "30",
+   "name": "Cannes",
+   "lat": 43.55391,
+   "lon": 7.01971,
+   "s2": "12ce8194"
+  },
+  {
+   "id": "31",
+   "name": "Tende",
+   "lat": 44.08992,
+   "lon": 7.59412,
+   "s2": "12cd9cbc"
+  },
+  {
+   "id": "32",
+   "name": "Breil-sur-Roya",
+   "lat": 43.94406,
+   "lon": 7.51645,
+   "s2": "12cd96cc"
+  },
+  {
+   "id": "33",
+   "name": "Drap - Cantaron",
+   "lat": 43.75986,
+   "lon": 7.31704,
+   "s2": "12cdc44c"
+  },
+  {
+   "id": "34",
+   "name": "Aix-en-Provence",
+   "lat": 43.5229,
+   "lon": 5.44533,
+   "s2": "12c98d9c"
+  },
+  {
+   "id": "35",
+   "name": "Avignon TGV",
+   "lat": 43.92194,
+   "lon": 4.78614,
+   "s2": "12b5ebdc"
+  },
+  {
+   "id": "36",
+   "name": "Grasse",
+   "lat": 43.65334,
+   "lon": 6.92555,
+   "s2": "12cc28ac"
+  },
+  {
+   "id": "37",
+   "name": "Mâcon",
+   "lat": 46.30257,
+   "lon": 4.82489,
+   "s2": "47f36e54"
+  },
+  {
+   "id": "38",
+   "name": "Lyon Perrache",
+   "lat": 45.74851,
+   "lon": 4.82578,
+   "s2": "47f4ebb4"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "R15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "661 trips, 38 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 661,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 38,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 48,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 118000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of the regional trains ZOU!, feed tdg-83990 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the regional trains ZOU!. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

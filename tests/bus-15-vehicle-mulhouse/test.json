@@ -1,0 +1,840 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-mulhouse",
+ "number": "2033020-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Soléa: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,688 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Mulhouse, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "DON BOSCO",
+   "lat": 47.81287,
+   "lon": 7.33981,
+   "s2": "47919d1c"
+  },
+  {
+   "id": "2",
+   "name": "LYCEE  EPISCOPAL",
+   "lat": 47.70113,
+   "lon": 7.29802,
+   "s2": "47919abc"
+  },
+  {
+   "id": "3",
+   "name": "COLLEGE NONNENBRUCH",
+   "lat": 47.76255,
+   "lon": 7.27844,
+   "s2": "479184a4"
+  },
+  {
+   "id": "4",
+   "name": "HOPITAL E.MULLER",
+   "lat": 47.72387,
+   "lon": 7.34322,
+   "s2": "47919a54"
+  },
+  {
+   "id": "5",
+   "name": "MER ROUGE",
+   "lat": 47.74499,
+   "lon": 7.29518,
+   "s2": "47919b34"
+  },
+  {
+   "id": "6",
+   "name": "CHATAIGNIER",
+   "lat": 47.77693,
+   "lon": 7.32862,
+   "s2": "47919c9c"
+  },
+  {
+   "id": "7",
+   "name": "BANTZENHEIM NORD",
+   "lat": 47.83041,
+   "lon": 7.51415,
+   "s2": "4791a004"
+  },
+  {
+   "id": "8",
+   "name": "BANTZENHEIM EGLISE",
+   "lat": 47.82562,
+   "lon": 7.51633,
+   "s2": "4791a004"
+  },
+  {
+   "id": "9",
+   "name": "NIFFER MAIRIE",
+   "lat": 47.71219,
+   "lon": 7.50883,
+   "s2": "4791a2f4"
+  },
+  {
+   "id": "10",
+   "name": "HOMBOURG CHATEAU",
+   "lat": 47.753,
+   "lon": 7.50491,
+   "s2": "4791a21c"
+  },
+  {
+   "id": "11",
+   "name": "HOMBOURG MAIRIE",
+   "lat": 47.75904,
+   "lon": 7.50513,
+   "s2": "4791a1f4"
+  },
+  {
+   "id": "12",
+   "name": "MASSIF CENTRAL",
+   "lat": 47.78257,
+   "lon": 7.51545,
+   "s2": "4791a1c4"
+  },
+  {
+   "id": "13",
+   "name": "COLLEGE MONOD",
+   "lat": 47.78778,
+   "lon": 7.51039,
+   "s2": "4791a1cc"
+  },
+  {
+   "id": "14",
+   "name": "CENTRE NAUTIQUE",
+   "lat": 47.74094,
+   "lon": 7.4181,
+   "s2": "47919914"
+  },
+  {
+   "id": "15",
+   "name": "DORNACH GARE DMC",
+   "lat": 47.74793,
+   "lon": 7.30925,
+   "s2": "47919b3c"
+  },
+  {
+   "id": "16",
+   "name": "SAUSHEIM MAIRIE",
+   "lat": 47.79106,
+   "lon": 7.37111,
+   "s2": "47919c44"
+  },
+  {
+   "id": "17",
+   "name": "CLAIR HORIZON",
+   "lat": 47.69171,
+   "lon": 7.28687,
+   "s2": "47919aac"
+  },
+  {
+   "id": "18",
+   "name": "EUROPE",
+   "lat": 47.75077,
+   "lon": 7.34237,
+   "s2": "47919b9c"
+  },
+  {
+   "id": "19",
+   "name": "ROUGET DE L'ISLE",
+   "lat": 47.81505,
+   "lon": 7.25875,
+   "s2": "47918254"
+  },
+  {
+   "id": "20",
+   "name": "KEMBS PRES",
+   "lat": 47.68446,
+   "lon": 7.50459,
+   "s2": "4791a2cc"
+  },
+  {
+   "id": "21",
+   "name": "LUTTERBACH GARE",
+   "lat": 47.75812,
+   "lon": 7.27746,
+   "s2": "479184bc"
+  },
+  {
+   "id": "22",
+   "name": "SAINTE URSULE",
+   "lat": 47.75595,
+   "lon": 7.37758,
+   "s2": "47919bf4"
+  },
+  {
+   "id": "23",
+   "name": "MAISON DU TERRITOIRE",
+   "lat": 47.77648,
+   "lon": 7.38253,
+   "s2": "47919c14"
+  },
+  {
+   "id": "24",
+   "name": "CEZANNE",
+   "lat": 47.73396,
+   "lon": 7.29166,
+   "s2": "47919b2c"
+  },
+  {
+   "id": "25",
+   "name": "CCI CAMPUS",
+   "lat": 47.72834,
+   "lon": 7.30646,
+   "s2": "47919adc"
+  },
+  {
+   "id": "26",
+   "name": "COLLEGE ZOLA",
+   "lat": 47.78628,
+   "lon": 7.32939,
+   "s2": "47919c94"
+  },
+  {
+   "id": "27",
+   "name": "KRUTENAU",
+   "lat": 47.83321,
+   "lon": 7.54866,
+   "s2": "47910a84"
+  },
+  {
+   "id": "28",
+   "name": "RUMERSHEIM EGLISE",
+   "lat": 47.85173,
+   "lon": 7.5242,
+   "s2": "47910ab4"
+  },
+  {
+   "id": "29",
+   "name": "MUNCHHOUSE NORD",
+   "lat": 47.87219,
+   "lon": 7.4521,
+   "s2": "479175b4"
+  },
+  {
+   "id": "30",
+   "name": "COLLEGE PEGUY",
+   "lat": 47.79258,
+   "lon": 7.2348,
+   "s2": "47918394"
+  },
+  {
+   "id": "31",
+   "name": "TABLE RONDE",
+   "lat": 47.82746,
+   "lon": 7.2766,
+   "s2": "479182f4"
+  },
+  {
+   "id": "32",
+   "name": "COLLEGE MERMOZ",
+   "lat": 47.79784,
+   "lon": 7.23826,
+   "s2": "479183bc"
+  },
+  {
+   "id": "33",
+   "name": "LESAGE",
+   "lat": 47.75585,
+   "lon": 7.31308,
+   "s2": "47919b44"
+  },
+  {
+   "id": "34",
+   "name": "SuperU BRUNSTATT",
+   "lat": 47.72552,
+   "lon": 7.3202,
+   "s2": "47919ae4"
+  },
+  {
+   "id": "35",
+   "name": "CHEVREUILS",
+   "lat": 47.76375,
+   "lon": 7.28085,
+   "s2": "479184a4"
+  },
+  {
+   "id": "36",
+   "name": "COLIBRIS",
+   "lat": 47.81742,
+   "lon": 7.37843,
+   "s2": "47919dbc"
+  },
+  {
+   "id": "37",
+   "name": "LEFEBVRE",
+   "lat": 47.75679,
+   "lon": 7.34802,
+   "s2": "47919b84"
+  },
+  {
+   "id": "38",
+   "name": "ELSASS",
+   "lat": 47.86378,
+   "lon": 7.25658,
+   "s2": "47917894"
+  },
+  {
+   "id": "39",
+   "name": "BOLLWILLER GARE",
+   "lat": 47.85682,
+   "lon": 7.26698,
+   "s2": "47917884"
+  },
+  {
+   "id": "40",
+   "name": "STAFFELFELDEN MAIRIE",
+   "lat": 47.82742,
+   "lon": 7.25496,
+   "s2": "4791825c"
+  },
+  {
+   "id": "41",
+   "name": "FEES",
+   "lat": 47.82395,
+   "lon": 7.27022,
+   "s2": "479182f4"
+  },
+  {
+   "id": "42",
+   "name": "ROSSALMEND",
+   "lat": 47.82451,
+   "lon": 7.28126,
+   "s2": "479182ec"
+  },
+  {
+   "id": "43",
+   "name": "CHATEAU D'EAU",
+   "lat": 47.75069,
+   "lon": 7.22474,
+   "s2": "47918444"
+  },
+  {
+   "id": "44",
+   "name": "LES PERCHES",
+   "lat": 47.75189,
+   "lon": 7.24257,
+   "s2": "4791845c"
+  },
+  {
+   "id": "45",
+   "name": "STAFFELFELDEN REPUBLIQUE",
+   "lat": 47.82778,
+   "lon": 7.25071,
+   "s2": "47918244"
+  },
+  {
+   "id": "46",
+   "name": "COLLINES IKEA",
+   "lat": 47.73253,
+   "lon": 7.28419,
+   "s2": "479184d4"
+  },
+  {
+   "id": "47",
+   "name": "RATTACHEMENT",
+   "lat": 47.76987,
+   "lon": 7.3213,
+   "s2": "47919ca4"
+  },
+  {
+   "id": "48",
+   "name": "CITE ADMINISTRATIVE",
+   "lat": 47.75649,
+   "lon": 7.33499,
+   "s2": "47919b74"
+  },
+  {
+   "id": "49",
+   "name": "BOURGOGNE",
+   "lat": 47.74604,
+   "lon": 7.36749,
+   "s2": "47919bec"
+  },
+  {
+   "id": "50",
+   "name": "SAINT-JEAN",
+   "lat": 47.7458,
+   "lon": 7.39949,
+   "s2": "4791995c"
+  },
+  {
+   "id": "51",
+   "name": "LILAS",
+   "lat": 47.75619,
+   "lon": 7.36431,
+   "s2": "47919b8c"
+  },
+  {
+   "id": "52",
+   "name": "MIRABELLES",
+   "lat": 47.80122,
+   "lon": 7.38444,
+   "s2": "47919c34"
+  },
+  {
+   "id": "53",
+   "name": "PLACE DE THIERS",
+   "lat": 47.80953,
+   "lon": 7.33727,
+   "s2": "47919d1c"
+  },
+  {
+   "id": "54",
+   "name": "GARE CENTRALE",
+   "lat": 47.74304,
+   "lon": 7.34322,
+   "s2": "47919ba4"
+  },
+  {
+   "id": "55",
+   "name": "PELERINS",
+   "lat": 47.73584,
+   "lon": 7.27062,
+   "s2": "479184dc"
+  },
+  {
+   "id": "56",
+   "name": "NONNENBRUCH",
+   "lat": 47.77673,
+   "lon": 7.28933,
+   "s2": "47918354"
+  },
+  {
+   "id": "57",
+   "name": "TRIVIER - FERNANDEZ",
+   "lat": 47.70551,
+   "lon": 7.22484,
+   "s2": "4791859c"
+  },
+  {
+   "id": "58",
+   "name": "ARCHE",
+   "lat": 47.72694,
+   "lon": 7.22706,
+   "s2": "479185b4"
+  },
+  {
+   "id": "59",
+   "name": "SAINT-WENDELIN",
+   "lat": 47.69072,
+   "lon": 7.40078,
+   "s2": "479199dc"
+  },
+  {
+   "id": "60",
+   "name": "PEUPLIERS",
+   "lat": 47.70865,
+   "lon": 7.39677,
+   "s2": "47919994"
+  },
+  {
+   "id": "61",
+   "name": "COURTINE",
+   "lat": 47.71986,
+   "lon": 7.39052,
+   "s2": "47919984"
+  },
+  {
+   "id": "62",
+   "name": "GRAFFENWALD",
+   "lat": 47.7813,
+   "lon": 7.2246,
+   "s2": "479183f4"
+  },
+  {
+   "id": "63",
+   "name": "HOHMATTEN",
+   "lat": 47.8137,
+   "lon": 7.24336,
+   "s2": "4791824c"
+  },
+  {
+   "id": "64",
+   "name": "ESPALE",
+   "lat": 47.7792,
+   "lon": 7.38541,
+   "s2": "47919c14"
+  },
+  {
+   "id": "65",
+   "name": "TARN BIS",
+   "lat": 47.75213,
+   "lon": 7.31028,
+   "s2": "47919b44"
+  },
+  {
+   "id": "66",
+   "name": "ILLZACH MAIRIE",
+   "lat": 47.78148,
+   "lon": 7.34768,
+   "s2": "47919c8c"
+  },
+  {
+   "id": "67",
+   "name": "LAMBERT",
+   "lat": 47.75452,
+   "lon": 7.32955,
+   "s2": "47919b6c"
+  },
+  {
+   "id": "68",
+   "name": "LINGE",
+   "lat": 47.80625,
+   "lon": 7.33019,
+   "s2": "47919cdc"
+  },
+  {
+   "id": "69",
+   "name": "SAINT-MALO",
+   "lat": 47.77569,
+   "lon": 7.31547,
+   "s2": "47919ca4"
+  },
+  {
+   "id": "70",
+   "name": "BALDERSHEIM MAIRIE",
+   "lat": 47.80159,
+   "lon": 7.37814,
+   "s2": "47919c4c"
+  },
+  {
+   "id": "71",
+   "name": "MOULIN",
+   "lat": 47.82024,
+   "lon": 7.37857,
+   "s2": "47919dbc"
+  },
+  {
+   "id": "72",
+   "name": "OSENBACH",
+   "lat": 47.78859,
+   "lon": 7.35256,
+   "s2": "47919c5c"
+  },
+  {
+   "id": "73",
+   "name": "PONT DE L'ILL",
+   "lat": 47.81989,
+   "lon": 7.35817,
+   "s2": "47919d0c"
+  },
+  {
+   "id": "74",
+   "name": "SAINTE-BARBE",
+   "lat": 47.82567,
+   "lon": 7.3345,
+   "s2": "47919d3c"
+  },
+  {
+   "id": "75",
+   "name": "ROTONDE",
+   "lat": 47.76475,
+   "lon": 7.3914,
+   "s2": "47919c04"
+  },
+  {
+   "id": "76",
+   "name": "PARC EXPO m2A",
+   "lat": 47.76166,
+   "lon": 7.33779,
+   "s2": "47919b7c"
+  },
+  {
+   "id": "77",
+   "name": "COLLEGE PFLIMLIN",
+   "lat": 47.72635,
+   "lon": 7.31544,
+   "s2": "47919ae4"
+  },
+  {
+   "id": "78",
+   "name": "BEL AIR",
+   "lat": 47.73346,
+   "lon": 7.30407,
+   "s2": "47919b24"
+  },
+  {
+   "id": "79",
+   "name": "CERISIERS",
+   "lat": 47.75214,
+   "lon": 7.23013,
+   "s2": "47918444"
+  },
+  {
+   "id": "80",
+   "name": "JONQUILLES (C5b)",
+   "lat": 47.76163,
+   "lon": 7.36481,
+   "s2": "47919b8c"
+  },
+  {
+   "id": "81",
+   "name": "COLLEGE ULRICH",
+   "lat": 47.72288,
+   "lon": 7.4247,
+   "s2": "47919904"
+  },
+  {
+   "id": "82",
+   "name": "ANNE FRANK",
+   "lat": 47.7639,
+   "lon": 7.36752,
+   "s2": "47919b8c"
+  },
+  {
+   "id": "83",
+   "name": "CAMPANULE",
+   "lat": 47.73591,
+   "lon": 7.25722,
+   "s2": "479184e4"
+  },
+  {
+   "id": "84",
+   "name": "PRES",
+   "lat": 47.79927,
+   "lon": 7.37552,
+   "s2": "47919c4c"
+  },
+  {
+   "id": "85",
+   "name": "KINGERSHEIM USINES",
+   "lat": 47.79094,
+   "lon": 7.34182,
+   "s2": "47919cf4"
+  },
+  {
+   "id": "86",
+   "name": "OBERDORF",
+   "lat": 47.73612,
+   "lon": 7.26264,
+   "s2": "479184e4"
+  },
+  {
+   "id": "87",
+   "name": "FRANCHE COMTE",
+   "lat": 47.79634,
+   "lon": 7.38142,
+   "s2": "47919c34"
+  },
+  {
+   "id": "88",
+   "name": "STIERMATT",
+   "lat": 47.67473,
+   "lon": 7.37339,
+   "s2": "4791974c"
+  },
+  {
+   "id": "89",
+   "name": "RICHWILLER MAIRIE",
+   "lat": 47.77904,
+   "lon": 7.28411,
+   "s2": "4791835c"
+  },
+  {
+   "id": "90",
+   "name": "COLLEGE PAGNOL",
+   "lat": 47.8191,
+   "lon": 7.33057,
+   "s2": "47919d3c"
+  },
+  {
+   "id": "91",
+   "name": "25 NOVEMBRE",
+   "lat": 47.71979,
+   "lon": 7.29892,
+   "s2": "47919adc"
+  },
+  {
+   "id": "92",
+   "name": "KLEINDORF",
+   "lat": 47.75879,
+   "lon": 7.27188,
+   "s2": "47918494"
+  },
+  {
+   "id": "93",
+   "name": "VIGNERONS",
+   "lat": 47.71976,
+   "lon": 7.31749,
+   "s2": "47919ae4"
+  },
+  {
+   "id": "94",
+   "name": "ETANG SAINT-PIERRE",
+   "lat": 47.77455,
+   "lon": 7.29441,
+   "s2": "47918354"
+  },
+  {
+   "id": "95",
+   "name": "UNIVERSITE",
+   "lat": 47.73373,
+   "lon": 7.31576,
+   "s2": "47919b1c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,688 trips, 95 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1688,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 95,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 8834,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 197000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Soléa, feed tdg-80492 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Licence Ouverte 2.0 (Etalab)",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Soléa. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

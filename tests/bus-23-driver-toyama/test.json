@@ -1,0 +1,504 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-23-driver-toyama",
+ "number": "2333323-T23-0-01",
+ "version": "0.8.0",
+ "title": "Whole days for the bus drivers of Toyama Chihō Railway buses",
+ "question": "How few drivers can run this day, if every driver is home again in time?",
+ "story": "773 bus trips run on 2027-01-13, a Wednesday. A driver takes trips one after the other and ends the day where it began. A driver may also ride along on a trip that somebody else drives. Which driver is on which trips, so that as few drivers as possible come to work?",
+ "mode": "bus",
+ "place": "Toyama, Japan",
+ "places": [
+  {
+   "id": "1012_01",
+   "name": "富山駅北口",
+   "lat": 36.70214,
+   "lon": 137.21407,
+   "s2": "5ff7909c"
+  },
+  {
+   "id": "1714_01",
+   "name": "四方神明町",
+   "lat": 36.75799,
+   "lon": 137.19454,
+   "s2": "5ff7993c"
+  },
+  {
+   "id": "1732_01",
+   "name": "新港東口",
+   "lat": 36.77315,
+   "lon": 137.11864,
+   "s2": "5ff79dd4"
+  },
+  {
+   "id": "1747_01",
+   "name": "クロスベイ新湊",
+   "lat": 36.78229,
+   "lon": 137.07942,
+   "s2": "5ff79df4"
+  },
+  {
+   "id": "1772_01",
+   "name": "ひみ番屋街",
+   "lat": 36.86406,
+   "lon": 136.98706,
+   "s2": "5ff7724c"
+  },
+  {
+   "id": "1828_01",
+   "name": "本郷町五区",
+   "lat": 36.66409,
+   "lon": 137.23443,
+   "s2": "5ff791bc"
+  },
+  {
+   "id": "1851_01",
+   "name": "福沢",
+   "lat": 36.599,
+   "lon": 137.26035,
+   "s2": "5ff78d3c"
+  },
+  {
+   "id": "1855_01",
+   "name": "富山国際大学",
+   "lat": 36.59927,
+   "lon": 137.27605,
+   "s2": "5ff78d3c"
+  },
+  {
+   "id": "1919_01",
+   "name": "辰尾団地",
+   "lat": 36.62586,
+   "lon": 137.21812,
+   "s2": "5ff78ddc"
+  },
+  {
+   "id": "2118_01",
+   "name": "生地駅",
+   "lat": 36.90602,
+   "lon": 137.42601,
+   "s2": "5ff7a974"
+  },
+  {
+   "id": "2228_01",
+   "name": "黒部駅前",
+   "lat": 36.87055,
+   "lon": 137.43433,
+   "s2": "5ff7af2c"
+  },
+  {
+   "id": "2245_01",
+   "name": "桜井高校",
+   "lat": 36.86895,
+   "lon": 137.4496,
+   "s2": "5ff7af24"
+  },
+  {
+   "id": "2252_01",
+   "name": "道の駅KOKOくろべ",
+   "lat": 36.87848,
+   "lon": 137.42809,
+   "s2": "5ff7a8d4"
+  },
+  {
+   "id": "2412_01",
+   "name": "池尻",
+   "lat": 36.8196,
+   "lon": 137.50871,
+   "s2": "5ff7b014"
+  },
+  {
+   "id": "2413_01",
+   "name": "福平",
+   "lat": 36.81367,
+   "lon": 137.51032,
+   "s2": "5ff7b06c"
+  },
+  {
+   "id": "3006_01",
+   "name": "黒部宇奈月温泉駅",
+   "lat": 36.87406,
+   "lon": 137.48167,
+   "s2": "5ff7ae94"
+  },
+  {
+   "id": "301_02",
+   "name": "総曲輪",
+   "lat": 36.68992,
+   "lon": 137.21254,
+   "s2": "5ff7908c"
+  },
+  {
+   "id": "314_01",
+   "name": "最勝寺",
+   "lat": 36.6424,
+   "lon": 137.21056,
+   "s2": "5ff78e14"
+  },
+  {
+   "id": "3232_01",
+   "name": "高岡駅前",
+   "lat": 36.74237,
+   "lon": 137.01577,
+   "s2": "5ff782c4"
+  },
+  {
+   "id": "3238_01",
+   "name": "新高岡駅",
+   "lat": 36.72653,
+   "lon": 137.01119,
+   "s2": "5ff782fc"
+  },
+  {
+   "id": "332_01",
+   "name": "笹津",
+   "lat": 36.56403,
+   "lon": 137.2127,
+   "s2": "5ff78b4c"
+  },
+  {
+   "id": "3400_01",
+   "name": "富山まちなか病院前",
+   "lat": 36.68974,
+   "lon": 137.20456,
+   "s2": "5ff79064"
+  },
+  {
+   "id": "3421_01",
+   "name": "大杉",
+   "lat": 36.60953,
+   "lon": 137.15936,
+   "s2": "5ff78eac"
+  },
+  {
+   "id": "3436_01",
+   "name": "八尾高校前",
+   "lat": 36.58568,
+   "lon": 137.13062,
+   "s2": "5ff78bcc"
+  },
+  {
+   "id": "3437_01",
+   "name": "大沢野行政センター前",
+   "lat": 36.57951,
+   "lon": 137.20521,
+   "s2": "5ff78b64"
+  },
+  {
+   "id": "3457_01",
+   "name": "長沢",
+   "lat": 36.64992,
+   "lon": 137.12368,
+   "s2": "5ff78f6c"
+  },
+  {
+   "id": "3470_03",
+   "name": "速星二区",
+   "lat": 36.65847,
+   "lon": 137.15989,
+   "s2": "5ff78fbc"
+  },
+  {
+   "id": "3482_01",
+   "name": "八尾駅",
+   "lat": 36.59218,
+   "lon": 137.13826,
+   "s2": "5ff78bdc"
+  },
+  {
+   "id": "3484_01",
+   "name": "八尾営業所",
+   "lat": 36.58771,
+   "lon": 137.1421,
+   "s2": "5ff78bc4"
+  },
+  {
+   "id": "3509_01",
+   "name": "富山空港",
+   "lat": 36.64355,
+   "lon": 137.18967,
+   "s2": "5ff78e44"
+  },
+  {
+   "id": "3540_01",
+   "name": "総合運動公園",
+   "lat": 36.62338,
+   "lon": 137.19432,
+   "s2": "5ff78dd4"
+  },
+  {
+   "id": "3548_01",
+   "name": "富山県広域消防防災センター",
+   "lat": 36.62039,
+   "lon": 137.19907,
+   "s2": "5ff78c2c"
+  },
+  {
+   "id": "356_01",
+   "name": "笹津駅前",
+   "lat": 36.56211,
+   "lon": 137.21145,
+   "s2": "5ff78b4c"
+  },
+  {
+   "id": "357_01",
+   "name": "笹津春日温泉",
+   "lat": 36.56161,
+   "lon": 137.20057,
+   "s2": "5ff78b34"
+  },
+  {
+   "id": "3699_01",
+   "name": "国立富山病院",
+   "lat": 36.65467,
+   "lon": 137.11903,
+   "s2": "5ff78f7c"
+  },
+  {
+   "id": "3805_01",
+   "name": "新桜谷町",
+   "lat": 36.71092,
+   "lon": 137.19207,
+   "s2": "5ff79a6c"
+  },
+  {
+   "id": "3814_01",
+   "name": "石坂",
+   "lat": 36.71028,
+   "lon": 137.19928,
+   "s2": "5ff79a6c"
+  },
+  {
+   "id": "4052_01",
+   "name": "国立高専　射水",
+   "lat": 36.75938,
+   "lon": 137.15922,
+   "s2": "5ff79eac"
+  },
+  {
+   "id": "4107_01",
+   "name": "小杉駅前",
+   "lat": 36.72133,
+   "lon": 137.09274,
+   "s2": "5ff79b54"
+  },
+  {
+   "id": "4215_01",
+   "name": "富山短期大学",
+   "lat": 36.7215,
+   "lon": 137.14062,
+   "s2": "5ff79b0c"
+  },
+  {
+   "id": "421_01",
+   "name": "五百石駅前",
+   "lat": 36.66533,
+   "lon": 137.31463,
+   "s2": "5ff793f4"
+  },
+  {
+   "id": "500_01",
+   "name": "富山赤十字病院",
+   "lat": 36.70841,
+   "lon": 137.20939,
+   "s2": "5ff79a74"
+  },
+  {
+   "id": "5201_01",
+   "name": "蓮町",
+   "lat": 36.74254,
+   "lon": 137.22767,
+   "s2": "5ff799a4"
+  },
+  {
+   "id": "5301_01",
+   "name": "岩瀬浜駅前",
+   "lat": 36.76151,
+   "lon": 137.2339,
+   "s2": "5ff798e4"
+  },
+  {
+   "id": "5317_01",
+   "name": "水橋町",
+   "lat": 36.7557,
+   "lon": 137.30436,
+   "s2": "5ff7980c"
+  },
+  {
+   "id": "632_01",
+   "name": "水橋東部団地",
+   "lat": 36.74947,
+   "lon": 137.31586,
+   "s2": "5ff797fc"
+  },
+  {
+   "id": "712_01",
+   "name": "米田すずかけ台",
+   "lat": 36.73363,
+   "lon": 137.24108,
+   "s2": "5ff799c4"
+  },
+  {
+   "id": "801_01",
+   "name": "富山斎場前",
+   "lat": 36.62906,
+   "lon": 137.28821,
+   "s2": "5ff7928c"
+  },
+  {
+   "id": "841_01",
+   "name": "中央病院",
+   "lat": 36.69244,
+   "lon": 137.23696,
+   "s2": "5ff790ec"
+  },
+  {
+   "id": "880_01",
+   "name": "済生会病院",
+   "lat": 36.73753,
+   "lon": 137.25577,
+   "s2": "5ff799cc"
+  },
+  {
+   "id": "890_01",
+   "name": "流杉病院",
+   "lat": 36.6589,
+   "lon": 137.27629,
+   "s2": "5ff793d4"
+  },
+  {
+   "id": "899_01",
+   "name": "県リハビリセンター",
+   "lat": 36.74494,
+   "lon": 137.2656,
+   "s2": "5ff79834"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "773 trips, 52 stations",
+ "rules": [
+  "Every trip of `run.csv` gets at least one driver. If a trip has several drivers, one runs it and the others ride along; for them it is work too.",
+  "The next trip of a driver starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A driver ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the driver has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 5,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a driver"
+  },
+  "sign_on_and_off": {
+   "value": 30,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first trip and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 180,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 780,
+   "unit": "minutes",
+   "meaning": "longest day of a driver that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 773,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the trip"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each driver on each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 197
+ },
+ "data": {
+  "real": "trips, times and stops of the timetable",
+  "chosen_or_made_up": [
+   "all rules of work: a day of at most 10 hours, or 13 with a rest of 3 hours at home. They look like rules of real drivers, and every place has its own",
+   "a driver may begin at any place where a trip starts; an operator has fixed depots",
+   "meals, days off, spare drivers and trips by car are left out",
+   "84 of the 857 trips cannot be reached, or not be left again, on a legal day with the trips of this timetable; they are left out. An operator sends the driver by car or with an empty bus"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Toyama Chihō Railway buses, feed jbda-chitetsu-chitetsubus in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC0 1.0, public domain",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Toyama Chihō Railway buses. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  }
+ ]
+}

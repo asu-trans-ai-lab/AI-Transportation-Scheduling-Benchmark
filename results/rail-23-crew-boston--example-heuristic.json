@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "rail-23-crew-boston",
+ "test_version": "0.7.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "heuristic",
+ "method": "the simple rule again and again with a little luck",
+ "program": "heuristic.py",
+ "program_version": "1",
+ "code": "solvers/heuristic.py",
+ "seconds": 54,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "time limit",
+ "value": 124,
+ "answer": "answers/rail-23-crew-boston--example-heuristic.csv",
+ "lower_bound": null,
+ "proof": null
+}

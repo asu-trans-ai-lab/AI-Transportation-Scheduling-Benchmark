@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-21-driver-station",
+ "test_version": "0.2.1",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-30",
+ "kind": "heuristic",
+ "method": "the longest rest goes first",
+ "program": "heuristic.py",
+ "program_version": "1",
+ "code": "solvers/heuristic.py",
+ "seconds": 1,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "nothing gets better",
+ "value": 58,
+ "answer": "answers/metro-21-driver-station--example-heuristic.csv",
+ "lower_bound": null,
+ "proof": null
+}

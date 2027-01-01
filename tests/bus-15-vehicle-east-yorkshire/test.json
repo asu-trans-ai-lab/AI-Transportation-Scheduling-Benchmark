@@ -1,0 +1,987 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-east-yorkshire",
+ "number": "2-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of East Yorkshire: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,975 bus trips run on 2026-12-30, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Hull and East Yorkshire, England",
+ "places": [
+  {
+   "id": "1",
+   "name": "Goole North Street",
+   "lat": 53.7029,
+   "lon": -0.87022,
+   "s2": "48791fa4"
+  },
+  {
+   "id": "2",
+   "name": "Willerby Kingston Road",
+   "lat": 53.75724,
+   "lon": -0.44566,
+   "s2": "4878c03c"
+  },
+  {
+   "id": "3",
+   "name": "Withernsea (Memorial Avenue)",
+   "lat": 53.72988,
+   "lon": 0.03434,
+   "s2": "47d62024"
+  },
+  {
+   "id": "4",
+   "name": "Driffield (George Street)",
+   "lat": 54.00451,
+   "lon": -0.43867,
+   "s2": "4878ca24"
+  },
+  {
+   "id": "5",
+   "name": "Pocklington EY Depot",
+   "lat": 53.92951,
+   "lon": -0.78009,
+   "s2": "4878d79c"
+  },
+  {
+   "id": "6",
+   "name": "Market Weighton (Griffin)",
+   "lat": 53.86525,
+   "lon": -0.66909,
+   "s2": "4878dbac"
+  },
+  {
+   "id": "7",
+   "name": "Hessle Square",
+   "lat": 53.72321,
+   "lon": -0.43537,
+   "s2": "4878ea94"
+  },
+  {
+   "id": "8",
+   "name": "Beverley Flemingate",
+   "lat": 53.83884,
+   "lon": -0.42092,
+   "s2": "4878c75c"
+  },
+  {
+   "id": "9",
+   "name": "Cottingham Street",
+   "lat": 53.69516,
+   "lon": -0.87399,
+   "s2": "48791f04"
+  },
+  {
+   "id": "10",
+   "name": "Castle Hill Hospital Gate 3",
+   "lat": 53.77659,
+   "lon": -0.44041,
+   "s2": "4878c05c"
+  },
+  {
+   "id": "11",
+   "name": "Hornsea Freeport",
+   "lat": 53.89836,
+   "lon": -0.17097,
+   "s2": "4878a56c"
+  },
+  {
+   "id": "12",
+   "name": "Rawcliffe Bridge",
+   "lat": 53.68278,
+   "lon": -0.94344,
+   "s2": "48791924"
+  },
+  {
+   "id": "13",
+   "name": "Gilberdyke Village",
+   "lat": 53.75248,
+   "lon": -0.73854,
+   "s2": "4878de14"
+  },
+  {
+   "id": "14",
+   "name": "South Cave (Market Place)",
+   "lat": 53.76876,
+   "lon": -0.60045,
+   "s2": "4878c2dc"
+  },
+  {
+   "id": "15",
+   "name": "Swanland (Pond)",
+   "lat": 53.73916,
+   "lon": -0.49089,
+   "s2": "4878c1e4"
+  },
+  {
+   "id": "16",
+   "name": "Ferriby Corby Park",
+   "lat": 53.7234,
+   "lon": -0.51601,
+   "s2": "4878e9f4"
+  },
+  {
+   "id": "17",
+   "name": "Ferriby (Crossroads)",
+   "lat": 53.72189,
+   "lon": -0.50183,
+   "s2": "4878ea1c"
+  },
+  {
+   "id": "18",
+   "name": "Hedon Thorn Road Corner",
+   "lat": 53.73864,
+   "lon": -0.19577,
+   "s2": "4878a2ac"
+  },
+  {
+   "id": "19",
+   "name": "Morrisons",
+   "lat": 54.08388,
+   "lon": -0.20959,
+   "s2": "4878b2ac"
+  },
+  {
+   "id": "20",
+   "name": "Bessingby Hill/Bessingby Road",
+   "lat": 54.09313,
+   "lon": -0.2185,
+   "s2": "487f4d54"
+  },
+  {
+   "id": "21",
+   "name": "Nafferton (Cross Keys)",
+   "lat": 54.02094,
+   "lon": -0.39219,
+   "s2": "4878b594"
+  },
+  {
+   "id": "22",
+   "name": "Butterfly Meadows",
+   "lat": 53.85699,
+   "lon": -0.43699,
+   "s2": "4878c70c"
+  },
+  {
+   "id": "23",
+   "name": "Anlaby Spire Hospital",
+   "lat": 53.73945,
+   "lon": -0.4342,
+   "s2": "4878c024"
+  },
+  {
+   "id": "24",
+   "name": "Holme on Spalding Moor Village Hall",
+   "lat": 53.83666,
+   "lon": -0.76731,
+   "s2": "4878d924"
+  },
+  {
+   "id": "25",
+   "name": "Hedon St Augustines Gate",
+   "lat": 53.74114,
+   "lon": -0.19885,
+   "s2": "4878a2ac"
+  },
+  {
+   "id": "26",
+   "name": "Hedon (Inmans Estate)",
+   "lat": 53.73918,
+   "lon": -0.18787,
+   "s2": "4878a2a4"
+  },
+  {
+   "id": "27",
+   "name": "Withernsea (Waxholme Road)",
+   "lat": 53.7381,
+   "lon": 0.02391,
+   "s2": "47d61ff4"
+  },
+  {
+   "id": "28",
+   "name": "Easington Square",
+   "lat": 53.65028,
+   "lon": 0.11571,
+   "s2": "47d623f4"
+  },
+  {
+   "id": "29",
+   "name": "Bempton",
+   "lat": 54.13258,
+   "lon": -0.18411,
+   "s2": "487f5264"
+  },
+  {
+   "id": "30",
+   "name": "Carnaby Industrial Estate",
+   "lat": 54.06055,
+   "lon": -0.25738,
+   "s2": "4878b2e4"
+  },
+  {
+   "id": "31",
+   "name": "Cottingham Green Sainsburys",
+   "lat": 53.78075,
+   "lon": -0.41389,
+   "s2": "4878c084"
+  },
+  {
+   "id": "32",
+   "name": "Goole Interchange",
+   "lat": 53.70498,
+   "lon": -0.87327,
+   "s2": "48791f0c"
+  },
+  {
+   "id": "33",
+   "name": "ASDA (Bus Terminal)",
+   "lat": 53.77894,
+   "lon": -0.25395,
+   "s2": "4878bd04"
+  },
+  {
+   "id": "34",
+   "name": "Bridlington Prospect Street",
+   "lat": 54.08428,
+   "lon": -0.19284,
+   "s2": "4878ad4c"
+  },
+  {
+   "id": "35",
+   "name": "Bridlington Bessingby Rd",
+   "lat": 54.08288,
+   "lon": -0.20258,
+   "s2": "4878ad54"
+  },
+  {
+   "id": "36",
+   "name": "North Landing",
+   "lat": 54.12767,
+   "lon": -0.10631,
+   "s2": "487f537c"
+  },
+  {
+   "id": "37",
+   "name": "Beeford Post Office",
+   "lat": 53.97241,
+   "lon": -0.27571,
+   "s2": "4878b114"
+  },
+  {
+   "id": "38",
+   "name": "Beverley Morrisons",
+   "lat": 53.82464,
+   "lon": -0.44151,
+   "s2": "4878c734"
+  },
+  {
+   "id": "39",
+   "name": "Holme on Spalding Moor Runner End",
+   "lat": 53.835,
+   "lon": -0.77824,
+   "s2": "4878d8dc"
+  },
+  {
+   "id": "40",
+   "name": "Beverley Bus Station",
+   "lat": 53.84405,
+   "lon": -0.43174,
+   "s2": "4878c744"
+  },
+  {
+   "id": "41",
+   "name": "Bridlington Bus Station",
+   "lat": 54.0838,
+   "lon": -0.18932,
+   "s2": "4878ad4c"
+  },
+  {
+   "id": "42",
+   "name": "Bainton Church",
+   "lat": 53.95838,
+   "lon": -0.53115,
+   "s2": "4878cedc"
+  },
+  {
+   "id": "43",
+   "name": "Holme on Spalding Moor Beacon View",
+   "lat": 53.83496,
+   "lon": -0.76502,
+   "s2": "4878d924"
+  },
+  {
+   "id": "44",
+   "name": "Holme on Spalding Moor Back Lane",
+   "lat": 53.82877,
+   "lon": -0.76738,
+   "s2": "4878d92c"
+  },
+  {
+   "id": "45",
+   "name": "Middleton Chapel Lane",
+   "lat": 53.93264,
+   "lon": -0.5607,
+   "s2": "4878cf0c"
+  },
+  {
+   "id": "46",
+   "name": "Elloughton (EY Depot)",
+   "lat": 53.74019,
+   "lon": -0.56958,
+   "s2": "4878c284"
+  },
+  {
+   "id": "47",
+   "name": "Hornsea Cliff Road",
+   "lat": 53.92041,
+   "lon": -0.16798,
+   "s2": "4878af8c"
+  },
+  {
+   "id": "48",
+   "name": "Hornsea (Caravan Park)",
+   "lat": 53.92377,
+   "lon": -0.16937,
+   "s2": "4878af94"
+  },
+  {
+   "id": "49",
+   "name": "Easington Caravan Park",
+   "lat": 53.64829,
+   "lon": 0.1233,
+   "s2": "47d6240c"
+  },
+  {
+   "id": "50",
+   "name": "Full Sutton Prison",
+   "lat": 53.9864,
+   "lon": -0.86935,
+   "s2": "48792984"
+  },
+  {
+   "id": "51",
+   "name": "Silver Cod",
+   "lat": 53.74374,
+   "lon": -0.38336,
+   "s2": "4878bfe4"
+  },
+  {
+   "id": "52",
+   "name": "Carr Lane E",
+   "lat": 53.74334,
+   "lon": -0.34269,
+   "s2": "4878be24"
+  },
+  {
+   "id": "53",
+   "name": "Hessle Sainsbury's",
+   "lat": 53.72367,
+   "lon": -0.42004,
+   "s2": "4878eab4"
+  },
+  {
+   "id": "54",
+   "name": "Aylesbury Grove",
+   "lat": 53.75064,
+   "lon": -0.39608,
+   "s2": "4878bff4"
+  },
+  {
+   "id": "55",
+   "name": "Wymersley Road (Highway Pub)",
+   "lat": 53.75397,
+   "lon": -0.41726,
+   "s2": "4878c00c"
+  },
+  {
+   "id": "56",
+   "name": "Priory Park & Ride",
+   "lat": 53.72186,
+   "lon": -0.41708,
+   "s2": "4878eab4"
+  },
+  {
+   "id": "57",
+   "name": "North Duffield Post Office",
+   "lat": 53.82512,
+   "lon": -0.96054,
+   "s2": "48792474"
+  },
+  {
+   "id": "58",
+   "name": "Cayton West Garth",
+   "lat": 54.23385,
+   "lon": -0.38988,
+   "s2": "487f483c"
+  },
+  {
+   "id": "59",
+   "name": "St Thomas Street",
+   "lat": 54.28389,
+   "lon": -0.40034,
+   "s2": "487f4794"
+  },
+  {
+   "id": "60",
+   "name": "Peasholme Gap",
+   "lat": 54.29198,
+   "lon": -0.40892,
+   "s2": "487f4784"
+  },
+  {
+   "id": "61",
+   "name": "Scalby Mills Sealife",
+   "lat": 54.30247,
+   "lon": -0.41021,
+   "s2": "487f477c"
+  },
+  {
+   "id": "62",
+   "name": "Scalby",
+   "lat": 54.3001,
+   "lon": -0.44866,
+   "s2": "487f385c"
+  },
+  {
+   "id": "63",
+   "name": "Station Square",
+   "lat": 54.39764,
+   "lon": -0.48474,
+   "s2": "487f3e5c"
+  },
+  {
+   "id": "64",
+   "name": "Hutton Buscel Bus Shelter",
+   "lat": 54.24455,
+   "lon": -0.50642,
+   "s2": "487f3744"
+  },
+  {
+   "id": "65",
+   "name": "Pickering (The Ropery)",
+   "lat": 54.24586,
+   "lon": -0.77935,
+   "s2": "487f288c"
+  },
+  {
+   "id": "66",
+   "name": "Kirkbymoorside (Market Place)",
+   "lat": 54.26882,
+   "lon": -0.93078,
+   "s2": "487ed9f4"
+  },
+  {
+   "id": "67",
+   "name": "Helmsley (Square)",
+   "lat": 54.24636,
+   "lon": -1.06115,
+   "s2": "487ecff4"
+  },
+  {
+   "id": "68",
+   "name": "Aberdeen Walk Stop J",
+   "lat": 54.2828,
+   "lon": -0.40319,
+   "s2": "487f4794"
+  },
+  {
+   "id": "69",
+   "name": "Westborough",
+   "lat": 54.28086,
+   "lon": -0.40396,
+   "s2": "487f478c"
+  },
+  {
+   "id": "70",
+   "name": "Briercliffe",
+   "lat": 54.28949,
+   "lon": -0.4306,
+   "s2": "487f386c"
+  },
+  {
+   "id": "71",
+   "name": "Scarborough Hospital Grounds",
+   "lat": 54.28106,
+   "lon": -0.43843,
+   "s2": "487f386c"
+  },
+  {
+   "id": "72",
+   "name": "Boroughbridge, St James Square",
+   "lat": 54.0943,
+   "lon": -1.3956,
+   "s2": "487eb33c"
+  },
+  {
+   "id": "73",
+   "name": "Northallerton Buck Inn",
+   "lat": 54.34175,
+   "lon": -1.43569,
+   "s2": "487ebc84"
+  },
+  {
+   "id": "74",
+   "name": "Bedale Fitzalan Road",
+   "lat": 54.28527,
+   "lon": -1.58672,
+   "s2": "487ea67c"
+  },
+  {
+   "id": "75",
+   "name": "Bedale Market Place",
+   "lat": 54.28879,
+   "lon": -1.5922,
+   "s2": "487ea67c"
+  },
+  {
+   "id": "76",
+   "name": "Mickley",
+   "lat": 54.18785,
+   "lon": -1.60909,
+   "s2": "487ea914"
+  },
+  {
+   "id": "77",
+   "name": "Masham Market Place",
+   "lat": 54.22202,
+   "lon": -1.65588,
+   "s2": "487ea83c"
+  },
+  {
+   "id": "78",
+   "name": "Linton Half Moon St",
+   "lat": 54.04054,
+   "lon": -1.25011,
+   "s2": "48794a84"
+  },
+  {
+   "id": "79",
+   "name": "Hovingham, Worsley Arms",
+   "lat": 54.17134,
+   "lon": -0.97884,
+   "s2": "487ed17c"
+  },
+  {
+   "id": "80",
+   "name": "Ripon Bus Station",
+   "lat": 54.13683,
+   "lon": -1.52178,
+   "s2": "487eac4c"
+  },
+  {
+   "id": "81",
+   "name": "Northallerton Thurston Park",
+   "lat": 54.34944,
+   "lon": -1.44376,
+   "s2": "487ebc94"
+  },
+  {
+   "id": "82",
+   "name": "Cow Wath Bridge",
+   "lat": 54.30418,
+   "lon": -0.43213,
+   "s2": "487f388c"
+  },
+  {
+   "id": "83",
+   "name": "Knaresborough Bus Station",
+   "lat": 54.00761,
+   "lon": -1.46541,
+   "s2": "4879520c"
+  },
+  {
+   "id": "84",
+   "name": "Sheriff Hutton, Main Street",
+   "lat": 54.08918,
+   "lon": -1.00627,
+   "s2": "487ed2cc"
+  },
+  {
+   "id": "85",
+   "name": "Sheriff Hutton, Church End",
+   "lat": 54.08915,
+   "lon": -1.00154,
+   "s2": "487ed2cc"
+  },
+  {
+   "id": "86",
+   "name": "Malton Bus Station",
+   "lat": 54.13258,
+   "lon": -0.79669,
+   "s2": "487f2a5c"
+  },
+  {
+   "id": "87",
+   "name": "York Piccadilly",
+   "lat": 53.9576,
+   "lon": -1.07914,
+   "s2": "487931ac"
+  },
+  {
+   "id": "88",
+   "name": "Station Road",
+   "lat": 53.95882,
+   "lon": -1.08932,
+   "s2": "48793104"
+  },
+  {
+   "id": "89",
+   "name": "Woodthorpe Shops",
+   "lat": 53.93641,
+   "lon": -1.12271,
+   "s2": "487930c4"
+  },
+  {
+   "id": "90",
+   "name": "Haxby West Nooks",
+   "lat": 54.01679,
+   "lon": -1.06005,
+   "s2": "4879326c"
+  },
+  {
+   "id": "91",
+   "name": "Askham Bar Tesco",
+   "lat": 53.93269,
+   "lon": -1.11533,
+   "s2": "487930c4"
+  },
+  {
+   "id": "92",
+   "name": "Monks Cross, ASDA",
+   "lat": 53.98677,
+   "lon": -1.04583,
+   "s2": "487931fc"
+  },
+  {
+   "id": "93",
+   "name": "St James Hospital",
+   "lat": 53.8072,
+   "lon": -1.51975,
+   "s2": "48795c74"
+  },
+  {
+   "id": "94",
+   "name": "Morley Town Hall",
+   "lat": 53.74593,
+   "lon": -1.60157,
+   "s2": "48795fcc"
+  },
+  {
+   "id": "95",
+   "name": "Hunslet Centre",
+   "lat": 53.77887,
+   "lon": -1.52799,
+   "s2": "48795c34"
+  },
+  {
+   "id": "96",
+   "name": "Wetherby, Sandbeck Lane",
+   "lat": 53.93736,
+   "lon": -1.38544,
+   "s2": "48794f1c"
+  },
+  {
+   "id": "97",
+   "name": "Shelf Carr House Road",
+   "lat": 53.75709,
+   "lon": -1.80545,
+   "s2": "487be704"
+  },
+  {
+   "id": "98",
+   "name": "Bingley Rail Station",
+   "lat": 53.84842,
+   "lon": -1.83783,
+   "s2": "487be5a4"
+  },
+  {
+   "id": "99",
+   "name": "Sandy La Crossroads",
+   "lat": 53.81345,
+   "lon": -1.83299,
+   "s2": "487be5dc"
+  },
+  {
+   "id": "100",
+   "name": "Cottingley Manor Rd",
+   "lat": 53.82976,
+   "lon": -1.82849,
+   "s2": "487be5cc"
+  },
+  {
+   "id": "101",
+   "name": "Eldwick",
+   "lat": 53.86516,
+   "lon": -1.80866,
+   "s2": "487be4e4"
+  },
+  {
+   "id": "102",
+   "name": "Tyersal Crescent",
+   "lat": 53.79289,
+   "lon": -1.69828,
+   "s2": "487be19c"
+  },
+  {
+   "id": "103",
+   "name": "Horsforth Town Street, Croft Court",
+   "lat": 53.84087,
+   "lon": -1.63631,
+   "s2": "48795894"
+  },
+  {
+   "id": "104",
+   "name": "Shipley Market Square",
+   "lat": 53.83331,
+   "lon": -1.77677,
+   "s2": "487be474"
+  },
+  {
+   "id": "105",
+   "name": "Wetherby Bus Station",
+   "lat": 53.92709,
+   "lon": -1.38692,
+   "s2": "48794f14"
+  },
+  {
+   "id": "106",
+   "name": "Batley Bus Station",
+   "lat": 53.71569,
+   "lon": -1.6334,
+   "s2": "4879600c"
+  },
+  {
+   "id": "107",
+   "name": "Ossett Bus Station",
+   "lat": 53.68062,
+   "lon": -1.57819,
+   "s2": "4879611c"
+  },
+  {
+   "id": "108",
+   "name": "Pudsey Bus Station Stand D",
+   "lat": 53.79584,
+   "lon": -1.66313,
+   "s2": "487be1e4"
+  },
+  {
+   "id": "109",
+   "name": "South Leeds Stadium",
+   "lat": 53.7651,
+   "lon": -1.54291,
+   "s2": "48795dd4"
+  },
+  {
+   "id": "110",
+   "name": "Deighton Bar",
+   "lat": 53.94164,
+   "lon": -1.38954,
+   "s2": "48794f04"
+  },
+  {
+   "id": "111",
+   "name": "Bradford Interchange",
+   "lat": 53.79098,
+   "lon": -1.75199,
+   "s2": "487be14c"
+  },
+  {
+   "id": "112",
+   "name": "Brighouse Bus Station",
+   "lat": 53.70272,
+   "lon": -1.78043,
+   "s2": "487bddec"
+  },
+  {
+   "id": "113",
+   "name": "Dewsbury Bus Station",
+   "lat": 53.68975,
+   "lon": -1.6314,
+   "s2": "48796034"
+  },
+  {
+   "id": "114",
+   "name": "Wakefield Bus Station",
+   "lat": 53.68528,
+   "lon": -1.49773,
+   "s2": "48796704"
+  },
+  {
+   "id": "115",
+   "name": "Leeds, Station",
+   "lat": 53.7959,
+   "lon": -1.54579,
+   "s2": "48795c1c"
+  },
+  {
+   "id": "116",
+   "name": "Halifax Bus Station",
+   "lat": 53.72498,
+   "lon": -1.85864,
+   "s2": "487be7fc"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,975 trips, 116 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1975,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 116,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 2110,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 182000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of East Yorkshire, feed mdb-1933 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Government Licence 3.0 (United Kingdom)",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to East Yorkshire. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

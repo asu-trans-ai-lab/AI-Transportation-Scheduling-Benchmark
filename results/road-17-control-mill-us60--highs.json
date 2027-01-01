@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "road-17-control-mill-us60",
+ "test_version": "0.3.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "solver",
+ "method": "the model file",
+ "program": "highs",
+ "program_version": "1.16.1",
+ "code": "solvers/solve_model.py",
+ "seconds": 300.2,
+ "threads": 2,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "time limit reached",
+ "value": 37270,
+ "answer": "answers/road-17-control-mill-us60--highs.csv",
+ "lower_bound": 17182.594325,
+ "proof": "proofs/road-17-control-mill-us60--highs.csv"
+}

@@ -1,0 +1,1162 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-angers",
+ "number": "21000-T15-6-01",
+ "version": "0.8.0",
+ "title": "One day of Irigo: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,938 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Angers, France",
+ "places": [
+  {
+   "id": "1",
+   "name": "Avrillé-Ardenne",
+   "lat": 47.51247,
+   "lon": -0.5964,
+   "s2": "48087e94"
+  },
+  {
+   "id": "2",
+   "name": "Adézière",
+   "lat": 47.50495,
+   "lon": -0.60505,
+   "s2": "48087ef4"
+  },
+  {
+   "id": "3",
+   "name": "Allard",
+   "lat": 47.4489,
+   "lon": -0.5387,
+   "s2": "48087884"
+  },
+  {
+   "id": "4",
+   "name": "Allée de l'Etang",
+   "lat": 47.56176,
+   "lon": -0.68745,
+   "s2": "4808870c"
+  },
+  {
+   "id": "5",
+   "name": "Andard Mairie",
+   "lat": 47.4565,
+   "lon": -0.3977,
+   "s2": "480875f4"
+  },
+  {
+   "id": "6",
+   "name": "André Leroy",
+   "lat": 47.46463,
+   "lon": -0.54903,
+   "s2": "48087894"
+  },
+  {
+   "id": "7",
+   "name": "AquaVita",
+   "lat": 47.49341,
+   "lon": -0.56554,
+   "s2": "4808792c"
+  },
+  {
+   "id": "8",
+   "name": "Artaud",
+   "lat": 47.43405,
+   "lon": -0.61095,
+   "s2": "4807d59c"
+  },
+  {
+   "id": "9",
+   "name": "Athlétis",
+   "lat": 47.44148,
+   "lon": -0.52838,
+   "s2": "4807d7d4"
+  },
+  {
+   "id": "10",
+   "name": "Azéma-Billa",
+   "lat": 47.44873,
+   "lon": -0.40905,
+   "s2": "48087604"
+  },
+  {
+   "id": "11",
+   "name": "Bauné Centre",
+   "lat": 47.49928,
+   "lon": -0.3195,
+   "s2": "48080b34"
+  },
+  {
+   "id": "12",
+   "name": "Haute Roche",
+   "lat": 47.47031,
+   "lon": -0.62517,
+   "s2": "48087fbc"
+  },
+  {
+   "id": "13",
+   "name": "Beaulieu",
+   "lat": 47.49546,
+   "lon": -0.43667,
+   "s2": "480876f4"
+  },
+  {
+   "id": "14",
+   "name": "Béhuard Bourg",
+   "lat": 47.37865,
+   "lon": -0.64649,
+   "s2": "4807d4b4"
+  },
+  {
+   "id": "15",
+   "name": "Béné",
+   "lat": 47.54116,
+   "lon": -0.60963,
+   "s2": "48087c34"
+  },
+  {
+   "id": "16",
+   "name": "Bennefray",
+   "lat": 47.51975,
+   "lon": -0.43896,
+   "s2": "480876cc"
+  },
+  {
+   "id": "17",
+   "name": "Biais",
+   "lat": 47.58472,
+   "lon": -0.53933,
+   "s2": "48087b1c"
+  },
+  {
+   "id": "18",
+   "name": "La Cendreuse",
+   "lat": 47.42242,
+   "lon": -0.38495,
+   "s2": "4807df14"
+  },
+  {
+   "id": "19",
+   "name": "Bois des Dames",
+   "lat": 47.56614,
+   "lon": -0.67797,
+   "s2": "4808879c"
+  },
+  {
+   "id": "20",
+   "name": "Bois d'Épinard",
+   "lat": 47.47444,
+   "lon": -0.3303,
+   "s2": "48087534"
+  },
+  {
+   "id": "21",
+   "name": "Bois Rinier",
+   "lat": 47.47643,
+   "lon": -0.4974,
+   "s2": "48087824"
+  },
+  {
+   "id": "22",
+   "name": "Bouchemaine Centre",
+   "lat": 47.42165,
+   "lon": -0.61039,
+   "s2": "4807d5a4"
+  },
+  {
+   "id": "23",
+   "name": "Bourg la Croix",
+   "lat": 47.45073,
+   "lon": -0.52382,
+   "s2": "4808787c"
+  },
+  {
+   "id": "24",
+   "name": "Croix Combeau",
+   "lat": 47.45394,
+   "lon": -0.40849,
+   "s2": "48087604"
+  },
+  {
+   "id": "25",
+   "name": "Bridonneau",
+   "lat": 47.52321,
+   "lon": -0.43885,
+   "s2": "480876cc"
+  },
+  {
+   "id": "26",
+   "name": "Beau Soleil",
+   "lat": 47.42671,
+   "lon": -0.72135,
+   "s2": "48062a3c"
+  },
+  {
+   "id": "27",
+   "name": "Chagall",
+   "lat": 47.56005,
+   "lon": -0.67752,
+   "s2": "48088774"
+  },
+  {
+   "id": "28",
+   "name": "Champ de l'Aire",
+   "lat": 47.43726,
+   "lon": -0.61501,
+   "s2": "4807d574"
+  },
+  {
+   "id": "29",
+   "name": "Chantourteau",
+   "lat": 47.40612,
+   "lon": -0.62313,
+   "s2": "4807d4fc"
+  },
+  {
+   "id": "30",
+   "name": "Chauviray",
+   "lat": 47.55226,
+   "lon": -0.69759,
+   "s2": "4808871c"
+  },
+  {
+   "id": "31",
+   "name": "Lycée Chevrollier",
+   "lat": 47.45391,
+   "lon": -0.55748,
+   "s2": "480878a4"
+  },
+  {
+   "id": "32",
+   "name": "Cloteau",
+   "lat": 47.50753,
+   "lon": -0.40848,
+   "s2": "4808741c"
+  },
+  {
+   "id": "33",
+   "name": "Collège Debussy",
+   "lat": 47.4885,
+   "lon": -0.51591,
+   "s2": "480879b4"
+  },
+  {
+   "id": "34",
+   "name": "Corné Cimetière",
+   "lat": 47.47361,
+   "lon": -0.34638,
+   "s2": "4808753c"
+  },
+  {
+   "id": "35",
+   "name": "Jean Bouin",
+   "lat": 47.45915,
+   "lon": -0.53296,
+   "s2": "4808788c"
+  },
+  {
+   "id": "36",
+   "name": "Croix de Beauvais",
+   "lat": 47.61188,
+   "lon": -0.58532,
+   "s2": "48086354"
+  },
+  {
+   "id": "37",
+   "name": "Crémaillère d'Argent",
+   "lat": 47.46528,
+   "lon": -0.43327,
+   "s2": "4808763c"
+  },
+  {
+   "id": "38",
+   "name": "Crétaudière",
+   "lat": 47.47563,
+   "lon": -0.36622,
+   "s2": "4808750c"
+  },
+  {
+   "id": "39",
+   "name": "Croix de Sarthe",
+   "lat": 47.53995,
+   "lon": -0.57031,
+   "s2": "48087bf4"
+  },
+  {
+   "id": "40",
+   "name": "De Lattre",
+   "lat": 47.45261,
+   "lon": -0.54165,
+   "s2": "48087884"
+  },
+  {
+   "id": "41",
+   "name": "Descazeaux",
+   "lat": 47.47679,
+   "lon": -0.56611,
+   "s2": "480878cc"
+  },
+  {
+   "id": "42",
+   "name": "Deux Vallées",
+   "lat": 47.56838,
+   "lon": -0.49876,
+   "s2": "48087a84"
+  },
+  {
+   "id": "43",
+   "name": "Frayon",
+   "lat": 47.46165,
+   "lon": -0.71,
+   "s2": "480881c4"
+  },
+  {
+   "id": "44",
+   "name": "Dionnière",
+   "lat": 47.54369,
+   "lon": -0.48506,
+   "s2": "480870a4"
+  },
+  {
+   "id": "45",
+   "name": "Domaine du Val",
+   "lat": 47.53664,
+   "lon": -0.62479,
+   "s2": "48087dcc"
+  },
+  {
+   "id": "46",
+   "name": "Durellerie Carrée",
+   "lat": 47.42892,
+   "lon": -0.64137,
+   "s2": "4807d544"
+  },
+  {
+   "id": "47",
+   "name": "Ecuillé Mairie",
+   "lat": 47.61651,
+   "lon": -0.56097,
+   "s2": "480864bc"
+  },
+  {
+   "id": "48",
+   "name": "L'Épinay",
+   "lat": 47.43264,
+   "lon": -0.37733,
+   "s2": "4807df74"
+  },
+  {
+   "id": "49",
+   "name": "ESAT Béjonnières",
+   "lat": 47.48134,
+   "lon": -0.5102,
+   "s2": "48087834"
+  },
+  {
+   "id": "50",
+   "name": "L'Estaminet",
+   "lat": 47.56624,
+   "lon": -0.50306,
+   "s2": "48087a8c"
+  },
+  {
+   "id": "51",
+   "name": "Éventard",
+   "lat": 47.49687,
+   "lon": -0.515,
+   "s2": "480879b4"
+  },
+  {
+   "id": "52",
+   "name": "ZA Feneu",
+   "lat": 47.57917,
+   "lon": -0.59139,
+   "s2": "48087c94"
+  },
+  {
+   "id": "53",
+   "name": "François Villon",
+   "lat": 47.43303,
+   "lon": -0.52197,
+   "s2": "4807d7cc"
+  },
+  {
+   "id": "54",
+   "name": "Le Fresne",
+   "lat": 47.44241,
+   "lon": -0.58351,
+   "s2": "4807d5f4"
+  },
+  {
+   "id": "55",
+   "name": "Gare d'Écouflant",
+   "lat": 47.50388,
+   "lon": -0.51971,
+   "s2": "480879bc"
+  },
+  {
+   "id": "56",
+   "name": "Gares Papin",
+   "lat": 47.46492,
+   "lon": -0.55776,
+   "s2": "480878bc"
+  },
+  {
+   "id": "57",
+   "name": "Grand Pressoir",
+   "lat": 47.39943,
+   "lon": -0.52772,
+   "s2": "4807d704"
+  },
+  {
+   "id": "58",
+   "name": "Genetière",
+   "lat": 47.495,
+   "lon": -0.44251,
+   "s2": "480876fc"
+  },
+  {
+   "id": "59",
+   "name": "Grand Claye",
+   "lat": 47.38709,
+   "lon": -0.53844,
+   "s2": "4807d6dc"
+  },
+  {
+   "id": "60",
+   "name": "Grand Chemin",
+   "lat": 47.41756,
+   "lon": -0.31077,
+   "s2": "4807e064"
+  },
+  {
+   "id": "61",
+   "name": "Grande Rue",
+   "lat": 47.41112,
+   "lon": -0.33308,
+   "s2": "4807dfd4"
+  },
+  {
+   "id": "62",
+   "name": "Grand Jardin",
+   "lat": 47.56772,
+   "lon": -0.65658,
+   "s2": "48087d7c"
+  },
+  {
+   "id": "63",
+   "name": "Grillonnière",
+   "lat": 47.54037,
+   "lon": -0.58237,
+   "s2": "48087c0c"
+  },
+  {
+   "id": "64",
+   "name": "Grimorelle",
+   "lat": 47.52942,
+   "lon": -0.5073,
+   "s2": "48087a1c"
+  },
+  {
+   "id": "65",
+   "name": "Haute Marzelle",
+   "lat": 47.34288,
+   "lon": -0.52971,
+   "s2": "4807d11c"
+  },
+  {
+   "id": "66",
+   "name": "Hôtel de Ville",
+   "lat": 47.47198,
+   "lon": -0.54631,
+   "s2": "480878ec"
+  },
+  {
+   "id": "67",
+   "name": "L'Hermitage",
+   "lat": 47.58461,
+   "lon": -0.41758,
+   "s2": "4808718c"
+  },
+  {
+   "id": "68",
+   "name": "8 Mai",
+   "lat": 47.4494,
+   "lon": -0.46499,
+   "s2": "480877dc"
+  },
+  {
+   "id": "69",
+   "name": "MÛRS-ÉRIGNÉ Hauts de Mûrs",
+   "lat": 47.39549,
+   "lon": -0.55556,
+   "s2": "4807d694"
+  },
+  {
+   "id": "70",
+   "name": "Collège Janequin",
+   "lat": 47.49893,
+   "lon": -0.59145,
+   "s2": "48087ec4"
+  },
+  {
+   "id": "71",
+   "name": "Jardin Botanique",
+   "lat": 47.57171,
+   "lon": -0.5026,
+   "s2": "48087a84"
+  },
+  {
+   "id": "72",
+   "name": "Jeanne de Laval",
+   "lat": 47.4662,
+   "lon": -0.3831,
+   "s2": "48087594"
+  },
+  {
+   "id": "73",
+   "name": "Collège Jeanne d'Arc",
+   "lat": 47.52039,
+   "lon": -0.46559,
+   "s2": "48087734"
+  },
+  {
+   "id": "74",
+   "name": "Collège Jean Rostand",
+   "lat": 47.44882,
+   "lon": -0.50114,
+   "s2": "4808780c"
+  },
+  {
+   "id": "75",
+   "name": "Collège Jean Zay",
+   "lat": 47.52967,
+   "lon": -0.6076,
+   "s2": "48087c2c"
+  },
+  {
+   "id": "76",
+   "name": "Lycée Joachim du Bellay",
+   "lat": 47.47651,
+   "lon": -0.54737,
+   "s2": "480878ec"
+  },
+  {
+   "id": "77",
+   "name": "Jonchères",
+   "lat": 47.38367,
+   "lon": -0.54902,
+   "s2": "4807d6c4"
+  },
+  {
+   "id": "78",
+   "name": "La Barre",
+   "lat": 47.47355,
+   "lon": -0.59965,
+   "s2": "48087f14"
+  },
+  {
+   "id": "79",
+   "name": "La Mare",
+   "lat": 47.46845,
+   "lon": -0.4653,
+   "s2": "480877bc"
+  },
+  {
+   "id": "80",
+   "name": "L'Atoll",
+   "lat": 47.48363,
+   "lon": -0.63184,
+   "s2": "48087fb4"
+  },
+  {
+   "id": "81",
+   "name": "Le Léard",
+   "lat": 47.57655,
+   "lon": -0.43439,
+   "s2": "480871bc"
+  },
+  {
+   "id": "82",
+   "name": "Le Quai",
+   "lat": 47.47257,
+   "lon": -0.56649,
+   "s2": "480878cc"
+  },
+  {
+   "id": "83",
+   "name": "Les Essarts",
+   "lat": 47.46919,
+   "lon": -0.7368,
+   "s2": "4808818c"
+  },
+  {
+   "id": "84",
+   "name": "L'Hoirie",
+   "lat": 47.46706,
+   "lon": -0.61826,
+   "s2": "48087fa4"
+  },
+  {
+   "id": "85",
+   "name": "Lices",
+   "lat": 47.46695,
+   "lon": -0.55465,
+   "s2": "480878bc"
+  },
+  {
+   "id": "86",
+   "name": "Loire",
+   "lat": 47.41876,
+   "lon": -0.52336,
+   "s2": "4807d7b4"
+  },
+  {
+   "id": "87",
+   "name": "L'Orée",
+   "lat": 47.54263,
+   "lon": -0.6724,
+   "s2": "48088744"
+  },
+  {
+   "id": "88",
+   "name": "Louise Michel",
+   "lat": 47.50309,
+   "lon": -0.31622,
+   "s2": "48080b3c"
+  },
+  {
+   "id": "89",
+   "name": "Avrillé Mairie",
+   "lat": 47.50449,
+   "lon": -0.58994,
+   "s2": "48087ec4"
+  },
+  {
+   "id": "90",
+   "name": "Marsaulaie",
+   "lat": 47.41556,
+   "lon": -0.3437,
+   "s2": "4807dfcc"
+  },
+  {
+   "id": "91",
+   "name": "Mastelle",
+   "lat": 47.52939,
+   "lon": -0.59199,
+   "s2": "48087c1c"
+  },
+  {
+   "id": "92",
+   "name": "Mauny",
+   "lat": 47.52564,
+   "lon": -0.66722,
+   "s2": "48088754"
+  },
+  {
+   "id": "93",
+   "name": "Ménard",
+   "lat": 47.44584,
+   "lon": -0.49387,
+   "s2": "4807d7fc"
+  },
+  {
+   "id": "94",
+   "name": "Collège Mermoz",
+   "lat": 47.4519,
+   "lon": -0.56681,
+   "s2": "480878ac"
+  },
+  {
+   "id": "95",
+   "name": "Millot",
+   "lat": 47.45676,
+   "lon": -0.53328,
+   "s2": "48087884"
+  },
+  {
+   "id": "96",
+   "name": "Monnet",
+   "lat": 47.46587,
+   "lon": -0.59921,
+   "s2": "48087f6c"
+  },
+  {
+   "id": "97",
+   "name": "Monplaisir",
+   "lat": 47.48989,
+   "lon": -0.52688,
+   "s2": "480879ac"
+  },
+  {
+   "id": "98",
+   "name": "Monprofit",
+   "lat": 47.47454,
+   "lon": -0.56709,
+   "s2": "480878cc"
+  },
+  {
+   "id": "99",
+   "name": "Moulin Marcille",
+   "lat": 47.43377,
+   "lon": -0.50057,
+   "s2": "4807d7ec"
+  },
+  {
+   "id": "100",
+   "name": "Moulin",
+   "lat": 47.52984,
+   "lon": -0.74514,
+   "s2": "48088404"
+  },
+  {
+   "id": "101",
+   "name": "Ecluse",
+   "lat": 47.51136,
+   "lon": -0.40964,
+   "s2": "480876a4"
+  },
+  {
+   "id": "102",
+   "name": "Lycée de Narcé",
+   "lat": 47.4446,
+   "lon": -0.42749,
+   "s2": "4807d8a4"
+  },
+  {
+   "id": "103",
+   "name": "Parc Expo",
+   "lat": 47.49699,
+   "lon": -0.49341,
+   "s2": "480879d4"
+  },
+  {
+   "id": "104",
+   "name": "Pasquelerie",
+   "lat": 47.51071,
+   "lon": -0.35318,
+   "s2": "48087494"
+  },
+  {
+   "id": "105",
+   "name": "Patton",
+   "lat": 47.47355,
+   "lon": -0.58946,
+   "s2": "48087f3c"
+  },
+  {
+   "id": "106",
+   "name": "Pellouailles Église",
+   "lat": 47.52244,
+   "lon": -0.4435,
+   "s2": "480876d4"
+  },
+  {
+   "id": "107",
+   "name": "Pineaudière",
+   "lat": 47.59412,
+   "lon": -0.53822,
+   "s2": "48087b24"
+  },
+  {
+   "id": "108",
+   "name": "Point du Jour",
+   "lat": 47.47428,
+   "lon": -0.31977,
+   "s2": "48080acc"
+  },
+  {
+   "id": "109",
+   "name": "Pôle 49",
+   "lat": 47.489,
+   "lon": -0.49123,
+   "s2": "480879d4"
+  },
+  {
+   "id": "110",
+   "name": "Provins",
+   "lat": 47.49256,
+   "lon": -0.50204,
+   "s2": "480879cc"
+  },
+  {
+   "id": "111",
+   "name": "Quantinière",
+   "lat": 47.45984,
+   "lon": -0.47548,
+   "s2": "480877ec"
+  },
+  {
+   "id": "112",
+   "name": "Quatre Vents",
+   "lat": 47.49715,
+   "lon": -0.42075,
+   "s2": "4808768c"
+  },
+  {
+   "id": "113",
+   "name": "Robinières",
+   "lat": 47.4711,
+   "lon": -0.69665,
+   "s2": "4808804c"
+  },
+  {
+   "id": "114",
+   "name": "Rochette",
+   "lat": 47.52874,
+   "lon": -0.75119,
+   "s2": "4808840c"
+  },
+  {
+   "id": "115",
+   "name": "Roche Foulques",
+   "lat": 47.57592,
+   "lon": -0.45537,
+   "s2": "4808704c"
+  },
+  {
+   "id": "116",
+   "name": "Romanerie",
+   "lat": 47.48271,
+   "lon": -0.50286,
+   "s2": "48087834"
+  },
+  {
+   "id": "117",
+   "name": "Roche Morna",
+   "lat": 47.42032,
+   "lon": -0.5814,
+   "s2": "4807d5dc"
+  },
+  {
+   "id": "118",
+   "name": "Royale",
+   "lat": 47.47163,
+   "lon": -0.34113,
+   "s2": "4808753c"
+  },
+  {
+   "id": "119",
+   "name": "Les Plantes",
+   "lat": 47.5024,
+   "lon": -0.37927,
+   "s2": "48087444"
+  },
+  {
+   "id": "120",
+   "name": "St-Aubin La Salle",
+   "lat": 47.48931,
+   "lon": -0.50408,
+   "s2": "480879cc"
+  },
+  {
+   "id": "121",
+   "name": "Savennières Gare",
+   "lat": 47.38129,
+   "lon": -0.65521,
+   "s2": "48062b4c"
+  },
+  {
+   "id": "122",
+   "name": "Savennières Mail",
+   "lat": 47.38336,
+   "lon": -0.65579,
+   "s2": "48062b4c"
+  },
+  {
+   "id": "123",
+   "name": "Venaiserie",
+   "lat": 47.47261,
+   "lon": -0.48587,
+   "s2": "4808778c"
+  },
+  {
+   "id": "124",
+   "name": "7 Sonnettes",
+   "lat": 47.48574,
+   "lon": -0.51515,
+   "s2": "4808784c"
+  },
+  {
+   "id": "125",
+   "name": "St-Lézin",
+   "lat": 47.45036,
+   "lon": -0.48823,
+   "s2": "480877fc"
+  },
+  {
+   "id": "126",
+   "name": "St-Mathurin Mairie",
+   "lat": 47.40944,
+   "lon": -0.32217,
+   "s2": "4807e07c"
+  },
+  {
+   "id": "127",
+   "name": "Soland",
+   "lat": 47.39948,
+   "lon": -0.53127,
+   "s2": "4807d6fc"
+  },
+  {
+   "id": "128",
+   "name": "Sorges",
+   "lat": 47.43187,
+   "lon": -0.48522,
+   "s2": "4807d81c"
+  },
+  {
+   "id": "129",
+   "name": "Soucelles Centre",
+   "lat": 47.56945,
+   "lon": -0.42055,
+   "s2": "4808719c"
+  },
+  {
+   "id": "130",
+   "name": "St-Barthélemy Stade",
+   "lat": 47.46133,
+   "lon": -0.49211,
+   "s2": "4808781c"
+  },
+  {
+   "id": "131",
+   "name": "St-Louis",
+   "lat": 47.48777,
+   "lon": -0.58663,
+   "s2": "48087edc"
+  },
+  {
+   "id": "132",
+   "name": "Chêne Vert",
+   "lat": 47.52516,
+   "lon": -0.46081,
+   "s2": "4808772c"
+  },
+  {
+   "id": "133",
+   "name": "Trélazé Gare",
+   "lat": 47.45209,
+   "lon": -0.46961,
+   "s2": "480877dc"
+  },
+  {
+   "id": "134",
+   "name": "Veillière",
+   "lat": 47.52656,
+   "lon": -0.50526,
+   "s2": "48087a1c"
+  },
+  {
+   "id": "135",
+   "name": "Vérigné",
+   "lat": 47.58821,
+   "lon": -0.49351,
+   "s2": "48087aa4"
+  },
+  {
+   "id": "136",
+   "name": "Virelet",
+   "lat": 47.47864,
+   "lon": -0.34019,
+   "s2": "48087524"
+  },
+  {
+   "id": "137",
+   "name": "Jean Moulin",
+   "lat": 47.49071,
+   "lon": -0.55183,
+   "s2": "4808791c"
+  },
+  {
+   "id": "138",
+   "name": "Plateau Mayenne",
+   "lat": 47.49634,
+   "lon": -0.57926,
+   "s2": "48087ed4"
+  },
+  {
+   "id": "139",
+   "name": "Terra Botanica",
+   "lat": 47.49421,
+   "lon": -0.5751,
+   "s2": "48087ed4"
+  },
+  {
+   "id": "140",
+   "name": "ZA Brunelleries",
+   "lat": 47.43922,
+   "lon": -0.6208,
+   "s2": "4807d57c"
+  },
+  {
+   "id": "141",
+   "name": "ZA La Chesnaie",
+   "lat": 47.56869,
+   "lon": -0.67523,
+   "s2": "4808879c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,938 trips, 141 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1938,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 141,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 18640,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 356000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Irigo, feed tdg-80036 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Database License (ODbL) 1.0; the tables here keep this license",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Irigo. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

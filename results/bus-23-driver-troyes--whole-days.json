@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "bus-23-driver-troyes",
+ "test_version": "0.8.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "heuristic",
+ "method": "whole days as columns, with rides on other trips and long rests at home; prices of the trips, dearest day by a walk along the clock, then days fixed one after the other, then a general solver picks from all days",
+ "program": "crew_days.py",
+ "program_version": "2",
+ "code": "solvers/crew_days.py",
+ "seconds": 171,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.80GHz, 2 cores",
+ "ended": "columns complete, a gap stays",
+ "value": 126,
+ "answer": "answers/bus-23-driver-troyes--whole-days.csv",
+ "lower_bound": 125,
+ "proof": "proofs/bus-23-driver-troyes--whole-days.csv"
+}

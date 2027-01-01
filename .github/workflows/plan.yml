@@ -1,0 +1,25 @@
+# Somebody pastes a plan into the form "Hand in a plan". This grades it and answers in the same issue.
+# The text of the issue is only ever read as data: it goes from the event file into the judge, never into a shell command, and no code of others runs here.
+name: plan
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  grade:
+    if: startsWith(github.event.issue.title, '[plan]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python tools/from_issue.py "$GITHUB_EVENT_PATH" answer.md
+      - run: gh issue comment "$NUMBER" --edit-last --create-if-none --body-file answer.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          GH_REPO: ${{ github.repository }}

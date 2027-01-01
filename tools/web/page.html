@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SchedulingNet</title>
+<meta name="description" content="Scheduling questions from real timetables, streets, railways and airports, and a judge that counts every answer again.">
+<style>
+:root{color-scheme:light;--ink:#191919;--soft:#5c6570;--line:#e3e7eb;--wash:#f5f7f9;--blue:#1b64be;--deep:#0e3d7e;--orange:#f47230}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:20px}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,6vw,54px);font-weight:700}
+h2{font-size:clamp(25px,3.6vw,34px);font-weight:700}
+h3{font-size:18px;font-weight:650}
+p{margin:0;max-width:68ch;text-wrap:pretty}
+header.top{padding-block:clamp(28px,6vw,64px) 24px}
+header.top p{font-size:clamp(18px,2.3vw,21px);color:var(--soft);margin-top:14px;max-width:46ch}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;font-size:16px}
+section{padding-block:clamp(34px,6vw,64px);border-top:1px solid var(--line)}
+.wrap>p{margin-top:12px}
+img{max-width:100%;height:auto;display:block}
+figure{margin:22px 0 0}
+figcaption{color:var(--soft);font-size:15px;margin-top:8px;max-width:72ch}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #84b9f3;outline-offset:2px;border-radius:6px}
+
+.replay{border:1px solid var(--line);border-radius:14px;padding:16px 16px 12px;background:#fff}
+.replay canvas{width:100%;height:clamp(300px,46vw,470px);display:block;touch-action:pan-y}
+.bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.bar.low{margin-top:10px}
+.seg{display:inline-flex;border:1px solid #c9d1d9;border-radius:9px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:9px 14px;min-height:44px}
+.seg button+button{border-left:1px solid #c9d1d9}
+.seg button[aria-pressed=true]{background:var(--deep);color:#fff}
+.play{border:0;background:var(--blue);color:#fff;border-radius:9px;min-width:96px;min-height:44px;font-weight:600}
+input[type=range]{flex:1 1 180px;min-width:150px;accent-color:var(--blue);height:32px}
+.read{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:2px clamp(16px,4vw,30px);margin:12px 0 4px;font-variant-numeric:tabular-nums}
+.read b{display:block;font-size:22px;line-height:1.2}
+.read span{color:var(--soft);font-size:14px}
+
+.find{width:min(100%,420px);min-height:46px;border:1px solid #c9d1d9;border-radius:10px;padding:8px 14px;font-size:17px;margin-top:18px}
+.other{display:block;margin-top:14px;color:var(--soft);font-size:15px}.other[hidden]{display:none}
+.other select{display:block;width:min(100%,560px);min-height:44px;margin-top:5px;border:1px solid #c9d1d9;border-radius:9px;background:#fff;padding:6px 10px;color:var(--ink);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips button{border:1px solid #c9d1d9;background:#fff;border-radius:99px;padding:7px 15px;min-height:42px;font-size:16px}
+.chips button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:26px 24px;margin-top:22px}
+.card{border:0;background:none;padding:0;text-align:left;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card .pic{border:1px solid var(--line);border-radius:12px;padding:10px;background:#fff;transition:border-color .15s}
+.card:hover .pic{border-color:#84b9f3}
+.card .q{font-weight:650;line-height:1.3}
+.card .m{color:var(--soft);font-size:15px;line-height:1.4}
+.tag{font-size:14px;font-weight:600;color:var(--deep)}
+.tag.open{color:#a63f08}
+
+dialog{border:0;border-radius:16px;padding:0;width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px);color:inherit;box-shadow:0 24px 80px #0b1b3340}
+dialog::backdrop{background:#0b1b3399}
+.sheet{padding:20px 22px 24px;overflow:auto}
+.sheet h3{font-size:24px;padding-right:52px}
+.sheet .close{position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--wash);font-size:22px;line-height:1}
+.nums{display:flex;flex-wrap:wrap;gap:10px 34px;margin:16px 0 0;font-variant-numeric:tabular-nums}
+.nums b{display:block;font-size:22px;line-height:1.2}
+.nums span{color:var(--soft);font-size:14px}
+pre{background:var(--wash);border-radius:10px;padding:13px 15px;overflow-x:auto;font:14.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:16px 0 0}
+
+.scroll{overflow-x:auto;margin-top:22px}
+table{border-collapse:collapse;min-width:620px;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px 16px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600;font-size:15px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.wide{min-width:620px}
+.chart{position:relative;margin-top:18px}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;font-size:14px;line-height:1.35;padding:7px 10px;border-radius:8px;transform:translate(-50%,calc(-100% - 12px));white-space:nowrap;opacity:0}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;color:var(--soft);font-size:15px;margin-top:14px}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px 40px;margin-top:22px}
+footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft);font-size:15px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .pic{transition:none}}
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <h1>SchedulingNet</h1>
+  <p>Scheduling questions from real timetables, streets, railways and airports, and a judge that counts every answer again.</p>
+  <nav aria-label="On this page"><a href="#goals">Goals</a><a href="#names">Names</a><a href="#tests">Tests</a><a href="#structure">One structure</a><a href="#apart">All 99</a><a href="#hard">What is hard</a><a href="#solved">Lower bounds</a><a href="#world">World map</a><a href="#grid">Modes and decisions</a><a href="#part">Take part</a><a href="https://github.com/asu-trans-ai-lab/SchedulingNet">GitHub</a></nav>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="replay" aria-label="Replay of a plan">
+    <div class="bar">
+      <h3 style="flex:1 1 260px">32 trains share one line of 238 miles</h3>
+      <div class="seg" role="group" aria-label="Which plan"><button id="p-simple" aria-pressed="false">One minute of search</button><button id="p-best" aria-pressed="true">Best plan, proven</button></div>
+    </div>
+    <div class="read"><div><b id="r-time">0:00</b><span>hours</span></div><div><b id="r-on">0</b><span>trains on the line</span></div><div><b id="r-wait">0</b><span>minutes waited</span></div></div>
+    <canvas id="line" role="img" aria-label="Space-time picture of all trains; orange marks show where a train waits for another one"></canvas>
+    <div class="bar low"><button class="play" id="play">Play</button><input id="time" type="range" min="0" max="100" value="0" step="1" aria-label="Time"></div>
+  </div>
+  <p class="lead" style="color:var(--soft);font-size:16px;padding-bottom:40px">The line runs near Clovis, New Mexico. Its tracks and passing places are real, the trains and their times are made up. A train going up and a train going down can pass only where there is a second track. Orange: one waits for another.</p>
+</div>
+
+<section id="goals"><div class="wrap">
+  <h2>What we are after</h2>
+  <p><a href="https://doi.org/10.1109/CVPR.2009.5206848">ImageNet</a> gave computer vision one shared set of pictures, sorted in a hierarchy of names, and with it one way to compare. This is a small effort in the same direction, with a long-term goal.</p>
+  <div class="two">
+    <div><h3>1. One shared set, sorted in a hierarchy</h3><p>Real networks, named by place, mode and decision, so that a method made for one city can be tried in another.</p></div>
+    <div><h3>2. Two sides for every question</h3><p>A plan, and a lower bound that says how good any plan can be. What is open stays marked as open.</p></div>
+    <div><h3>3. One ground for all methods</h3><p>Solvers, dynamic programming, reinforcement learning and language models hand in under the same rules.</p></div>
+  </div>
+</div></section>
+
+<section id="names"><div class="wrap">
+  <h2>How a test is named</h2>
+  <p>The place follows Google's S2 squares: a square is cut into four, each of them into four again. Then come the mode and the decision, the size, and a count.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/names.png" alt="The number 4001013-T05-5-01 taken apart"></div></figure>
+</div></section>
+
+<section id="tests"><div class="wrap">
+  <h2><span id="count"></span> tests, <span id="kinds"></span> questions</h2>
+  <p>A test is one folder: the question on one page, small tables, and an example of an answer. Every picture is a best plan, drawn from the tables. These nineteen stand for all. Choose one to see it and the others of its kind, or look for a place.</p>
+  <input id="find" class="find" type="search" placeholder="Japan, ferry, open, 4001" aria-label="Find tests by place, mode, status or number">
+  <p id="found" aria-live="polite" style="color:var(--soft);font-size:16px;margin-top:8px"></p>
+  <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section id="structure"><div class="wrap">
+  <h2>One structure behind them</h2>
+  <p>Many pieces that are easy alone, and something that all of them share. The middle picture is no sketch: it is the model of a line with 32 trains as a solver gets it, with its rows sorted by train.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/structure.png" alt="One train alone is a path; the model has 32 blocks and 11,962 rows that tie them together; together the trains wait for each other"></div>
+  <figcaption>If the shared track gets a price, the trains come apart again. Good prices give a good plan, and any prices give a lower bound that the judge can check.</figcaption></figure>
+  <div class="scroll"><table><thead><tr><th>Test</th><th>One piece alone</th><th>What all share</th><th>What gets a price</th></tr></thead><tbody>
+  <tr><td>Trains on one line</td><td>a path through space and time</td><td>a track between two passing places</td><td>a minute on the track</td></tr>
+  <tr><td>Gates</td><td>the stay of a plane</td><td>the gates of the airline</td><td>a minute at a gate</td></tr>
+  <tr><td>Buses, drivers, crews</td><td>a day from start to end</td><td>the trips that have to be run</td><td>a trip</td></tr>
+  <tr><td>Freight cars</td><td>a way through the yards</td><td>enough cars for a block, tracks in a yard</td><td>a block, a track</td></tr>
+  <tr><td>Traffic light</td><td>a walk through phases and time</td><td>the queues, which stay from one green to the next</td><td>a second of green</td></tr>
+  </tbody></table></div>
+  <p style="margin-top:20px">This is also the question for a language model or a neural network: does it see the structure, or only the numbers? A plan or a set of prices may come from any method. The judge treats them alike.</p>
+</div></section>
+
+<section id="apart"><div class="wrap">
+  <h2>How far apart are heuristic, best plan and lower bound?</h2>
+  <p>Every test is one thin line: on the right what a simple search reaches in ten seconds, in the middle the best plan that we know, on the left the lower bound. Where the orange line is long, a better method is worth the effort. Where a green line is left, nobody knows yet how good the best plan is.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/apart.png" alt="All tests: lower bound, best known plan, ten-second heuristic"></div></figure>
+</div></section>
+
+<section id="hard"><div class="wrap">
+  <h2>What makes a problem hard?</h2>
+  <p>Not its size. A day of buses in Tokyo has 15,043 trips, and the linear program gives the best plan by itself: every trip is run once, and a bus goes from trip to trip. That is a network. A second constraint can open a gap, and the gap is wide when it stands between the pieces. On a single track a section holds one train at a time. The linear program gets around it with half trains:</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/halves.png" alt="One line twice: half trains in the linear program wait 124.5 minutes, whole trains wait 352 minutes"></div>
+  <figcaption>Two halves that run against each other fit on the track in the same minute, so nobody is asked which of the two trains waits. Pittsburg, Kansas, to Heavener, Oklahoma; the line is real, the trains are made up.</figcaption></figure>
+  <figure><div class="scroll"><img class="wide" src="pictures/lines.png" alt="Twelve railway lines: linear program, proven lower bound and best plan"></div></figure>
+</div></section>
+
+<section id="solved"><div class="wrap">
+  <h2>How high do the lower bounds reach?</h2>
+  <p>A plan says: this is possible. A lower bound says: nothing better than this is possible. Three levels of effort: the linear program, the best of five general solvers after one minute, and programs made for the structure.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/bounds.png" alt="Lower bounds of all tests as a share of the best known plan"></div>
+  <figcaption>Gap = (best plan − best lower bound) / best plan. It says how far a plan can be from the best possible one at most.</figcaption></figure>
+</div></section>
+
+<section id="world"><div class="wrap">
+  <h2>Where the data are</h2>
+  <p>The tests come from nine countries. Any public timetable in GTFS form becomes a test with one line, and the same program solves it.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/world.png" alt="World map of tests, solved cities and public timetables"></div>
+  <figcaption>Small dots: active public timetables with a known place, Mobility Database, 1 January 2027.</figcaption></figure>
+  <div id="citypart">
+  <h3 style="margin-top:34px" id="cityhead"></h3>
+  <div class="key"><span><i style="background:#257de0"></i>buses</span><span><i style="background:#f47230"></i>trains and trams</span><span><i style="background:#00b894"></i>ferries</span></div>
+  <div class="chart" id="chart"><div class="tip" id="tip"></div></div>
+  <details style="margin-top:14px"><summary>Show as a table</summary><div class="scroll"><table id="citytable"></table></div></details>
+  </div>
+</div></section>
+
+<section id="grid"><div class="wrap">
+  <h2>Nine modes, six decisions</h2>
+  <p>Dark squares have a test here, light ones have open data of others, and we link to them. An empty square is an invitation.</p>
+  <figure><div class="scroll"><img class="wide" src="pictures/grid.png" alt="Table of modes and decisions"></div></figure>
+  <p style="margin-top:14px"><a href="https://github.com/asu-trans-ai-lab/SchedulingNet/blob/main/docs/LEVELS.md">All linked data sets and how hard they are</a></p>
+  <p style="margin-top:14px">Which of these questions do researchers ask, and how do they solve them? <a href="http://47.82.152.206/TransMAP/scheduling-network">TransMAP</a> is a map of transportation research that shows it paper by paper.</p>
+</div></section>
+
+<section id="part"><div class="wrap">
+  <h2>Take part</h2>
+  <div class="two">
+    <div><h3>Hand in a plan</h3><p>Paste it into a <a href="https://github.com/asu-trans-ai-lab/SchedulingNet/issues/new?template=1-plan.yml">form</a>. A program grades it and answers.</p></div>
+    <div><h3>Hand in a lower bound</h3><p>Prices, or a proof by cases. The judge works out what they prove.</p></div>
+    <div><h3>Test a language model</h3><p>Give it the folder of one test and nothing else, then grade the table that comes back.</p></div>
+    <div><h3>Bring your city or railway</h3><p>One line turns a timetable into a test.</p></div>
+  </div>
+<pre>git clone https://github.com/asu-trans-ai-lab/SchedulingNet.git
+cd SchedulingNet
+python grade.py simple
+python grade.py metro-05-time-station my_answer.csv</pre>
+</div></section>
+</main>
+<footer><div class="wrap">Transportation+AI Lab, Arizona State University. Text, tables and pictures CC BY 4.0, programs MIT. The source data keep their own terms. These are tests of planning methods, not advice to an agency or an airline; none of them took part in it.</div></footer>
+
+<dialog id="box" aria-labelledby="b-q"><div class="sheet"><button class="close" aria-label="Close" id="b-x">×</button><h3 id="b-q"></h3><p id="b-s" style="color:var(--soft);margin-top:6px"></p><label id="b-m" class="other">Another test of this kind<select id="b-o"></select></label><img id="b-i" alt="" style="margin-top:16px"><div class="nums" id="b-n"></div><p id="b-t" style="margin-top:14px"></p><pre id="b-c"></pre><p style="margin-top:14px"><a id="b-l">Rules and tables on GitHub</a></p></div></dialog>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),fmt=x=>x==null?'–':x.toLocaleString('en-US',{maximumFractionDigits:1});
+/* replay */
+(()=>{const c=$('line'),x=c.getContext('2d'),L=D.line;let who='best',now=0,on=false,last=0;const T=Math.max(...Object.values(L.plans).flat().map(t=>t.p[t.p.length-1][0]));$('time').max=T;
+const at=(t,m)=>{const p=t.p;if(m<p[0][0]||m>p[p.length-1][0])return null;for(let i=1;i<p.length;i++)if(m<=p[i][0]){const[a,b]=p[i-1],[e,f]=p[i];return e===a?f:b+(f-b)*(m-a)/(e-a)}};
+function draw(){const r=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*r)||c.height!==Math.round(h*r)){c.width=Math.round(w*r);c.height=Math.round(h*r)}x.setTransform(r,0,0,r,0,0);x.clearRect(0,0,w,h);
+const sm=w<560,l=sm?62:96,top=12,bot=h-26,X=m=>l+(w-l-8)*m/T,Y=d=>bot-(bot-top)*d/L.miles,tx=sm?24:38;
+x.font='13px Inter,system-ui,sans-serif';x.fillStyle='#5c6570';x.textAlign='center';for(let k=0;k<=T/60;k+=2){x.strokeStyle='#eef1f4';x.lineWidth=1;x.beginPath();x.moveTo(X(k*60),top);x.lineTo(X(k*60),bot);x.stroke();x.fillText(k+' h',X(k*60),h-8)}
+const P=L.plans[who];x.lineJoin='round';
+for(const t of P){x.strokeStyle='#d5dde5';x.lineWidth=1;x.beginPath();t.p.forEach(([m,d],i)=>i?x.lineTo(X(m),Y(d)):x.moveTo(X(m),Y(d)));x.stroke()}
+x.save();x.beginPath();x.rect(0,0,X(now),h);x.clip();
+for(const t of P){x.strokeStyle=t.o?'#257de0':'#0e3d7e';x.lineWidth=sm?1.5:1.9;x.beginPath();t.p.forEach(([m,d],i)=>i?x.lineTo(X(m),Y(d)):x.moveTo(X(m),Y(d)));x.stroke()}
+x.strokeStyle='#f47230';x.lineWidth=sm?4:5.5;x.lineCap='round';for(const t of P)for(const[a,b,d]of t.w){x.beginPath();x.moveTo(X(a),Y(d));x.lineTo(X(Math.min(b,now)),Y(d));if(a<now)x.stroke()}x.restore();
+x.strokeStyle='#191919';x.lineWidth=1.2;x.beginPath();x.moveTo(X(now),top);x.lineTo(X(now),bot);x.stroke();
+x.strokeStyle='#9aa5b1';x.lineWidth=4;x.beginPath();x.moveTo(tx,top);x.lineTo(tx,bot);x.stroke();x.fillStyle='#fff';x.strokeStyle='#9aa5b1';x.lineWidth=1.6;for(const d of L.pass){x.beginPath();x.arc(tx,Y(d),3.6,0,7);x.fill();x.stroke()}
+let n=0,wait=0;for(const t of P){for(const[a,b]of t.w)wait+=Math.max(0,Math.min(b,now)-a);const d=at(t,now);if(d==null)continue;n++;const w1=t.w.some(([a,b])=>a<=now&&now<b);for(const q of[X(now),tx+(t.o?-8:8)]){x.beginPath();x.arc(q,Y(d),sm?4.5:6,0,7);x.fillStyle=w1?'#f47230':t.o?'#257de0':'#0e3d7e';x.fill();x.strokeStyle='#fff';x.lineWidth=1.4;x.stroke()}}
+$('r-time').textContent=Math.floor(now/60)+':'+String(Math.floor(now%60)).padStart(2,'0');$('r-on').textContent=n;$('r-wait').textContent=Math.round(wait)+'/'+L.total[who];$('time').value=now}
+function step(s){if(!on)return;now+=Math.min(60,s-last)*T/16000;last=s;if(now>=T){now=T;on=false;$('play').textContent='Again'}draw();if(on)requestAnimationFrame(step)}
+function go(v){on=v;$('play').textContent=v?'Pause':'Play';if(v){if(now>=T)now=0;last=performance.now();requestAnimationFrame(step)}}
+$('play').onclick=()=>go(!on);$('time').oninput=e=>{go(false);now=+e.target.value;draw()};
+for(const k of['simple','best'])$('p-'+k).onclick=()=>{who=k;$('p-simple').setAttribute('aria-pressed',k==='simple');$('p-best').setAttribute('aria-pressed',k==='best');draw()};
+new ResizeObserver(draw).observe(c);if(matchMedia('(prefers-reduced-motion:reduce)').matches){now=T;draw()}else{now=T*.42;draw();go(true)}})();
+/* tests */
+(()=>{const T=D.tests,kinds=[...new Set(T.map(t=>t.kind))],of=k=>T.filter(t=>t.kind===k);$('count').textContent=T.length;$('kinds').textContent=kinds.length;
+const groups=['All',...new Set(T.map(t=>t.group))];let pick='All',word='';
+const plain=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function card(t,q,m,tag,open_,go){const b=document.createElement('button');b.className='card';b.innerHTML=`<span class="pic"><img src="pictures/${t.name}.png" alt="" loading="lazy" width="1600" height="900"></span><span class="q"></span><span class="m"></span><span class="tag${open_?' open':''}"></span>`;b.querySelector('.q').textContent=q;b.querySelector('.m').textContent=m;b.querySelector('.tag').textContent=tag;b.onclick=go;return b}
+function show(){const w=plain(word.trim());let out;if(w){out=T.filter(t=>w.split(/\s+/).every(x=>plain([t.name,t.number,t.question,t.kind,t.place,t.size,t.group,t.word].join(' ')).includes(x))).map(t=>card(t,t.place,t.size,t.open?t.word:'closed',t.open,()=>open(t)))}
+else{const seen=new Set;out=T.filter(t=>t.front>=0&&(pick==='All'||t.group===pick)).sort((a,b)=>a.front-b.front).map(t=>{const n=seen.has(t.kind)?0:of(t.kind).filter(o=>o.front<0).length;seen.add(t.kind);return card(t,t.question,t.place+' · '+t.size,(t.open?t.word:'closed')+(n?` · ${n} more of this kind`:''),t.open,()=>open(t))})}
+$('cards').replaceChildren(...out);$('found').textContent=w?(out.length?`${out.length} of ${T.length} tests`:'No test fits these words. Try a country, a mode or the beginning of a number, such as 4001.'):''}
+function open(t){$('b-q').textContent=t.kind;$('b-s').textContent=t.place+' · '+t.size+' · number '+t.number;$('b-i').src=`pictures/${t.name}.png`;$('b-i').alt='The best stored plan';$('b-n').innerHTML='';for(const[a,b]of[['best known plan',t.best],['lower bound',t.low],['gap',t.best&&t.low!=null?(100*(t.best-t.low)/t.best).toFixed(1).replace(/^0\.0$/,'0')+'%':null]]){const d=document.createElement('div');d.innerHTML='<b></b><span></span>';d.firstChild.textContent=typeof b==='string'?b:fmt(b);d.lastChild.textContent=a;$('b-n').append(d)}$('b-t').textContent='The value counts '+t.value+'. Smaller is better. Status: '+t.status+'.';$('b-c').textContent=`python grade.py ${t.name} my_answer.csv`;$('b-l').href='https://github.com/asu-trans-ai-lab/SchedulingNet/tree/main/tests/'+t.name;
+const mine=of(t.kind);$('b-m').hidden=mine.length<2;$('b-o').replaceChildren(...mine.map(o=>{const e=document.createElement('option');e.value=o.name;e.textContent=o.place+' · '+o.size;e.selected=o===t;return e}));$('b-o').onchange=e=>open(mine.find(o=>o.name===e.target.value));if(!$('box').open)$('box').showModal()}
+$('b-x').onclick=()=>$('box').close();$('box').onclick=e=>{if(e.target===$('box'))$('box').close()};
+$('find').oninput=e=>{word=e.target.value;show()};
+$('chips').append(...groups.map(g=>{const b=document.createElement('button');const n=g==='All'?T.length:T.filter(t=>t.group===g).length;b.textContent=`${g} ${n}`;b.setAttribute('aria-pressed',g===pick);b.onclick=()=>{pick=g;word=$('find').value='';[...$('chips').children].forEach(c=>c.setAttribute('aria-pressed',c===b));show()};return b}));show()})();
+/* cities */
+(()=>{const C=D.cities;if(!C.length){$('citypart').remove();return}
+$('cityhead').textContent=`How few vehicles can run a day? ${C.length} timetables in ${new Set(C.map(c=>c.city)).size} places, all solved with a proof`;
+const W=1000,H=520,l=62,b=48,lx=v=>l+(W-l-16)*(Math.log10(v)-.8)/(4.75-.8),ly=v=>H-b-(H-b-14)*(Math.log10(v)-.1)/(3.55-.1),hue={bus:'#257de0',trolleybus:'#257de0',ferry:'#00b894'};
+let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Trips against fewest vehicles, both on a log scale">`;for(const v of[10,100,1000,10000])s+=`<line x1="${lx(v)}" x2="${lx(v)}" y1="14" y2="${H-b}" stroke="#e7e7e7"/><text x="${lx(v)}" y="${H-b+22}" text-anchor="middle">${v.toLocaleString('en-US')}</text>`;for(const v of[10,100,1000])s+=`<line x1="${l}" x2="${W-16}" y1="${ly(v)}" y2="${ly(v)}" stroke="#e7e7e7"/><text x="${l-10}" y="${ly(v)+5}" text-anchor="end">${v.toLocaleString('en-US')}</text>`;
+s+=`<text x="${W-16}" y="${H-4}" text-anchor="end">trips in the day</text><text x="${l}" y="10">fewest vehicles</text>`;C.forEach((c,i)=>{s+=`<circle cx="${lx(c.trips)}" cy="${ly(c.vehicles)}" r="8.5" fill="${hue[c.kind]||'#f47230'}" stroke="#fff" stroke-width="1.5" data-i="${i}"/>`});s+='</svg>';$('chart').insertAdjacentHTML('afterbegin',s);const g=$('chart').querySelector('svg');g.style.font='17px Inter,system-ui,sans-serif';g.querySelectorAll('text').forEach(t=>t.setAttribute('fill','#5c6570'));
+const near=e=>{const r=g.getBoundingClientRect(),k=W/r.width,mx=(e.clientX-r.left)*k,my=(e.clientY-r.top)*k;let m=1e9,w=null;C.forEach(c=>{const d=Math.hypot(lx(c.trips)-mx,ly(c.vehicles)-my);if(d<m){m=d;w=c}});if(m>60){$('tip').style.opacity=0;return}$('tip').innerHTML='';$('tip').append(`${w.city}, ${w.operator}, ${w.kind}`,document.createElement('br'),`${fmt(w.trips)} trips, ${fmt(w.vehicles)} vehicles; without empty runs ${fmt(w.simple)}`);const p=lx(w.trips)/k;$('tip').style.left=Math.max(120,Math.min(r.width-120,p))+'px';$('tip').style.top=ly(w.vehicles)/k+'px';$('tip').style.opacity=1};
+g.addEventListener('pointermove',near);g.addEventListener('pointerdown',near);g.addEventListener('pointerleave',()=>$('tip').style.opacity=0);
+$('citytable').innerHTML='<thead><tr><th>City</th><th>Operator</th><th>Kind</th><th>Day</th><th class="n">Trips</th><th class="n">Without empty runs</th><th class="n">Fewest vehicles, proven</th></tr></thead>';const tb=document.createElement('tbody');for(const c of[...C].sort((a,b)=>b.trips-a.trips)){const tr=document.createElement('tr');for(const[v,n]of[[c.city],[c.operator],[c.kind],[c.day],[fmt(c.trips),1],[fmt(c.simple),1],[fmt(c.vehicles),1]]){const td=document.createElement('td');td.textContent=v;if(n)td.className='n';tr.append(td)}tb.append(tr)}$('citytable').append(tb)})();
+</script>
+</body>
+</html>

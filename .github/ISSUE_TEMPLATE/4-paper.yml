@@ -1,0 +1,23 @@
+name: "A paper that belongs here"
+description: "Yours or somebody else's. What does it ask of a good plan that our tests do not ask yet?"
+title: "[paper] "
+labels: [paper]
+body:
+  - type: input
+    id: doi
+    attributes: {label: DOI, placeholder: 10.1287/trsc.23.1.1}
+    validations: {required: true}
+  - type: input
+    id: tests
+    attributes: {label: Test or square of the map, description: "a test by its name, or a square such as T23, L13, R06", placeholder: metro-23-driver-network}
+    validations: {required: true}
+  - type: textarea
+    id: asks
+    attributes: {label: What it asks, description: "one sentence in your own words, not a quote", placeholder: "A driver's day has a longest length, so whole days are the columns."}
+    validations: {required: true}
+  - type: dropdown
+    id: data
+    attributes: {label: Are its data open, options: ["yes", "no", "I do not know"]}
+  - type: input
+    id: by
+    attributes: {label: Your name}

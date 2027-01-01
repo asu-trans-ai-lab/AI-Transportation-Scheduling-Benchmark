@@ -1,0 +1,308 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-blackpool",
+ "number": "2100331-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Blackpool Transport: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "775 bus trips run on 2026-12-30, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Blackpool, England",
+ "places": [
+  {
+   "id": "1",
+   "name": "Fleetwood Ferry",
+   "lat": 53.92757,
+   "lon": -3.00788,
+   "s2": "487b5c4c"
+  },
+  {
+   "id": "2",
+   "name": "Knott End Ferry Car Park",
+   "lat": 53.92846,
+   "lon": -2.99584,
+   "s2": "487b5db4"
+  },
+  {
+   "id": "3",
+   "name": "St Chads Church",
+   "lat": 53.84744,
+   "lon": -2.99249,
+   "s2": "487b42e4"
+  },
+  {
+   "id": "4",
+   "name": "Cleveleys Bus Station",
+   "lat": 53.87856,
+   "lon": -3.04481,
+   "s2": "487b5cac"
+  },
+  {
+   "id": "5",
+   "name": "Cleveleys Crescent",
+   "lat": 53.87595,
+   "lon": -3.04223,
+   "s2": "487b5cac"
+  },
+  {
+   "id": "6",
+   "name": "St Annes Square",
+   "lat": 53.75101,
+   "lon": -3.03358,
+   "s2": "487b412c"
+  },
+  {
+   "id": "7",
+   "name": "Saltcotes Road",
+   "lat": 53.74375,
+   "lon": -2.94464,
+   "s2": "487b4034"
+  },
+  {
+   "id": "8",
+   "name": "Staining Bibby Drive",
+   "lat": 53.81629,
+   "lon": -2.98587,
+   "s2": "487b424c"
+  },
+  {
+   "id": "9",
+   "name": "Cleveleys Park",
+   "lat": 53.88844,
+   "lon": -3.02955,
+   "s2": "487b5cbc"
+  },
+  {
+   "id": "10",
+   "name": "Affinity Outlet",
+   "lat": 53.91676,
+   "lon": -3.01534,
+   "s2": "487b5c5c"
+  },
+  {
+   "id": "11",
+   "name": "Lytham Square",
+   "lat": 53.73691,
+   "lon": -2.96282,
+   "s2": "487b404c"
+  },
+  {
+   "id": "12",
+   "name": "Pilling Crescent",
+   "lat": 53.83548,
+   "lon": -3.01402,
+   "s2": "487b430c"
+  },
+  {
+   "id": "13",
+   "name": "Market Street",
+   "lat": 53.81795,
+   "lon": -3.05483,
+   "s2": "487b447c"
+  },
+  {
+   "id": "14",
+   "name": "Mereside Tesco",
+   "lat": 53.79581,
+   "lon": -2.9923,
+   "s2": "487b43d4"
+  },
+  {
+   "id": "15",
+   "name": "Halfway House",
+   "lat": 53.78105,
+   "lon": -3.03394,
+   "s2": "487b4154"
+  },
+  {
+   "id": "16",
+   "name": "Royal Oak",
+   "lat": 53.79887,
+   "lon": -3.04926,
+   "s2": "487b440c"
+  },
+  {
+   "id": "17",
+   "name": "Victoria Hospital (Main Entrance)",
+   "lat": 53.82108,
+   "lon": -3.01284,
+   "s2": "487b43a4"
+  },
+  {
+   "id": "18",
+   "name": "Blackpool Zoo",
+   "lat": 53.81682,
+   "lon": -3.01057,
+   "s2": "487b43bc"
+  },
+  {
+   "id": "19",
+   "name": "Enterprise Zone",
+   "lat": 53.7764,
+   "lon": -3.02941,
+   "s2": "487b4154"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "775 trips, 19 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 775,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 19,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 342,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 61000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Blackpool Transport, feed mdb-1930 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "Open Government Licence 3.0 (United Kingdom)",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Blackpool Transport. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

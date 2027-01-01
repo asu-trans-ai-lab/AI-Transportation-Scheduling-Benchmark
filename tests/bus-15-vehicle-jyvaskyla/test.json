@@ -1,0 +1,1022 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "bus-15-vehicle-jyvaskyla",
+ "number": "20310-T15-5-01",
+ "version": "0.8.0",
+ "title": "One day of Jyväskylä city transport: how few buses?",
+ "question": "How few buses can run this day?",
+ "story": "1,767 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?",
+ "mode": "bus",
+ "place": "Jyväskylä, Finland",
+ "places": [
+  {
+   "id": "1",
+   "name": "Kintauden koulu",
+   "lat": 62.2734,
+   "lon": 25.33389,
+   "s2": "46859bb4"
+  },
+  {
+   "id": "2",
+   "name": "Laurinkylän koulu",
+   "lat": 62.25929,
+   "lon": 26.2007,
+   "s2": "4685135c"
+  },
+  {
+   "id": "3",
+   "name": "Laukaa linja-autoasema",
+   "lat": 62.41491,
+   "lon": 25.95225,
+   "s2": "4685093c"
+  },
+  {
+   "id": "4",
+   "name": "Sohlberginkatu I",
+   "lat": 62.18962,
+   "lon": 25.70862,
+   "s2": "468576d4"
+  },
+  {
+   "id": "5",
+   "name": "Sääkslahti P",
+   "lat": 62.18015,
+   "lon": 25.72964,
+   "s2": "4685712c"
+  },
+  {
+   "id": "6",
+   "name": "Rutalahti E",
+   "lat": 61.99648,
+   "lon": 25.97447,
+   "s2": "468566c4"
+  },
+  {
+   "id": "7",
+   "name": "Hanhimäentie E",
+   "lat": 62.18334,
+   "lon": 25.97181,
+   "s2": "46856de4"
+  },
+  {
+   "id": "8",
+   "name": "Hepoperä E",
+   "lat": 62.37379,
+   "lon": 25.32598,
+   "s2": "4685978c"
+  },
+  {
+   "id": "9",
+   "name": "Mestarinkatu I",
+   "lat": 62.38822,
+   "lon": 25.64687,
+   "s2": "4685a1ac"
+  },
+  {
+   "id": "10",
+   "name": "Koulukatu, Tikkakoski I",
+   "lat": 62.38812,
+   "lon": 25.62746,
+   "s2": "4685a1bc"
+  },
+  {
+   "id": "11",
+   "name": "Korkeakoskentie P",
+   "lat": 62.54661,
+   "lon": 25.91788,
+   "s2": "4685a9cc"
+  },
+  {
+   "id": "12",
+   "name": "Nokkatie L",
+   "lat": 62.10308,
+   "lon": 25.64389,
+   "s2": "46857a2c"
+  },
+  {
+   "id": "13",
+   "name": "Virastotie P",
+   "lat": 62.13077,
+   "lon": 25.67179,
+   "s2": "46857a04"
+  },
+  {
+   "id": "14",
+   "name": "Vesmanninmäki L",
+   "lat": 62.248,
+   "lon": 25.86754,
+   "s2": "468573a4"
+  },
+  {
+   "id": "15",
+   "name": "Vesangantie th  P",
+   "lat": 62.26062,
+   "lon": 25.61772,
+   "s2": "468575fc"
+  },
+  {
+   "id": "16",
+   "name": "Palokanorsi 838 L",
+   "lat": 62.28866,
+   "lon": 25.7134,
+   "s2": "4685750c"
+  },
+  {
+   "id": "17",
+   "name": "Kokkomäentie P",
+   "lat": 62.31155,
+   "lon": 25.60971,
+   "s2": "46859fb4"
+  },
+  {
+   "id": "18",
+   "name": "Vasaramäki I",
+   "lat": 62.31679,
+   "lon": 25.62379,
+   "s2": "46859fc4"
+  },
+  {
+   "id": "19",
+   "name": "Puuppolantie E",
+   "lat": 62.30686,
+   "lon": 25.69748,
+   "s2": "4685756c"
+  },
+  {
+   "id": "20",
+   "name": "Mannila 1",
+   "lat": 62.26996,
+   "lon": 25.72497,
+   "s2": "46857454"
+  },
+  {
+   "id": "21",
+   "name": "Kätkänmäki I",
+   "lat": 62.3411,
+   "lon": 25.56231,
+   "s2": "46859f6c"
+  },
+  {
+   "id": "22",
+   "name": "Vertaalantie th I",
+   "lat": 62.33919,
+   "lon": 25.49749,
+   "s2": "46859f34"
+  },
+  {
+   "id": "23",
+   "name": "Nyrölä P",
+   "lat": 62.35463,
+   "lon": 25.47255,
+   "s2": "468598c4"
+  },
+  {
+   "id": "24",
+   "name": "Tikkakoski koulu I",
+   "lat": 62.39349,
+   "lon": 25.63959,
+   "s2": "4685a1ac"
+  },
+  {
+   "id": "25",
+   "name": "Palokan terveyskeskus 2",
+   "lat": 62.2881,
+   "lon": 25.74315,
+   "s2": "468574fc"
+  },
+  {
+   "id": "26",
+   "name": "Jokela th P",
+   "lat": 62.29531,
+   "lon": 25.7342,
+   "s2": "4685751c"
+  },
+  {
+   "id": "27",
+   "name": "Lehtoniemi th E",
+   "lat": 62.32646,
+   "lon": 25.72986,
+   "s2": "4685754c"
+  },
+  {
+   "id": "28",
+   "name": "Kaipiontie E",
+   "lat": 62.50511,
+   "lon": 25.79491,
+   "s2": "4685a7cc"
+  },
+  {
+   "id": "29",
+   "name": "Kalaniemi E",
+   "lat": 62.87078,
+   "lon": 25.82262,
+   "s2": "46844fac"
+  },
+  {
+   "id": "30",
+   "name": "Kolkkapolku",
+   "lat": 62.12697,
+   "lon": 25.64589,
+   "s2": "468579f4"
+  },
+  {
+   "id": "31",
+   "name": "Jaakkola",
+   "lat": 62.12344,
+   "lon": 25.68216,
+   "s2": "46857a14"
+  },
+  {
+   "id": "32",
+   "name": "Jyväskylä Matkakeskus",
+   "lat": 62.24251,
+   "lon": 25.75515,
+   "s2": "46857414"
+  },
+  {
+   "id": "33",
+   "name": "Petäjävesi th E",
+   "lat": 62.25142,
+   "lon": 25.19164,
+   "s2": "46859aa4"
+  },
+  {
+   "id": "34",
+   "name": "Toivakka",
+   "lat": 62.09828,
+   "lon": 26.08452,
+   "s2": "468568e4"
+  },
+  {
+   "id": "35",
+   "name": "Hirvaskangas L",
+   "lat": 62.51644,
+   "lon": 25.69094,
+   "s2": "4685a5e4"
+  },
+  {
+   "id": "36",
+   "name": "Makkarajoentie I",
+   "lat": 62.34366,
+   "lon": 25.69906,
+   "s2": "4685a004"
+  },
+  {
+   "id": "37",
+   "name": "Valio E",
+   "lat": 62.28363,
+   "lon": 25.80665,
+   "s2": "46857494"
+  },
+  {
+   "id": "38",
+   "name": "Vaajakosken yläkoulu",
+   "lat": 62.24994,
+   "lon": 25.87295,
+   "s2": "468573a4"
+  },
+  {
+   "id": "39",
+   "name": "Peurunka Kuntoutuskeskus 1",
+   "lat": 62.43363,
+   "lon": 25.89798,
+   "s2": "468509a4"
+  },
+  {
+   "id": "40",
+   "name": "Vihtavuorenkoulu E",
+   "lat": 62.37117,
+   "lon": 25.90236,
+   "s2": "46850b94"
+  },
+  {
+   "id": "41",
+   "name": "Mestarintie 1",
+   "lat": 62.31086,
+   "lon": 25.84164,
+   "s2": "46850b4c"
+  },
+  {
+   "id": "42",
+   "name": "Tiituspohjan TH 22",
+   "lat": 62.30887,
+   "lon": 25.83388,
+   "s2": "468574b4"
+  },
+  {
+   "id": "43",
+   "name": "Lievestuore",
+   "lat": 62.26093,
+   "lon": 26.19647,
+   "s2": "46851344"
+  },
+  {
+   "id": "44",
+   "name": "Koulutie I",
+   "lat": 62.25817,
+   "lon": 25.18595,
+   "s2": "4685900c"
+  },
+  {
+   "id": "45",
+   "name": "Kulmapolku",
+   "lat": 62.12875,
+   "lon": 25.65705,
+   "s2": "468579f4"
+  },
+  {
+   "id": "46",
+   "name": "Virastotalo  Muurame",
+   "lat": 62.12922,
+   "lon": 25.67488,
+   "s2": "46857a04"
+  },
+  {
+   "id": "47",
+   "name": "Suolahti",
+   "lat": 62.56403,
+   "lon": 25.85324,
+   "s2": "4685a904"
+  },
+  {
+   "id": "48",
+   "name": "Poke E",
+   "lat": 62.61362,
+   "lon": 25.71737,
+   "s2": "4685ae8c"
+  },
+  {
+   "id": "49",
+   "name": "Kaarikuja",
+   "lat": 62.20332,
+   "lon": 25.75337,
+   "s2": "4685714c"
+  },
+  {
+   "id": "50",
+   "name": "Kulottajantie",
+   "lat": 62.27661,
+   "lon": 25.81156,
+   "s2": "4685749c"
+  },
+  {
+   "id": "51",
+   "name": "Seitikintie 1",
+   "lat": 62.23395,
+   "lon": 25.67679,
+   "s2": "4685767c"
+  },
+  {
+   "id": "52",
+   "name": "Sairaala 1",
+   "lat": 62.26724,
+   "lon": 25.80135,
+   "s2": "46857484"
+  },
+  {
+   "id": "53",
+   "name": "Karhunrinne 1",
+   "lat": 62.24384,
+   "lon": 25.81296,
+   "s2": "4685738c"
+  },
+  {
+   "id": "54",
+   "name": "Kortemäki",
+   "lat": 62.24975,
+   "lon": 25.69007,
+   "s2": "468575d4"
+  },
+  {
+   "id": "55",
+   "name": "Kuokkala 1",
+   "lat": 62.22708,
+   "lon": 25.77297,
+   "s2": "46857404"
+  },
+  {
+   "id": "56",
+   "name": "Nenäinniemi",
+   "lat": 62.20521,
+   "lon": 25.78297,
+   "s2": "46857144"
+  },
+  {
+   "id": "57",
+   "name": "Pupuhuhta",
+   "lat": 62.26745,
+   "lon": 25.79481,
+   "s2": "46857484"
+  },
+  {
+   "id": "58",
+   "name": "Sammaltie",
+   "lat": 62.28093,
+   "lon": 25.77341,
+   "s2": "468574f4"
+  },
+  {
+   "id": "59",
+   "name": "Ohjelmakaari",
+   "lat": 62.22708,
+   "lon": 25.74582,
+   "s2": "4685741c"
+  },
+  {
+   "id": "60",
+   "name": "Muuratsalo",
+   "lat": 62.11786,
+   "lon": 25.75433,
+   "s2": "46857a84"
+  },
+  {
+   "id": "61",
+   "name": "Linkkikeskus 1",
+   "lat": 62.24087,
+   "lon": 25.74806,
+   "s2": "46857414"
+  },
+  {
+   "id": "62",
+   "name": "Kaakkolampi",
+   "lat": 62.26952,
+   "lon": 25.82224,
+   "s2": "46857484"
+  },
+  {
+   "id": "63",
+   "name": "Kauppatori 8",
+   "lat": 62.24501,
+   "lon": 25.74658,
+   "s2": "46857414"
+  },
+  {
+   "id": "64",
+   "name": "Keskussairaala 1",
+   "lat": 62.23089,
+   "lon": 25.71084,
+   "s2": "4685769c"
+  },
+  {
+   "id": "65",
+   "name": "Prisma 1",
+   "lat": 62.25773,
+   "lon": 25.77804,
+   "s2": "46857464"
+  },
+  {
+   "id": "66",
+   "name": "Ammattikoulu 1",
+   "lat": 62.24813,
+   "lon": 25.73062,
+   "s2": "4685743c"
+  },
+  {
+   "id": "67",
+   "name": "Ammattikoulu 2",
+   "lat": 62.2464,
+   "lon": 25.72877,
+   "s2": "4685743c"
+  },
+  {
+   "id": "68",
+   "name": "Ss-Säynätsalo 1",
+   "lat": 62.13834,
+   "lon": 25.76771,
+   "s2": "4685708c"
+  },
+  {
+   "id": "69",
+   "name": "Taitoniekantie",
+   "lat": 62.24811,
+   "lon": 25.71509,
+   "s2": "46857434"
+  },
+  {
+   "id": "70",
+   "name": "Kisällintie 2",
+   "lat": 62.29022,
+   "lon": 25.8115,
+   "s2": "468574bc"
+  },
+  {
+   "id": "71",
+   "name": "Könkkölä 2",
+   "lat": 62.24922,
+   "lon": 25.65392,
+   "s2": "468575dc"
+  },
+  {
+   "id": "72",
+   "name": "Laajavuori 2",
+   "lat": 62.26088,
+   "lon": 25.69697,
+   "s2": "468575cc"
+  },
+  {
+   "id": "73",
+   "name": "Mattilanniemi",
+   "lat": 62.23174,
+   "lon": 25.73623,
+   "s2": "4685741c"
+  },
+  {
+   "id": "74",
+   "name": "Myllypolku 2",
+   "lat": 62.21952,
+   "lon": 25.70347,
+   "s2": "46857694"
+  },
+  {
+   "id": "75",
+   "name": "Myllysuo 2",
+   "lat": 62.21838,
+   "lon": 25.69441,
+   "s2": "46857694"
+  },
+  {
+   "id": "76",
+   "name": "Viherlandia 1",
+   "lat": 62.23317,
+   "lon": 25.81172,
+   "s2": "468573ec"
+  },
+  {
+   "id": "77",
+   "name": "Haapaniemi päätepysäkki",
+   "lat": 62.2204,
+   "lon": 25.85098,
+   "s2": "468573cc"
+  },
+  {
+   "id": "78",
+   "name": "Kirkkokatu 2",
+   "lat": 62.39024,
+   "lon": 25.64792,
+   "s2": "4685a1ac"
+  },
+  {
+   "id": "79",
+   "name": "Kotamäentie kp",
+   "lat": 62.27107,
+   "lon": 25.90324,
+   "s2": "46857324"
+  },
+  {
+   "id": "80",
+   "name": "Väinöläntie 1",
+   "lat": 62.23565,
+   "lon": 25.82079,
+   "s2": "468573ec"
+  },
+  {
+   "id": "81",
+   "name": "Vaajakummun koulu 2",
+   "lat": 62.24419,
+   "lon": 25.86594,
+   "s2": "468573a4"
+  },
+  {
+   "id": "82",
+   "name": "Rauhanyhdistyksen piha",
+   "lat": 62.65634,
+   "lon": 25.71855,
+   "s2": "4685adc4"
+  },
+  {
+   "id": "83",
+   "name": "Parantalan vanha koulu",
+   "lat": 62.64076,
+   "lon": 25.51524,
+   "s2": "4685b10c"
+  },
+  {
+   "id": "84",
+   "name": "Konginkangas",
+   "lat": 62.78021,
+   "lon": 25.80666,
+   "s2": "46844d84"
+  },
+  {
+   "id": "85",
+   "name": "Hankasalmi kk (MH)  Riukulantie 3",
+   "lat": 62.38962,
+   "lon": 26.4376,
+   "s2": "46851764"
+  },
+  {
+   "id": "86",
+   "name": "Sumiainen",
+   "lat": 62.65765,
+   "lon": 26.04971,
+   "s2": "4685aabc"
+  },
+  {
+   "id": "87",
+   "name": "Telakkakadun koulu",
+   "lat": 62.56332,
+   "lon": 25.86916,
+   "s2": "4685a9ac"
+  },
+  {
+   "id": "88",
+   "name": "Mammensalmi kp",
+   "lat": 62.62892,
+   "lon": 25.72716,
+   "s2": "4685ae7c"
+  },
+  {
+   "id": "89",
+   "name": "Äänekoski (Nelostielle)",
+   "lat": 62.60231,
+   "lon": 25.7264,
+   "s2": "4685aeec"
+  },
+  {
+   "id": "90",
+   "name": "Terveysasema",
+   "lat": 62.59869,
+   "lon": 25.72394,
+   "s2": "4685aeec"
+  },
+  {
+   "id": "91",
+   "name": "Niinitie 2",
+   "lat": 62.26581,
+   "lon": 25.73002,
+   "s2": "4685744c"
+  },
+  {
+   "id": "92",
+   "name": "Luola",
+   "lat": 62.39707,
+   "lon": 25.56345,
+   "s2": "4685a18c"
+  },
+  {
+   "id": "93",
+   "name": "Hiidenjärventie KP",
+   "lat": 62.37006,
+   "lon": 25.77879,
+   "s2": "46850a8c"
+  },
+  {
+   "id": "94",
+   "name": "Syystie P",
+   "lat": 62.29189,
+   "lon": 25.69212,
+   "s2": "46857574"
+  },
+  {
+   "id": "95",
+   "name": "Mustalampi",
+   "lat": 62.23613,
+   "lon": 25.64627,
+   "s2": "46857674"
+  },
+  {
+   "id": "96",
+   "name": "Konginkankaan koulu",
+   "lat": 62.77842,
+   "lon": 25.80783,
+   "s2": "4684527c"
+  },
+  {
+   "id": "97",
+   "name": "Kirrinkuja 1",
+   "lat": 62.30149,
+   "lon": 25.70965,
+   "s2": "46857514"
+  },
+  {
+   "id": "98",
+   "name": "Korpilahden keskusta 1",
+   "lat": 62.01574,
+   "lon": 25.56046,
+   "s2": "46857c34"
+  },
+  {
+   "id": "99",
+   "name": "Nova 2",
+   "lat": 62.23079,
+   "lon": 25.70416,
+   "s2": "4685769c"
+  },
+  {
+   "id": "100",
+   "name": "Kauramäki 1",
+   "lat": 62.19731,
+   "lon": 25.69889,
+   "s2": "468576dc"
+  },
+  {
+   "id": "101",
+   "name": "KEKO",
+   "lat": 62.60734,
+   "lon": 25.71995,
+   "s2": "4685aef4"
+  },
+  {
+   "id": "102",
+   "name": "Parolantie kääntöpaikka",
+   "lat": 62.39707,
+   "lon": 25.60784,
+   "s2": "4685a19c"
+  },
+  {
+   "id": "103",
+   "name": "Tikkalan kääntöpaikka",
+   "lat": 62.15019,
+   "lon": 25.47281,
+   "s2": "4685829c"
+  },
+  {
+   "id": "104",
+   "name": "Konttisentie I",
+   "lat": 62.24495,
+   "lon": 25.87849,
+   "s2": "468573ac"
+  },
+  {
+   "id": "105",
+   "name": "Hovila E",
+   "lat": 62.48593,
+   "lon": 25.67637,
+   "s2": "4685a684"
+  },
+  {
+   "id": "106",
+   "name": "Perälänraitti E",
+   "lat": 61.95569,
+   "lon": 25.36667,
+   "s2": "468f80fc"
+  },
+  {
+   "id": "107",
+   "name": "Summakoskentie E",
+   "lat": 62.65426,
+   "lon": 25.48527,
+   "s2": "4685b13c"
+  },
+  {
+   "id": "108",
+   "name": "Kuohu I",
+   "lat": 62.26586,
+   "lon": 25.44954,
+   "s2": "46859c14"
+  },
+  {
+   "id": "109",
+   "name": "Kalliosaari I",
+   "lat": 62.24048,
+   "lon": 25.07257,
+   "s2": "46858e34"
+  },
+  {
+   "id": "110",
+   "name": "Tervamäki L",
+   "lat": 62.24542,
+   "lon": 25.10956,
+   "s2": "46858fdc"
+  },
+  {
+   "id": "111",
+   "name": "Rannilantie E",
+   "lat": 62.32816,
+   "lon": 25.67856,
+   "s2": "46859ffc"
+  },
+  {
+   "id": "112",
+   "name": "Tikantie th E",
+   "lat": 62.36229,
+   "lon": 25.65981,
+   "s2": "4685a03c"
+  },
+  {
+   "id": "113",
+   "name": "Syväoja E",
+   "lat": 62.39383,
+   "lon": 25.54627,
+   "s2": "4685a224"
+  },
+  {
+   "id": "114",
+   "name": "Laajalahdentie P",
+   "lat": 62.42182,
+   "lon": 25.93284,
+   "s2": "46850914"
+  },
+  {
+   "id": "115",
+   "name": "Korkeakoski I",
+   "lat": 62.49681,
+   "lon": 26.02268,
+   "s2": "4685063c"
+  },
+  {
+   "id": "116",
+   "name": "Äijälä E",
+   "lat": 62.52506,
+   "lon": 26.05175,
+   "s2": "468506f4"
+  },
+  {
+   "id": "117",
+   "name": "Heinäaho E",
+   "lat": 62.55425,
+   "lon": 26.06083,
+   "s2": "468506dc"
+  },
+  {
+   "id": "118",
+   "name": "Sumiainen kirkko E",
+   "lat": 62.65516,
+   "lon": 26.04829,
+   "s2": "4685aaa4"
+  },
+  {
+   "id": "119",
+   "name": "Hakolanpelto E",
+   "lat": 62.6607,
+   "lon": 26.04691,
+   "s2": "4685aab4"
+  },
+  {
+   "id": "120",
+   "name": "Panda E",
+   "lat": 62.24855,
+   "lon": 25.87603,
+   "s2": "468573ac"
+  },
+  {
+   "id": "121",
+   "name": "Nojosniemi th P",
+   "lat": 62.28941,
+   "lon": 25.89032,
+   "s2": "4685734c"
+  }
+ ],
+ "decision": "vehicles",
+ "scale": "network",
+ "cell": "T15",
+ "also": [],
+ "form": "path",
+ "judge": "fleet",
+ "size": "1,767 trips, 121 terminals",
+ "rules": [
+  "Every trip of `trip.csv` gets one vehicle.",
+  "Between two trips a vehicle rests at least `shortest_rest` minutes. If the next trip starts at another place, it also needs the minutes of `empty.csv`. A pair of places that is not in that table is too far.",
+  "Places are terminals: stops of one station or less than 200 meters apart."
+ ],
+ "numbers": {
+  "cost_of_a_vehicle": {
+   "value": 1000,
+   "unit": "points",
+   "meaning": "a vehicle that is used on this day"
+  },
+  "shortest_rest": {
+   "value": 0,
+   "unit": "minutes",
+   "meaning": "shortest time between two trips of a vehicle"
+  }
+ },
+ "tables": [
+  {
+   "file": "trip.csv",
+   "rows": 1767,
+   "holds": "the trips of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "name of the trip in the timetable"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "line"
+    },
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "it starts here"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "it ends here"
+    },
+    {
+     "name": "start_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded down"
+    },
+    {
+     "name": "end_minute",
+     "type": "integer",
+     "unit": "minute",
+     "meaning": "minute of the day, rounded up"
+    }
+   ]
+  },
+  {
+   "file": "place.csv",
+   "rows": 121,
+   "holds": "the terminals",
+   "columns": [
+    {
+     "name": "place",
+     "type": "integer",
+     "meaning": "number of the place"
+    },
+    {
+     "name": "name",
+     "type": "text",
+     "meaning": "name of one of its stops"
+    },
+    {
+     "name": "lat",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "latitude"
+    },
+    {
+     "name": "lon",
+     "type": "number",
+     "unit": "degrees",
+     "meaning": "longitude"
+    }
+   ]
+  },
+  {
+   "file": "empty.csv",
+   "rows": 7656,
+   "holds": "empty runs",
+   "columns": [
+    {
+     "name": "from_place",
+     "type": "integer",
+     "meaning": "from"
+    },
+    {
+     "name": "to_place",
+     "type": "integer",
+     "meaning": "to"
+    },
+    {
+     "name": "minutes",
+     "type": "integer",
+     "unit": "minutes",
+     "meaning": "minutes of the empty run"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each trip",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the trip"
+   },
+   {
+    "name": "vehicle",
+    "type": "integer",
+    "meaning": "number of the vehicle that runs it"
+   }
+  ]
+ },
+ "value": {
+  "counts": "1000 for a vehicle, 1 for a minute of empty driving",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 214000
+ },
+ "data": {
+  "real": "trips, times and places of the timetable",
+  "chosen_or_made_up": [
+   "a vehicle rests 0 minutes at least",
+   "empty runs go at 30 km/h over 1.3 times the straight line, at most 60 minutes",
+   "depots, chargers, sizes of vehicles and drivers are left out"
+  ],
+  "sources": [
+   {
+    "text": "Timetable (GTFS) of Jyväskylä city transport, feed mdb-867 in the Mobility Database on 1 January 2027; the trips of one day are taken from it",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to Jyväskylä city transport. The operator took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Bunte, Kliewer (2009), An overview on vehicle scheduling models, Public Transport",
+   "doi": "10.1007/s12469-010-0018-5"
+  }
+ ]
+}

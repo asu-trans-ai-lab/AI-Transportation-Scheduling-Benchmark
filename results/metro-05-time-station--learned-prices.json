@@ -1,0 +1,21 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-05-time-station",
+ "test_version": "0.2.1",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-30",
+ "kind": "learned method",
+ "method": "a small network says what each minute of the track costs",
+ "program": "tunnel_prices.py",
+ "program_version": "1",
+ "code": "learning/tunnel_prices.py",
+ "seconds": 1,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "one pass",
+ "value": 139732.2,
+ "answer": "answers/metro-05-time-station--learned-prices.csv",
+ "lower_bound": null,
+ "proof": "proofs/metro-05-time-station--learned-prices.csv",
+ "training": "200 days, open seeds 1 to 200, 2 minutes, no solved example"
+}

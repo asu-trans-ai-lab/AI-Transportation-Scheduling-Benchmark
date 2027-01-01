@@ -1,0 +1,12 @@
+group_id,street,heading,turn,lanes,cars_an_hour,phases
+1,5th Street,east,left,1,28,1
+2,5th Street,east,through,1,126,1
+3,5th Street,east,right,1,37,1
+4,Mill Avenue,south,left,1,114,2 4
+5,Mill Avenue,south,through,1,306,4 5
+6,Mill Avenue,south,right,1,28,4 5
+7,Mill Avenue,north,left,1,35,2 3
+8,Mill Avenue,north,through,1,286,3 5
+9,Mill Avenue,north,right,1,94,3 5
+10,5th Street,west,left,1,47,1
+11,5th Street,west,through+right,1,100,1
