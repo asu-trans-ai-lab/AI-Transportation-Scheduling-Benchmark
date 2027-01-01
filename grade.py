@@ -1,4 +1,4 @@
-"""AI Transportation Scheduling Benchmark. Python 3.9 or later, no packages.
+"""AI Transportation Scheduling Benchmark. Python 3.10 or later, no packages.
 
     python grade.py list                                   the tests
     python grade.py simple                                 grade the simple answer of every test: does it work here?

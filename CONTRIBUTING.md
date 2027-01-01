@@ -24,7 +24,7 @@ python grade.py build      # writes the pages, the catalog and the table of resu
 python grade.py check      # must say "all good"; the same check runs on your pull request
 ```
 
-You need Python 3.9 or later. Only the example solvers need packages.
+You need Python 3.10 or later. Only the example solvers need packages.
 
 ### Evaluate: run it again (15 minutes)
 
