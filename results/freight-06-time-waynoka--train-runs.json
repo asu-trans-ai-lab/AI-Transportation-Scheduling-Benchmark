@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "freight-06-time-waynoka",
+ "test_version": "0.7.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "exact method",
+ "method": "linear program over whole train runs, a walk along the clock for the next run of 1 train, and branching on who goes first",
+ "program": "train_tree.py",
+ "program_version": "1",
+ "code": "solvers/train_lines.py",
+ "seconds": 720,
+ "threads": 4,
+ "machine": "4 processes",
+ "ended": "no better plan exists",
+ "value": 240,
+ "answer": "answers/freight-06-time-waynoka--train-runs.csv",
+ "lower_bound": 240,
+ "proof": null
+}

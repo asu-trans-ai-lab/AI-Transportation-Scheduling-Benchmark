@@ -1,0 +1,530 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/main/schemas/test.schema.json",
+ "title": "One test",
+ "description": "Everything about one test: the question, the rules, the numbers, the tables, the answer to hand in, the value, and where the data come from.",
+ "type": "object",
+ "required": [
+  "name",
+  "version",
+  "title",
+  "question",
+  "story",
+  "mode",
+  "place",
+  "places",
+  "decision",
+  "scale",
+  "judge",
+  "size",
+  "rules",
+  "numbers",
+  "tables",
+  "answer",
+  "value",
+  "simple",
+  "data",
+  "number",
+  "cell",
+  "form"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "$schema": {
+   "type": "string",
+   "minLength": 1,
+   "description": "this schema"
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1,
+   "description": "name of the folder",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "number": {
+   "type": "string",
+   "pattern": "^([0-5][0-3]{0,6}|9)-[TDRFLASXEC][0-2][0-9]-[0-9]-[0-9]{2}$",
+   "description": "place, category, size, count; tools/address.py explains it, `python grade.py build` fills it in"
+  },
+  "version": {
+   "type": "string",
+   "minLength": 1,
+   "description": "changes when a table, a number or a rule changes",
+   "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+  },
+  "by": {
+   "type": "string",
+   "minLength": 1,
+   "description": "who made this test: name, place. Left out for the tests of the lab that started the benchmark"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1,
+   "description": "title of the page"
+  },
+  "question": {
+   "type": "string",
+   "minLength": 1,
+   "description": "the question in 1 sentence"
+  },
+  "story": {
+   "type": "string",
+   "minLength": 1,
+   "description": "the question in a few sentences"
+  },
+  "mode": {
+   "type": "string",
+   "enum": [
+    "metro",
+    "bus",
+    "demand",
+    "rail",
+    "freight rail",
+    "truck",
+    "air",
+    "sea",
+    "road",
+    "between modes"
+   ],
+   "description": "mode of transport"
+  },
+  "place": {
+   "type": "string",
+   "minLength": 1,
+   "description": "city, airport or line"
+  },
+  "places": {
+   "type": "array",
+   "minItems": 1,
+   "description": "where the test is on the globe",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "lat",
+     "lon",
+     "s2"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "name in the tables"
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "name on a map"
+     },
+     "lat": {
+      "type": "number",
+      "minimum": -90
+     },
+     "lon": {
+      "type": "number",
+      "minimum": -180
+     },
+     "s2": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{1,16}$",
+      "description": "S2 cell of level 13, about 1 km wide"
+     }
+    }
+   }
+  },
+  "decision": {
+   "type": "string",
+   "enum": [
+    "riders",
+    "cargo",
+    "timetable",
+    "tracks",
+    "vehicles",
+    "control",
+    "drivers"
+   ],
+   "description": "what is decided"
+  },
+  "scale": {
+   "type": "string",
+   "enum": [
+    "station",
+    "crossing",
+    "line",
+    "network",
+    "region"
+   ],
+   "description": "how large"
+  },
+  "cell": {
+   "type": "string",
+   "pattern": "^[TDRFLASXEC][0-2][0-9]$",
+   "description": "main category: the square of the scheduling map, mode and question (1 to 24)"
+  },
+  "also": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[TDRFLASXEC][0-2][0-9]$"
+   },
+   "description": "second categories"
+  },
+  "form": {
+   "type": "string",
+   "enum": [
+    "queue",
+    "path",
+    "time steps",
+    "assignment",
+    "choose columns",
+    "matching",
+    "intervals",
+    "network design"
+   ],
+   "description": "what kind of model it is"
+  },
+  "judge": {
+   "type": "string",
+   "minLength": 1,
+   "description": "name of the function in judge/kinds.py; tests of one kind share it"
+  },
+  "size": {
+   "type": "string",
+   "minLength": 1,
+   "description": "how large, in words"
+  },
+  "rules": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "description": "1 rule"
+   },
+   "description": "the rules, in sentences; `names` are numbers or columns"
+  },
+  "numbers": {
+   "type": "object",
+   "description": "the numbers of the rules: change them here",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "value",
+     "unit",
+     "meaning"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "value": {
+      "type": "number"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "unit"
+     },
+     "meaning": {
+      "type": "string",
+      "minLength": 1,
+      "description": "what it says"
+     }
+    }
+   }
+  },
+  "tables": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "file",
+     "rows",
+     "holds",
+     "columns"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "CSV file in this folder",
+      "pattern": "^[a-z0-9_]+\\.csv$"
+     },
+     "rows": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "holds": {
+      "type": "string",
+      "minLength": 1,
+      "description": "what it holds"
+     },
+     "columns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "object",
+       "required": [
+        "name",
+        "type",
+        "meaning"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "name": {
+         "type": "string",
+         "minLength": 1,
+         "description": "name in the header of the CSV file",
+         "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "type": {
+         "type": "string",
+         "enum": [
+          "integer",
+          "number",
+          "text"
+         ],
+         "description": "whole number, decimal number or text; the judge refuses any other cell"
+        },
+        "unit": {
+         "type": "string",
+         "minLength": 1,
+         "description": "unit, such as minutes after midnight"
+        },
+        "empty": {
+         "type": "boolean",
+         "description": "true if the cell may be empty"
+        },
+        "meaning": {
+         "type": "string",
+         "minLength": 1,
+         "description": "what it says"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "answer": {
+   "type": "object",
+   "required": [
+    "rows",
+    "columns"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "rows": {
+     "type": "string",
+     "minLength": 1,
+     "description": "what 1 row stands for"
+    },
+    "columns": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "type",
+       "meaning"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string",
+        "minLength": 1,
+        "description": "name in the header of the CSV file",
+        "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+       },
+       "type": {
+        "type": "string",
+        "enum": [
+         "integer",
+         "number",
+         "text"
+        ],
+        "description": "whole number, decimal number or text; the judge refuses any other cell"
+       },
+       "unit": {
+        "type": "string",
+        "minLength": 1,
+        "description": "unit, such as minutes after midnight"
+       },
+       "empty": {
+        "type": "boolean",
+        "description": "true if the cell may be empty"
+       },
+       "meaning": {
+        "type": "string",
+        "minLength": 1,
+        "description": "what it says"
+       }
+      }
+     }
+    }
+   }
+  },
+  "value": {
+   "type": "object",
+   "required": [
+    "counts",
+    "better"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "counts": {
+     "type": "string",
+     "minLength": 1,
+     "description": "what the value counts, with its unit"
+    },
+    "better": {
+     "type": "string",
+     "enum": [
+      "smaller"
+     ]
+    },
+    "least_possible": {
+     "type": "number",
+     "description": "a value that nothing can be below by definition"
+    }
+   }
+  },
+  "simple": {
+   "type": "object",
+   "required": [
+    "file",
+    "value"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "file": {
+     "type": "string",
+     "minLength": 1,
+     "description": "a legal answer that a careful person finds quickly"
+    },
+    "value": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   }
+  },
+  "data": {
+   "type": "object",
+   "required": [
+    "real",
+    "chosen_or_made_up",
+    "sources",
+    "note"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "real": {
+     "type": "string",
+     "minLength": 1,
+     "description": "what is real"
+    },
+    "chosen_or_made_up": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1,
+      "description": "1 thing"
+     }
+    },
+    "sources": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "required": [
+       "text",
+       "license"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "text": {
+        "type": "string",
+        "minLength": 1,
+        "description": "source"
+       },
+       "license": {
+        "type": "string",
+        "minLength": 1,
+        "description": "its terms"
+       },
+       "url": {
+        "type": "string",
+        "minLength": 1,
+        "description": "address"
+       }
+      }
+     }
+    },
+    "note": {
+     "type": "string",
+     "minLength": 1,
+     "description": "what this test is not"
+    }
+   }
+  },
+  "days": {
+   "type": "object",
+   "description": "how new days of this test are made, for methods that learn",
+   "required": [
+    "table",
+    "share_late",
+    "latest_minutes",
+    "says"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "table": {
+     "type": "string",
+     "minLength": 1
+    },
+    "share_late": {
+     "type": "number",
+     "minimum": 0
+    },
+    "latest_minutes": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "says": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "papers": {
+   "type": "array",
+   "description": "papers on this question, so that a map of the literature can lead here and back",
+   "items": {
+    "type": "object",
+    "required": [
+     "text",
+     "doi"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "text": {
+      "type": "string",
+      "minLength": 1,
+      "description": "authors, year, title, journal"
+     },
+     "doi": {
+      "type": "string",
+      "minLength": 1,
+      "description": "the DOI, without https://doi.org/",
+      "pattern": "^10\\.[0-9]{4,9}/[^ ]+$"
+     }
+    }
+   }
+  }
+ }
+}

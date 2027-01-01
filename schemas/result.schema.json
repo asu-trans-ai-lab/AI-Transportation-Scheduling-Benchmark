@@ -1,0 +1,185 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://raw.githubusercontent.com/asu-trans-ai-lab/AI-Transportation-Scheduling-Benchmark/main/schemas/result.schema.json",
+ "title": "One result",
+ "description": "Who solved which test, how, how long it took, and the two numbers: the value of the plan and a lower bound. The value and the prices are checked again.",
+ "type": "object",
+ "required": [
+  "test",
+  "test_version",
+  "by",
+  "date",
+  "kind",
+  "method",
+  "program",
+  "program_version",
+  "seconds",
+  "threads",
+  "machine",
+  "ended",
+  "value",
+  "answer"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "$schema": {
+   "type": "string",
+   "minLength": 1,
+   "description": "this schema"
+  },
+  "test": {
+   "type": "string",
+   "minLength": 1,
+   "description": "name of the test"
+  },
+  "test_version": {
+   "type": "string",
+   "minLength": 1,
+   "description": "`version` in its test.json",
+   "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+  },
+  "by": {
+   "type": "string",
+   "minLength": 1,
+   "description": "person, group or company"
+  },
+  "date": {
+   "type": "string",
+   "minLength": 1,
+   "description": "day of the run",
+   "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$"
+  },
+  "kind": {
+   "type": "string",
+   "enum": [
+    "solver",
+    "heuristic",
+    "exact method",
+    "learned method",
+    "ai model",
+    "by hand"
+   ],
+   "description": "what made the answer"
+  },
+  "method": {
+   "type": "string",
+   "minLength": 1,
+   "description": "the method in a few words"
+  },
+  "program": {
+   "type": "string",
+   "minLength": 1,
+   "description": "program or model"
+  },
+  "program_version": {
+   "type": "string",
+   "minLength": 1,
+   "description": "its version"
+  },
+  "code": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "address of the code, or its path here; null if it is closed"
+  },
+  "seconds": {
+   "type": "number",
+   "minimum": 0,
+   "description": "wall-clock time"
+  },
+  "threads": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "machine": {
+   "type": "string",
+   "minLength": 1,
+   "description": "processor and cores"
+  },
+  "cpu_mark": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "PassMark single-thread number of the processor, to compare times of different machines"
+  },
+  "ended": {
+   "type": "string",
+   "minLength": 1,
+   "description": "optimal, time limit, stopped by hand ..."
+  },
+  "value": {
+   "type": "number"
+  },
+  "answer": {
+   "type": "string",
+   "minLength": 1,
+   "description": "CSV file in results/answers",
+   "pattern": "^answers/[A-Za-z0-9._-]+\\.csv$"
+  },
+  "lower_bound": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "lower bound that the program reports"
+  },
+  "proof": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "file in results/proofs: prices of the rows or of the minutes (.csv), or a proof by cases (.json.gz), so that anybody can check a lower bound",
+   "pattern": "^proofs/[A-Za-z0-9._-]+\\.(csv|json|json\\.gz)$"
+  },
+  "tries": {
+   "type": "integer",
+   "minimum": 1,
+   "description": "for an AI model: how many tries it had"
+  },
+  "saw_simple_answer": {
+   "type": "boolean",
+   "description": "for an AI model: was simple.csv in front of it?"
+  },
+  "note": {
+   "type": "string",
+   "minLength": 1,
+   "description": "anything else"
+  },
+  "training": {
+   "type": "string",
+   "minLength": 1,
+   "description": "for a learned method: how many days it learned from, which seeds, how long"
+  },
+  "reproduced": {
+   "type": "array",
+   "description": "who ran it again and what came out",
+   "items": {
+    "type": "object",
+    "required": [
+     "by",
+     "date",
+     "value"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "by": {
+      "type": "string",
+      "minLength": 1,
+      "description": "person or group"
+     },
+     "date": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$",
+      "description": "day"
+     },
+     "value": {
+      "type": "number",
+      "description": "value that came out"
+     }
+    }
+   }
+  }
+ }
+}

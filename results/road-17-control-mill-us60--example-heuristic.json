@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "road-17-control-mill-us60",
+ "test_version": "0.3.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "heuristic",
+ "method": "annealing over the greens, started from the simple answer",
+ "program": "heuristic.py",
+ "program_version": "1",
+ "code": "solvers/heuristic.py",
+ "seconds": 60,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "time limit",
+ "value": 33594,
+ "answer": "answers/road-17-control-mill-us60--example-heuristic.csv",
+ "lower_bound": null,
+ "proof": null
+}

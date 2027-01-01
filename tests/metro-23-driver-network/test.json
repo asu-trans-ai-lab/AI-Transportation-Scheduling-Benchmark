@@ -1,0 +1,215 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "metro-23-driver-network",
+ "number": "40010-T23-5-01",
+ "version": "0.6.0",
+ "title": "Whole days for the drivers of a railway",
+ "question": "How few drivers can run this day, if nobody works longer than ten hours?",
+ "story": "645 runs leave the terminals of a metro on a weekday. A driver takes runs one after the other: the next one starts where the last one ended, and after a break. Nobody works longer than ten hours. Which driver takes which runs, so that as few drivers as possible come to work?",
+ "mode": "metro",
+ "place": "San Francisco Bay Area",
+ "places": [
+  {
+   "id": "BAYF",
+   "name": "Bay Fair",
+   "lat": 37.6969,
+   "lon": -122.1264,
+   "s2": "808f91cc"
+  },
+  {
+   "id": "BERY",
+   "name": "Berryessa / North San Jose",
+   "lat": 37.3685,
+   "lon": -121.8747,
+   "s2": "808fcc5c"
+  },
+  {
+   "id": "CONC",
+   "name": "Concord",
+   "lat": 37.9738,
+   "lon": -122.0291,
+   "s2": "8085672c"
+  },
+  {
+   "id": "DALY",
+   "name": "Daly City",
+   "lat": 37.7063,
+   "lon": -122.469,
+   "s2": "808f7c3c"
+  },
+  {
+   "id": "DUBL",
+   "name": "Dublin / Pleasanton",
+   "lat": 37.7017,
+   "lon": -121.8992,
+   "s2": "808feeac"
+  },
+  {
+   "id": "FRMT",
+   "name": "Fremont",
+   "lat": 37.5575,
+   "lon": -121.9766,
+   "s2": "808fc08c"
+  },
+  {
+   "id": "MLBR",
+   "name": "Millbrae (Caltrain Transfer Platform)",
+   "lat": 37.6002,
+   "lon": -122.3868,
+   "s2": "808f77b4"
+  },
+  {
+   "id": "PITT",
+   "name": "Pittsburg / Bay Point",
+   "lat": 38.0189,
+   "lon": -121.9442,
+   "s2": "80855c4c"
+  },
+  {
+   "id": "RICH",
+   "name": "Richmond",
+   "lat": 37.9368,
+   "lon": -122.353,
+   "s2": "80857804"
+  },
+  {
+   "id": "SFIA",
+   "name": "San Francisco International Airport",
+   "lat": 37.616,
+   "lon": -122.3919,
+   "s2": "808f779c"
+  },
+  {
+   "id": "SHAY",
+   "name": "South Hayward",
+   "lat": 37.6344,
+   "lon": -122.0572,
+   "s2": "808f946c"
+  },
+  {
+   "id": "UCTY",
+   "name": "Union City",
+   "lat": 37.5908,
+   "lon": -122.0172,
+   "s2": "808f9564"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "T23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "driver_days",
+ "size": "645 runs",
+ "rules": [
+  "Every run of `run.csv` gets one driver.",
+  "The next run of a driver starts at the station where the last one ended, at least `shortest_break` minutes later.",
+  "From the start of the first run to the end of the last one a driver works at most `longest_day` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "shortest break of a driver"
+  },
+  "longest_day": {
+   "value": 600,
+   "unit": "minutes",
+   "meaning": "longest day of a driver, from the first departure to the last arrival"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 645,
+   "holds": "the runs of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the run"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it starts then"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it ends then"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each run",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the run"
+   },
+   {
+    "name": "driver",
+    "type": "integer",
+    "meaning": "number of the driver"
+   }
+  ]
+ },
+ "value": {
+  "counts": "drivers",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 124
+ },
+ "data": {
+  "real": "the weekday timetable of January 2024, the break of the labor agreement",
+  "chosen_or_made_up": [
+   "the longest day of 10 hours; the labor agreement has more rules, for example on overtime, on split days and on meals",
+   "a driver may begin at one station and end the day at another one",
+   "signing on, preparing a train, riding as a passenger and spare drivers are left out, so an agency needs more drivers than the answer says"
+  ],
+  "sources": [
+   {
+    "text": "Trains and times: schedule feed of the San Francisco Bay Area Rapid Transit District, January 2024",
+    "license": "developer license of the agency",
+    "url": "https://www.bart.gov/schedules/developers/developer-license-agreement"
+   },
+   {
+    "text": "Break of a driver: public labor agreement of the San Francisco Bay Area Rapid Transit District and ATU Local 1555",
+    "license": "only the number is used"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Desrochers, Soumis (1989), A column generation approach to the urban transit crew scheduling problem, Transportation Science",
+   "doi": "10.1287/trsc.23.1.1"
+  },
+  {
+   "text": "Smith, Wren (1988), A bus crew scheduling system using a set covering formulation, Transportation Research Part A",
+   "doi": "10.1016/0191-2607(88)90022-2"
+  }
+ ]
+}

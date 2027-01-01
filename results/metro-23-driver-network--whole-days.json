@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-23-driver-network",
+ "test_version": "0.6.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "exact method",
+ "method": "whole days as columns: linear program, prices, dearest day by a walk along the clock, then days fixed one after the other",
+ "program": "driver_days.py",
+ "program_version": "1",
+ "code": "solvers/driver_days.py",
+ "seconds": 9.9,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "plan and lower bound meet",
+ "value": 116,
+ "answer": "answers/metro-23-driver-network--whole-days.csv",
+ "lower_bound": 116,
+ "proof": "proofs/metro-23-driver-network--whole-days.csv"
+}

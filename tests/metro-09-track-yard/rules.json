@@ -1,5 +1,0 @@
-{
- "shortest_stay_minutes": 240,
- "value_of_a_train_without_a_track": 100,
- "note": "arrivals after midnight count on (1,440 = midnight); departures are those of the next morning, minutes after its midnight"
-}

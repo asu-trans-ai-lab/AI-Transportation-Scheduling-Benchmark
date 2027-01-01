@@ -1,0 +1,5795 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.05633,
+     33.44678
+    ]
+   },
+   "properties": {
+    "name": "12th St & Jefferson St",
+    "s2": "872b11fc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.05776,
+     33.29538
+    ]
+   },
+   "properties": {
+    "name": "12th St & Liberty Ln (Flag Zone)",
+    "s2": "872b1b4c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09113,
+     33.43337
+    ]
+   },
+   "properties": {
+    "name": "15th Av & Pima St",
+    "s2": "872b1184",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.04722,
+     33.3783
+    ]
+   },
+   "properties": {
+    "name": "16th St & Baseline Rd",
+    "s2": "872b0fe4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.04753,
+     33.45193
+    ]
+   },
+   "properties": {
+    "name": "16th St & Van Buren St",
+    "s2": "872b0dfc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.0481,
+     33.55299
+    ]
+   },
+   "properties": {
+    "name": "16th St & Winter Dr",
+    "s2": "872b6d5c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09958,
+     33.40637
+    ]
+   },
+   "properties": {
+    "name": "19th Av & Broadway Rd",
+    "s2": "872b1104",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09966,
+     33.51002
+    ]
+   },
+   "properties": {
+    "name": "19th Av & Camelback Rd",
+    "s2": "872b1324",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09918,
+     33.40002
+    ]
+   },
+   "properties": {
+    "name": "19th Av & Roeser Rd",
+    "s2": "872b1104",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.0998,
+     33.61064
+    ]
+   },
+   "properties": {
+    "name": "19th Av & Thunderbird Rd",
+    "s2": "872b6e84",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.10614,
+     33.42315
+    ]
+   },
+   "properties": {
+    "name": "22nd Av & Lower Buckeye Rd",
+    "s2": "872b1174",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.10872,
+     33.67597
+    ]
+   },
+   "properties": {
+    "name": "23rd Av & Rose Garden Ln",
+    "s2": "872b6f6c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.03003,
+     33.45185
+    ]
+   },
+   "properties": {
+    "name": "24th St & Van Buren St",
+    "s2": "872b0e0c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.02942,
+     33.37955
+    ]
+   },
+   "properties": {
+    "name": "24th St/Baseline PNR",
+    "s2": "872b0fec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.11684,
+     33.50977
+    ]
+   },
+   "properties": {
+    "name": "27th Av & Camelback Rd",
+    "s2": "872b133c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.11752,
+     33.68334
+    ]
+   },
+   "properties": {
+    "name": "27th Av & Deer Valley Rd",
+    "s2": "872b6f64",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.11801,
+     33.37754
+    ]
+   },
+   "properties": {
+    "name": "27th Av/Baseline PNR",
+    "s2": "872b10ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.02171,
+     33.50907
+    ]
+   },
+   "properties": {
+    "name": "28th St & Camelback Rd",
+    "s2": "872b0d14",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.02173,
+     33.50364
+    ]
+   },
+   "properties": {
+    "name": "28th St & Meadowbrook Av",
+    "s2": "872b0d0c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.87219,
+     32.38271
+    ]
+   },
+   "properties": {
+    "name": "2nd Av & 5th St",
+    "s2": "80d558ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.01302,
+     33.45811
+    ]
+   },
+   "properties": {
+    "name": "32nd St & Roosevelt St",
+    "s2": "872b0ddc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.1344,
+     33.42311
+    ]
+   },
+   "properties": {
+    "name": "35th Av & Lower Buckeye Rd",
+    "s2": "872b1154",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.13465,
+     33.65386
+    ]
+   },
+   "properties": {
+    "name": "35th Av & Union Hills Dr",
+    "s2": "872b6f2c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.07008,
+     33.45312
+    ]
+   },
+   "properties": {
+    "name": "3rd St & Taylor St",
+    "s2": "872b121c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.99544,
+     33.3787
+    ]
+   },
+   "properties": {
+    "name": "40th St & Baseline Rd",
+    "s2": "872b0f7c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.99819,
+     33.29347
+    ]
+   },
+   "properties": {
+    "name": "40th St/Pecos PNR",
+    "s2": "872b047c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15178,
+     33.50871
+    ]
+   },
+   "properties": {
+    "name": "43rd Av & Camelback Rd",
+    "s2": "872b14ac",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15169,
+     33.42305
+    ]
+   },
+   "properties": {
+    "name": "43rd Av & Lower Buckeye Rd",
+    "s2": "872b16ac",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15208,
+     33.65403
+    ]
+   },
+   "properties": {
+    "name": "43rd Av & Union Hills Dr",
+    "s2": "872b68cc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15162,
+     33.45218
+    ]
+   },
+   "properties": {
+    "name": "43rd Av & Van Buren St",
+    "s2": "872b1474",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.99003,
+     33.44719
+    ]
+   },
+   "properties": {
+    "name": "44th St Sky Train Station",
+    "s2": "872b0e8c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15584,
+     33.5415
+    ]
+   },
+   "properties": {
+    "name": "45th Av & Tanner Terrace",
+    "s2": "872b6b6c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.98055,
+     33.30484
+    ]
+   },
+   "properties": {
+    "name": "48th St & Chandler Bl",
+    "s2": "872b046c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.97843,
+     33.39913
+    ]
+   },
+   "properties": {
+    "name": "48th St & Roeser Rd",
+    "s2": "872b0f14",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.16431,
+     33.61017
+    ]
+   },
+   "properties": {
+    "name": "49th Av & Thunderbird Rd",
+    "s2": "872b6944",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.16804,
+     33.3782
+    ]
+   },
+   "properties": {
+    "name": "51st Av & Baseline Rd",
+    "s2": "872b171c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.16817,
+     33.62589
+    ]
+   },
+   "properties": {
+    "name": "51st Av & Greenway Rd",
+    "s2": "872b6914",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.1685,
+     33.39138
+    ]
+   },
+   "properties": {
+    "name": "51st Av & Southern Av",
+    "s2": "872b16e4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.97601,
+     33.3486
+    ]
+   },
+   "properties": {
+    "name": "51st St & Elliot Rd",
+    "s2": "872b05c4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.1869,
+     33.66689
+    ]
+   },
+   "properties": {
+    "name": "59th Av & Beardsley Rd",
+    "s2": "872b688c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18617,
+     33.51037
+    ]
+   },
+   "properties": {
+    "name": "59th Av & Camelback Rd",
+    "s2": "872b6b2c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18643,
+     33.56711
+    ]
+   },
+   "properties": {
+    "name": "59th Av & Olive Av",
+    "s2": "872b6bb4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18506,
+     33.45229
+    ]
+   },
+   "properties": {
+    "name": "59th Av & Van Buren St",
+    "s2": "872b144c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18666,
+     33.45034
+    ]
+   },
+   "properties": {
+    "name": "59th Av & Van Buren St",
+    "s2": "872b144c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.06736,
+     33.45167
+    ]
+   },
+   "properties": {
+    "name": "5th St & Van Buren St",
+    "s2": "872b121c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.20295,
+     33.50991
+    ]
+   },
+   "properties": {
+    "name": "67th Av & Camelback Rd",
+    "s2": "872b6acc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.20313,
+     33.56674
+    ]
+   },
+   "properties": {
+    "name": "67th Av & Olive Av",
+    "s2": "872b6a44",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.20415,
+     33.41806
+    ]
+   },
+   "properties": {
+    "name": "67th Av & Pioneer St",
+    "s2": "872b1674",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.20275,
+     33.65323
+    ]
+   },
+   "properties": {
+    "name": "67th Av & Union Hills Dr",
+    "s2": "872b6844",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.21957,
+     33.37774
+    ]
+   },
+   "properties": {
+    "name": "75th Av & Baseline Rd",
+    "s2": "872b1634",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.22063,
+     33.50839
+    ]
+   },
+   "properties": {
+    "name": "75th Av & Camelback Rd",
+    "s2": "872b6ab4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.22104,
+     33.4222
+    ]
+   },
+   "properties": {
+    "name": "75th Av & Lower Buckeye Rd",
+    "s2": "872b15e4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.06478,
+     33.37714
+    ]
+   },
+   "properties": {
+    "name": "7th St & Baseline Rd",
+    "s2": "872b1014",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.06513,
+     33.50885
+    ]
+   },
+   "properties": {
+    "name": "7th St & Camelback Rd",
+    "s2": "872b1294",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.06587,
+     33.36377
+    ]
+   },
+   "properties": {
+    "name": "7th St & Dobbins Rd",
+    "s2": "872b100c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.06506,
+     33.56867
+    ]
+   },
+   "properties": {
+    "name": "7th St & Dunlap Av",
+    "s2": "872b6d74",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.06475,
+     33.3992
+    ]
+   },
+   "properties": {
+    "name": "7th St & Roeser Rd",
+    "s2": "872b1034",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.23789,
+     33.50823
+    ]
+   },
+   "properties": {
+    "name": "83rd Av & Camelback Rd",
+    "s2": "872b6aac",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.23814,
+     33.45218
+    ]
+   },
+   "properties": {
+    "name": "83rd Av & Van Buren St",
+    "s2": "872b1584",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.82746,
+     33.42953
+    ]
+   },
+   "properties": {
+    "name": "8th St & Fitch Park",
+    "s2": "872ba7bc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.2031,
+     38.913
+    ]
+   },
+   "properties": {
+    "name": "Abilene",
+    "s2": "87bcf094",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09862,
+     33.4493
+    ]
+   },
+   "properties": {
+    "name": "Adams St & 18th Av",
+    "s2": "872b13d4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.3876,
+     31.752
+    ]
+   },
+   "properties": {
+    "name": "Alfalfa",
+    "s2": "86e75b74",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.857,
+     33.39368
+    ]
+   },
+   "properties": {
+    "name": "Alma School Rd & Southern Av",
+    "s2": "872b07fc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.807,
+     35.2137
+    ]
+   },
+   "properties": {
+    "name": "Amarillo",
+    "s2": "87014ed4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.7778,
+     35.2182
+    ]
+   },
+   "properties": {
+    "name": "Amarillo",
+    "s2": "87014924",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.7804,
+     37.9954
+    ]
+   },
+   "properties": {
+    "name": "Antioch",
+    "s2": "808557a4",
+    "tests": "metro-01-riders-station, metro-06-time-line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3289,
+     47.5605
+    ]
+   },
+   "properties": {
+    "name": "Argo",
+    "s2": "549041cc",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.22417,
+     33.64098
+    ]
+   },
+   "properties": {
+    "name": "Arrowhead Mall South",
+    "s2": "872b683c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.22499,
+     33.64315
+    ]
+   },
+   "properties": {
+    "name": "Arrowhead Mall TC North",
+    "s2": "872b683c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.1689,
+     34.073
+    ]
+   },
+   "properties": {
+    "name": "Auburn Yard",
+    "s2": "80c2c5a4",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.30425,
+     33.45618
+    ]
+   },
+   "properties": {
+    "name": "Avondale PNR",
+    "s2": "872b3f14",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.97773,
+     33.37803
+    ]
+   },
+   "properties": {
+    "name": "Baseline Rd & 48th St",
+    "s2": "872b0f64",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.85854,
+     33.23944
+    ]
+   },
+   "properties": {
+    "name": "Basha Rd & Snedigar Park",
+    "s2": "872b000c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.4154,
+     47.2431
+    ]
+   },
+   "properties": {
+    "name": "Bay",
+    "s2": "54905584",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.1264,
+     37.6969
+    ]
+   },
+   "properties": {
+    "name": "Bay Fair",
+    "s2": "808f91cc",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2146,
+     47.9953
+    ]
+   },
+   "properties": {
+    "name": "Bayside",
+    "s2": "549aaab4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2146,
+     47.9953
+    ]
+   },
+   "properties": {
+    "name": "Bayside Yard",
+    "s2": "549aaab4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.1169,
+     30.0948
+    ]
+   },
+   "properties": {
+    "name": "Beaumont",
+    "s2": "863934d4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.7689,
+     34.6468
+    ]
+   },
+   "properties": {
+    "name": "Belen",
+    "s2": "8721f0d4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.7243,
+     34.5877
+    ]
+   },
+   "properties": {
+    "name": "Belen",
+    "s2": "8721f00c",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09878,
+     33.63995
+    ]
+   },
+   "properties": {
+    "name": "Bell Rd & 19th Av",
+    "s2": "872b6ef4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.16858,
+     33.63885
+    ]
+   },
+   "properties": {
+    "name": "Bell Rd & 51st Av",
+    "s2": "872b691c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.03134,
+     33.64068
+    ]
+   },
+   "properties": {
+    "name": "Bell Rd & Cave Creek Rd",
+    "s2": "872b71ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.00425,
+     33.63901
+    ]
+   },
+   "properties": {
+    "name": "Bell Rd/SR51 PNR",
+    "s2": "872b719c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.4963,
+     48.7571
+    ]
+   },
+   "properties": {
+    "name": "Bellingham",
+    "s2": "5485a3a4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.8747,
+     37.3685
+    ]
+   },
+   "properties": {
+    "name": "Berryessa / North San Jose",
+    "s2": "808fcc5c",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15067,
+     33.52378
+    ]
+   },
+   "properties": {
+    "name": "Bethany Home Rd & 43rd Av",
+    "s2": "872b6b54",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.2371,
+     33.52219
+    ]
+   },
+   "properties": {
+    "name": "Bethany Home Rd & 83rd Av",
+    "s2": "872b6a9c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.88543,
+     42.54728
+    ]
+   },
+   "properties": {
+    "name": "Beverly",
+    "s2": "89e3141c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.5129,
+     45.7773
+    ]
+   },
+   "properties": {
+    "name": "Billings",
+    "s2": "53487b34",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.2176,
+     37.2697
+    ]
+   },
+   "properties": {
+    "name": "Bluefield",
+    "s2": "884e3efc",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.00114,
+     42.20785
+    ]
+   },
+   "properties": {
+    "name": "Braintree",
+    "s2": "89e362b4",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9775,
+     33.40719
+    ]
+   },
+   "properties": {
+    "name": "Broadway Rd & 48th St",
+    "s2": "872b0f14",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.47987,
+     33.46852
+    ]
+   },
+   "properties": {
+    "name": "Buckeye PNR",
+    "s2": "872b49cc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18458,
+     33.43683
+    ]
+   },
+   "properties": {
+    "name": "Buckeye Rd & 59th Av",
+    "s2": "872b1434",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.22168,
+     33.43729
+    ]
+   },
+   "properties": {
+    "name": "Buckeye Rd & 75th Av",
+    "s2": "872b15ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.4356,
+     40.3879
+    ]
+   },
+   "properties": {
+    "name": "Buena Vista",
+    "s2": "87e73bfc",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92471,
+     33.62256
+    ]
+   },
+   "properties": {
+    "name": "Butherus Dr & Scottsdale Rd",
+    "s2": "872b743c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.2894,
+     33.50803
+    ]
+   },
+   "properties": {
+    "name": "Camelback Rd & 107th Av",
+    "s2": "872b408c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.02947,
+     33.50915
+    ]
+   },
+   "properties": {
+    "name": "Camelback Rd & 24th St",
+    "s2": "872b0d6c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.98618,
+     33.50935
+    ]
+   },
+   "properties": {
+    "name": "Camelback Rd & 44th St",
+    "s2": "872b0cf4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.03123,
+     33.6764
+    ]
+   },
+   "properties": {
+    "name": "Cave Creek Rd & Rose Garden Ln",
+    "s2": "872b703c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.5912,
+     42.6562
+    ]
+   },
+   "properties": {
+    "name": "Cedar Springs",
+    "s2": "87559664",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89913,
+     33.33985
+    ]
+   },
+   "properties": {
+    "name": "Centennial Cir & River Pkwy",
+    "s2": "872b0704",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.82905,
+     33.41599
+    ]
+   },
+   "properties": {
+    "name": "Centennial Wy & Main St",
+    "s2": "872ba7c4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.83128,
+     33.45092
+    ]
+   },
+   "properties": {
+    "name": "Center St & McKellips Rd",
+    "s2": "872ba70c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.0731,
+     33.37882
+    ]
+   },
+   "properties": {
+    "name": "Central Av & Baseline Rd",
+    "s2": "872b106c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.07305,
+     33.36367
+    ]
+   },
+   "properties": {
+    "name": "Central Av & Dobbins Rd",
+    "s2": "872b1074",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.58882,
+     33.36677
+    ]
+   },
+   "properties": {
+    "name": "Centre Av & Buckeye Senior Center",
+    "s2": "872b3494",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.82503,
+     33.30637
+    ]
+   },
+   "properties": {
+    "name": "Chandler Bl & McQueen Rd",
+    "s2": "872baa3c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89981,
+     33.29792
+    ]
+   },
+   "properties": {
+    "name": "Chandler Fashion Center TC",
+    "s2": "872b00d4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.83323,
+     33.27538
+    ]
+   },
+   "properties": {
+    "name": "Chandler PNR",
+    "s2": "872baa64",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.8416,
+     41.1409
+    ]
+   },
+   "properties": {
+    "name": "Cheyenne",
+    "s2": "876f3a9c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09885,
+     33.58928
+    ]
+   },
+   "properties": {
+    "name": "Cholla St & 19th Av (Flag Zone)",
+    "s2": "872b6c34",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.05025,
+     33.57663
+    ]
+   },
+   "properties": {
+    "name": "Cinnabar Av & 15th St (Flag Zone)",
+    "s2": "872b6d84",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.2063,
+     34.3975
+    ]
+   },
+   "properties": {
+    "name": "Clovis",
+    "s2": "8702dddc",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3311,
+     47.5843
+    ]
+   },
+   "properties": {
+    "name": "Coach",
+    "s2": "54906a9c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.1521,
+     33.9943
+    ]
+   },
+   "properties": {
+    "name": "Commerce Yard",
+    "s2": "80c2ce5c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0291,
+     37.9738
+    ]
+   },
+   "properties": {
+    "name": "Concord",
+    "s2": "8085672c",
+    "tests": "metro-01-riders-station, metro-06-time-line, metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.027,
+     37.9576
+    ]
+   },
+   "properties": {
+    "name": "Concord Yard",
+    "s2": "808560dc",
+    "tests": "metro-09-track-yard"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8979,
+     33.40394
+    ]
+   },
+   "properties": {
+    "name": "Concorda Dr & River Dr",
+    "s2": "872b0864",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -87.8619,
+     42.9525
+    ]
+   },
+   "properties": {
+    "name": "Cudahy Yard",
+    "s2": "8805162c",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.469,
+     37.7063
+    ]
+   },
+   "properties": {
+    "name": "Daly City",
+    "s2": "808f7c3c",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.4669,
+     37.6844
+    ]
+   },
+   "properties": {
+    "name": "Daly City Yard",
+    "s2": "808f7c0c",
+    "tests": "metro-09-track-yard"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.3886,
+     32.7205
+    ]
+   },
+   "properties": {
+    "name": "Davidson",
+    "s2": "864e7254",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.046,
+     44.941
+    ]
+   },
+   "properties": {
+    "name": "Dayton'S Bluff Yard",
+    "s2": "87f7d594",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.10069,
+     33.68394
+    ]
+   },
+   "properties": {
+    "name": "Deer Valley Rd & 19th Av",
+    "s2": "872b6f7c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.96953,
+     33.67849
+    ]
+   },
+   "properties": {
+    "name": "Deer Valley Rd & Marriott Dr",
+    "s2": "872b70dc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.90443,
+     33.39652
+    ]
+   },
+   "properties": {
+    "name": "Del Rio Dr & Los Feliz Dr",
+    "s2": "872b087c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.94422,
+     33.4635
+    ]
+   },
+   "properties": {
+    "name": "Desert Botanical Gardens",
+    "s2": "872b0954",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.22881,
+     33.47901
+    ]
+   },
+   "properties": {
+    "name": "Desert Sky TC",
+    "s2": "872b155c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.87743,
+     33.37894
+    ]
+   },
+   "properties": {
+    "name": "Dobson Rd & Baseline Rd",
+    "s2": "872b07ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.87602,
+     33.29192
+    ]
+   },
+   "properties": {
+    "name": "Dobson Rd & Pecos Rd",
+    "s2": "872b00bc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.87445,
+     33.43072
+    ]
+   },
+   "properties": {
+    "name": "Dobson Rd & Rio Salado Pkwy",
+    "s2": "872b0834",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.01128,
+     33.58124
+    ]
+   },
+   "properties": {
+    "name": "Dreamy Draw PNR",
+    "s2": "872b72fc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.7409,
+     38.0064
+    ]
+   },
+   "properties": {
+    "name": "Du Point Yard",
+    "s2": "8085566c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.8992,
+     37.7017
+    ]
+   },
+   "properties": {
+    "name": "Dublin / Pleasanton",
+    "s2": "808feeac",
+    "tests": "metro-13-vehicle-station, metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.099,
+     33.56747
+    ]
+   },
+   "properties": {
+    "name": "Dunlap Av & 19th Av",
+    "s2": "872b6c54",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15121,
+     33.5674
+    ]
+   },
+   "properties": {
+    "name": "Dunlap Av & 43rd Av",
+    "s2": "872b6b84",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.2101,
+     38.519
+    ]
+   },
+   "properties": {
+    "name": "Dupo",
+    "s2": "87d8b0dc",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.06169,
+     41.8682
+    ]
+   },
+   "properties": {
+    "name": "East Taunton",
+    "s2": "89e4f314",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.96253,
+     33.34894
+    ]
+   },
+   "properties": {
+    "name": "Elliot Rd & Priest Dr",
+    "s2": "872b05dc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -115.7267,
+     40.8637
+    ]
+   },
+   "properties": {
+    "name": "Elliot Yard",
+    "s2": "80a60114",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -113.9809,
+     48.3494
+    ]
+   },
+   "properties": {
+    "name": "Essex",
+    "s2": "5366396c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.4217,
+     29.7835
+    ]
+   },
+   "properties": {
+    "name": "Eureka",
+    "s2": "8640c73c",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.8832,
+     33.39229
+    ]
+   },
+   "properties": {
+    "name": "Evergreen Rd & Southern Av (Flag Zone)",
+    "s2": "872b07dc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.11927,
+     42.25364
+    ]
+   },
+   "properties": {
+    "name": "Fairmount",
+    "s2": "89e37e8c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.15418,
+     41.71398
+    ]
+   },
+   "properties": {
+    "name": "Fall River Depot",
+    "s2": "89e4f8fc",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.11394,
+     42.30071
+    ]
+   },
+   "properties": {
+    "name": "Forest Hills",
+    "s2": "89e37944",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.43902,
+     42.08994
+    ]
+   },
+   "properties": {
+    "name": "Forge Park/495",
+    "s2": "89e46e4c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.26151,
+     42.0951
+    ]
+   },
+   "properties": {
+    "name": "Foxboro",
+    "s2": "89e47cc4",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.42006,
+     42.27611
+    ]
+   },
+   "properties": {
+    "name": "Framingham",
+    "s2": "89e38834",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92462,
+     33.63776
+    ]
+   },
+   "properties": {
+    "name": "Frank Lloyd Wright Bl & Scottsdale Rd",
+    "s2": "872b7424",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.4742,
+     41.4277
+    ]
+   },
+   "properties": {
+    "name": "Fremont",
+    "s2": "879160a4",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9766,
+     37.5575
+    ]
+   },
+   "properties": {
+    "name": "Fremont",
+    "s2": "808fc08c",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.6961,
+     37.8469
+    ]
+   },
+   "properties": {
+    "name": "Ft Scott",
+    "s2": "87c7a054",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.3036,
+     30.2325
+    ]
+   },
+   "properties": {
+    "name": "Galewood",
+    "s2": "863b8edc",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79262,
+     33.35527
+    ]
+   },
+   "properties": {
+    "name": "Gilbert PNR",
+    "s2": "872ba914",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.78859,
+     33.37851
+    ]
+   },
+   "properties": {
+    "name": "Gilbert Rd & Baseline Rd",
+    "s2": "872ba8e4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.78941,
+     33.27064
+    ]
+   },
+   "properties": {
+    "name": "Gilbert Rd & Ryan Rd",
+    "s2": "872bab14",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7895,
+     33.30709
+    ]
+   },
+   "properties": {
+    "name": "Gilbert Rd & Williams Field Rd",
+    "s2": "872babc4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7903,
+     33.415
+    ]
+   },
+   "properties": {
+    "name": "Gilbert Rd/Main St TC",
+    "s2": "872ba624",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.78633,
+     33.46751
+    ]
+   },
+   "properties": {
+    "name": "Gilbert Rd/McDowell Rd PNR",
+    "s2": "872ba6ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.5063,
+     44.2947
+    ]
+   },
+   "properties": {
+    "name": "Gillette",
+    "s2": "5334941c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09867,
+     33.53845
+    ]
+   },
+   "properties": {
+    "name": "Glendale Av & 19th Av",
+    "s2": "872b6cdc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15088,
+     33.53834
+    ]
+   },
+   "properties": {
+    "name": "Glendale Av & 43rd Av",
+    "s2": "872b6b64",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.27162,
+     33.53895
+    ]
+   },
+   "properties": {
+    "name": "Glendale PNR",
+    "s2": "872b41b4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18516,
+     33.53975
+    ]
+   },
+   "properties": {
+    "name": "Glenn Dr & 59th Av",
+    "s2": "872b6b1c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.34375,
+     33.45999
+    ]
+   },
+   "properties": {
+    "name": "Goodyear PNR",
+    "s2": "872b38b4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.90092,
+     33.46712
+    ]
+   },
+   "properties": {
+    "name": "Granite Reef Senior Center",
+    "s2": "872b0984",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.74664,
+     42.17878
+    ]
+   },
+   "properties": {
+    "name": "Greenbush",
+    "s2": "89e35f1c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09896,
+     33.62542
+    ]
+   },
+   "properties": {
+    "name": "Greenway Pkwy & 19th Av",
+    "s2": "872b6e8c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92031,
+     33.36389
+    ]
+   },
+   "properties": {
+    "name": "Guadalupe Rd & Lakeshore Dr",
+    "s2": "872b0644",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.11866,
+     33.71034
+    ]
+   },
+   "properties": {
+    "name": "Happy Valley PNR",
+    "s2": "872b6594",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.10809,
+     33.71267
+    ]
+   },
+   "properties": {
+    "name": "Happy Valley Rd & 23rd Av",
+    "s2": "872b6594",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.95424,
+     33.33663
+    ]
+   },
+   "properties": {
+    "name": "Hardy Dr & Tempe Sports Complex",
+    "s2": "872b042c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.3562,
+     29.7717
+    ]
+   },
+   "properties": {
+    "name": "Hardy Street",
+    "s2": "8640bf2c",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.08624,
+     42.77347
+    ]
+   },
+   "properties": {
+    "name": "Haverhill",
+    "s2": "89e303d4",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0407,
+     37.6143
+    ]
+   },
+   "properties": {
+    "name": "Hayward Yard",
+    "s2": "808f95ac",
+    "tests": "metro-09-track-yard"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.1537,
+     29.7762
+    ]
+   },
+   "properties": {
+    "name": "Healy",
+    "s2": "8641442c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -110.8559,
+     39.6838
+    ]
+   },
+   "properties": {
+    "name": "Helper",
+    "s2": "874e97d4",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.12112,
+     33.64042
+    ]
+   },
+   "properties": {
+    "name": "Holmes Bl & Bell Rd",
+    "s2": "872b6edc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.29066,
+     33.49374
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & 107th Av",
+    "s2": "872b4084",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.0126,
+     33.49512
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & 32nd St",
+    "s2": "872b0da4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.95987,
+     33.48896
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & 56th St",
+    "s2": "872b0c74",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18592,
+     33.4949
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & 59th Av",
+    "s2": "872b14dc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.23699,
+     33.49413
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & 83rd Av",
+    "s2": "872b1554",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.07307,
+     33.49463
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & Central Av",
+    "s2": "872b12f4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89992,
+     33.49474
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & Granite Reef Rd",
+    "s2": "872b0a34",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.90945,
+     33.49504
+    ]
+   },
+   "properties": {
+    "name": "Indian School Rd & Hayden Rd",
+    "s2": "872b0bcc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.80704,
+     33.38264
+    ]
+   },
+   "properties": {
+    "name": "Inverness Av & Stapley Dr",
+    "s2": "872ba8f4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.9392,
+     32.8363
+    ]
+   },
+   "properties": {
+    "name": "Irving",
+    "s2": "864e8324",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.2672,
+     38.5232
+    ]
+   },
+   "properties": {
+    "name": "Ivory",
+    "s2": "87d8b7ac",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.7243,
+     46.9088
+    ]
+   },
+   "properties": {
+    "name": "Jamestown",
+    "s2": "52d013bc",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.1883,
+     38.5841
+    ]
+   },
+   "properties": {
+    "name": "Jefferson City",
+    "s2": "87db5efc",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09683,
+     33.44691
+    ]
+   },
+   "properties": {
+    "name": "Jefferson St & 1700 West",
+    "s2": "872b13d4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.1465,
+     29.9213
+    ]
+   },
+   "properties": {
+    "name": "Kinder-Morgan",
+    "s2": "8620a4d4",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.72171,
+     41.97762
+    ]
+   },
+   "properties": {
+    "name": "Kingston",
+    "s2": "89e4bca4",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.94552,
+     33.34874
+    ]
+   },
+   "properties": {
+    "name": "Kyrene Rd & Elliot Rd",
+    "s2": "872b067c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.94547,
+     33.33508
+    ]
+   },
+   "properties": {
+    "name": "Kyrene Rd & Warner Rd",
+    "s2": "872b0684",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.34799,
+     33.4463
+    ]
+   },
+   "properties": {
+    "name": "La Canada Bl & 4th St",
+    "s2": "872b38c4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.7222,
+     33.60339
+    ]
+   },
+   "properties": {
+    "name": "La Montana Dr & Fountain Hills Library",
+    "s2": "872b9884",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.1246,
+     37.8932
+    ]
+   },
+   "properties": {
+    "name": "Lafayette",
+    "s2": "80856254",
+    "tests": "metro-01-riders-station"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.9096,
+     32.4328
+    ]
+   },
+   "properties": {
+    "name": "Lake Hayes",
+    "s2": "8636da84",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.6823,
+     32.4497
+    ]
+   },
+   "properties": {
+    "name": "Letourneau North",
+    "s2": "86364884",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.82846,
+     33.38222
+    ]
+   },
+   "properties": {
+    "name": "Lewis & Coury Av",
+    "s2": "872ba844",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.50264,
+     42.51924
+    ]
+   },
+   "properties": {
+    "name": "Littleton/Route 495",
+    "s2": "89e3946c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.5553,
+     30.5297
+    ]
+   },
+   "properties": {
+    "name": "Livonia",
+    "s2": "8624402c",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.1588,
+     41.3929
+    ]
+   },
+   "properties": {
+    "name": "Logistics Park Chicago",
+    "s2": "880e7d7c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.94462,
+     33.28881
+    ]
+   },
+   "properties": {
+    "name": "Lone Butte Casino",
+    "s2": "872b0154",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.31454,
+     42.63535
+    ]
+   },
+   "properties": {
+    "name": "Lowell",
+    "s2": "89e3a46c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.11679,
+     33.42246
+    ]
+   },
+   "properties": {
+    "name": "Lower Buckeye Rd & 27th Av",
+    "s2": "872b116c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.2716,
+     33.42096
+    ]
+   },
+   "properties": {
+    "name": "Lower Buckeye Rd & 99th Av",
+    "s2": "872b3e6c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.8453,
+     33.5893
+    ]
+   },
+   "properties": {
+    "name": "Lubbock",
+    "s2": "86fe12d4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.35794,
+     33.54382
+    ]
+   },
+   "properties": {
+    "name": "Luke AFB Lightning Gate",
+    "s2": "872b4694",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.9671,
+     36.5553
+    ]
+   },
+   "properties": {
+    "name": "Malden",
+    "s2": "887881a4",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.17196,
+     33.55258
+    ]
+   },
+   "properties": {
+    "name": "Manistee Manor",
+    "s2": "872b6b0c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.97073,
+     33.68307
+    ]
+   },
+   "properties": {
+    "name": "Marriott Dr & Desert Ridge Marriott",
+    "s2": "872b70dc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92617,
+     33.65536
+    ]
+   },
+   "properties": {
+    "name": "Mayo Bl & Scottsdale Rd",
+    "s2": "872b7694",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.90927,
+     33.41434
+    ]
+   },
+   "properties": {
+    "name": "McClintock Dr & Apache Bl",
+    "s2": "872b08f4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.90926,
+     33.39806
+    ]
+   },
+   "properties": {
+    "name": "McClintock Dr & Campus Dr",
+    "s2": "872b0884",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.90891,
+     33.39324
+    ]
+   },
+   "properties": {
+    "name": "McClintock Dr & Southern Av",
+    "s2": "872b0884",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15122,
+     33.46583
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & 43rd Av",
+    "s2": "872b147c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9866,
+     33.46553
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & 44th St",
+    "s2": "872b0c24",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.96897,
+     33.46535
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & 52nd St",
+    "s2": "872b0c1c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.23853,
+     33.46549
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & 83rd Av",
+    "s2": "872b3fd4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.27456,
+     33.46488
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & 99th Av",
+    "s2": "872b3fa4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.27037,
+     33.4646
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & 99th Av",
+    "s2": "872b3fbc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.07452,
+     33.46589
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & Central Av",
+    "s2": "872b1244",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.39318,
+     33.46491
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & Pebble Creek Pkwy",
+    "s2": "872b387c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89257,
+     33.466
+    ]
+   },
+   "properties": {
+    "name": "McDowell Rd & Pima Rd",
+    "s2": "872b0994",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.80385,
+     33.45134
+    ]
+   },
+   "properties": {
+    "name": "McKellips Rd & Stapley Dr",
+    "s2": "872ba6fc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -89.57,
+     35.0272
+    ]
+   },
+   "properties": {
+    "name": "Memphis Intermodal",
+    "s2": "887fbacc",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.86921,
+     33.43113
+    ]
+   },
+   "properties": {
+    "name": "Mesa Riverview Dr & Home Depot",
+    "s2": "872b0834",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.86276,
+     33.43638
+    ]
+   },
+   "properties": {
+    "name": "Mesa Riverview North",
+    "s2": "872b082c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.12325,
+     33.57278
+    ]
+   },
+   "properties": {
+    "name": "Metrocenter TC",
+    "s2": "872b6c64",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.8224,
+     46.4268
+    ]
+   },
+   "properties": {
+    "name": "Miles City",
+    "s2": "533a714c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9394,
+     33.386
+    ]
+   },
+   "properties": {
+    "name": "Mill Avenue at US 60 westbound",
+    "s2": "872b08a4",
+    "tests": "road-17-control-mill-us60"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3868,
+     37.6002
+    ]
+   },
+   "properties": {
+    "name": "Millbrae (Caltrain Transfer Platform)",
+    "s2": "808f77b4",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.2677,
+     48.2374
+    ]
+   },
+   "properties": {
+    "name": "Minot",
+    "s2": "52ded5fc",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.09863,
+     33.51948
+    ]
+   },
+   "properties": {
+    "name": "Montebello/19th Av TC",
+    "s2": "872b132c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.83321,
+     33.29408
+    ]
+   },
+   "properties": {
+    "name": "Morelos St & Hamilton St",
+    "s2": "872baa6c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.3585,
+     35.7609
+    ]
+   },
+   "properties": {
+    "name": "Muskogee",
+    "s2": "87b5e054",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.88577,
+     33.57773
+    ]
+   },
+   "properties": {
+    "name": "Mustang TC",
+    "s2": "872b753c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.23603,
+     42.29344
+    ]
+   },
+   "properties": {
+    "name": "Needham Heights",
+    "s2": "89e3819c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.9252,
+     41.6437
+    ]
+   },
+   "properties": {
+    "name": "New Bedford",
+    "s2": "89e4e40c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.87797,
+     42.79784
+    ]
+   },
+   "properties": {
+    "name": "Newburyport",
+    "s2": "89e2e1bc",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0246,
+     38.0034
+    ]
+   },
+   "properties": {
+    "name": "North Concord / Martinez",
+    "s2": "8085670c",
+    "tests": "metro-01-riders-station"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.2032,
+     38.6857
+    ]
+   },
+   "properties": {
+    "name": "North St Louis",
+    "s2": "87df4cf4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.06129,
+     42.36558
+    ]
+   },
+   "properties": {
+    "name": "North Station",
+    "s2": "89e3708c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -97.3352,
+     37.7343
+    ]
+   },
+   "properties": {
+    "name": "North Wichita",
+    "s2": "87bae214",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.15108,
+     33.55298
+    ]
+   },
+   "properties": {
+    "name": "Northern Av & 43rd Av",
+    "s2": "872b6b7c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.18572,
+     33.55295
+    ]
+   },
+   "properties": {
+    "name": "Northern Av & 59th Av",
+    "s2": "872b6bac",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89356,
+     33.4185
+    ]
+   },
+   "properties": {
+    "name": "Orange St & Lola Ln",
+    "s2": "872b085c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -92.0443,
+     46.6669
+    ]
+   },
+   "properties": {
+    "name": "Ore Dock Yard",
+    "s2": "52ae50bc",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.1837,
+     37.8785
+    ]
+   },
+   "properties": {
+    "name": "Orinda",
+    "s2": "80857d2c",
+    "tests": "metro-01-riders-station, metro-06-time-line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.01268,
+     33.65167
+    ]
+   },
+   "properties": {
+    "name": "Paradise Valley CC",
+    "s2": "872b71bc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.16865,
+     33.29056
+    ]
+   },
+   "properties": {
+    "name": "Pecos Rd & 51st Av",
+    "s2": "872b190c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.1508,
+     33.58181
+    ]
+   },
+   "properties": {
+    "name": "Peoria Av & 43rd Av",
+    "s2": "872b6bf4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.23691,
+     33.58248
+    ]
+   },
+   "properties": {
+    "name": "Peoria Av & 83rd Av",
+    "s2": "872b6a04",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.27208,
+     33.58023
+    ]
+   },
+   "properties": {
+    "name": "Peoria Av & 99th Av",
+    "s2": "872b4224",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.94802,
+     33.45334
+    ]
+   },
+   "properties": {
+    "name": "Phoenix Zoo",
+    "s2": "872b094c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.109,
+     33.9773
+    ]
+   },
+   "properties": {
+    "name": "Pico Rivera Yard",
+    "s2": "80c2d204",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89452,
+     33.4806
+    ]
+   },
+   "properties": {
+    "name": "Pima Park",
+    "s2": "872b0a2c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.9442,
+     38.0189
+    ]
+   },
+   "properties": {
+    "name": "Pittsburg / Bay Point",
+    "s2": "80855c4c",
+    "tests": "metro-01-riders-station, metro-06-time-line, metro-17-control-station, metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.889,
+     38.0169
+    ]
+   },
+   "properties": {
+    "name": "Pittsburg Center",
+    "s2": "80855be4",
+    "tests": "metro-01-riders-station"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.056,
+     37.9285
+    ]
+   },
+   "properties": {
+    "name": "Pleasant Hill / Contra Costa Centre",
+    "s2": "8085610c",
+    "tests": "metro-01-riders-station"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.8916,
+     38.7576
+    ]
+   },
+   "properties": {
+    "name": "Portsmouth",
+    "s2": "88466014",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.6834,
+     33.47067
+    ]
+   },
+   "properties": {
+    "name": "Power Rd PNR",
+    "s2": "872ba524",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89233,
+     33.37899
+    ]
+   },
+   "properties": {
+    "name": "Price Rd & Baseline Rd",
+    "s2": "872b07c4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89025,
+     33.40801
+    ]
+   },
+   "properties": {
+    "name": "Price Rd & Broadway Rd",
+    "s2": "872b086c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.96288,
+     33.37884
+    ]
+   },
+   "properties": {
+    "name": "Priest Dr & Baseline Rd",
+    "s2": "872b05fc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.95581,
+     33.44286
+    ]
+   },
+   "properties": {
+    "name": "Priest Dr & Washington St",
+    "s2": "872b0ecc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.4133,
+     41.82929
+    ]
+   },
+   "properties": {
+    "name": "Providence",
+    "s2": "89e44514",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89837,
+     33.61837
+    ]
+   },
+   "properties": {
+    "name": "Raintree Dr & Northsight Bl",
+    "s2": "872b75b4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.97989,
+     33.31965
+    ]
+   },
+   "properties": {
+    "name": "Ray Rd & 48th St",
+    "s2": "872b0444",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.79057,
+     33.32108
+    ]
+   },
+   "properties": {
+    "name": "Ray Rd & Gilbert Rd",
+    "s2": "872babdc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.10829,
+     42.52221
+    ]
+   },
+   "properties": {
+    "name": "Reading",
+    "s2": "89e30b5c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.13325,
+     42.23841
+    ]
+   },
+   "properties": {
+    "name": "Readville",
+    "s2": "89e37e4c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.353,
+     37.9368
+    ]
+   },
+   "properties": {
+    "name": "Richmond",
+    "s2": "80857804",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3572,
+     37.9446
+    ]
+   },
+   "properties": {
+    "name": "Richmond Yard",
+    "s2": "80859d54",
+    "tests": "metro-09-track-yard"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89742,
+     33.34511
+    ]
+   },
+   "properties": {
+    "name": "River Pkwy & Technology Cir",
+    "s2": "872b0704",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.9344,
+     37.7221
+    ]
+   },
+   "properties": {
+    "name": "Riverbank Yard",
+    "s2": "809057ac",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.62705,
+     42.65549
+    ]
+   },
+   "properties": {
+    "name": "Rockport",
+    "s2": "89e325fc",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2513,
+     37.8448
+    ]
+   },
+   "properties": {
+    "name": "Rockridge",
+    "s2": "80857dc4",
+    "tests": "metro-01-riders-station, metro-06-time-line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.0482,
+     33.45879
+    ]
+   },
+   "properties": {
+    "name": "Roosevelt St & 16th St",
+    "s2": "872b1204",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.96915,
+     33.33996
+    ]
+   },
+   "properties": {
+    "name": "Ruby Dr & IKEA",
+    "s2": "872b05cc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92799,
+     33.32101
+    ]
+   },
+   "properties": {
+    "name": "Rural Rd & Ray Rd",
+    "s2": "872b06c4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92659,
+     33.38997
+    ]
+   },
+   "properties": {
+    "name": "Rural Rd & Tempe Library PNR",
+    "s2": "872b089c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92614,
+     33.42048
+    ]
+   },
+   "properties": {
+    "name": "Rural Rd & Terrace Rd",
+    "s2": "872b08e4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9262,
+     33.3928
+    ]
+   },
+   "properties": {
+    "name": "Rural Road at Southern Avenue",
+    "s2": "872b089c",
+    "tests": "road-17-control-rural-southern"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.9264,
+     33.386
+    ]
+   },
+   "properties": {
+    "name": "Rural Road at US 60 westbound",
+    "s2": "872b089c",
+    "tests": "road-17-control-rural-us60"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3755,
+     37.6188
+    ]
+   },
+   "properties": {
+    "name": "San Francisco International Airport",
+    "s2": "808f77ec",
+    "tests": "airport-gates-san-francisco"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3919,
+     37.616
+    ]
+   },
+   "properties": {
+    "name": "San Francisco International Airport",
+    "s2": "808f779c",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.28625,
+     33.60391
+    ]
+   },
+   "properties": {
+    "name": "Santa Fe Dr & 105th Dr",
+    "s2": "872b43b4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.88035,
+     33.51225
+    ]
+   },
+   "properties": {
+    "name": "Scottsdale CC East",
+    "s2": "872b0a64",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92484,
+     33.61045
+    ]
+   },
+   "properties": {
+    "name": "Scottsdale PNR",
+    "s2": "872b7444",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3374,
+     47.5822
+    ]
+   },
+   "properties": {
+    "name": "Seattle Intmdl Gate",
+    "s2": "54904024",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.372,
+     47.5788
+    ]
+   },
+   "properties": {
+    "name": "Seattle Terminal #5",
+    "s2": "54904044",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.94417,
+     33.58227
+    ]
+   },
+   "properties": {
+    "name": "Shea Bl & 64th St",
+    "s2": "872b749c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.01386,
+     33.43649
+    ]
+   },
+   "properties": {
+    "name": "Sky Harbor West",
+    "s2": "872b0e6c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.5318,
+     30.3507
+    ]
+   },
+   "properties": {
+    "name": "Somerville",
+    "s2": "8644188c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -93.0447,
+     44.9078
+    ]
+   },
+   "properties": {
+    "name": "South Fork",
+    "s2": "87f7d444",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0572,
+     37.6344
+    ]
+   },
+   "properties": {
+    "name": "South Hayward",
+    "s2": "808f946c",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.03348,
+     33.38357
+    ]
+   },
+   "properties": {
+    "name": "South Mountain CC North",
+    "s2": "872b0fec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -96.4192,
+     42.4493
+    ]
+   },
+   "properties": {
+    "name": "South Sioux City",
+    "s2": "878e00b4",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.05524,
+     42.35227
+    ]
+   },
+   "properties": {
+    "name": "South Station",
+    "s2": "89e37084",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -95.6932,
+     39.0744
+    ]
+   },
+   "properties": {
+    "name": "South Topeka",
+    "s2": "87bf024c",
+    "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.97785,
+     33.39262
+    ]
+   },
+   "properties": {
+    "name": "Southern Av & 48th St",
+    "s2": "872b0f6c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.88794,
+     33.39311
+    ]
+   },
+   "properties": {
+    "name": "Southern Av & George Dr",
+    "s2": "872b0874",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.73723,
+     33.39397
+    ]
+   },
+   "properties": {
+    "name": "Southern Av & Greenfield Rd",
+    "s2": "872baf14",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92484,
+     33.41281
+    ]
+   },
+   "properties": {
+    "name": "Spence Av & Rural Rd",
+    "s2": "872b08ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.8625,
+     39.7358
+    ]
+   },
+   "properties": {
+    "name": "St Joseph",
+    "s2": "87c01aec",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.10363,
+     42.12408
+    ]
+   },
+   "properties": {
+    "name": "Stoughton",
+    "s2": "89e486ac",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -88.8224,
+     41.1325
+    ]
+   },
+   "properties": {
+    "name": "Streator",
+    "s2": "880bf834",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.06869,
+     33.56702
+    ]
+   },
+   "properties": {
+    "name": "Sunnyslope TC",
+    "s2": "872b6d74",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.68927,
+     33.38767
+    ]
+   },
+   "properties": {
+    "name": "Superstition Springs TC",
+    "s2": "872bafcc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.34621,
+     33.63808
+    ]
+   },
+   "properties": {
+    "name": "Surprise PNR",
+    "s2": "872b44b4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.87044,
+     33.4159
+    ]
+   },
+   "properties": {
+    "name": "Sycamore/Main St TC",
+    "s2": "872b0814",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.90463,
+     33.43126
+    ]
+   },
+   "properties": {
+    "name": "Tempe Marketplace",
+    "s2": "872b08fc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.93632,
+     33.42572
+    ]
+   },
+   "properties": {
+    "name": "Tempe TC",
+    "s2": "872b08dc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.92141,
+     33.6699
+    ]
+   },
+   "properties": {
+    "name": "Thmpson Peak Pkwy & Scottsdle Healthcare",
+    "s2": "872b76ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.13392,
+     33.48033
+    ]
+   },
+   "properties": {
+    "name": "Thomas Rd & 35th Av",
+    "s2": "872b137c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.98766,
+     33.48039
+    ]
+   },
+   "properties": {
+    "name": "Thomas Rd & 44th St",
+    "s2": "872b0c3c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.1684,
+     33.48036
+    ]
+   },
+   "properties": {
+    "name": "Thomas Rd & 51st Av",
+    "s2": "872b14ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.96154,
+     33.48013
+    ]
+   },
+   "properties": {
+    "name": "Thomas Rd & 56th St",
+    "s2": "872b0c0c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.26014,
+     33.47975
+    ]
+   },
+   "properties": {
+    "name": "Thomas Rd & 93rd Av",
+    "s2": "872b3fec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.05878,
+     33.48008
+    ]
+   },
+   "properties": {
+    "name": "Thomas Rd & Dayton St",
+    "s2": "872b127c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.01372,
+     33.61163
+    ]
+   },
+   "properties": {
+    "name": "Thunderbird Rd & 32nd St",
+    "s2": "872b723c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.68025,
+     33.30889
+    ]
+   },
+   "properties": {
+    "name": "Tiburon Av & Innovation Wy",
+    "s2": "872bad9c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0172,
+     37.5908
+    ]
+   },
+   "properties": {
+    "name": "Union City",
+    "s2": "808f9564",
+    "tests": "metro-21-driver-station, metro-23-driver-network"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.16814,
+     33.65432
+    ]
+   },
+   "properties": {
+    "name": "Union Hills Dr & 51st Av",
+    "s2": "872b68ec",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.96911,
+     33.42181
+    ]
+   },
+   "properties": {
+    "name": "University Dr & 52nd St",
+    "s2": "872b0edc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.68345,
+     33.42277
+    ]
+   },
+   "properties": {
+    "name": "University Dr & Power Rd",
+    "s2": "872baff4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.89234,
+     33.42181
+    ]
+   },
+   "properties": {
+    "name": "University Dr & Price Rd",
+    "s2": "872b0844",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2867,
+     47.5158
+    ]
+   },
+   "properties": {
+    "name": "Van Asselt",
+    "s2": "54904244",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.0996,
+     33.45116
+    ]
+   },
+   "properties": {
+    "name": "Van Buren St & 19th Av",
+    "s2": "872b13cc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.07226,
+     33.45148
+    ]
+   },
+   "properties": {
+    "name": "Van Buren St & 1st St",
+    "s2": "872b1224",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.1339,
+     33.4513
+    ]
+   },
+   "properties": {
+    "name": "Van Buren St & 35th Av",
+    "s2": "872b13f4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.98797,
+     33.45134
+    ]
+   },
+   "properties": {
+    "name": "Van Buren St & 44th St",
+    "s2": "872b0e9c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.95655,
+     33.45106
+    ]
+   },
+   "properties": {
+    "name": "Van Buren St & Priest Dr",
+    "s2": "872b0eb4",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.707,
+     45.6395
+    ]
+   },
+   "properties": {
+    "name": "Vancouver Term #2",
+    "s2": "5495a8dc",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.85537,
+     33.57591
+    ]
+   },
+   "properties": {
+    "name": "Via Linda Senior Center",
+    "s2": "872b9ffc",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.84849,
+     42.55348
+    ]
+   },
+   "properties": {
+    "name": "Wachusett",
+    "s2": "89e3e404",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0674,
+     37.9058
+    ]
+   },
+   "properties": {
+    "name": "Walnut Creek",
+    "s2": "80856194",
+    "tests": "metro-01-riders-station, metro-06-time-line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.07854,
+     33.44835
+    ]
+   },
+   "properties": {
+    "name": "Washington St & 4th Av",
+    "s2": "872b1224",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.8682,
+     36.6131
+    ]
+   },
+   "properties": {
+    "name": "Waynoka",
+    "s2": "87af3f8c",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -120.3123,
+     47.4286
+    ]
+   },
+   "properties": {
+    "name": "Wenatchee Yard",
+    "s2": "549bcc94",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -91.1574,
+     40.8313
+    ]
+   },
+   "properties": {
+    "name": "West Burlington",
+    "s2": "87e1324c",
+    "tests": "freight-03-blocks-ras2026-large"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -111.84238,
+     33.38173
+    ]
+   },
+   "properties": {
+    "name": "West Mesa PNR",
+    "s2": "872ba814",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.2951,
+     37.8049
+    ]
+   },
+   "properties": {
+    "name": "West Oakland",
+    "s2": "808f809c",
+    "tests": "metro-05-time-station"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.49115,
+     41.58129
+    ]
+   },
+   "properties": {
+    "name": "Wickford Junction",
+    "s2": "89e5b6a4",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.79493,
+     42.26129
+    ]
+   },
+   "properties": {
+    "name": "Worcester",
+    "s2": "89e4066c",
+    "tests": "rail-23-crew-boston"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -112.5173,
+     33.43451
+    ]
+   },
+   "properties": {
+    "name": "Yuma Rd & Dean Rd",
+    "s2": "872b360c",
+    "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.331,
+     37.7408
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 103",
+    "s2": "8845826c",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.2637,
+     34.5943
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 104",
+    "s2": "871e97d4",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -100.3075,
+     35.9561
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 104",
+    "s2": "87a9c654",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.0884,
+     34.5153
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 116",
+    "s2": "871e9c34",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1807,
+     37.6243
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 117",
+    "s2": "884f872c",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -100.0004,
+     36.1279
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 125",
+    "s2": "87a9ac74",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.7899,
+     34.4326
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 139",
+    "s2": "871c3104",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.8786,
+     36.2797
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 139",
+    "s2": "87a8ff34",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.9668,
+     37.5472
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 141",
+    "s2": "884f9a14",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.5055,
+     34.4186
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 156",
+    "s2": "871c4dc4",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.5128,
+     36.4291
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 161",
+    "s2": "87a8c2ec",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.7429,
+     37.4507
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 162",
+    "s2": "884fbbcc",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.4905,
+     37.4183
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 182",
+    "s2": "884e4c9c",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.1538,
+     34.4501
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 182",
+    "s2": "871cfc5c",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -99.1401,
+     36.4429
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 184",
+    "s2": "87af3264",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.5106,
+     34.4654
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 20",
+    "s2": "871f5fa4",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -81.303,
+     37.2958
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 200",
+    "s2": "884e385c",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.7681,
+     34.4271
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 204",
+    "s2": "871d2784",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -98.893,
+     36.573
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 204",
+    "s2": "87af3ee4",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.731,
+     38.5601
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 22",
+    "s2": "8846707c",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.4049,
+     34.4098
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 225",
+    "s2": "8702d71c",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.4233,
+     35.3233
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 24",
+    "s2": "87012b84",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -101.1898,
+     35.4284
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 39",
+    "s2": "87072d0c",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.591,
+     38.3721
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 40",
+    "s2": "8845de4c",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.2278,
+     34.5237
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 40",
+    "s2": "871f410c",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -100.8613,
+     35.5921
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 61",
+    "s2": "87074f64",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.5995,
+     38.1191
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 62",
+    "s2": "8845c054",
+    "tests": "freight-06-time-bluefield"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.8553,
+     34.6389
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 65",
+    "s2": "871f2694",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.7198,
+     34.6385
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 75",
+    "s2": "871ed93c",
+    "tests": "freight-06-time-clovis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -100.64,
+     35.6916
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 76",
+    "s2": "870758bc",
+    "tests": "freight-06-time-waynoka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.4868,
+     37.9447
+    ]
+   },
+   "properties": {
+    "name": "passing place at mile 80",
+    "s2": "88459724",
+    "tests": "freight-06-time-bluefield"
+   }
+  }
+ ]
+}

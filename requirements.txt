@@ -1,0 +1,6 @@
+# Nothing here is needed to grade. These are the open solvers that replicate.py runs: pip install -r requirements.txt
+highspy
+pyscipopt
+cbcbox
+swiglpk
+ortools

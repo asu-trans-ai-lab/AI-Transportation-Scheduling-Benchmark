@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "freight-06-time-bluefield",
+ "test_version": "0.7.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2027-01-01",
+ "kind": "heuristic",
+ "method": "trains enter the plan one after the other, and the search changes the order",
+ "program": "heuristic.py",
+ "program_version": "1",
+ "code": "solvers/heuristic.py",
+ "seconds": 60,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "time limit",
+ "value": 428,
+ "answer": "answers/freight-06-time-bluefield--example-heuristic.csv",
+ "lower_bound": null,
+ "proof": null
+}

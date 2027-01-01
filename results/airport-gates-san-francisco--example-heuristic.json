@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "airport-gates-san-francisco",
+ "test_version": "0.2.1",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-30",
+ "kind": "heuristic",
+ "method": "annealing over the shifts",
+ "program": "heuristic.py",
+ "program_version": "1",
+ "code": "solvers/heuristic.py",
+ "seconds": 36,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, 2 cores",
+ "ended": "time limit",
+ "value": 29025,
+ "answer": "answers/airport-gates-san-francisco--example-heuristic.csv",
+ "lower_bound": null,
+ "proof": null
+}

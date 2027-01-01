@@ -1,0 +1,338 @@
+{
+ "$schema": "../../schemas/test.schema.json",
+ "name": "rail-23-crew-boston",
+ "number": "410330-R23-4-01",
+ "version": "0.7.0",
+ "title": "Whole days for the crews of a passenger railway",
+ "question": "How few crews can run this day, if every crew is home again in time?",
+ "story": "558 trains of a commuter railroad run on a Wednesday in January 2027. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. After a long rest at home it may work again in the evening. Which crew is on which trains, so that as few crews as possible come to work?",
+ "mode": "rail",
+ "place": "Greater Boston",
+ "places": [
+  {
+   "id": "place-DB-0095",
+   "name": "Readville",
+   "lat": 42.23841,
+   "lon": -71.13325,
+   "s2": "89e37e4c"
+  },
+  {
+   "id": "place-DB-2205",
+   "name": "Fairmount",
+   "lat": 42.25364,
+   "lon": -71.11927,
+   "s2": "89e37e8c"
+  },
+  {
+   "id": "place-ER-0183",
+   "name": "Beverly",
+   "lat": 42.54728,
+   "lon": -70.88543,
+   "s2": "89e3141c"
+  },
+  {
+   "id": "place-ER-0362",
+   "name": "Newburyport",
+   "lat": 42.79784,
+   "lon": -70.87797,
+   "s2": "89e2e1bc"
+  },
+  {
+   "id": "place-FB-0303",
+   "name": "Forge Park/495",
+   "lat": 42.08994,
+   "lon": -71.43902,
+   "s2": "89e46e4c"
+  },
+  {
+   "id": "place-FR-0301",
+   "name": "Littleton/Route 495",
+   "lat": 42.51924,
+   "lon": -71.50264,
+   "s2": "89e3946c"
+  },
+  {
+   "id": "place-FR-3338",
+   "name": "Wachusett",
+   "lat": 42.55348,
+   "lon": -71.84849,
+   "s2": "89e3e404"
+  },
+  {
+   "id": "place-FRS-0109",
+   "name": "Fall River Depot",
+   "lat": 41.71398,
+   "lon": -71.15418,
+   "s2": "89e4f8fc"
+  },
+  {
+   "id": "place-FS-0049",
+   "name": "Foxboro",
+   "lat": 42.0951,
+   "lon": -71.26151,
+   "s2": "89e47cc4"
+  },
+  {
+   "id": "place-GB-0353",
+   "name": "Rockport",
+   "lat": 42.65549,
+   "lon": -70.62705,
+   "s2": "89e325fc"
+  },
+  {
+   "id": "place-GRB-0276",
+   "name": "Greenbush",
+   "lat": 42.17878,
+   "lon": -70.74664,
+   "s2": "89e35f1c"
+  },
+  {
+   "id": "place-KB-0351",
+   "name": "Kingston",
+   "lat": 41.97762,
+   "lon": -70.72171,
+   "s2": "89e4bca4"
+  },
+  {
+   "id": "place-NB-0137",
+   "name": "Needham Heights",
+   "lat": 42.29344,
+   "lon": -71.23603,
+   "s2": "89e3819c"
+  },
+  {
+   "id": "place-NBM-0374",
+   "name": "East Taunton",
+   "lat": 41.8682,
+   "lon": -71.06169,
+   "s2": "89e4f314"
+  },
+  {
+   "id": "place-NBM-0546",
+   "name": "New Bedford",
+   "lat": 41.6437,
+   "lon": -70.9252,
+   "s2": "89e4e40c"
+  },
+  {
+   "id": "place-NEC-1659",
+   "name": "Wickford Junction",
+   "lat": 41.58129,
+   "lon": -71.49115,
+   "s2": "89e5b6a4"
+  },
+  {
+   "id": "place-NEC-1851",
+   "name": "Providence",
+   "lat": 41.82929,
+   "lon": -71.4133,
+   "s2": "89e44514"
+  },
+  {
+   "id": "place-NHRML-0254",
+   "name": "Lowell",
+   "lat": 42.63535,
+   "lon": -71.31454,
+   "s2": "89e3a46c"
+  },
+  {
+   "id": "place-SB-0189",
+   "name": "Stoughton",
+   "lat": 42.12408,
+   "lon": -71.10363,
+   "s2": "89e486ac"
+  },
+  {
+   "id": "place-WML-0214",
+   "name": "Framingham",
+   "lat": 42.27611,
+   "lon": -71.42006,
+   "s2": "89e38834"
+  },
+  {
+   "id": "place-WML-0442",
+   "name": "Worcester",
+   "lat": 42.26129,
+   "lon": -71.79493,
+   "s2": "89e4066c"
+  },
+  {
+   "id": "place-WR-0120",
+   "name": "Reading",
+   "lat": 42.52221,
+   "lon": -71.10829,
+   "s2": "89e30b5c"
+  },
+  {
+   "id": "place-WR-0329",
+   "name": "Haverhill",
+   "lat": 42.77347,
+   "lon": -71.08624,
+   "s2": "89e303d4"
+  },
+  {
+   "id": "place-brntn",
+   "name": "Braintree",
+   "lat": 42.20785,
+   "lon": -71.00114,
+   "s2": "89e362b4"
+  },
+  {
+   "id": "place-forhl",
+   "name": "Forest Hills",
+   "lat": 42.30071,
+   "lon": -71.11394,
+   "s2": "89e37944"
+  },
+  {
+   "id": "place-north",
+   "name": "North Station",
+   "lat": 42.36558,
+   "lon": -71.06129,
+   "s2": "89e3708c"
+  },
+  {
+   "id": "place-sstat",
+   "name": "South Station",
+   "lat": 42.35227,
+   "lon": -71.05524,
+   "s2": "89e37084"
+  }
+ ],
+ "decision": "drivers",
+ "scale": "network",
+ "cell": "R23",
+ "also": [],
+ "form": "choose columns",
+ "judge": "crew_days",
+ "size": "558 trains, 27 stations",
+ "rules": [
+  "Every train of `run.csv` gets at least one crew. If a train has several crews, one runs it and the others ride along; for them it is work too.",
+  "The next train of a crew starts at the station where its last one ended, at least `shortest_break` minutes later.",
+  "A crew ends its day at the station where it began.",
+  "From signing on to signing off a day lasts at most `longest_day` minutes. If the crew has a rest of at least `long_rest` minutes in between at the station where it began, the day may last `longest_day_with_rest` minutes."
+ ],
+ "numbers": {
+  "shortest_break": {
+   "value": 10,
+   "unit": "minutes",
+   "meaning": "shortest time between two trains of a crew"
+  },
+  "sign_on_and_off": {
+   "value": 45,
+   "unit": "minutes",
+   "meaning": "time for signing on before the first train and signing off after the last one, together"
+  },
+  "longest_day": {
+   "value": 720,
+   "unit": "minutes",
+   "meaning": "longest day of a crew, from signing on to signing off"
+  },
+  "long_rest": {
+   "value": 240,
+   "unit": "minutes",
+   "meaning": "a rest at home of at least this length makes the day a day with a long rest"
+  },
+  "longest_day_with_rest": {
+   "value": 960,
+   "unit": "minutes",
+   "meaning": "longest day of a crew that has a long rest at home in between"
+  }
+ },
+ "tables": [
+  {
+   "file": "run.csv",
+   "rows": 558,
+   "holds": "the trains of the day",
+   "columns": [
+    {
+     "name": "trip_id",
+     "type": "text",
+     "meaning": "the train"
+    },
+    {
+     "name": "line",
+     "type": "text",
+     "meaning": "its line"
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "meaning": "station where it starts"
+    },
+    {
+     "name": "destination",
+     "type": "text",
+     "meaning": "station where it ends"
+    },
+    {
+     "name": "departure_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it leaves then, rounded down"
+    },
+    {
+     "name": "arrival_min",
+     "type": "integer",
+     "unit": "minutes after midnight",
+     "meaning": "it arrives then, rounded up"
+    }
+   ]
+  }
+ ],
+ "answer": {
+  "rows": "one row for each crew on each train",
+  "columns": [
+   {
+    "name": "trip_id",
+    "type": "text",
+    "meaning": "the train"
+   },
+   {
+    "name": "crew",
+    "type": "integer",
+    "meaning": "number of the crew"
+   }
+  ]
+ },
+ "value": {
+  "counts": "crews",
+  "better": "smaller"
+ },
+ "simple": {
+  "file": "simple.csv",
+  "value": 129
+ },
+ "data": {
+  "real": "trains, times and stations of the timetable; the 12 hours and the rest of 4 hours follow the federal rules for passenger train crews, 49 CFR 228.405, in a short form",
+  "chosen_or_made_up": [
+   "10 minutes between two trains, 45 minutes for signing on and off",
+   "a crew may begin at any station where a train starts; this railroad has its own home stations, which we do not know",
+   "one crew for each train; the number of people in it, days off, labor agreements, spare crews and trips by road are left out",
+   "2 of the 560 trains cannot be reached, or not be left again, on a legal day with the trains of this timetable; they are left out. A railway sends the crew by road or with an empty train"
+  ],
+  "sources": [
+   {
+    "text": "Trains and times: schedule feed of the Massachusetts Bay Transportation Authority, version Winter 2027 of 28 December 2026. The Massachusetts Department of Transportation (MassDOT) is the provider of the data",
+    "license": "MassDOT Developers License Agreement: the data may be used, reproduced and redistributed; the right can be revoked",
+    "url": "https://www.mass.gov/doc/developers-license-agreement-11132009/download"
+   },
+   {
+    "text": "Hours of passenger train crews: Code of Federal Regulations, title 49, section 228.405",
+    "license": "public law; only the numbers are used",
+    "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-228/subpart-F/section-228.405"
+   }
+  ],
+  "note": "This is a test of planning methods, not advice to the agency. The agency took no part in it and does not endorse it."
+ },
+ "papers": [
+  {
+   "text": "Caprara, Fischetti, Toth, Vigo, Guida (1997), Algorithms for railway crew management, Mathematical Programming",
+   "doi": "10.1007/bf02614314"
+  },
+  {
+   "text": "Caprara, Fischetti, Toth (1999), A heuristic method for the set covering problem, Operations Research",
+   "doi": "10.1287/opre.47.5.730"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-06-time-line",
+ "test_version": "0.7.0",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "exact method",
+ "method": "steepest descent on the counts of departures; every step is a minimum cut, and at the end two cuts say that no other plan is better",
+ "program": "crowded_line.py",
+ "program_version": "1",
+ "code": "solvers/crowded_line.py",
+ "seconds": 6.6,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "no plan is better, by two minimum cuts",
+ "value": 1239075,
+ "answer": "answers/metro-06-time-line--minimum-cuts.csv",
+ "lower_bound": 1239075,
+ "proof": null
+}

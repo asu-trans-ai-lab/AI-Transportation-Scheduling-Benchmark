@@ -1,0 +1,20 @@
+name: "I ran a result again"
+description: "Same value, or another one? Both are worth knowing."
+title: "[again] "
+labels: [again]
+body:
+  - type: input
+    id: result
+    attributes: {label: Result, description: "its file in results/, or test and program", placeholder: "metro-05-time-station--highs.json"}
+    validations: {required: true}
+  - type: input
+    id: value
+    attributes: {label: Value that came out}
+    validations: {required: true}
+  - type: input
+    id: by
+    attributes: {label: Name and place}
+    validations: {required: true}
+  - type: textarea
+    id: how
+    attributes: {label: Program, version and machine, description: "for `python replicate.py`: paste the first lines of replicated/README.md"}

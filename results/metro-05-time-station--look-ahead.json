@@ -1,0 +1,20 @@
+{
+ "$schema": "../schemas/result.schema.json",
+ "test": "metro-05-time-station",
+ "test_version": "0.2.1",
+ "by": "Transportation+AI Lab, Arizona State University",
+ "date": "2026-12-31",
+ "kind": "heuristic",
+ "method": "decides train by train, knows a delay 5 minutes before, plans the next 8 trains of both branches",
+ "program": "look_ahead.py",
+ "program_version": "1",
+ "code": "solvers/look_ahead.py",
+ "seconds": 0.2,
+ "threads": 1,
+ "machine": "Intel(R) Xeon(R) Processor @ 2.30GHz, 2 cores",
+ "ended": "end of the day",
+ "value": 139732.2,
+ "answer": "answers/metro-05-time-station--look-ahead.csv",
+ "lower_bound": null,
+ "proof": null
+}

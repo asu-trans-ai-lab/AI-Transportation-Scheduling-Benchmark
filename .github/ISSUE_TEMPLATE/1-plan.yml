@@ -1,0 +1,37 @@
+name: "Hand in a plan: paste it, a program grades it"
+description: "No Git needed. A program checks your plan and answers here within a minute or two."
+title: "[plan] "
+labels: [plan]
+body:
+  - type: input
+    id: test
+    attributes: {label: Test, description: "its name, as in the table on the front page", placeholder: metro-05-time-station}
+    validations: {required: true}
+  - type: textarea
+    id: plan
+    attributes: {label: Plan, description: "the CSV table with its header, up to 60,000 characters. For a larger one open a pull request.", render: csv}
+    validations: {required: true}
+  - type: input
+    id: by
+    attributes: {label: Name and place, description: "how you want to be named on the results page", placeholder: "Ana Perez, University of X"}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes: {label: What made the plan, options: [by hand, heuristic, exact method, learned method, ai model, solver]}
+    validations: {required: true}
+  - type: input
+    id: method
+    attributes: {label: Method, description: "in a few words", placeholder: "tabu search over the order of trains"}
+    validations: {required: true}
+  - type: input
+    id: program
+    attributes: {label: Program and version, placeholder: "my_search 1.0"}
+  - type: input
+    id: seconds
+    attributes: {label: Seconds, description: wall-clock time, placeholder: "60"}
+  - type: input
+    id: code
+    attributes: {label: Code, description: "address, if it is open"}
+  - type: input
+    id: lower_bound
+    attributes: {label: Lower bound, description: "if your method gives one: a value that no plan can go below"}

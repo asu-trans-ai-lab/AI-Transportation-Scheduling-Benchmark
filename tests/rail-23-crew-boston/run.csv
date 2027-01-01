@@ -1,0 +1,559 @@
+trip_id,line,origin,destination,departure_min,arrival_min
+BaseSouthWeekday-887782-6002,Providence/Stoughton Line,place-NEC-1851,place-sstat,252,329
+BaseSouthWeekday-889499-5002,Framingham/Worcester Line,place-WML-0442,place-sstat,255,348
+BaseSouthWeekday-877076-8002,Fall River/New Bedford Line,place-NBM-0546,place-sstat,256,349
+BaseSouthWeekday-877450-6001,Providence/Stoughton Line,place-sstat,place-NEC-1659,260,378
+NorthFall26WKDYBase-881977-4002,Fitchburg Line,place-FR-3338,place-north,265,361
+BaseSouthWeekday-877361-7202,Fairmount Line,place-DB-0095,place-sstat,285,315
+BaseSouthWeekday-877439-5001,Framingham/Worcester Line,place-sstat,place-WML-0442,285,370
+NorthFall26WKDYBase-882058-1102,Newburyport/Rockport Line,place-ER-0362,place-north,288,356
+BaseSouthWeekday-887741-7002,Franklin/Foxboro Line,place-FB-0303,place-sstat,299,369
+NorthFall26WKDYBase-882186-3002,Lowell Line,place-NHRML-0254,place-north,300,346
+BaseSouthWeekday-877080-8302,Kingston Line,place-KB-0351,place-sstat,300,359
+BaseSouthWeekday-877117-8104,Fall River/New Bedford Line,place-FRS-0109,place-sstat,300,394
+BaseSouthWeekday-889477-5004,Framingham/Worcester Line,place-WML-0442,place-sstat,300,395
+BaseSouthWeekday-887725-6402,Needham Line,place-NB-0137,place-sstat,305,345
+NorthFall26WKDYBase-882099-1004,Newburyport/Rockport Line,place-GB-0353,place-north,306,382
+BaseSouthWeekday-887780-6004,Providence/Stoughton Line,place-NEC-1851,place-sstat,310,384
+BaseSouthWeekday-887707-6302,Providence/Stoughton Line,place-SB-0189,place-sstat,315,354
+BaseSouthWeekday-877070-8402,Greenbush Line,place-GRB-0276,place-sstat,315,373
+NorthFall26WKDYBase-882159-3001,Lowell Line,place-north,place-NHRML-0254,320,367
+NorthFall26WKDYBase-881985-4004,Fitchburg Line,place-FR-3338,place-north,320,420
+BaseSouthWeekday-877417-6301,Providence/Stoughton Line,place-sstat,place-SB-0189,325,361
+BaseSouthWeekday-877348-5003,Framingham/Worcester Line,place-sstat,place-WML-0442,325,410
+NorthFall26WKDYBase-881996-2004,Haverhill Line,place-WR-0329,place-north,327,399
+BaseSouthWeekday-877321-7204,Fairmount Line,place-DB-0095,place-sstat,330,360
+NorthFall26WKDYBase-882130-4301,Fitchburg Line,place-north,place-FR-0301,340,396
+NorthFall26WKDYBase-882165-3004,Lowell Line,place-NHRML-0254,place-north,345,391
+BaseSouthWeekday-889480-5006,Framingham/Worcester Line,place-WML-0442,place-sstat,345,431
+BaseSouthWeekday-877096-8156,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,347,368
+BaseSouthWeekday-877352-7101,Franklin/Foxboro Line,place-sstat,place-FS-0049,347,414
+BaseSouthWeekday-877057-8006,Fall River/New Bedford Line,place-NBM-0546,place-sstat,352,452
+BaseSouthWeekday-877084-8304,Kingston Line,place-KB-0351,place-sstat,353,414
+NorthFall26WKDYBase-882038-1106,Newburyport/Rockport Line,place-ER-0362,place-north,353,422
+BaseSouthWeekday-877336-7104,Franklin/Foxboro Line,place-FS-0049,place-sstat,355,422
+NorthFall26WKDYBase-882119-2001,Haverhill Line,place-north,place-WR-0329,355,427
+BaseSouthWeekday-887754-7006,Franklin/Foxboro Line,place-FB-0303,place-sstat,359,427
+BaseSouthWeekday-877309-7206,Fairmount Line,place-DB-0095,place-sstat,360,392
+BaseSouthWeekday-887781-6006,Providence/Stoughton Line,place-NEC-1851,place-sstat,360,439
+BaseSouthWeekday-877191-5005,Framingham/Worcester Line,place-sstat,place-WML-0442,362,442
+BaseSouthWeekday-887779-6008,Providence/Stoughton Line,place-NEC-1659,place-sstat,362,461
+BaseSouthWeekday-887721-6404,Needham Line,place-NB-0137,place-sstat,365,410
+BaseSouthWeekday-877032-8404,Greenbush Line,place-GRB-0276,place-sstat,370,430
+NorthFall26WKDYBase-881988-4006,Fitchburg Line,place-FR-3338,place-north,370,453
+NorthFall26WKDYBase-881991-2006,Haverhill Line,place-WR-0329,place-north,372,447
+BaseSouthWeekday-877314-5301,Framingham/Worcester Line,place-sstat,place-WML-0214,373,426
+NorthFall26WKDYBase-882091-1008,Newburyport/Rockport Line,place-GB-0353,place-north,373,448
+BaseSouthWeekday-877075-7201,Fairmount Line,place-sstat,place-DB-0095,377,407
+BaseSouthWeekday-887753-6304,Providence/Stoughton Line,place-SB-0189,place-sstat,378,420
+BaseSouthWeekday-877079-8058,Fall River/New Bedford Line,place-NBM-0546,place-NBM-0374,380,405
+NorthFall26WKDYBase-881959-4001,Fitchburg Line,place-north,place-FR-3338,380,476
+NorthFall26WKDYBase-882135-3003,Lowell Line,place-north,place-NHRML-0254,385,432
+NorthFall26WKDYBase-882161-3006,Lowell Line,place-NHRML-0254,place-north,385,433
+BaseSouthWeekday-889479-5008,Framingham/Worcester Line,place-WML-0442,place-sstat,390,474
+BaseSouthWeekday-887774-7008,Franklin/Foxboro Line,place-FB-0303,place-sstat,393,463
+BaseSouthWeekday-889492-5302,Framingham/Worcester Line,place-WML-0214,place-sstat,395,452
+NorthFall26WKDYBase-882060-1001,Newburyport/Rockport Line,place-north,place-GB-0353,395,473
+BaseSouthWeekday-877090-8108,Fall River/New Bedford Line,place-FRS-0109,place-sstat,395,491
+BaseSouthWeekday-877377-6003,Providence/Stoughton Line,place-sstat,place-NEC-1659,395,500
+NorthFall26WKDYBase-882105-2301,Haverhill Line,place-north,place-WR-0120,400,433
+BaseSouthWeekday-877030-8101,Fall River/New Bedford Line,place-sstat,place-FRS-0109,405,514
+BaseSouthWeekday-877310-7203,Fairmount Line,place-sstat,place-DB-0095,407,437
+BaseSouthWeekday-877028-8306,Kingston Line,place-KB-0351,place-sstat,407,470
+BaseSouthWeekday-877267-6401,Needham Line,place-sstat,place-NB-0137,410,457
+BaseSouthWeekday-877181-5007,Framingham/Worcester Line,place-sstat,place-WML-0442,410,477
+NorthFall26WKDYBase-882014-1110,Newburyport/Rockport Line,place-ER-0362,place-north,414,484
+NorthFall26WKDYBase-882191-3008,Lowell Line,place-NHRML-0254,place-north,415,462
+BaseSouthWeekday-877033-8406,Greenbush Line,place-GRB-0276,place-sstat,415,477
+BaseSouthWeekday-877051-7208,Fairmount Line,place-DB-0095,place-sstat,420,452
+NorthFall26WKDYBase-882168-3005,Lowell Line,place-north,place-NHRML-0254,420,467
+BaseSouthWeekday-887710-6406,Needham Line,place-NB-0137,place-sstat,422,470
+BaseSouthWeekday-887777-6012,Providence/Stoughton Line,place-NEC-1659,place-sstat,422,520
+NorthFall26WKDYBase-882128-4302,Fitchburg Line,place-FR-0301,place-north,423,487
+BaseSouthWeekday-877114-8401,Greenbush Line,place-sstat,place-GRB-0276,425,490
+NorthFall26WKDYBase-882002-1103,Newburyport/Rockport Line,place-north,place-ER-0362,425,506
+BaseSouthWeekday-889481-5010,Framingham/Worcester Line,place-WML-0442,place-sstat,427,514
+BaseSouthWeekday-877386-6303,Providence/Stoughton Line,place-sstat,place-SB-0189,430,467
+BaseSouthWeekday-877431-5303,Framingham/Worcester Line,place-sstat,place-WML-0214,430,475
+BaseSouthWeekday-887778-6010,Providence/Stoughton Line,place-NEC-1851,place-sstat,430,509
+NorthFall26WKDYBase-882073-1012,Newburyport/Rockport Line,place-GB-0353,place-north,433,512
+BaseSouthWeekday-887750-6306,Providence/Stoughton Line,place-SB-0189,place-sstat,435,477
+BaseSouthWeekday-887783-7110,Franklin/Foxboro Line,place-FS-0049,place-sstat,435,495
+NorthFall26WKDYBase-881957-4008,Fitchburg Line,place-FR-3338,place-north,435,534
+BaseSouthWeekday-877068-7205,Fairmount Line,place-sstat,place-DB-0095,437,467
+BaseSouthWeekday-877040-8160,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,438,459
+BaseSouthWeekday-877341-7103,Franklin/Foxboro Line,place-sstat,place-FS-0049,440,498
+BaseSouthWeekday-889494-5304,Framingham/Worcester Line,place-WML-0214,place-sstat,441,503
+BaseSouthWeekday-877066-8308,Kingston Line,place-KB-0351,place-sstat,443,506
+BaseSouthWeekday-887773-7012,Franklin/Foxboro Line,place-FB-0303,place-sstat,443,516
+BaseSouthWeekday-877104-8010,Fall River/New Bedford Line,place-NBM-0546,place-sstat,444,545
+NorthFall26WKDYBase-882116-2008,Haverhill Line,place-WR-0329,place-north,445,502
+BaseSouthWeekday-877308-7210,Fairmount Line,place-DB-0095,place-sstat,450,482
+NorthFall26WKDYBase-881960-2303,Haverhill Line,place-north,place-WR-0120,450,483
+NorthFall26WKDYBase-882143-3010,Lowell Line,place-NHRML-0254,place-north,450,497
+BaseSouthWeekday-877407-6005,Providence/Stoughton Line,place-sstat,place-NEC-1851,450,520
+BaseSouthWeekday-877414-5009,Framingham/Worcester Line,place-sstat,place-WML-0442,450,530
+NorthFall26WKDYBase-882162-4003,Fitchburg Line,place-north,place-FR-3338,450,546
+NorthFall26WKDYBase-882102-2302,Haverhill Line,place-WR-0120,place-north,453,489
+NorthFall26WKDYBase-882041-3007,Lowell Line,place-north,place-NHRML-0254,455,502
+BaseSouthWeekday-889491-5012,Framingham/Worcester Line,place-WML-0442,place-sstat,455,525
+NorthFall26WKDYBase-881992-1005,Newburyport/Rockport Line,place-north,place-GB-0353,458,536
+BaseSouthWeekday-877249-7005,Franklin/Foxboro Line,place-sstat,place-FB-0303,460,534
+BaseSouthWeekday-877034-8408,Greenbush Line,place-GRB-0276,place-sstat,462,523
+BaseSouthWeekday-877054-7207,Fairmount Line,place-sstat,place-DB-0095,467,497
+BaseSouthWeekday-877151-6403,Needham Line,place-sstat,place-NB-0137,470,517
+NorthFall26WKDYBase-882027-1114,Newburyport/Rockport Line,place-ER-0362,place-north,474,547
+BaseSouthWeekday-877235-5011,Framingham/Worcester Line,place-sstat,place-WML-0442,477,575
+BaseSouthWeekday-877067-7212,Fairmount Line,place-DB-0095,place-sstat,480,512
+BaseSouthWeekday-877167-6305,Providence/Stoughton Line,place-sstat,place-SB-0189,480,517
+BaseSouthWeekday-887713-6408,Needham Line,place-NB-0137,place-sstat,482,530
+NorthFall26WKDYBase-882174-3012,Lowell Line,place-NHRML-0254,place-north,485,532
+BaseSouthWeekday-887776-6014,Providence/Stoughton Line,place-NEC-1851,place-sstat,488,562
+NorthFall26WKDYBase-882090-2003,Haverhill Line,place-north,place-WR-0329,490,562
+BaseSouthWeekday-887715-7014,Franklin/Foxboro Line,place-FB-0303,place-sstat,490,564
+BaseSouthWeekday-889473-5014,Framingham/Worcester Line,place-WML-0442,place-sstat,490,590
+BaseSouthWeekday-887752-6308,Providence/Stoughton Line,place-SB-0189,place-sstat,492,532
+NorthFall26WKDYBase-882054-1016,Newburyport/Rockport Line,place-GB-0353,place-north,493,571
+BaseSouthWeekday-889495-5306,Framingham/Worcester Line,place-WML-0214,place-sstat,495,551
+BaseSouthWeekday-877037-8051,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,496,527
+BaseSouthWeekday-877294-7209,Fairmount Line,place-sstat,place-DB-0095,497,527
+NorthFall26WKDYBase-881955-2304,Haverhill Line,place-WR-0120,place-north,498,532
+BaseSouthWeekday-877026-8103,Fall River/New Bedford Line,place-sstat,place-FRS-0109,498,602
+NorthFall26WKDYBase-882188-3009,Lowell Line,place-north,place-NHRML-0254,500,547
+BaseSouthWeekday-877002-8310,Kingston Line,place-KB-0351,place-sstat,500,563
+NorthFall26WKDYBase-881956-4010,Fitchburg Line,place-FR-3338,place-north,500,599
+BaseSouthWeekday-877009-8012,Fall River/New Bedford Line,place-NBM-0546,place-sstat,500,600
+BaseSouthWeekday-877467-6007,Providence/Stoughton Line,place-sstat,place-NEC-1851,505,575
+NorthFall26WKDYBase-881980-2010,Haverhill Line,place-WR-0329,place-north,507,579
+BaseSouthWeekday-877052-7214,Fairmount Line,place-DB-0095,place-sstat,510,542
+NorthFall26WKDYBase-882131-4005,Fitchburg Line,place-north,place-FR-3338,510,606
+NorthFall26WKDYBase-882139-1107,Newburyport/Rockport Line,place-north,place-ER-0362,515,585
+BaseSouthWeekday-877036-8301,Kingston Line,place-sstat,place-KB-0351,517,576
+BaseSouthWeekday-887775-6016,Providence/Stoughton Line,place-NEC-1659,place-sstat,518,626
+NorthFall26WKDYBase-882040-3014,Lowell Line,place-NHRML-0254,place-north,520,570
+BaseSouthWeekday-877113-8410,Greenbush Line,place-GRB-0276,place-sstat,522,583
+BaseSouthWeekday-877351-7107,Franklin/Foxboro Line,place-sstat,place-FS-0049,523,581
+BaseSouthWeekday-887734-7116,Franklin/Foxboro Line,place-FS-0049,place-sstat,525,580
+BaseSouthWeekday-877069-7211,Fairmount Line,place-sstat,place-DB-0095,527,557
+NorthFall26WKDYBase-882006-1118,Newburyport/Rockport Line,place-ER-0362,place-north,529,599
+BaseSouthWeekday-877318-6405,Needham Line,place-sstat,place-NB-0137,530,577
+NorthFall26WKDYBase-882120-2305,Haverhill Line,place-north,place-WR-0120,535,568
+BaseSouthWeekday-877446-5013,Framingham/Worcester Line,place-sstat,place-WML-0442,535,630
+BaseSouthWeekday-877020-8403,Greenbush Line,place-sstat,place-GRB-0276,537,597
+BaseSouthWeekday-877286-7216,Fairmount Line,place-DB-0095,place-sstat,540,570
+BaseSouthWeekday-887751-6310,Providence/Stoughton Line,place-SB-0189,place-sstat,545,583
+BaseSouthWeekday-877215-6307,Providence/Stoughton Line,place-sstat,place-SB-0189,545,585
+BaseSouthWeekday-887784-6410,Needham Line,place-NB-0137,place-sstat,545,590
+NorthFall26WKDYBase-882101-1009,Newburyport/Rockport Line,place-north,place-GB-0353,545,622
+BaseSouthWeekday-889488-5016,Framingham/Worcester Line,place-WML-0442,place-sstat,545,646
+BaseSouthWeekday-877003-8164,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,553,574
+BaseSouthWeekday-877055-7213,Fairmount Line,place-sstat,place-DB-0095,557,587
+NorthFall26WKDYBase-881990-1020,Newburyport/Rockport Line,place-GB-0353,place-north,557,634
+BaseSouthWeekday-877042-8014,Fall River/New Bedford Line,place-NBM-0546,place-sstat,558,658
+NorthFall26WKDYBase-882171-3011,Lowell Line,place-north,place-NHRML-0254,560,607
+BaseSouthWeekday-887759-7018,Franklin/Foxboro Line,place-FB-0303,place-sstat,560,628
+NorthFall26WKDYBase-882194-3016,Lowell Line,place-NHRML-0254,place-north,562,607
+NorthFall26WKDYBase-882156-4012,Fitchburg Line,place-FR-3338,place-north,565,661
+BaseSouthWeekday-877455-6009,Providence/Stoughton Line,place-sstat,place-NEC-1659,565,670
+BaseSouthWeekday-877021-7218,Fairmount Line,place-DB-0095,place-sstat,570,600
+NorthFall26WKDYBase-881952-4303,Fitchburg Line,place-north,place-FR-0301,570,625
+BaseSouthWeekday-877384-7009,Franklin/Foxboro Line,place-sstat,place-FB-0303,572,640
+NorthFall26WKDYBase-882029-1211,Newburyport/Rockport Line,place-north,place-ER-0183,575,616
+BaseSouthWeekday-877007-8105,Fall River/New Bedford Line,place-sstat,place-FRS-0109,575,678
+NorthFall26WKDYBase-881950-2005,Haverhill Line,place-north,place-WR-0329,580,652
+BaseSouthWeekday-877004-8053,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,583,608
+BaseSouthWeekday-877092-7215,Fairmount Line,place-sstat,place-DB-2205,587,613
+NorthFall26WKDYBase-882117-2306,Haverhill Line,place-WR-0120,place-north,588,621
+BaseSouthWeekday-877128-6407,Needham Line,place-sstat,place-NB-0137,590,637
+BaseSouthWeekday-877273-5015,Framingham/Worcester Line,place-sstat,place-WML-0442,590,685
+NorthFall26WKDYBase-882146-1122,Newburyport/Rockport Line,place-ER-0362,place-north,595,664
+NorthFall26WKDYBase-882086-2012,Haverhill Line,place-WR-0329,place-north,597,668
+BaseSouthWeekday-877053-7220,Fairmount Line,place-DB-0095,place-sstat,600,630
+BaseSouthWeekday-889484-5018,Framingham/Worcester Line,place-WML-0442,place-sstat,600,701
+BaseSouthWeekday-877165-6309,Providence/Stoughton Line,place-sstat,place-SB-0189,602,638
+BaseSouthWeekday-877296-8303,Kingston Line,place-sstat,place-KB-0351,603,664
+BaseSouthWeekday-887736-6412,Needham Line,place-NB-0137,place-sstat,605,647
+NorthFall26WKDYBase-882056-1113,Newburyport/Rockport Line,place-north,place-ER-0362,605,675
+BaseSouthWeekday-877005-8312,Kingston Line,place-KB-0351,place-sstat,612,674
+BaseSouthWeekday-887748-6312,Providence/Stoughton Line,place-SB-0189,place-sstat,615,653
+BaseSouthWeekday-887771-6018,Providence/Stoughton Line,place-NEC-1851,place-sstat,615,687
+BaseSouthWeekday-877023-7217,Fairmount Line,place-sstat,place-DB-0095,617,647
+NorthFall26WKDYBase-882042-3013,Lowell Line,place-north,place-NHRML-0254,620,667
+NorthFall26WKDYBase-882173-3018,Lowell Line,place-NHRML-0254,place-north,622,667
+NorthFall26WKDYBase-882193-2307,Haverhill Line,place-north,place-WR-0120,625,658
+BaseSouthWeekday-877027-8166,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,628,649
+BaseSouthWeekday-877014-8405,Greenbush Line,place-sstat,place-GRB-0276,630,694
+NorthFall26WKDYBase-881953-4007,Fitchburg Line,place-north,place-FR-3338,630,726
+BaseSouthWeekday-877103-7222,Fairmount Line,place-DB-2205,place-sstat,633,660
+BaseSouthWeekday-876980-8016,Fall River/New Bedford Line,place-NBM-0546,place-sstat,633,733
+BaseSouthWeekday-877339-6011,Providence/Stoughton Line,place-sstat,place-NEC-1851,635,705
+NorthFall26WKDYBase-882003-1015,Newburyport/Rockport Line,place-north,place-GB-0353,635,712
+BaseSouthWeekday-887729-7120,Franklin/Foxboro Line,place-FS-0049,place-sstat,642,697
+BaseSouthWeekday-877178-7111,Franklin/Foxboro Line,place-sstat,place-FS-0049,642,698
+BaseSouthWeekday-877022-8412,Greenbush Line,place-GRB-0276,place-sstat,642,705
+NorthFall26WKDYBase-882100-1026,Newburyport/Rockport Line,place-GB-0353,place-north,647,724
+BaseSouthWeekday-877373-6409,Needham Line,place-sstat,place-NB-0137,650,697
+BaseSouthWeekday-877248-5017,Framingham/Worcester Line,place-sstat,place-WML-0442,650,745
+BaseSouthWeekday-877061-8107,Fall River/New Bedford Line,place-sstat,place-FRS-0109,650,750
+NorthFall26WKDYBase-882030-1224,Newburyport/Rockport Line,place-ER-0183,place-north,654,692
+BaseSouthWeekday-877001-8055,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,658,683
+BaseSouthWeekday-877025-7224,Fairmount Line,place-DB-0095,place-sstat,660,690
+BaseSouthWeekday-889475-5020,Framingham/Worcester Line,place-WML-0442,place-sstat,660,756
+NorthFall26WKDYBase-881941-4304,Fitchburg Line,place-FR-0301,place-north,661,721
+BaseSouthWeekday-887717-6414,Needham Line,place-NB-0137,place-sstat,665,707
+NorthFall26WKDYBase-882113-2007,Haverhill Line,place-north,place-WR-0329,670,742
+BaseSouthWeekday-887772-6020,Providence/Stoughton Line,place-NEC-1851,place-sstat,672,749
+BaseSouthWeekday-877099-7219,Fairmount Line,place-sstat,place-DB-0095,677,707
+NorthFall26WKDYBase-882189-2308,Haverhill Line,place-WR-0120,place-north,678,711
+BaseSouthWeekday-877049-8305,Kingston Line,place-sstat,place-KB-0351,678,739
+BaseSouthWeekday-887733-7022,Franklin/Foxboro Line,place-FB-0303,place-sstat,678,744
+BaseSouthWeekday-887749-6314,Providence/Stoughton Line,place-SB-0189,place-sstat,680,718
+NorthFall26WKDYBase-882167-3015,Lowell Line,place-north,place-NHRML-0254,680,727
+BaseSouthWeekday-877263-6013,Providence/Stoughton Line,place-sstat,place-NEC-1851,680,755
+NorthFall26WKDYBase-882035-3020,Lowell Line,place-NHRML-0254,place-north,682,727
+NorthFall26WKDYBase-882059-1128,Newburyport/Rockport Line,place-ER-0362,place-north,685,754
+NorthFall26WKDYBase-882129-4014,Fitchburg Line,place-FR-3338,place-north,685,781
+BaseSouthWeekday-877288-8314,Kingston Line,place-KB-0351,place-sstat,687,750
+NorthFall26WKDYBase-881949-2014,Haverhill Line,place-WR-0329,place-north,687,758
+BaseSouthWeekday-877418-7013,Franklin/Foxboro Line,place-sstat,place-FB-0303,688,757
+NorthFall26WKDYBase-882158-4305,Fitchburg Line,place-north,place-FR-0301,690,745
+NorthFall26WKDYBase-882140-1117,Newburyport/Rockport Line,place-north,place-ER-0362,695,765
+BaseSouthWeekday-877006-8168,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,703,724
+BaseSouthWeekday-877019-8407,Greenbush Line,place-sstat,place-GRB-0276,705,769
+BaseSouthWeekday-877313-5019,Framingham/Worcester Line,place-sstat,place-WML-0442,705,805
+BaseSouthWeekday-877024-7221,Fairmount Line,place-sstat,place-DB-2205,707,733
+BaseSouthWeekday-876999-8018,Fall River/New Bedford Line,place-NBM-0546,place-sstat,708,810
+BaseSouthWeekday-877353-6411,Needham Line,place-sstat,place-NB-0137,710,757
+NorthFall26WKDYBase-882088-2309,Haverhill Line,place-north,place-WR-0120,715,748
+BaseSouthWeekday-876991-8414,Greenbush Line,place-GRB-0276,place-sstat,717,781
+BaseSouthWeekday-887768-6022,Providence/Stoughton Line,place-NEC-1659,place-sstat,717,817
+BaseSouthWeekday-877101-7226,Fairmount Line,place-DB-0095,place-sstat,720,750
+BaseSouthWeekday-889476-5022,Framingham/Worcester Line,place-WML-0442,place-sstat,720,821
+BaseSouthWeekday-877239-6311,Providence/Stoughton Line,place-sstat,place-SB-0189,725,761
+BaseSouthWeekday-887722-6416,Needham Line,place-NB-0137,place-sstat,725,767
+NorthFall26WKDYBase-881961-1019,Newburyport/Rockport Line,place-north,place-GB-0353,725,802
+BaseSouthWeekday-876971-8109,Fall River/New Bedford Line,place-sstat,place-FRS-0109,725,825
+BaseSouthWeekday-876984-8057,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,733,758
+BaseSouthWeekday-876983-7223,Fairmount Line,place-sstat,place-DB-0095,737,767
+NorthFall26WKDYBase-881998-1030,Newburyport/Rockport Line,place-GB-0353,place-north,737,814
+NorthFall26WKDYBase-881978-3017,Lowell Line,place-north,place-NHRML-0254,740,787
+BaseSouthWeekday-877224-6015,Providence/Stoughton Line,place-sstat,place-NEC-1659,740,845
+NorthFall26WKDYBase-882172-3022,Lowell Line,place-NHRML-0254,place-north,742,787
+BaseSouthWeekday-876981-7115,Franklin/Foxboro Line,place-sstat,place-FS-0049,748,805
+BaseSouthWeekday-887757-7124,Franklin/Foxboro Line,place-FS-0049,place-sstat,749,804
+NorthFall26WKDYBase-882185-4009,Fitchburg Line,place-north,place-FR-3338,750,846
+BaseSouthWeekday-876998-7228,Fairmount Line,place-DB-2205,place-sstat,753,780
+BaseSouthWeekday-876961-8307,Kingston Line,place-sstat,place-KB-0351,757,819
+NorthFall26WKDYBase-881936-2009,Haverhill Line,place-north,place-WR-0329,760,832
+BaseSouthWeekday-877287-7225,Fairmount Line,place-sstat,place-DB-2205,767,793
+BaseSouthWeekday-877038-8316,Kingston Line,place-KB-0351,place-sstat,767,830
+NorthFall26WKDYBase-882087-2310,Haverhill Line,place-WR-0120,place-north,768,801
+BaseSouthWeekday-877388-6413,Needham Line,place-sstat,place-NB-0137,770,817
+NorthFall26WKDYBase-882136-1132,Newburyport/Rockport Line,place-ER-0362,place-north,775,844
+BaseSouthWeekday-877447-5021,Framingham/Worcester Line,place-sstat,place-WML-0442,775,870
+BaseSouthWeekday-877059-8170,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,777,798
+NorthFall26WKDYBase-882118-2016,Haverhill Line,place-WR-0329,place-north,777,848
+BaseSouthWeekday-876977-7230,Fairmount Line,place-DB-0095,place-sstat,780,810
+NorthFall26WKDYBase-882157-4306,Fitchburg Line,place-FR-0301,place-north,781,841
+BaseSouthWeekday-876967-8020,Fall River/New Bedford Line,place-NBM-0546,place-sstat,783,884
+BaseSouthWeekday-877401-6313,Providence/Stoughton Line,place-sstat,place-SB-0189,785,820
+BaseSouthWeekday-887709-6418,Needham Line,place-NB-0137,place-sstat,785,827
+NorthFall26WKDYBase-882061-1121,Newburyport/Rockport Line,place-north,place-ER-0362,785,855
+BaseSouthWeekday-889489-5024,Framingham/Worcester Line,place-WML-0442,place-sstat,785,881
+BaseSouthWeekday-877095-8111,Fall River/New Bedford Line,place-sstat,place-FRS-0109,785,890
+BaseSouthWeekday-887747-6316,Providence/Stoughton Line,place-SB-0189,place-sstat,790,828
+BaseSouthWeekday-877015-8416,Greenbush Line,place-GRB-0276,place-sstat,790,850
+BaseSouthWeekday-887769-6024,Providence/Stoughton Line,place-NEC-1851,place-sstat,795,869
+BaseSouthWeekday-876988-7227,Fairmount Line,place-sstat,place-DB-0095,797,827
+BaseSouthWeekday-887743-7026,Franklin/Foxboro Line,place-FB-0303,place-sstat,798,864
+NorthFall26WKDYBase-882043-3019,Lowell Line,place-north,place-NHRML-0254,800,847
+BaseSouthWeekday-877375-6017,Providence/Stoughton Line,place-sstat,place-NEC-1851,800,871
+NorthFall26WKDYBase-881963-3024,Lowell Line,place-NHRML-0254,place-north,802,847
+NorthFall26WKDYBase-882127-2311,Haverhill Line,place-north,place-WR-0120,805,840
+NorthFall26WKDYBase-881948-4016,Fitchburg Line,place-FR-3338,place-north,805,901
+BaseSouthWeekday-877063-8059,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,808,833
+BaseSouthWeekday-877209-7017,Franklin/Foxboro Line,place-sstat,place-FB-0303,808,876
+NorthFall26WKDYBase-882011-4307,Fitchburg Line,place-north,place-FR-0301,810,865
+BaseSouthWeekday-877293-7232,Fairmount Line,place-DB-2205,place-sstat,813,840
+NorthFall26WKDYBase-881935-1023,Newburyport/Rockport Line,place-north,place-GB-0353,815,893
+BaseSouthWeekday-876960-8409,Greenbush Line,place-sstat,place-GRB-0276,825,883
+BaseSouthWeekday-877458-5023,Framingham/Worcester Line,place-sstat,place-WML-0442,825,925
+BaseSouthWeekday-876966-7229,Fairmount Line,place-sstat,place-DB-2205,827,853
+NorthFall26WKDYBase-881973-1034,Newburyport/Rockport Line,place-GB-0353,place-north,827,905
+BaseSouthWeekday-877275-6415,Needham Line,place-sstat,place-NB-0137,835,877
+BaseSouthWeekday-876970-8172,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,840,861
+BaseSouthWeekday-876993-7234,Fairmount Line,place-DB-0095,place-sstat,840,870
+BaseSouthWeekday-889474-5026,Framingham/Worcester Line,place-WML-0442,place-sstat,840,936
+BaseSouthWeekday-877060-8022,Fall River/New Bedford Line,place-NBM-0546,place-sstat,844,944
+BaseSouthWeekday-877454-6315,Providence/Stoughton Line,place-sstat,place-SB-0189,845,880
+NorthFall26WKDYBase-882164-1225,Newburyport/Rockport Line,place-north,place-ER-0183,845,886
+BaseSouthWeekday-887708-6420,Needham Line,place-NB-0137,place-sstat,845,892
+BaseSouthWeekday-887756-7128,Franklin/Foxboro Line,place-FS-0049,place-sstat,849,904
+BaseSouthWeekday-887770-6026,Providence/Stoughton Line,place-NEC-1851,place-sstat,850,921
+NorthFall26WKDYBase-882096-2011,Haverhill Line,place-north,place-WR-0329,850,922
+BaseSouthWeekday-887740-6318,Providence/Stoughton Line,place-SB-0189,place-sstat,855,893
+BaseSouthWeekday-877295-7231,Fairmount Line,place-sstat,place-DB-0095,857,887
+NorthFall26WKDYBase-882134-2312,Haverhill Line,place-WR-0120,place-north,858,891
+BaseSouthWeekday-876962-8318,Kingston Line,place-KB-0351,place-sstat,858,920
+NorthFall26WKDYBase-882004-3021,Lowell Line,place-north,place-NHRML-0254,860,907
+BaseSouthWeekday-877045-8013,Fall River/New Bedford Line,place-sstat,place-NBM-0546,860,962
+BaseSouthWeekday-877355-6019,Providence/Stoughton Line,place-sstat,place-NEC-1659,860,964
+NorthFall26WKDYBase-882036-3026,Lowell Line,place-NHRML-0254,place-north,862,907
+NorthFall26WKDYBase-882055-1136,Newburyport/Rockport Line,place-ER-0362,place-north,865,935
+BaseSouthWeekday-887767-6028,Providence/Stoughton Line,place-NEC-1659,place-sstat,865,969
+NorthFall26WKDYBase-881934-2018,Haverhill Line,place-WR-0329,place-north,867,938
+BaseSouthWeekday-877159-7119,Franklin/Foxboro Line,place-sstat,place-FS-0049,868,931
+NorthFall26WKDYBase-882160-4011,Fitchburg Line,place-north,place-FR-3338,870,966
+BaseSouthWeekday-876973-8061,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,871,896
+BaseSouthWeekday-876964-7236,Fairmount Line,place-DB-2205,place-sstat,873,900
+BaseSouthWeekday-877012-8309,Kingston Line,place-sstat,place-KB-0351,875,934
+NorthFall26WKDYBase-882144-1127,Newburyport/Rockport Line,place-north,place-ER-0362,875,946
+BaseSouthWeekday-877415-5025,Framingham/Worcester Line,place-sstat,place-WML-0442,880,974
+BaseSouthWeekday-876996-7233,Fairmount Line,place-sstat,place-DB-2205,887,913
+NorthFall26WKDYBase-882068-2313,Haverhill Line,place-north,place-WR-0120,895,930
+BaseSouthWeekday-877302-6317,Providence/Stoughton Line,place-sstat,place-SB-0189,895,934
+BaseSouthWeekday-877260-6417,Needham Line,place-sstat,place-NB-0137,895,937
+BaseSouthWeekday-877289-7238,Fairmount Line,place-DB-0095,place-sstat,900,930
+BaseSouthWeekday-889490-5028,Framingham/Worcester Line,place-WML-0442,place-sstat,900,995
+NorthFall26WKDYBase-882010-4308,Fitchburg Line,place-FR-0301,place-north,901,961
+BaseSouthWeekday-876957-8418,Greenbush Line,place-GRB-0276,place-sstat,904,965
+BaseSouthWeekday-887739-6320,Providence/Stoughton Line,place-SB-0189,place-sstat,905,943
+BaseSouthWeekday-887706-6422,Needham Line,place-NB-0137,place-sstat,905,952
+NorthFall26WKDYBase-882018-3023,Lowell Line,place-north,place-NHRML-0254,905,952
+NorthFall26WKDYBase-881968-1029,Newburyport/Rockport Line,place-north,place-GB-0353,905,983
+BaseSouthWeekday-877102-8174,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,913,934
+BaseSouthWeekday-887761-7030,Franklin/Foxboro Line,place-FB-0303,place-sstat,913,979
+BaseSouthWeekday-877109-7235,Fairmount Line,place-sstat,place-DB-0095,917,947
+BaseSouthWeekday-876958-8411,Greenbush Line,place-sstat,place-GRB-0276,917,978
+NorthFall26WKDYBase-881932-1040,Newburyport/Rockport Line,place-GB-0353,place-north,917,995
+BaseSouthWeekday-877387-6021,Providence/Stoughton Line,place-sstat,place-NEC-1851,920,990
+BaseSouthWeekday-877184-7021,Franklin/Foxboro Line,place-sstat,place-FB-0303,920,995
+BaseSouthWeekday-876969-8024,Fall River/New Bedford Line,place-NBM-0546,place-sstat,920,1026
+NorthFall26WKDYBase-882000-3028,Lowell Line,place-NHRML-0254,place-north,922,967
+NorthFall26WKDYBase-882176-1238,Newburyport/Rockport Line,place-ER-0183,place-north,924,963
+BaseSouthWeekday-877399-5305,Framingham/Worcester Line,place-sstat,place-WML-0214,925,981
+NorthFall26WKDYBase-882180-4018,Fitchburg Line,place-FR-3338,place-north,925,1021
+BaseSouthWeekday-876987-7240,Fairmount Line,place-DB-2205,place-sstat,933,960
+NorthFall26WKDYBase-882039-1131,Newburyport/Rockport Line,place-north,place-ER-0362,935,1008
+BaseSouthWeekday-877124-8115,Fall River/New Bedford Line,place-sstat,place-FRS-0109,938,1044
+NorthFall26WKDYBase-881981-2013,Haverhill Line,place-north,place-WR-0329,940,1016
+NorthFall26WKDYBase-881944-4013,Fitchburg Line,place-north,place-FR-3338,940,1037
+BaseSouthWeekday-877011-8320,Kingston Line,place-KB-0351,place-sstat,946,1007
+BaseSouthWeekday-877105-8163,Fall River/New Bedford Line,place-NBM-0374,place-FRS-0109,947,970
+BaseSouthWeekday-876956-7237,Fairmount Line,place-sstat,place-DB-0095,947,979
+BaseSouthWeekday-889498-5030,Framingham/Worcester Line,place-WML-0442,place-sstat,947,1027
+BaseSouthWeekday-876952-6023,Providence/Stoughton Line,place-sstat,place-NEC-1659,947,1050
+NorthFall26WKDYBase-882066-2314,Haverhill Line,place-WR-0120,place-north,948,981
+NorthFall26WKDYBase-882137-1142,Newburyport/Rockport Line,place-ER-0362,place-north,953,1025
+BaseSouthWeekday-877316-6319,Providence/Stoughton Line,place-sstat,place-SB-0189,955,994
+BaseSouthWeekday-877230-6419,Needham Line,place-sstat,place-NB-0137,955,1000
+NorthFall26WKDYBase-882084-3025,Lowell Line,place-north,place-NHRML-0254,955,1003
+BaseSouthWeekday-887766-6030,Providence/Stoughton Line,place-NEC-1851,place-sstat,956,1034
+BaseSouthWeekday-877112-7242,Fairmount Line,place-DB-0095,place-sstat,960,990
+BaseSouthWeekday-877291-8311,Kingston Line,place-sstat,place-KB-0351,960,1023
+NorthFall26WKDYBase-882095-2020,Haverhill Line,place-WR-0329,place-north,960,1032
+BaseSouthWeekday-877141-5027,Framingham/Worcester Line,place-sstat,place-WML-0442,960,1047
+BaseSouthWeekday-887738-6322,Providence/Stoughton Line,place-SB-0189,place-sstat,965,1004
+BaseSouthWeekday-887704-6424,Needham Line,place-NB-0137,place-sstat,965,1012
+BaseSouthWeekday-877277-7123,Franklin/Foxboro Line,place-sstat,place-FS-0049,965,1025
+NorthFall26WKDYBase-881930-1033,Newburyport/Rockport Line,place-north,place-GB-0353,965,1045
+BaseSouthWeekday-877158-7132,Franklin/Foxboro Line,place-FS-0049,place-sstat,966,1028
+NorthFall26WKDYBase-882020-3030,Lowell Line,place-NHRML-0254,place-north,967,1012
+BaseSouthWeekday-877170-5307,Framingham/Worcester Line,place-sstat,place-WML-0214,970,1027
+BaseSouthWeekday-877452-6025,Providence/Stoughton Line,place-sstat,place-NEC-1851,975,1046
+BaseSouthWeekday-876995-7239,Fairmount Line,place-sstat,place-DB-0095,977,1009
+BaseSouthWeekday-877064-8413,Greenbush Line,place-sstat,place-GRB-0276,980,1040
+BaseSouthWeekday-877220-7025,Franklin/Foxboro Line,place-sstat,place-FB-0303,982,1059
+NorthFall26WKDYBase-882123-4309,Fitchburg Line,place-north,place-FR-0301,985,1042
+NorthFall26WKDYBase-881938-2015,Haverhill Line,place-north,place-WR-0329,985,1059
+BaseSouthWeekday-877043-8076,Fall River/New Bedford Line,place-NBM-0546,place-NBM-0374,987,1012
+BaseSouthWeekday-876950-7244,Fairmount Line,place-DB-0095,place-sstat,990,1020
+NorthFall26WKDYBase-882007-3027,Lowell Line,place-north,place-NHRML-0254,990,1039
+BaseSouthWeekday-889493-5032,Framingham/Worcester Line,place-WML-0442,place-sstat,990,1071
+NorthFall26WKDYBase-882169-1135,Newburyport/Rockport Line,place-north,place-ER-0362,995,1067
+NorthFall26WKDYBase-882151-4020,Fitchburg Line,place-FR-3338,place-north,995,1091
+BaseSouthWeekday-887765-6032,Providence/Stoughton Line,place-NEC-1659,place-sstat,995,1098
+BaseSouthWeekday-889497-5308,Framingham/Worcester Line,place-WML-0214,place-sstat,1000,1051
+BaseSouthWeekday-876949-8017,Fall River/New Bedford Line,place-sstat,place-NBM-0546,1000,1106
+BaseSouthWeekday-877098-8126,Fall River/New Bedford Line,place-FRS-0109,place-sstat,1001,1105
+NorthFall26WKDYBase-881967-1044,Newburyport/Rockport Line,place-GB-0353,place-north,1003,1082
+BaseSouthWeekday-877343-5029,Framingham/Worcester Line,place-sstat,place-WML-0442,1005,1093
+BaseSouthWeekday-877111-7241,Fairmount Line,place-sstat,place-DB-0095,1007,1039
+BaseSouthWeekday-887702-7034,Franklin/Foxboro Line,place-FB-0303,place-sstat,1010,1085
+BaseSouthWeekday-877134-6027,Providence/Stoughton Line,place-sstat,place-NEC-1659,1012,1113
+BaseSouthWeekday-877208-6421,Needham Line,place-sstat,place-NB-0137,1015,1062
+BaseSouthWeekday-877444-5309,Framingham/Worcester Line,place-sstat,place-WML-0214,1015,1075
+BaseSouthWeekday-876954-8313,Kingston Line,place-sstat,place-KB-0351,1017,1080
+BaseSouthWeekday-876994-7246,Fairmount Line,place-DB-0095,place-sstat,1020,1050
+BaseSouthWeekday-887737-6324,Providence/Stoughton Line,place-SB-0189,place-sstat,1020,1059
+BaseSouthWeekday-877305-6321,Providence/Stoughton Line,place-sstat,place-SB-0189,1020,1060
+NorthFall26WKDYBase-882071-3029,Lowell Line,place-north,place-NHRML-0254,1020,1069
+NorthFall26WKDYBase-881997-4015,Fitchburg Line,place-north,place-FR-3338,1020,1104
+BaseSouthWeekday-877041-8065,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,1022,1047
+NorthFall26WKDYBase-881933-1037,Newburyport/Rockport Line,place-north,place-GB-0353,1022,1102
+NorthFall26WKDYBase-882108-2315,Haverhill Line,place-north,place-WR-0120,1025,1060
+BaseSouthWeekday-877261-7027,Franklin/Foxboro Line,place-sstat,place-FB-0303,1025,1099
+BaseSouthWeekday-877017-8119,Fall River/New Bedford Line,place-sstat,place-FRS-0109,1025,1127
+NorthFall26WKDYBase-882081-3032,Lowell Line,place-NHRML-0254,place-north,1027,1072
+NorthFall26WKDYBase-882034-1146,Newburyport/Rockport Line,place-ER-0362,place-north,1027,1110
+BaseSouthWeekday-887745-6426,Needham Line,place-NB-0137,place-sstat,1028,1077
+BaseSouthWeekday-877087-8415,Greenbush Line,place-sstat,place-GRB-0276,1033,1093
+BaseSouthWeekday-876946-7243,Fairmount Line,place-sstat,place-DB-0095,1037,1069
+BaseSouthWeekday-889496-5310,Framingham/Worcester Line,place-WML-0214,place-sstat,1040,1095
+BaseSouthWeekday-877108-7248,Fairmount Line,place-DB-0095,place-sstat,1050,1080
+BaseSouthWeekday-876974-8315,Kingston Line,place-sstat,place-KB-0351,1050,1113
+NorthFall26WKDYBase-881986-2022,Haverhill Line,place-WR-0329,place-north,1050,1123
+BaseSouthWeekday-877459-5031,Framingham/Worcester Line,place-sstat,place-WML-0442,1050,1135
+NorthFall26WKDYBase-882182-4017,Fitchburg Line,place-north,place-FR-3338,1050,1152
+BaseSouthWeekday-877365-7129,Franklin/Foxboro Line,place-sstat,place-FS-0049,1052,1116
+NorthFall26WKDYBase-882093-2017,Haverhill Line,place-north,place-WR-0329,1055,1115
+NorthFall26WKDYBase-882024-1139,Newburyport/Rockport Line,place-north,place-ER-0362,1055,1127
+BaseSouthWeekday-877154-6029,Providence/Stoughton Line,place-sstat,place-NEC-1659,1057,1169
+BaseSouthWeekday-877062-8420,Greenbush Line,place-GRB-0276,place-sstat,1060,1126
+BaseSouthWeekday-877425-8021,Fall River/New Bedford Line,place-sstat,place-NBM-0546,1060,1165
+NorthFall26WKDYBase-882149-3031,Lowell Line,place-north,place-NHRML-0254,1062,1111
+BaseSouthWeekday-877197-5311,Framingham/Worcester Line,place-sstat,place-WML-0214,1065,1124
+BaseSouthWeekday-877143-5034,Framingham/Worcester Line,place-WML-0442,place-sstat,1065,1161
+BaseSouthWeekday-876985-7245,Fairmount Line,place-sstat,place-DB-0095,1067,1099
+NorthFall26WKDYBase-881929-1048,Newburyport/Rockport Line,place-GB-0353,place-north,1067,1144
+NorthFall26WKDYBase-882121-4310,Fitchburg Line,place-FR-0301,place-north,1068,1127
+BaseSouthWeekday-877240-7031,Franklin/Foxboro Line,place-sstat,place-FB-0303,1068,1141
+BaseSouthWeekday-887744-7136,Franklin/Foxboro Line,place-FS-0049,place-sstat,1070,1122
+BaseSouthWeekday-877400-6323,Providence/Stoughton Line,place-sstat,place-SB-0189,1072,1111
+NorthFall26WKDYBase-882048-2317,Haverhill Line,place-north,place-WR-0120,1075,1111
+BaseSouthWeekday-877323-6423,Needham Line,place-sstat,place-NB-0137,1075,1120
+BaseSouthWeekday-876940-8417,Greenbush Line,place-sstat,place-GRB-0276,1079,1139
+BaseSouthWeekday-877121-8178,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,1080,1101
+BaseSouthWeekday-876942-7250,Fairmount Line,place-DB-0095,place-sstat,1080,1110
+BaseSouthWeekday-887735-6326,Providence/Stoughton Line,place-SB-0189,place-sstat,1080,1119
+BaseSouthWeekday-887746-6428,Needham Line,place-NB-0137,place-sstat,1085,1132
+BaseSouthWeekday-887763-6034,Providence/Stoughton Line,place-NEC-1851,place-sstat,1085,1161
+NorthFall26WKDYBase-882083-1041,Newburyport/Rockport Line,place-north,place-GB-0353,1085,1162
+NorthFall26WKDYBase-882069-3034,Lowell Line,place-NHRML-0254,place-north,1087,1132
+BaseSouthWeekday-877044-8028,Fall River/New Bedford Line,place-NBM-0546,place-sstat,1090,1199
+BaseSouthWeekday-877412-5033,Framingham/Worcester Line,place-sstat,place-WML-0442,1095,1179
+NorthFall26WKDYBase-881943-4022,Fitchburg Line,place-FR-3338,place-north,1095,1193
+BaseSouthWeekday-877328-7247,Fairmount Line,place-sstat,place-DB-0095,1097,1127
+NorthFall26WKDYBase-881962-3033,Lowell Line,place-north,place-NHRML-0254,1100,1149
+BaseSouthWeekday-876944-8317,Kingston Line,place-sstat,place-KB-0351,1100,1162
+BaseSouthWeekday-876943-8322,Kingston Line,place-KB-0351,place-sstat,1100,1171
+BaseSouthWeekday-877229-6031,Providence/Stoughton Line,place-sstat,place-NEC-1851,1102,1176
+BaseSouthWeekday-876990-7252,Fairmount Line,place-DB-0095,place-sstat,1110,1140
+NorthFall26WKDYBase-882012-4019,Fitchburg Line,place-north,place-FR-3338,1110,1209
+BaseSouthWeekday-877183-7033,Franklin/Foxboro Line,place-sstat,place-FB-0303,1115,1186
+BaseSouthWeekday-877342-5036,Framingham/Worcester Line,place-WML-0442,place-sstat,1115,1206
+BaseSouthWeekday-877107-8023,Fall River/New Bedford Line,place-sstat,place-NBM-0546,1118,1221
+NorthFall26WKDYBase-882152-1143,Newburyport/Rockport Line,place-north,place-ER-0362,1120,1190
+BaseSouthWeekday-877169-5035,Framingham/Worcester Line,place-sstat,place-WML-0442,1120,1218
+NorthFall26WKDYBase-882147-3036,Lowell Line,place-NHRML-0254,place-north,1125,1170
+NorthFall26WKDYBase-882111-2019,Haverhill Line,place-north,place-WR-0329,1125,1198
+BaseSouthWeekday-887764-6036,Providence/Stoughton Line,place-NEC-1659,place-sstat,1126,1228
+BaseSouthWeekday-877100-7249,Fairmount Line,place-sstat,place-DB-2205,1127,1153
+NorthFall26WKDYBase-882047-2316,Haverhill Line,place-WR-0120,place-north,1128,1158
+BaseSouthWeekday-887716-7138,Franklin/Foxboro Line,place-FS-0049,place-sstat,1128,1181
+BaseSouthWeekday-877358-6425,Needham Line,place-sstat,place-NB-0137,1135,1177
+NorthFall26WKDYBase-882025-1150,Newburyport/Rockport Line,place-ER-0362,place-north,1137,1206
+BaseSouthWeekday-877329-7254,Fairmount Line,place-DB-0095,place-sstat,1140,1170
+NorthFall26WKDYBase-882044-3035,Lowell Line,place-north,place-NHRML-0254,1140,1187
+BaseSouthWeekday-877195-5312,Framingham/Worcester Line,place-WML-0214,place-sstat,1140,1195
+BaseSouthWeekday-877122-8171,Fall River/New Bedford Line,place-NBM-0374,place-FRS-0109,1141,1165
+NorthFall26WKDYBase-882098-2024,Haverhill Line,place-WR-0329,place-north,1142,1214
+BaseSouthWeekday-877280-6325,Providence/Stoughton Line,place-sstat,place-SB-0189,1145,1184
+BaseSouthWeekday-887785-6430,Needham Line,place-NB-0137,place-sstat,1145,1192
+BaseSouthWeekday-876937-8419,Greenbush Line,place-sstat,place-GRB-0276,1147,1206
+BaseSouthWeekday-876955-8080,Fall River/New Bedford Line,place-NBM-0546,place-NBM-0374,1150,1181
+BaseSouthWeekday-876939-8422,Greenbush Line,place-GRB-0276,place-sstat,1152,1220
+NorthFall26WKDYBase-881984-1045,Newburyport/Rockport Line,place-north,place-GB-0353,1155,1233
+BaseSouthWeekday-877299-7135,Franklin/Foxboro Line,place-sstat,place-FS-0049,1157,1221
+BaseSouthWeekday-887732-6328,Providence/Stoughton Line,place-SB-0189,place-sstat,1158,1196
+BaseSouthWeekday-877212-6033,Providence/Stoughton Line,place-sstat,place-NEC-1851,1158,1233
+NorthFall26WKDYBase-881966-3038,Lowell Line,place-NHRML-0254,place-north,1165,1210
+NorthFall26WKDYBase-882065-2021,Haverhill Line,place-north,place-WR-0329,1170,1242
+NorthFall26WKDYBase-882183-4024,Fitchburg Line,place-FR-3338,place-north,1170,1266
+NorthFall26WKDYBase-882124-4021,Fitchburg Line,place-north,place-FR-3338,1170,1269
+BaseSouthWeekday-876989-8125,Fall River/New Bedford Line,place-sstat,place-FRS-0109,1175,1278
+BaseSouthWeekday-876936-8324,Kingston Line,place-KB-0351,place-sstat,1180,1240
+BaseSouthWeekday-877382-5037,Framingham/Worcester Line,place-sstat,place-WML-0442,1180,1272
+BaseSouthWeekday-877119-8130,Fall River/New Bedford Line,place-FRS-0109,place-sstat,1181,1275
+BaseSouthWeekday-887762-6038,Providence/Stoughton Line,place-NEC-1659,place-sstat,1182,1283
+NorthFall26WKDYBase-882052-3037,Lowell Line,place-north,place-NHRML-0254,1185,1232
+BaseSouthWeekday-877145-7251,Fairmount Line,place-sstat,place-DB-0095,1187,1217
+NorthFall26WKDYBase-882076-1052,Newburyport/Rockport Line,place-GB-0353,place-north,1187,1261
+BaseSouthWeekday-877326-6427,Needham Line,place-sstat,place-NB-0137,1195,1237
+BaseSouthWeekday-876935-8319,Kingston Line,place-sstat,place-KB-0351,1195,1255
+BaseSouthWeekday-877411-5038,Framingham/Worcester Line,place-WML-0442,place-sstat,1195,1287
+BaseSouthWeekday-877370-6327,Providence/Stoughton Line,place-sstat,place-SB-0189,1200,1236
+BaseSouthWeekday-887719-7042,Franklin/Foxboro Line,place-FB-0303,place-sstat,1200,1264
+BaseSouthWeekday-876951-8173,Fall River/New Bedford Line,place-NBM-0374,place-FRS-0109,1201,1225
+NorthFall26WKDYBase-882037-3040,Lowell Line,place-NHRML-0254,place-north,1202,1246
+BaseSouthWeekday-887727-6330,Providence/Stoughton Line,place-SB-0189,place-sstat,1205,1243
+NorthFall26WKDYBase-882141-1147,Newburyport/Rockport Line,place-north,place-ER-0362,1205,1273
+BaseSouthWeekday-877198-7037,Franklin/Foxboro Line,place-sstat,place-FB-0303,1210,1277
+BaseSouthWeekday-877317-7253,Fairmount Line,place-sstat,place-DB-2205,1217,1243
+NorthFall26WKDYBase-882110-2026,Haverhill Line,place-WR-0329,place-north,1227,1294
+NorthFall26WKDYBase-881942-4023,Fitchburg Line,place-north,place-FR-3338,1230,1326
+BaseSouthWeekday-877148-7256,Fairmount Line,place-DB-0095,place-sstat,1235,1265
+BaseSouthWeekday-877346-6035,Providence/Stoughton Line,place-sstat,place-NEC-1851,1235,1305
+NorthFall26WKDYBase-881971-2319,Haverhill Line,place-north,place-WR-0120,1245,1280
+NorthFall26WKDYBase-882022-3039,Lowell Line,place-north,place-NHRML-0254,1245,1292
+BaseSouthWeekday-877363-7255,Fairmount Line,place-sstat,place-DB-0095,1247,1277
+BaseSouthWeekday-887712-6432,Needham Line,place-NB-0137,place-sstat,1250,1292
+NorthFall26WKDYBase-882049-3042,Lowell Line,place-NHRML-0254,place-north,1250,1294
+NorthFall26WKDYBase-882094-1049,Newburyport/Rockport Line,place-north,place-GB-0353,1250,1325
+NorthFall26WKDYBase-881979-1054,Newburyport/Rockport Line,place-GB-0353,place-north,1255,1329
+BaseSouthWeekday-877172-5040,Framingham/Worcester Line,place-WML-0442,place-sstat,1255,1347
+BaseSouthWeekday-877426-8075,Fall River/New Bedford Line,place-NBM-0374,place-NBM-0546,1257,1282
+BaseSouthWeekday-877303-7144,Franklin/Foxboro Line,place-FS-0049,place-sstat,1259,1320
+BaseSouthWeekday-877281-6329,Providence/Stoughton Line,place-sstat,place-SB-0189,1260,1299
+BaseSouthWeekday-877137-5039,Framingham/Worcester Line,place-sstat,place-WML-0442,1260,1357
+BaseSouthWeekday-876932-8027,Fall River/New Bedford Line,place-sstat,place-NBM-0546,1268,1368
+BaseSouthWeekday-877251-6429,Needham Line,place-sstat,place-NB-0137,1280,1322
+BaseSouthWeekday-876931-8421,Greenbush Line,place-sstat,place-GRB-0276,1280,1337
+NorthFall26WKDYBase-882067-2028,Haverhill Line,place-WR-0329,place-north,1280,1347
+NorthFall26WKDYBase-882122-4026,Fitchburg Line,place-FR-3338,place-north,1285,1381
+BaseSouthWeekday-877196-7046,Franklin/Foxboro Line,place-FB-0303,place-sstat,1288,1360
+NorthFall26WKDYBase-882138-1156,Newburyport/Rockport Line,place-ER-0362,place-north,1290,1355
+BaseSouthWeekday-876986-8182,Fall River/New Bedford Line,place-FRS-0109,place-NBM-0374,1293,1314
+BaseSouthWeekday-877142-7139,Franklin/Foxboro Line,place-sstat,place-FS-0049,1297,1361
+BaseSouthWeekday-877424-8032,Fall River/New Bedford Line,place-NBM-0546,place-sstat,1298,1400
+NorthFall26WKDYBase-882078-1251,Newburyport/Rockport Line,place-north,place-ER-0183,1300,1338
+BaseSouthWeekday-877125-8321,Kingston Line,place-sstat,place-KB-0351,1300,1360
+BaseSouthWeekday-877188-6037,Providence/Stoughton Line,place-sstat,place-NEC-1851,1300,1376
+NorthFall26WKDYBase-882181-3041,Lowell Line,place-north,place-NHRML-0254,1305,1352
+NorthFall26WKDYBase-882021-3044,Lowell Line,place-NHRML-0254,place-north,1310,1354
+BaseSouthWeekday-887726-6332,Providence/Stoughton Line,place-SB-0189,place-sstat,1318,1358
+BaseSouthWeekday-877416-5041,Framingham/Worcester Line,place-sstat,place-WML-0442,1320,1417
+BaseSouthWeekday-877332-7041,Franklin/Foxboro Line,place-sstat,place-FB-0303,1330,1397
+BaseSouthWeekday-887742-6434,Needham Line,place-NB-0137,place-forhl,1335,1361
+BaseSouthWeekday-887758-6040,Providence/Stoughton Line,place-NEC-1851,place-sstat,1335,1408
+BaseSouthWeekday-877156-7257,Fairmount Line,place-sstat,place-DB-0095,1337,1367
+NorthFall26WKDYBase-882106-1153,Newburyport/Rockport Line,place-north,place-ER-0362,1340,1407
+NorthFall26WKDYBase-881945-4028,Fitchburg Line,place-FR-3338,place-north,1340,1420
+NorthFall26WKDYBase-881976-2023,Haverhill Line,place-north,place-WR-0329,1345,1417
+BaseSouthWeekday-876997-8177,Fall River/New Bedford Line,place-NBM-0374,place-FRS-0109,1346,1370
+NorthFall26WKDYBase-882050-4025,Fitchburg Line,place-north,place-FR-3338,1350,1446
+BaseSouthWeekday-876930-8424,Greenbush Line,place-GRB-0276,place-sstat,1352,1408
+BaseSouthWeekday-877013-8129,Fall River/New Bedford Line,place-sstat,place-FRS-0109,1355,1454
+NorthFall26WKDYBase-881983-3043,Lowell Line,place-north,place-NHRML-0254,1365,1412
+BaseSouthWeekday-877174-6039,Providence/Stoughton Line,place-sstat,place-NEC-1851,1365,1441
+BaseSouthWeekday-877144-7148,Franklin/Foxboro Line,place-FS-0049,place-sstat,1369,1430
+NorthFall26WKDYBase-882179-3046,Lowell Line,place-NHRML-0254,place-north,1370,1414
+BaseSouthWeekday-877132-5042,Framingham/Worcester Line,place-WML-0442,place-sstat,1370,1458
+BaseSouthWeekday-877120-8326,Kingston Line,place-KB-0351,place-brntn,1375,1412
+NorthFall26WKDYBase-882077-1258,Newburyport/Rockport Line,place-ER-0183,place-north,1378,1413
+BaseSouthWeekday-877254-6431,Needham Line,place-forhl,place-NB-0137,1383,1410
+BaseSouthWeekday-877039-6331,Providence/Stoughton Line,place-sstat,place-SB-0189,1385,1435
+NorthFall26WKDYBase-881926-1055,Newburyport/Rockport Line,place-north,place-GB-0353,1390,1466
+BaseSouthWeekday-887760-6042,Providence/Stoughton Line,place-NEC-1851,place-sstat,1405,1483
+BaseSouthWeekday-877327-7050,Franklin/Foxboro Line,place-FB-0303,place-DB-0095,1408,1450
+NorthFall26WKDYBase-882031-2025,Haverhill Line,place-north,place-WR-0329,1420,1492
+NorthFall26WKDYBase-882063-3045,Lowell Line,place-north,place-NHRML-0254,1425,1472
+BaseSouthWeekday-877393-5043,Framingham/Worcester Line,place-sstat,place-WML-0442,1425,1516
+BaseSouthWeekday-877422-8423,Greenbush Line,place-sstat,place-GRB-0276,1430,1487
+NorthFall26WKDYBase-882082-4027,Fitchburg Line,place-north,place-FR-3338,1430,1526
+NorthFall26WKDYBase-882019-1157,Newburyport/Rockport Line,place-north,place-ER-0362,1435,1503
+BaseSouthWeekday-877437-7043,Franklin/Foxboro Line,place-sstat,place-FB-0303,1435,1510
+BaseSouthWeekday-877206-6041,Providence/Stoughton Line,place-sstat,place-NEC-1851,1435,1512
+BaseSouthWeekday-876928-8031,Fall River/New Bedford Line,place-sstat,place-NBM-0546,1439,1538
+BaseSouthWeekday-877252-6433,Needham Line,place-forhl,place-NB-0137,1453,1480
+BaseSouthWeekday-877126-8323,Kingston Line,place-brntn,place-KB-0351,1465,1502

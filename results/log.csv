@@ -1,0 +1,45 @@
+date,number,test,test_version,value,lower_bound_checked,lower_bound_reported,program,program_version,kind,seconds,threads,by,reproduced_by,file
+2026-12-30,4001013-A09-4-01,airport-gates-san-francisco,0.2.1,29025,,,heuristic.py,1,heuristic,36,1,"Transportation+AI Lab, Arizona State University",,airport-gates-san-francisco--example-heuristic.json
+2026-12-30,4001013-A09-4-01,airport-gates-san-francisco,0.2.1,29019,29019,29019.0,highs,1.16.1,solver,0.1,1,"Transportation+AI Lab, Arizona State University",,airport-gates-san-francisco--highs.json
+2026-12-30,4001013-T05-5-01,metro-05-time-station,0.2.1,139732.2,,,heuristic.py,1,heuristic,36,1,"Transportation+AI Lab, Arizona State University",,metro-05-time-station--example-heuristic.json
+2026-12-30,4001013-T05-5-01,metro-05-time-station,0.2.1,140266.8,,,first_come.py,1,heuristic,1,1,"Transportation+AI Lab, Arizona State University",,metro-05-time-station--first-come.json
+2026-12-30,4001013-T05-5-01,metro-05-time-station,0.2.1,139732.2,139732.2,139732.2,highs,1.16.1,solver,4.1,1,"Transportation+AI Lab, Arizona State University",,metro-05-time-station--highs.json
+2026-12-30,4001013-T05-5-01,metro-05-time-station,0.2.1,139732.2,139671.5,,tunnel_prices.py,1,learned method,1,1,"Transportation+AI Lab, Arizona State University",,metro-05-time-station--learned-prices.json
+2026-12-30,40010-T09-4-01,metro-09-track-yard,0.2.1,130,,130,cp-sat,9.15.6755,solver,2,4,"Transportation+AI Lab, Arizona State University",,metro-09-track-yard--cp-sat.json
+2026-12-30,40010-T09-4-01,metro-09-track-yard,0.2.1,130,,,heuristic.py,1,heuristic,36,1,"Transportation+AI Lab, Arizona State University",,metro-09-track-yard--example-heuristic.json
+2026-12-30,40010-T09-4-01,metro-09-track-yard,0.2.1,130,24,130.0,highs,1.16.1,solver,45.1,1,"Transportation+AI Lab, Arizona State University",,metro-09-track-yard--highs.json
+2026-12-30,4001013-T13-4-01,metro-13-vehicle-station,0.2.1,1023,1023,1023,van_proof.py,1,exact method,7,1,"Transportation+AI Lab, Arizona State University",,metro-13-vehicle-station--cuts-and-cases.json
+2026-12-30,4001013-T13-4-01,metro-13-vehicle-station,0.2.1,1023,,,heuristic.py,1,heuristic,36,1,"Transportation+AI Lab, Arizona State University",,metro-13-vehicle-station--example-heuristic.json
+2026-12-30,4001013-T13-4-01,metro-13-vehicle-station,0.2.1,1023,992,1023.0,highs,1.16.1,solver,3.9,1,"Transportation+AI Lab, Arizona State University",,metro-13-vehicle-station--highs.json
+2026-12-30,4001002-T17-4-01,metro-17-control-station,0.2.1,79439.4275,,,heuristic.py,1,heuristic,1,1,"Transportation+AI Lab, Arizona State University",,metro-17-control-station--example-heuristic.json
+2026-12-30,4001002-T17-4-01,metro-17-control-station,0.2.1,79431.4195,79431.4195,79431.4195,highs,1.16.1,solver,0.1,1,"Transportation+AI Lab, Arizona State University",,metro-17-control-station--highs.json
+2026-12-30,40010-T21-4-01,metro-21-driver-station,0.2.1,58,,,heuristic.py,1,heuristic,1,1,"Transportation+AI Lab, Arizona State University",,metro-21-driver-station--example-heuristic.json
+2026-12-30,40010-T21-4-01,metro-21-driver-station,0.2.1,58,58,58.0,highs,1.16.1,solver,0.2,1,"Transportation+AI Lab, Arizona State University",,metro-21-driver-station--highs.json
+2026-12-31,40-T15-6-01,bus-15-vehicle-phoenix,0.5.0,591462,591462,591462.0,highs,1.16.1,solver,5.9,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-phoenix--highs.json
+2026-12-31,40-T15-6-01,bus-15-vehicle-phoenix,0.5.0,591462,,591462.0,scip,10.01,solver,35.9,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-phoenix--scip.json
+2026-12-31,9-F03-4-01,freight-03-blocks-ras2026,0.3.0,7691879,4713019.8,7691879.0,highs,1.16.1,solver,14.2,1,"Transportation+AI Lab, Arizona State University",,freight-03-blocks-ras2026--highs.json
+2026-12-31,9-F03-4-01,freight-03-blocks-ras2026,0.3.0,7691879,,7691879.0,scip,10.01,solver,20.9,1,"Transportation+AI Lab, Arizona State University",,freight-03-blocks-ras2026--scip.json
+2026-12-31,9-F03-4-02,freight-03-blocks-ras2026-large,0.5.0,20023671,17782686.4,20023671.0,highs,1.16.1,solver,153.5,1,"Transportation+AI Lab, Arizona State University",,freight-03-blocks-ras2026-large--highs.json
+2026-12-31,9-F03-4-02,freight-03-blocks-ras2026-large,0.5.0,20023671,,20023671.0,scip,10.01,solver,181.5,1,"Transportation+AI Lab, Arizona State University",,freight-03-blocks-ras2026-large--scip.json
+2026-12-31,4001013-T05-5-01,metro-05-time-station,0.2.1,139732.2,,,look_ahead.py,1,heuristic,0.2,1,"Transportation+AI Lab, Arizona State University",,metro-05-time-station--look-ahead.json
+2026-12-31,4001002-T06-4-01,metro-06-time-line,0.7.0,1250754,,,heuristic.py,1,heuristic,54,1,"Transportation+AI Lab, Arizona State University",,metro-06-time-line--example-heuristic.json
+2026-12-31,4001002-T06-4-01,metro-06-time-line,0.7.0,1239075,,1239075,crowded_line.py,1,exact method,6.6,1,"Transportation+AI Lab, Arizona State University",,metro-06-time-line--minimum-cuts.json
+2026-12-31,40010-T23-5-01,metro-23-driver-network,0.6.0,139,,100,cbc,devel,solver,61,1,"Transportation+AI Lab, Arizona State University",,metro-23-driver-network--cbc.json
+2026-12-31,40010-T23-5-01,metro-23-driver-network,0.6.0,119,,,heuristic.py,1,heuristic,54,1,"Transportation+AI Lab, Arizona State University",,metro-23-driver-network--example-heuristic.json
+2026-12-31,40010-T23-5-01,metro-23-driver-network,0.6.0,116,116,116,driver_days.py,1,exact method,9.9,1,"Transportation+AI Lab, Arizona State University",,metro-23-driver-network--whole-days.json
+2026-12-31,410330-R23-4-01,rail-23-crew-boston,0.7.0,124,,,heuristic.py,1,heuristic,54,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-boston--example-heuristic.json
+2026-12-31,410330-R23-4-01,rail-23-crew-boston,0.7.0,98,98,98,crew_days.py,1,exact method,3,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-boston--whole-days.json
+2026-12-31,4032111-C17-4-01,road-17-control-mill-us60,0.3.0,33594,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,road-17-control-mill-us60--example-heuristic.json
+2026-12-31,4032111-C17-4-01,road-17-control-mill-us60,0.3.0,37270,881.275555,17182.594325,highs,1.16.1,solver,300.2,2,"Transportation+AI Lab, Arizona State University",,road-17-control-mill-us60--highs.json
+2026-12-31,4032111-C17-4-01,road-17-control-mill-us60,0.3.0,33218,,33218,phase_time_walk.cpp,1,exact method,63,2,"Transportation+AI Lab, Arizona State University",,road-17-control-mill-us60--phase-time-walk.json
+2026-12-31,4032111-C17-5-01,road-17-control-rural-southern,0.3.0,58112,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,road-17-control-rural-southern--example-heuristic.json
+2026-12-31,4032111-C17-5-01,road-17-control-rural-southern,0.3.0,50866,,27148,phase_time_walk.cpp,1,heuristic,502,2,"Transportation+AI Lab, Arizona State University",,road-17-control-rural-southern--phase-time-walk.json
+2026-12-31,4032111-C17-4-02,road-17-control-rural-us60,0.3.0,5910,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,road-17-control-rural-us60--example-heuristic.json
+2026-12-31,4032111-C17-4-02,road-17-control-rural-us60,0.3.0,5914,138.999999,3633.150673,highs,1.16.1,solver,300.1,2,"Transportation+AI Lab, Arizona State University",,road-17-control-rural-us60--highs.json
+2026-12-31,4032111-C17-4-02,road-17-control-rural-us60,0.3.0,5870,5870,5870,phase_time_walk.py,1,exact method,1.3,1,"Transportation+AI Lab, Arizona State University",,road-17-control-rural-us60--phase-time-walk.json
+2027-01-01,41002-F06-5-01,freight-06-time-bluefield,0.7.0,428,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-bluefield--example-heuristic.json
+2027-01-01,41002-F06-5-01,freight-06-time-bluefield,0.7.0,285,,285,train_tree.py,1,exact method,660,4,"Transportation+AI Lab, Arizona State University",,freight-06-time-bluefield--train-runs.json
+2027-01-01,4032-F06-5-01,freight-06-time-clovis,0.7.0,519,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-clovis--example-heuristic.json
+2027-01-01,4032-F06-5-01,freight-06-time-clovis,0.7.0,375,,375,train_tree.py,1,exact method,4200,4,"Transportation+AI Lab, Arizona State University",,freight-06-time-clovis--train-runs.json
+2027-01-01,403-F06-5-01,freight-06-time-waynoka,0.7.0,301,,,heuristic.py,1,heuristic,60,1,"Transportation+AI Lab, Arizona State University",,freight-06-time-waynoka--example-heuristic.json
+2027-01-01,403-F06-5-01,freight-06-time-waynoka,0.7.0,240,,240,train_tree.py,1,exact method,720,4,"Transportation+AI Lab, Arizona State University",,freight-06-time-waynoka--train-runs.json

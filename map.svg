@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -4 868 420" font-family="Helvetica, Arial, sans-serif" fill="#1d232b">
+<rect x="-12" y="-4" width="868" height="420" fill="#ffffff"/>
+<text x="0" y="22" font-size="17" font-weight="600">Scheduling map: which question, for which mode</text>
+<text x="150" y="52" font-size="12" font-weight="600">who travels</text>
+<text x="163.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">P</text>
+<text x="189.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">L</text>
+<text x="215.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">N</text>
+<text x="241.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">R</text>
+<text x="268" y="52" font-size="12" font-weight="600">timetable</text>
+<text x="281.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">P</text>
+<text x="307.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">L</text>
+<text x="333.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">N</text>
+<text x="359.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">R</text>
+<text x="386" y="52" font-size="12" font-weight="600">track or gate</text>
+<text x="399.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">P</text>
+<text x="425.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">L</text>
+<text x="451.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">N</text>
+<text x="477.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">R</text>
+<text x="504" y="52" font-size="12" font-weight="600">vehicles</text>
+<text x="517.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">P</text>
+<text x="543.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">L</text>
+<text x="569.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">N</text>
+<text x="595.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">R</text>
+<text x="622" y="52" font-size="12" font-weight="600">control</text>
+<text x="635.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">P</text>
+<text x="661.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">L</text>
+<text x="687.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">N</text>
+<text x="713.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">R</text>
+<text x="740" y="52" font-size="12" font-weight="600">drivers and crews</text>
+<text x="753.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">P</text>
+<text x="779.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">L</text>
+<text x="805.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">N</text>
+<text x="831.0" y="74" font-size="11" text-anchor="middle" fill="#5a6270">R</text>
+<text x="0" y="104" font-size="13" >T  city transit</text>
+<rect x="150" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T01: metro-01-riders-station</title></rect>
+<text x="161.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="176" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T02: open</title></rect>
+<rect x="202" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T03: open</title></rect>
+<rect x="228" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T04: open</title></rect>
+<rect x="268" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T05: metro-05-time-station</title></rect>
+<text x="279.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1+1</text>
+<rect x="294" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T06: metro-06-time-line</title></rect>
+<text x="305.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="320" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T07: open</title></rect>
+<rect x="346" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T08: open</title></rect>
+<rect x="386" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T09: metro-09-track-yard</title></rect>
+<text x="397.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="412" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T10: open</title></rect>
+<rect x="438" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T11: open</title></rect>
+<rect x="464" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T12: open</title></rect>
+<rect x="504" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T13: metro-13-vehicle-station</title></rect>
+<text x="515.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1+1</text>
+<rect x="530" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T14: open</title></rect>
+<rect x="556" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T15: bus-15-vehicle-phoenix</title></rect>
+<text x="567.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="582" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T16: open</title></rect>
+<rect x="622" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T17: metro-17-control-station</title></rect>
+<text x="633.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1+1</text>
+<rect x="648" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T18: open</title></rect>
+<rect x="674" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T19: open</title></rect>
+<rect x="700" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T20: open</title></rect>
+<rect x="740" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T21: metro-21-driver-station</title></rect>
+<text x="751.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="766" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T22: open</title></rect>
+<rect x="792" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T23: metro-23-driver-network</title></rect>
+<text x="803.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="818" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T24: open</title></rect>
+<text x="0" y="134" font-size="13" >D  on demand</text>
+<rect x="150" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D01: open</title></rect>
+<rect x="176" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D02: open</title></rect>
+<rect x="202" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D03: open</title></rect>
+<rect x="228" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D04: open</title></rect>
+<rect x="268" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D05: open</title></rect>
+<rect x="294" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D06: open</title></rect>
+<rect x="320" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D07: open</title></rect>
+<rect x="346" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D08: open</title></rect>
+<rect x="386" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D09: open</title></rect>
+<rect x="412" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D10: open</title></rect>
+<rect x="438" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D11: open</title></rect>
+<rect x="464" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D12: open</title></rect>
+<rect x="504" y="116" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>D13: also: metro-13-vehicle-station</title></rect>
+<text x="515.5" y="132" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">1</text>
+<rect x="530" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D14: open</title></rect>
+<rect x="556" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D15: open</title></rect>
+<rect x="582" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D16: open</title></rect>
+<rect x="622" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D17: open</title></rect>
+<rect x="648" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D18: open</title></rect>
+<rect x="674" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D19: open</title></rect>
+<rect x="700" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D20: open</title></rect>
+<rect x="740" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D21: open</title></rect>
+<rect x="766" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D22: open</title></rect>
+<rect x="792" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D23: open</title></rect>
+<rect x="818" y="116" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>D24: open</title></rect>
+<text x="0" y="164" font-size="13" >R  passenger rail</text>
+<rect x="150" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R01: open</title></rect>
+<rect x="176" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R02: open</title></rect>
+<rect x="202" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R03: open</title></rect>
+<rect x="228" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R04: open</title></rect>
+<rect x="268" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R05: open</title></rect>
+<rect x="294" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R06: open</title></rect>
+<rect x="320" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R07: open</title></rect>
+<rect x="346" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R08: open</title></rect>
+<rect x="386" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R09: open</title></rect>
+<rect x="412" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R10: open</title></rect>
+<rect x="438" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R11: open</title></rect>
+<rect x="464" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R12: open</title></rect>
+<rect x="504" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R13: open</title></rect>
+<rect x="530" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R14: open</title></rect>
+<rect x="556" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R15: open</title></rect>
+<rect x="582" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R16: open</title></rect>
+<rect x="622" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R17: open</title></rect>
+<rect x="648" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R18: open</title></rect>
+<rect x="674" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R19: open</title></rect>
+<rect x="700" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R20: open</title></rect>
+<rect x="740" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R21: open</title></rect>
+<rect x="766" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R22: open</title></rect>
+<rect x="792" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R23: rail-23-crew-boston</title></rect>
+<text x="803.5" y="162" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="818" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R24: open</title></rect>
+<text x="0" y="194" font-size="13" >F  freight rail</text>
+<rect x="150" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F01: open</title></rect>
+<rect x="176" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F02: open</title></rect>
+<rect x="202" y="176" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>F03: freight-03-blocks-ras2026, freight-03-blocks-ras2026-large</title></rect>
+<text x="213.5" y="192" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">2</text>
+<rect x="228" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F04: open</title></rect>
+<rect x="268" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F05: open</title></rect>
+<rect x="294" y="176" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>F06: freight-06-time-bluefield, freight-06-time-clovis, freight-06-time-waynoka</title></rect>
+<text x="305.5" y="192" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">3</text>
+<rect x="320" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F07: open</title></rect>
+<rect x="346" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F08: open</title></rect>
+<rect x="386" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F09: open</title></rect>
+<rect x="412" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F10: open</title></rect>
+<rect x="438" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F11: open</title></rect>
+<rect x="464" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F12: open</title></rect>
+<rect x="504" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F13: open</title></rect>
+<rect x="530" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F14: open</title></rect>
+<rect x="556" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F15: open</title></rect>
+<rect x="582" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F16: open</title></rect>
+<rect x="622" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F17: open</title></rect>
+<rect x="648" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F18: open</title></rect>
+<rect x="674" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F19: open</title></rect>
+<rect x="700" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F20: open</title></rect>
+<rect x="740" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F21: open</title></rect>
+<rect x="766" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F22: open</title></rect>
+<rect x="792" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F23: open</title></rect>
+<rect x="818" y="176" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>F24: open</title></rect>
+<text x="0" y="224" font-size="13" >L  trucks</text>
+<rect x="150" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L01: open</title></rect>
+<rect x="176" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L02: open</title></rect>
+<rect x="202" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L03: open</title></rect>
+<rect x="228" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L04: open</title></rect>
+<rect x="268" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L05: open</title></rect>
+<rect x="294" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L06: open</title></rect>
+<rect x="320" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L07: open</title></rect>
+<rect x="346" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L08: open</title></rect>
+<rect x="386" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L09: open</title></rect>
+<rect x="412" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L10: open</title></rect>
+<rect x="438" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L11: open</title></rect>
+<rect x="464" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L12: open</title></rect>
+<rect x="504" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L13: open</title></rect>
+<rect x="530" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L14: open</title></rect>
+<rect x="556" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L15: open</title></rect>
+<rect x="582" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L16: open</title></rect>
+<rect x="622" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L17: open</title></rect>
+<rect x="648" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L18: open</title></rect>
+<rect x="674" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L19: open</title></rect>
+<rect x="700" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L20: open</title></rect>
+<rect x="740" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L21: open</title></rect>
+<rect x="766" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L22: open</title></rect>
+<rect x="792" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L23: open</title></rect>
+<rect x="818" y="206" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>L24: open</title></rect>
+<text x="0" y="254" font-size="13" >A  air</text>
+<rect x="150" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A01: open</title></rect>
+<rect x="176" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A02: open</title></rect>
+<rect x="202" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A03: open</title></rect>
+<rect x="228" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A04: open</title></rect>
+<rect x="268" y="236" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>A05: also: airport-gates-san-francisco</title></rect>
+<text x="279.5" y="252" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">1</text>
+<rect x="294" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A06: open</title></rect>
+<rect x="320" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A07: open</title></rect>
+<rect x="346" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A08: open</title></rect>
+<rect x="386" y="236" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>A09: airport-gates-san-francisco</title></rect>
+<text x="397.5" y="252" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1</text>
+<rect x="412" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A10: open</title></rect>
+<rect x="438" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A11: open</title></rect>
+<rect x="464" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A12: open</title></rect>
+<rect x="504" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A13: open</title></rect>
+<rect x="530" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A14: open</title></rect>
+<rect x="556" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A15: open</title></rect>
+<rect x="582" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A16: open</title></rect>
+<rect x="622" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A17: open</title></rect>
+<rect x="648" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A18: open</title></rect>
+<rect x="674" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A19: open</title></rect>
+<rect x="700" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A20: open</title></rect>
+<rect x="740" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A21: open</title></rect>
+<rect x="766" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A22: open</title></rect>
+<rect x="792" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A23: open</title></rect>
+<rect x="818" y="236" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>A24: open</title></rect>
+<text x="0" y="284" font-size="13" >S  sea</text>
+<rect x="150" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S01: open</title></rect>
+<rect x="176" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S02: open</title></rect>
+<rect x="202" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S03: open</title></rect>
+<rect x="228" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S04: open</title></rect>
+<rect x="268" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S05: open</title></rect>
+<rect x="294" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S06: open</title></rect>
+<rect x="320" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S07: open</title></rect>
+<rect x="346" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S08: open</title></rect>
+<rect x="386" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S09: open</title></rect>
+<rect x="412" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S10: open</title></rect>
+<rect x="438" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S11: open</title></rect>
+<rect x="464" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S12: open</title></rect>
+<rect x="504" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S13: open</title></rect>
+<rect x="530" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S14: open</title></rect>
+<rect x="556" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S15: open</title></rect>
+<rect x="582" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S16: open</title></rect>
+<rect x="622" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S17: open</title></rect>
+<rect x="648" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S18: open</title></rect>
+<rect x="674" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S19: open</title></rect>
+<rect x="700" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S20: open</title></rect>
+<rect x="740" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S21: open</title></rect>
+<rect x="766" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S22: open</title></rect>
+<rect x="792" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S23: open</title></rect>
+<rect x="818" y="266" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>S24: open</title></rect>
+<text x="0" y="314" font-size="13" >X  between modes</text>
+<rect x="150" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X01: open</title></rect>
+<rect x="176" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X02: open</title></rect>
+<rect x="202" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X03: open</title></rect>
+<rect x="228" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X04: open</title></rect>
+<rect x="268" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X05: open</title></rect>
+<rect x="294" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X06: open</title></rect>
+<rect x="320" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X07: open</title></rect>
+<rect x="346" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X08: open</title></rect>
+<rect x="386" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X09: open</title></rect>
+<rect x="412" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X10: open</title></rect>
+<rect x="438" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X11: open</title></rect>
+<rect x="464" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X12: open</title></rect>
+<rect x="504" y="296" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>X13: also: metro-13-vehicle-station</title></rect>
+<text x="515.5" y="312" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">1</text>
+<rect x="530" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X14: open</title></rect>
+<rect x="556" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X15: open</title></rect>
+<rect x="582" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X16: open</title></rect>
+<rect x="622" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X17: open</title></rect>
+<rect x="648" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X18: open</title></rect>
+<rect x="674" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X19: open</title></rect>
+<rect x="700" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X20: open</title></rect>
+<rect x="740" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X21: open</title></rect>
+<rect x="766" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X22: open</title></rect>
+<rect x="792" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X23: open</title></rect>
+<rect x="818" y="296" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>X24: open</title></rect>
+<text x="0" y="344" font-size="13" >E  robots</text>
+<rect x="150" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E01: open</title></rect>
+<rect x="176" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E02: open</title></rect>
+<rect x="202" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E03: open</title></rect>
+<rect x="228" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E04: open</title></rect>
+<rect x="268" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E05: open</title></rect>
+<rect x="294" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E06: open</title></rect>
+<rect x="320" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E07: open</title></rect>
+<rect x="346" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E08: open</title></rect>
+<rect x="386" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E09: open</title></rect>
+<rect x="412" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E10: open</title></rect>
+<rect x="438" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E11: open</title></rect>
+<rect x="464" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E12: open</title></rect>
+<rect x="504" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E13: open</title></rect>
+<rect x="530" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E14: open</title></rect>
+<rect x="556" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E15: open</title></rect>
+<rect x="582" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E16: open</title></rect>
+<rect x="622" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E17: open</title></rect>
+<rect x="648" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E18: open</title></rect>
+<rect x="674" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E19: open</title></rect>
+<rect x="700" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E20: open</title></rect>
+<rect x="740" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E21: open</title></rect>
+<rect x="766" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E22: open</title></rect>
+<rect x="792" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E23: open</title></rect>
+<rect x="818" y="326" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>E24: open</title></rect>
+<text x="0" y="374" font-size="13" >C  road</text>
+<rect x="150" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C01: open</title></rect>
+<rect x="176" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C02: open</title></rect>
+<rect x="202" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C03: open</title></rect>
+<rect x="228" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C04: open</title></rect>
+<rect x="268" y="356" width="23" height="23" rx="3" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"><title>C05: also: road-17-control-mill-us60, road-17-control-rural-southern, road-17-control-rural-us60</title></rect>
+<text x="279.5" y="372" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="600">3</text>
+<rect x="294" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C06: open</title></rect>
+<rect x="320" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C07: open</title></rect>
+<rect x="346" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C08: open</title></rect>
+<rect x="386" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C09: open</title></rect>
+<rect x="412" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C10: open</title></rect>
+<rect x="438" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C11: open</title></rect>
+<rect x="464" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C12: open</title></rect>
+<rect x="504" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C13: open</title></rect>
+<rect x="530" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C14: open</title></rect>
+<rect x="556" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C15: open</title></rect>
+<rect x="582" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C16: open</title></rect>
+<rect x="622" y="356" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>C17: road-17-control-mill-us60, road-17-control-rural-southern, road-17-control-rural-us60</title></rect>
+<text x="633.5" y="372" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">3</text>
+<rect x="648" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C18: open</title></rect>
+<rect x="674" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C19: open</title></rect>
+<rect x="700" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C20: open</title></rect>
+<rect x="740" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C21: open</title></rect>
+<rect x="766" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C22: open</title></rect>
+<rect x="792" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C23: open</title></rect>
+<rect x="818" y="356" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>C24: open</title></rect>
+<rect x="0" y="392" width="15" height="15" rx="2" fill="#1f5fa8" stroke="#1f5fa8"/>
+<text x="22" y="404" font-size="12" >main category, with the number of tests</text>
+<rect x="290" y="392" width="15" height="15" rx="2" fill="#dbe8f6" stroke="#1f5fa8" stroke-dasharray="3 2"/>
+<text x="312" y="404" font-size="12" >second category of a test</text>
+<rect x="490" y="392" width="15" height="15" rx="2" fill="#f3f4f6" stroke="#d3d7dd"/>
+<text x="512" y="404" font-size="12" >open</text>
+<text x="560" y="404" font-size="12" >P place, L line, N network, R region</text>
+</svg>

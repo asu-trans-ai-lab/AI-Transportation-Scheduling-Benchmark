@@ -1,0 +1,230 @@
+place,name,lat,lon
+1,27th Av/Baseline PNR,33.37754,-112.11801
+2,Baseline Rd & 48th St,33.37803,-111.97773
+3,Chandler PNR,33.27538,-111.83323
+4,Manistee Manor,33.55258,-112.17196
+5,Bell Rd & 19th Av,33.63995,-112.09878
+6,Bell Rd & 51st Av,33.63885,-112.16858
+7,Bethany Home Rd & 43rd Av,33.52378,-112.15067
+8,Broadway Rd & 48th St,33.40719,-111.9775
+9,Buckeye Rd & 59th Av,33.43683,-112.18458
+10,Dunlap Av & 19th Av,33.56747,-112.099
+11,Dunlap Av & 43rd Av,33.5674,-112.15121
+12,Elliot Rd & Priest Dr,33.34894,-111.96253
+13,Glendale Av & 19th Av,33.53845,-112.09867
+14,Glendale Av & 43rd Av,33.53834,-112.15088
+15,Glenn Dr & 59th Av,33.53975,-112.18516
+16,12th St & Jefferson St,33.44678,-112.05633
+17,Deer Valley Rd & 19th Av,33.68394,-112.10069
+18,Desert Botanical Gardens,33.4635,-111.94422
+19,75th Av & Lower Buckeye Rd,33.4222,-112.22104
+20,Indian School Rd & 59th Av,33.4949,-112.18592
+21,Indian School Rd & 83rd Av,33.49413,-112.23699
+22,Jefferson St & 1700 West,33.44691,-112.09683
+23,McDowell Rd & 43rd Av,33.46583,-112.15122
+24,Northern Av & 43rd Av,33.55298,-112.15108
+25,Peoria Av & 43rd Av,33.58181,-112.1508
+26,Peoria Av & 99th Av,33.58023,-112.27208
+27,Peoria Av & 83rd Av,33.58248,-112.23691
+28,23rd Av & Rose Garden Ln,33.67597,-112.10872
+29,Southern Av & 48th St,33.39262,-111.97785
+30,Thomas Rd & 35th Av,33.48033,-112.13392
+31,Thomas Rd & 51st Av,33.48036,-112.1684
+32,Union Hills Dr & 51st Av,33.65432,-112.16814
+33,Desert Sky TC,33.47901,-112.22881
+34,83rd Av & Van Buren St,33.45218,-112.23814
+35,University Dr & 52nd St,33.42181,-111.96911
+36,Van Buren St & 19th Av,33.45116,-112.0996
+37,Van Buren St & 35th Av,33.4513,-112.1339
+38,24th St/Baseline PNR,33.37955,-112.02942
+39,83rd Av & Camelback Rd,33.50823,-112.23789
+40,75th Av & Camelback Rd,33.50839,-112.22063
+41,16th St & Van Buren St,33.45193,-112.04753
+42,19th Av & Camelback Rd,33.51002,-112.09966
+43,51st St & Elliot Rd,33.3486,-111.97601
+44,40th St & Baseline Rd,33.3787,-111.99544
+45,51st Av & Southern Av,33.39138,-112.1685
+46,51st Av & Baseline Rd,33.3782,-112.16804
+47,Thunderbird Rd & 32nd St,33.61163,-112.01372
+48,7th St & Baseline Rd,33.37714,-112.06478
+49,Thomas Rd & 93rd Av,33.47975,-112.26014
+50,43rd Av & Lower Buckeye Rd,33.42305,-112.15169
+51,Lower Buckeye Rd & 99th Av,33.42096,-112.2716
+52,24th St & Van Buren St,33.45185,-112.03003
+53,27th Av & Camelback Rd,33.50977,-112.11684
+54,43rd Av & Van Buren St,33.45218,-112.15162
+55,59th Av & Camelback Rd,33.51037,-112.18617
+56,59th Av & Van Buren St,33.45229,-112.18506
+57,67th Av & Camelback Rd,33.50991,-112.20295
+58,Camelback Rd & 24th St,33.50915,-112.02947
+59,45th Av & Tanner Terrace,33.5415,-112.15584
+60,7th St & Dunlap Av,33.56867,-112.06506
+61,Camelback Rd & 44th St,33.50935,-111.98618
+62,Mustang TC,33.57773,-111.88577
+63,Van Buren St & 1st St,33.45148,-112.07226
+64,Alma School Rd & Southern Av,33.39368,-111.857
+65,Holmes Bl & Bell Rd,33.64042,-112.12112
+66,Kyrene Rd & Elliot Rd,33.34874,-111.94552
+67,Sunnyslope TC,33.56702,-112.06869
+68,Ray Rd & Gilbert Rd,33.32108,-111.79057
+69,Gilbert Rd & Ryan Rd,33.27064,-111.78941
+70,67th Av & Union Hills Dr,33.65323,-112.20275
+71,Indian School Rd & Granite Reef Rd,33.49474,-111.89992
+72,Priest Dr & Washington St,33.44286,-111.95581
+73,Tempe TC,33.42572,-111.93632
+74,Gilbert Rd/Main St TC,33.415,-111.7903
+75,Rural Rd & Ray Rd,33.32101,-111.92799
+76,La Montana Dr & Fountain Hills Library,33.60339,-111.7222
+77,Granite Reef Senior Center,33.46712,-111.90092
+78,Via Linda Senior Center,33.57591,-111.85537
+79,Scottsdale CC East,33.51225,-111.88035
+80,Chandler Fashion Center TC,33.29792,-111.89981
+81,Sycamore/Main St TC,33.4159,-111.87044
+82,Superstition Springs TC,33.38767,-111.68927
+83,Spence Av & Rural Rd,33.41281,-111.92484
+84,Concorda Dr & River Dr,33.40394,-111.8979
+85,Tempe Marketplace,33.43126,-111.90463
+86,15th Av & Pima St,33.43337,-112.09113
+87,16th St & Baseline Rd,33.3783,-112.04722
+88,35th Av & Lower Buckeye Rd,33.42311,-112.1344
+89,7th St & Dobbins Rd,33.36377,-112.06587
+90,Central Av & Baseline Rd,33.37882,-112.0731
+91,Central Av & Dobbins Rd,33.36367,-112.07305
+92,Dobson Rd & Baseline Rd,33.37894,-111.87743
+93,Gilbert Rd & Williams Field Rd,33.30709,-111.7895
+94,Kyrene Rd & Warner Rd,33.33508,-111.94547
+95,McClintock Dr & Southern Av,33.39324,-111.90891
+96,Price Rd & Baseline Rd,33.37899,-111.89233
+97,Price Rd & Broadway Rd,33.40801,-111.89025
+98,Priest Dr & Baseline Rd,33.37884,-111.96288
+99,Rural Rd & Terrace Rd,33.42048,-111.92614
+100,Phoenix Zoo,33.45334,-111.94802
+101,Frank Lloyd Wright Bl & Scottsdale Rd,33.63776,-111.92462
+102,Dreamy Draw PNR,33.58124,-112.01128
+103,Metrocenter TC,33.57278,-112.12325
+104,16th St & Winter Dr,33.55299,-112.0481
+105,19th Av & Thunderbird Rd,33.61064,-112.0998
+106,28th St & Meadowbrook Av,33.50364,-112.02173
+107,28th St & Camelback Rd,33.50907,-112.02171
+108,32nd St & Roosevelt St,33.45811,-112.01302
+109,35th Av & Union Hills Dr,33.65386,-112.13465
+110,Evergreen Rd & Southern Av (Flag Zone),33.39229,-111.8832
+111,12th St & Liberty Ln (Flag Zone),33.29538,-112.05776
+112,Cholla St & 19th Av (Flag Zone),33.58928,-112.09885
+113,Cinnabar Av & 15th St (Flag Zone),33.57663,-112.05025
+114,43rd Av & Camelback Rd,33.50871,-112.15178
+115,Indian School Rd & 32nd St,33.49512,-112.0126
+116,43rd Av & Union Hills Dr,33.65403,-112.15208
+117,Indian School Rd & 56th St,33.48896,-111.95987
+118,59th Av & Van Buren St,33.45034,-112.18666
+119,59th Av & Olive Av,33.56711,-112.18643
+120,Indian School Rd & Central Av,33.49463,-112.07307
+121,67th Av & Olive Av,33.56674,-112.20313
+122,7th St & Camelback Rd,33.50885,-112.06513
+123,Center St & McKellips Rd,33.45092,-111.83128
+124,Gilbert Rd & Baseline Rd,33.37851,-111.78859
+125,48th St & Chandler Bl,33.30484,-111.98055
+126,48th St & Roeser Rd,33.39913,-111.97843
+127,McDowell Rd & 44th St,33.46553,-111.9866
+128,7th St & Roeser Rd,33.3992,-112.06475
+129,McDowell Rd & 52nd St,33.46535,-111.96897
+130,Lewis & Coury Av,33.38222,-111.82846
+131,McClintock Dr & Apache Bl,33.41434,-111.90927
+132,McClintock Dr & Campus Dr,33.39806,-111.90926
+133,River Pkwy & Technology Cir,33.34511,-111.89742
+134,Rural Rd & Tempe Library PNR,33.38997,-111.92659
+135,McKellips Rd & Stapley Dr,33.45134,-111.80385
+136,Paradise Valley CC,33.65167,-112.01268
+137,Bell Rd & Cave Creek Rd,33.64068,-112.03134
+138,Chandler Bl & McQueen Rd,33.30637,-111.82503
+139,Guadalupe Rd & Lakeshore Dr,33.36389,-111.92031
+140,Indian School Rd & Hayden Rd,33.49504,-111.90945
+141,Ray Rd & 48th St,33.31965,-111.97989
+142,Orange St & Lola Ln,33.4185,-111.89356
+143,Roosevelt St & 16th St,33.45879,-112.0482
+144,Shea Bl & 64th St,33.58227,-111.94417
+145,Southern Av & George Dr,33.39311,-111.88794
+146,Thomas Rd & 44th St,33.48039,-111.98766
+147,Thomas Rd & 56th St,33.48013,-111.96154
+148,Van Buren St & 44th St,33.45134,-111.98797
+149,Van Buren St & Priest Dr,33.45106,-111.95655
+150,Adams St & 18th Av,33.4493,-112.09862
+151,Sky Harbor West,33.43649,-112.01386
+152,McDowell Rd & 83rd Av,33.46549,-112.23853
+153,McDowell Rd & Central Av,33.46589,-112.07452
+154,Santa Fe Dr & 105th Dr,33.60391,-112.28625
+155,19th Av & Roeser Rd,33.40002,-112.09918
+156,19th Av & Broadway Rd,33.40637,-112.09958
+157,22nd Av & Lower Buckeye Rd,33.42315,-112.10614
+158,Thomas Rd & Dayton St,33.48008,-112.05878
+159,49th Av & Thunderbird Rd,33.61017,-112.16431
+160,Marriott Dr & Desert Ridge Marriott,33.68307,-111.97073
+161,40th St/Pecos PNR,33.29347,-111.99819
+162,3rd St & Taylor St,33.45312,-112.07008
+163,Washington St & 4th Av,33.44835,-112.07854
+164,5th St & Van Buren St,33.45167,-112.06736
+165,Bell Rd/SR51 PNR,33.63901,-112.00425
+166,Indian School Rd & 107th Av,33.49374,-112.29066
+167,Northern Av & 59th Av,33.55295,-112.18572
+168,Ruby Dr & IKEA,33.33996,-111.96915
+169,27th Av & Deer Valley Rd,33.68334,-112.11752
+170,Gilbert PNR,33.35527,-111.79262
+171,Raintree Dr & Northsight Bl,33.61837,-111.89837
+172,La Canada Bl & 4th St,33.4463,-112.34799
+173,Inverness Av & Stapley Dr,33.38264,-111.80704
+174,Happy Valley Rd & 23rd Av,33.71267,-112.10809
+175,Cave Creek Rd & Rose Garden Ln,33.6764,-112.03123
+176,Butherus Dr & Scottsdale Rd,33.62256,-111.92471
+177,Greenway Pkwy & 19th Av,33.62542,-112.09896
+178,51st Av & Greenway Rd,33.62589,-112.16817
+179,Mayo Bl & Scottsdale Rd,33.65536,-111.92617
+180,Deer Valley Rd & Marriott Dr,33.67849,-111.96953
+181,Dobson Rd & Pecos Rd,33.29192,-111.87602
+182,Basha Rd & Snedigar Park,33.23944,-111.85854
+183,McDowell Rd & 99th Av,33.46488,-112.27456
+184,Bethany Home Rd & 83rd Av,33.52219,-112.2371
+185,University Dr & Price Rd,33.42181,-111.89234
+186,Montebello/19th Av TC,33.51948,-112.09863
+187,South Mountain CC North,33.38357,-112.03348
+188,Camelback Rd & 107th Av,33.50803,-112.2894
+189,Goodyear PNR,33.45999,-112.34375
+190,Surprise PNR,33.63808,-112.34621
+191,Lone Butte Casino,33.28881,-111.94462
+192,Happy Valley PNR,33.71034,-112.11866
+193,Dobson Rd & Rio Salado Pkwy,33.43072,-111.87445
+194,Mesa Riverview North,33.43638,-111.86276
+195,Luke AFB Lightning Gate,33.54382,-112.35794
+196,Pima Park,33.4806,-111.89452
+197,Mesa Riverview Dr & Home Depot,33.43113,-111.86921
+198,75th Av & Baseline Rd,33.37774,-112.21957
+199,Buckeye PNR,33.46852,-112.47987
+200,West Mesa PNR,33.38173,-111.84238
+201,Gilbert Rd/McDowell Rd PNR,33.46751,-111.78633
+202,Power Rd PNR,33.47067,-111.6834
+203,Southern Av & Greenfield Rd,33.39397,-111.73723
+204,Hardy Dr & Tempe Sports Complex,33.33663,-111.95424
+205,Buckeye Rd & 75th Av,33.43729,-112.22168
+206,Lower Buckeye Rd & 27th Av,33.42246,-112.11679
+207,67th Av & Pioneer St,33.41806,-112.20415
+208,McDowell Rd & 99th Av,33.4646,-112.27037
+209,44th St Sky Train Station,33.44719,-111.99003
+210,Morelos St & Hamilton St,33.29408,-111.83321
+211,Pecos Rd & 51st Av,33.29056,-112.16865
+212,Centennial Cir & River Pkwy,33.33985,-111.89913
+213,Del Rio Dr & Los Feliz Dr,33.39652,-111.90443
+214,Tiburon Av & Innovation Wy,33.30889,-111.68025
+215,McDowell Rd & Pebble Creek Pkwy,33.46491,-112.39318
+216,University Dr & Power Rd,33.42277,-111.68345
+217,Avondale PNR,33.45618,-112.30425
+218,Thmpson Peak Pkwy & Scottsdle Healthcare,33.6699,-111.92141
+219,McDowell Rd & Pima Rd,33.466,-111.89257
+220,Glendale PNR,33.53895,-112.27162
+221,59th Av & Beardsley Rd,33.66689,-112.1869
+222,Scottsdale PNR,33.61045,-111.92484
+223,Centennial Wy & Main St,33.41599,-111.82905
+224,8th St & Fitch Park,33.42953,-111.82746
+225,Yuma Rd & Dean Rd,33.43451,-112.5173
+226,Centre Av & Buckeye Senior Center,33.36677,-112.58882
+227,Arrowhead Mall South,33.64098,-112.22417
+228,2nd Av & 5th St,32.38271,-112.87219
+229,Arrowhead Mall TC North,33.64315,-112.22499
