@@ -75,21 +75,7 @@ def canvas(w=10, h=5.625):
     return plt.subplots(figsize=(w, h), layout="constrained")
 
 
-BARE = []                                                               # a folder here: save() writes small pictures without words into it
-
-
 def save(fig, name, colors=128, dpi=None):
-    if BARE:                                                            # for the wall: only the marks, no words and no axes
-        for ax in fig.axes:
-            ax.axis("off")
-            ax.set_title("")
-            if ax.get_legend():
-                ax.get_legend().remove()
-            for x in list(ax.texts):
-                x.remove()
-        fig.savefig(Path(BARE[0]) / f"{name}.png", dpi=44)
-        plt.close(fig)
-        return
     from PIL import Image
     OUT.mkdir(exist_ok=True)
     path = OUT / f"{name}.png"

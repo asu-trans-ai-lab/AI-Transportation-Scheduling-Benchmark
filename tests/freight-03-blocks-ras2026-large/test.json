@@ -517,7 +517,7 @@
     "url": "https://www.bts.gov/faf/faf5"
    }
   ],
-  "note": "This is a test of planning methods. It is not railroad operating data, and no railroad took part in it. The full competition has 6 railroads, 1,477 yards and 9 cases; get it from its own repository."
+  "note": "The railway network comes from OpenStreetMap. We make no claim that it is accurate or complete. It is for the study of supply chains and planning methods; it is not operating data of any railroad and not for use in operations. This is a test of planning methods. It is not railroad operating data, and no railroad took part in it. The full competition has 6 railroads, 1,477 yards and 9 cases; get it from its own repository."
  },
  "papers": [
   {

@@ -186,36 +186,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.89818,
-     47.57874
-    ]
-   },
-   "properties": {
-    "name": "1er RA",
-    "s2": "479222ec",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.82021,
-     47.74836
-    ]
-   },
-   "properties": {
-    "name": "1ère Dfl",
-    "s2": "479230cc",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -112.10614,
      33.42315
     ]
@@ -1281,36 +1251,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.81869,
-     47.60209
-    ]
-   },
-   "properties": {
-    "name": "Acacias",
-    "s2": "47923c54",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.80188,
-     47.50973
-    ]
-   },
-   "properties": {
-    "name": "Acropole",
-    "s2": "479216e4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -112.09862,
      33.4493
     ]
@@ -1394,21 +1334,6 @@
     "name": "Akademiki",
     "s2": "47033454",
     "tests": "bus-15-vehicle-torun"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -79.35752,
-     36.06591
-    ]
-   },
-   "properties": {
-    "name": "Alamance Community College",
-    "s2": "89acd494",
-    "tests": "bus-15-vehicle-greensboro"
    }
   },
   {
@@ -1596,21 +1521,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -79.05587,
-     35.90044
-    ]
-   },
-   "properties": {
-    "name": "Ambulatory Care Center",
-    "s2": "89acc2fc",
-    "tests": "bus-15-vehicle-greensboro"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -4.52381,
      48.39545
     ]
@@ -1664,21 +1574,6 @@
     "name": "Amsterdam-Centraal",
     "s2": "47c609b4",
     "tests": "rail-15-vehicle-eurostar, rail-23-crew-eurostar"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.8341,
-     47.78289
-    ]
-   },
-   "properties": {
-    "name": "Ancienne École",
-    "s2": "4792314c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -1791,21 +1686,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.93058,
-     47.55629
-    ]
-   },
-   "properties": {
-    "name": "Ap90",
-    "s2": "47922274",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -111.9262,
      33.4146
     ]
@@ -1829,6 +1709,36 @@
     "name": "AquaVita",
     "s2": "4808792c",
     "tests": "bus-15-vehicle-angers"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.25791,
+     48.9469
+    ]
+   },
+   "properties": {
+    "name": "Argenteuil",
+    "s2": "47e66674",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.25681,
+     48.94699
+    ]
+   },
+   "properties": {
+    "name": "Argenteuil",
+    "s2": "47e66674",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -2016,29 +1926,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.78137,
-     47.73472
+     2.4956,
+     48.93215
     ]
    },
    "properties": {
-    "name": "Auxelles-Bas",
-    "s2": "4792376c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.77158,
-     47.74289
-    ]
-   },
-   "properties": {
-    "name": "Auxelles-Haut",
-    "s2": "4792370c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Aulnay-sous-Bois",
+    "s2": "47e61364",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -2069,6 +1964,21 @@
     "name": "Avanne-Aveney - Pépinières",
     "s2": "478d6414",
     "tests": "bus-15-vehicle-besancon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.27224,
+     48.86546
+    ]
+   },
+   "properties": {
+    "name": "Avenue Henri Martin",
+    "s2": "47e66554",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -2211,21 +2121,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     7.00892,
-     47.66078
-    ]
-   },
-   "properties": {
-    "name": "Aéroparc",
-    "s2": "479226f4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -4.41977,
      48.44279
     ]
@@ -2234,6 +2129,36 @@
     "name": "Aéroport",
     "s2": "4816ba84",
     "tests": "bus-15-vehicle-brest"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.56141,
+     49.00979
+    ]
+   },
+   "properties": {
+    "name": "Aéroport CDG 1 (Terminal 3) - RER",
+    "s2": "47e61604",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.57098,
+     49.00415
+    ]
+   },
+   "properties": {
+    "name": "Aéroport Charles de Gaulle 2 (Terminal 2)",
+    "s2": "47e61604",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -2826,21 +2751,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.96142,
-     47.53132
-    ]
-   },
-   "properties": {
-    "name": "Batterie",
-    "s2": "47921f34",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.3195,
      47.49928
     ]
@@ -3156,36 +3066,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84693,
-     47.60706
-    ]
-   },
-   "properties": {
-    "name": "Berger",
-    "s2": "47923ce4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.85293,
-     47.57982
-    ]
-   },
-   "properties": {
-    "name": "Bermont",
-    "s2": "47923d3c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -121.8747,
      37.3685
     ]
@@ -3351,6 +3231,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.37776,
+     48.82888
+    ]
+   },
+   "properties": {
+    "name": "Bibliothèque François Mitterrand",
+    "s2": "47e6723c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.69125,
      53.03299
     ]
@@ -3456,21 +3351,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.79568,
-     47.64134
-    ]
-   },
-   "properties": {
-    "name": "Bois Joli",
-    "s2": "47923c04",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.4974,
      47.47643
     ]
@@ -3524,6 +3404,51 @@
     "name": "Bois des Dames",
     "s2": "4808879c",
     "tests": "bus-15-vehicle-angers"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.5045,
+     48.75227
+    ]
+   },
+   "properties": {
+    "name": "Boissy-Saint-Léger",
+    "s2": "47e60b94",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.02539,
+     49.07572
+    ]
+   },
+   "properties": {
+    "name": "Boissy-l'Aillerie",
+    "s2": "47e6f474",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.02669,
+     49.07527
+    ]
+   },
+   "properties": {
+    "name": "Boissy-l'Aillerie",
+    "s2": "47e6f474",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -3636,36 +3561,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84904,
-     47.59471
-    ]
-   },
-   "properties": {
-    "name": "Bouloye",
-    "s2": "47923d1c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.02778,
-     47.66643
-    ]
-   },
-   "properties": {
-    "name": "Bourbet",
-    "s2": "479226fc",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.52382,
      47.45073
     ]
@@ -3674,36 +3569,6 @@
     "name": "Bourg la Croix",
     "s2": "4808787c",
     "tests": "bus-15-vehicle-angers"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.94899,
-     47.70102
-    ]
-   },
-   "properties": {
-    "name": "Bourg-Sous-Châtelet",
-    "s2": "4792259c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.91946,
-     47.56085
-    ]
-   },
-   "properties": {
-    "name": "Bourogne",
-    "s2": "4792227c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -3981,21 +3846,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.91373,
-     47.48287
-    ]
-   },
-   "properties": {
-    "name": "Brières",
-    "s2": "47921964",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -111.9775,
      33.40719
     ]
@@ -4116,14 +3966,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.97917,
-     47.53671
+     2.30196,
+     48.60665
     ]
    },
    "properties": {
-    "name": "Buchers",
-    "s2": "47921f6c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Brétigny",
+    "s2": "47e5dbd4",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -5391,36 +5241,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.99714,
-     47.5954
-    ]
-   },
-   "properties": {
-    "name": "Carrefour",
-    "s2": "4792210c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.82992,
-     47.63472
-    ]
-   },
-   "properties": {
-    "name": "Carrières",
-    "s2": "47923c7c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.44041,
      53.77659
     ]
@@ -5676,6 +5496,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.01158,
+     49.04823
+    ]
+   },
+   "properties": {
+    "name": "Cergy le Haut",
+    "s2": "47e6f364",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.01088,
+     49.04778
+    ]
+   },
+   "properties": {
+    "name": "Cergy le Haut",
+    "s2": "47e6f364",
+    "tests": "rail-23-crew-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.04789,
      47.2461
     ]
@@ -5774,21 +5624,6 @@
     "name": "Champ de l'Aire",
     "s2": "4807d574",
     "tests": "bus-15-vehicle-angers"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.88765,
-     47.65976
-    ]
-   },
-   "properties": {
-    "name": "Champs Cerisiers",
-    "s2": "47923b34",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -5916,21 +5751,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.92745,
-     47.70587
-    ]
-   },
-   "properties": {
-    "name": "Charmotte",
-    "s2": "47922564",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      5.89809,
      47.28319
     ]
@@ -5961,21 +5781,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.87687,
-     47.69408
-    ]
-   },
-   "properties": {
-    "name": "Chaume",
-    "s2": "47923ac4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.69759,
      47.55226
     ]
@@ -5984,6 +5789,36 @@
     "name": "Chauviray",
     "s2": "4808871c",
     "tests": "bus-15-vehicle-angers"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.18342,
+     48.79968
+    ]
+   },
+   "properties": {
+    "name": "Chaville - Vélizy",
+    "s2": "47e67b8c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.58338,
+     48.87412
+    ]
+   },
+   "properties": {
+    "name": "Chelles - Gournay",
+    "s2": "47e611b4",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -6029,21 +5864,6 @@
     "name": "Chemaudin et Vaux - Zone de l'Echange",
     "s2": "478d60dc",
     "tests": "bus-15-vehicle-besancon"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.89009,
-     47.76558
-    ]
-   },
-   "properties": {
-    "name": "Chemin de la Concenterie",
-    "s2": "479231bc",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -6111,6 +5931,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     3.40952,
+     49.03793
+    ]
+   },
+   "properties": {
+    "name": "Château-Thierry",
+    "s2": "47e8e634",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.94916,
      47.21579
     ]
@@ -6126,14 +5961,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.85419,
-     47.56261
+     2.34698,
+     48.86175
     ]
    },
    "properties": {
-    "name": "Châtenois Forges",
-    "s2": "47923d54",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Châtelet - Les Halles",
+    "s2": "47e66e1c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -6201,21 +6036,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.99061,
-     47.50892
-    ]
-   },
-   "properties": {
-    "name": "Cité Jules Ferry",
-    "s2": "47921efc",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      2.2956,
      49.87946
     ]
@@ -6224,21 +6044,6 @@
     "name": "Cité-Providence",
     "s2": "47e7845c",
     "tests": "bus-23-driver-amiens"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.85998,
-     47.56233
-    ]
-   },
-   "properties": {
-    "name": "Cités du Maroc",
-    "s2": "47923d54",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -6366,21 +6171,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.859,
-     47.64116
-    ]
-   },
-   "properties": {
-    "name": "Clémenceau",
-    "s2": "47923b64",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      18.61805,
      53.04219
     ]
@@ -6411,21 +6201,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -79.95918,
-     36.09394
-    ]
-   },
-   "properties": {
-    "name": "Coble Transportation Center (B4)",
-    "s2": "88530484",
-    "tests": "bus-15-vehicle-greensboro"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      6.92028,
      43.53913
     ]
@@ -6434,21 +6209,6 @@
     "name": "Collège Albert Camus",
     "s2": "12ce9cd4",
     "tests": "bus-15-vehicle-cannes"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.00302,
-     47.6104
-    ]
-   },
-   "properties": {
-    "name": "Collège Camille Claudel",
-    "s2": "4792213c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -6606,21 +6366,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.9335,
-     47.54783
-    ]
-   },
-   "properties": {
-    "name": "Collège Lucie Aubrac",
-    "s2": "479218a4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      6.02936,
      47.24005
     ]
@@ -6651,21 +6396,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.86429,
-     47.6162
-    ]
-   },
-   "properties": {
-    "name": "Collège Mozart",
-    "s2": "47923cc4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      6.04676,
      47.26656
     ]
@@ -6674,21 +6404,6 @@
     "name": "Collège Proudhon",
     "s2": "478d62cc",
     "tests": "bus-15-vehicle-besancon"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.88,
-     47.63974
-    ]
-   },
-   "properties": {
-    "name": "Collège Vauban Parking",
-    "s2": "47923b54",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -6719,6 +6434,21 @@
     "name": "Combe Saragosse",
     "s2": "478d62c4",
     "tests": "bus-15-vehicle-besancon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.5477,
+     48.66782
+    ]
+   },
+   "properties": {
+    "name": "Combs-la-Ville - Quincy",
+    "s2": "47e5e23c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -6779,6 +6509,51 @@
     "name": "Concorda Dr & River Dr",
     "s2": "872b0864",
     "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.09872,
+     48.99692
+    ]
+   },
+   "properties": {
+    "name": "Conflans-Sainte-Honorine",
+    "s2": "47e68a9c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.09825,
+     48.99707
+    ]
+   },
+   "properties": {
+    "name": "Conflans-Sainte-Honorine",
+    "s2": "47e68a9c",
+    "tests": "rail-23-crew-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.47247,
+     48.61324
+    ]
+   },
+   "properties": {
+    "name": "Corbeil-Essonnes",
+    "s2": "47e5e0d4",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -6876,14 +6651,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.85596,
-     47.65295
+     3.08126,
+     48.80806
     ]
    },
    "properties": {
-    "name": "Courbet",
-    "s2": "47923b6c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Coulommiers",
+    "s2": "47e8b0d4",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -6899,6 +6674,21 @@
     "name": "Cow Wath Bridge",
     "s2": "487f388c",
     "tests": "bus-15-vehicle-east-yorkshire"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.46893,
+     49.26419
+    ]
+   },
+   "properties": {
+    "name": "Creil",
+    "s2": "47e64a24",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -7011,21 +6801,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.78093,
-     47.74122
-    ]
-   },
-   "properties": {
-    "name": "Croix du Bois",
-    "s2": "4792376c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      5.98683,
      47.24838
     ]
@@ -7064,6 +6839,21 @@
     "name": "Crématorium",
     "s2": "47e783ec",
     "tests": "bus-23-driver-amiens"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.8881,
+     49.23109
+    ]
+   },
+   "properties": {
+    "name": "Crépy-en-Valois",
+    "s2": "47e8823c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -7476,21 +7266,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84939,
-     47.63215
-    ]
-   },
-   "properties": {
-    "name": "De Vinci",
-    "s2": "47923c9c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -112.10069,
      33.68394
     ]
@@ -7551,21 +7326,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     7.00822,
-     47.50589
-    ]
-   },
-   "properties": {
-    "name": "Delle Gare",
-    "s2": "47921e4c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      6.19447,
      47.29601
     ]
@@ -7574,6 +7334,21 @@
     "name": "Deluz - Fretille",
     "s2": "479281cc",
     "tests": "bus-15-vehicle-besancon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.33322,
+     48.83319
+    ]
+   },
+   "properties": {
+    "name": "Denfert-Rochereau",
+    "s2": "47e671bc",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -7664,21 +7439,6 @@
     "name": "Deux Vallées",
     "s2": "48087a84",
     "tests": "bus-15-vehicle-angers"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.90427,
-     47.66945
-    ]
-   },
-   "properties": {
-    "name": "Devant les Monts",
-    "s2": "479224dc",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -7851,6 +7611,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.00876,
+     48.53376
+    ]
+   },
+   "properties": {
+    "name": "Dourdan",
+    "s2": "47e43274",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.99601,
+     48.53542
+    ]
+   },
+   "properties": {
+    "name": "Dourdan la Forêt",
+    "s2": "47e43204",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      7.31704,
      43.75986
     ]
@@ -7874,6 +7664,21 @@
     "name": "Dreamy Draw PNR",
     "s2": "872b72fc",
     "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.37043,
+     48.73111
+    ]
+   },
+   "properties": {
+    "name": "Dreux",
+    "s2": "47e1553c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -8421,21 +8226,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.88878,
-     47.66625
-    ]
-   },
-   "properties": {
-    "name": "Ecureuils",
-    "s2": "47923b2c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      18.6663,
      53.03672
     ]
@@ -8541,14 +8331,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.95958,
-     47.5863
+     2.27075,
+     48.9805
     ]
    },
    "properties": {
-    "name": "Eschêne",
-    "s2": "4792222c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Ermont - Eaubonne",
+    "s2": "47e667cc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.27076,
+     48.98035
+    ]
+   },
+   "properties": {
+    "name": "Ermont - Eaubonne",
+    "s2": "47e667cc",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -8579,21 +8384,6 @@
     "name": "Estrées sur Noye",
     "s2": "47e79a5c",
     "tests": "bus-23-driver-amiens"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.02708,
-     47.68513
-    ]
-   },
-   "properties": {
-    "name": "Etang Prévot",
-    "s2": "4792264c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -8826,21 +8616,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.9673,
-     47.66643
-    ]
-   },
-   "properties": {
-    "name": "Fahy",
-    "s2": "47922434",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -71.11927,
      42.25364
     ]
@@ -8871,21 +8646,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.99377,
-     47.62867
-    ]
-   },
-   "properties": {
-    "name": "Favernot",
-    "s2": "4792214c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.50183,
      53.72189
     ]
@@ -8909,21 +8669,6 @@
     "name": "Ferriby Corby Park",
     "s2": "4878e9f4",
     "tests": "bus-15-vehicle-east-yorkshire"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.85035,
-     47.63496
-    ]
-   },
-   "properties": {
-    "name": "Fg de Lyon",
-    "s2": "47923c9c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -9066,21 +8811,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.92079,
-     47.48519
-    ]
-   },
-   "properties": {
-    "name": "Fonteneilles",
-    "s2": "4792195c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -71.11394,
      42.30071
     ]
@@ -9089,21 +8819,6 @@
     "name": "Forest Hills",
     "s2": "89e37944",
     "tests": "rail-23-crew-boston"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.92053,
-     47.72246
-    ]
-   },
-   "properties": {
-    "name": "Forge Musée",
-    "s2": "47922ff4",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -9186,21 +8901,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84035,
-     47.58725
-    ]
-   },
-   "properties": {
-    "name": "Fougères",
-    "s2": "47923d14",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      5.99599,
      47.26104
     ]
@@ -9239,36 +8939,6 @@
     "name": "Foxboro",
     "s2": "89e47cc4",
     "tests": "rail-23-crew-boston"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.97214,
-     47.73621
-    ]
-   },
-   "properties": {
-    "name": "Foyer Rural",
-    "s2": "47922f14",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.98646,
-     47.645
-    ]
-   },
-   "properties": {
-    "name": "Frais",
-    "s2": "479226a4",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -9846,14 +9516,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.85373,
-     47.63427
+     2.31639,
+     48.83841
     ]
    },
    "properties": {
-    "name": "Gare",
-    "s2": "47923c9c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Gare Montparnasse",
+    "s2": "47e67034",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -9996,14 +9666,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.89576,
-     47.58415
+     2.32444,
+     48.87748
     ]
    },
    "properties": {
-    "name": "Gare TGV",
-    "s2": "479222ec",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Gare Saint-Lazare",
+    "s2": "47e66e4c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.32535,
+     48.87595
+    ]
+   },
+   "properties": {
+    "name": "Gare Saint-Lazare",
+    "s2": "47e66e34",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -10034,6 +9719,21 @@
     "name": "Gare Viotte",
     "s2": "478d631c",
     "tests": "tram-23-driver-besancon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.36782,
+     48.84032
+    ]
+   },
+   "properties": {
+    "name": "Gare d'Austerlitz",
+    "s2": "47e6721c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -10716,6 +10416,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.37637,
+     48.8434
+    ]
+   },
+   "properties": {
+    "name": "Gare de Lyon",
+    "s2": "47e6721c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.70337,
      48.98984
     ]
@@ -11241,6 +10956,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.36031,
+     48.87857
+    ]
+   },
+   "properties": {
+    "name": "Gare de l'Est",
+    "s2": "47e66e74",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.14963,
      49.01875
     ]
@@ -11249,6 +10979,21 @@
     "name": "Gare de Évreux Normandie",
     "s2": "47e14744",
     "tests": "rail-23-crew-brittany"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.35669,
+     48.88231
+    ]
+   },
+   "properties": {
+    "name": "Gare du Nord",
+    "s2": "47e66e6c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -11556,14 +11301,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.82737,
-     47.74162
+     1.78477,
+     49.2855
     ]
    },
    "properties": {
-    "name": "Giromagny",
-    "s2": "479230c4",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Gisors",
+    "s2": "47e6e0bc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.78477,
+     49.28534
+    ]
+   },
+   "properties": {
+    "name": "Gisors",
+    "s2": "47e6e0bc",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -11706,14 +11466,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84681,
-     47.66766
+     2.46257,
+     49.02341
     ]
    },
    "properties": {
-    "name": "Goscinny",
-    "s2": "47923b0c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Goussainville",
+    "s2": "47e64004",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -11901,21 +11661,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -79.78708,
-     36.06928
-    ]
-   },
-   "properties": {
-    "name": "Greensboro Depot (Slip 17)",
-    "s2": "88531924",
-    "tests": "bus-15-vehicle-greensboro"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -112.09896,
      33.62542
     ]
@@ -12006,21 +11751,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.9989,
-     47.57524
-    ]
-   },
-   "properties": {
-    "name": "Grosne",
-    "s2": "479221bc",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -4.49684,
      48.40933
     ]
@@ -12089,21 +11819,6 @@
     "name": "Gutenberg",
     "s2": "47e786ac",
     "tests": "bus-23-driver-amiens"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.85272,
-     47.55593
-    ]
-   },
-   "properties": {
-    "name": "Géhant",
-    "s2": "479217fc",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -12591,21 +12306,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.88604,
-     47.64349
-    ]
-   },
-   "properties": {
-    "name": "Hauts de Belfort",
-    "s2": "479224ac",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      5.95172,
      47.22203
     ]
@@ -12854,21 +12554,6 @@
     "name": "Heweliusza",
     "s2": "4703347c",
     "tests": "tram-23-driver-torun"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.00704,
-     35.95743
-    ]
-   },
-   "properties": {
-    "name": "High Point Terminal (Outer Slip)",
-    "s2": "88530ecc",
-    "tests": "bus-15-vehicle-greensboro"
    }
   },
   {
@@ -13251,21 +12936,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.83996,
-     47.64621
-    ]
-   },
-   "properties": {
-    "name": "IUT",
-    "s2": "47923b7c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      2.26606,
      49.86999
     ]
@@ -13439,6 +13109,21 @@
     "name": "Indian School Rd & Hayden Rd",
     "s2": "872b0bcc",
     "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.31266,
+     48.86271
+    ]
+   },
+   "properties": {
+    "name": "Invalides",
+    "s2": "47e66fd4",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -13626,6 +13311,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.27804,
+     48.84716
+    ]
+   },
+   "properties": {
+    "name": "Javel",
+    "s2": "47e6700c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.53296,
      47.45915
     ]
@@ -13769,6 +13469,21 @@
     "name": "Josée / Sylvain",
     "s2": "4cb8f494",
     "tests": "bus-15-vehicle-levis, bus-23-driver-levis"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.38333,
+     48.68971
+    ]
+   },
+   "properties": {
+    "name": "Juvisy",
+    "s2": "47e5df64",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -14129,21 +13844,6 @@
     "name": "Kermengleuz",
     "s2": "4816bdac",
     "tests": "bus-15-vehicle-brest"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.07218,
-     36.11843
-    ]
-   },
-   "properties": {
-    "name": "Kernersville Town Hall Park & Ride",
-    "s2": "885300cc",
-    "tests": "bus-15-vehicle-greensboro"
    }
   },
   {
@@ -14976,21 +14676,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.92032,
-     47.5318
-    ]
-   },
-   "properties": {
-    "name": "L'Allan",
-    "s2": "479218ec",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.63184,
      47.48363
     ]
@@ -15501,14 +15186,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.82862,
-     47.62394
+     2.23842,
+     48.89223
     ]
    },
    "properties": {
-    "name": "La Dame",
-    "s2": "47923c64",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "La Défense",
+    "s2": "47e66504",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -15516,14 +15201,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.83587,
-     47.62759
+     2.2396,
+     48.89161
     ]
    },
    "properties": {
-    "name": "La Douce",
-    "s2": "47923c8c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "La Défense",
+    "s2": "47e66504",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -15531,29 +15216,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.91464,
-     47.51972
+     3.12068,
+     49.17963
     ]
    },
    "properties": {
-    "name": "La Feschotte",
-    "s2": "479218e4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.78879,
-     47.65112
-    ]
-   },
-   "properties": {
-    "name": "La Forêt",
-    "s2": "47923954",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "La Ferté-Milon",
+    "s2": "47e88e0c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -15621,14 +15291,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.90903,
-     47.59343
+     2.36246,
+     48.91808
     ]
    },
    "properties": {
-    "name": "La Praie",
-    "s2": "479222fc",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "La Plaine Stade de France",
+    "s2": "47e66ea4",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -15644,6 +15314,21 @@
     "name": "La Roquette Hameau Saint Jean",
     "s2": "12cc2824",
     "tests": "bus-15-vehicle-cannes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.94306,
+     48.75517
+    ]
+   },
+   "properties": {
+    "name": "La Verrière",
+    "s2": "47e68314",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -15734,21 +15419,6 @@
     "name": "Laforgue",
     "s2": "4816ba24",
     "tests": "bus-15-vehicle-brest"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.97783,
-     47.68097
-    ]
-   },
-   "properties": {
-    "name": "Lagrange",
-    "s2": "479225dc",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -15921,6 +15591,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.33434,
+     48.80836
+    ]
+   },
+   "properties": {
+    "name": "Laplace",
+    "s2": "47e6710c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.96841,
      47.18792
     ]
@@ -15989,21 +15674,6 @@
     "name": "Laënnec quai C",
     "s2": "47e7837c",
     "tests": "bus-23-driver-amiens"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.92065,
-     47.47021
-    ]
-   },
-   "properties": {
-    "name": "Le Bannet",
-    "s2": "47921be4",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -16191,6 +15861,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.12213,
+     48.89795
+    ]
+   },
+   "properties": {
+    "name": "Le Vésinet - Le Pecq",
+    "s2": "47e6628c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.5996,
      53.02844
     ]
@@ -16229,36 +15914,6 @@
     "name": "Lehtoniemi th E",
     "s2": "4685754c",
     "tests": "bus-15-vehicle-jyvaskyla"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.81937,
-     47.7582
-    ]
-   },
-   "properties": {
-    "name": "Lepuix",
-    "s2": "479230d4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.10097,
-     47.53823
-    ]
-   },
-   "properties": {
-    "name": "Lepuix-Neuf",
-    "s2": "4791f4d4",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -16371,21 +16026,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.95249,
-     47.68667
-    ]
-   },
-   "properties": {
-    "name": "Les Errues",
-    "s2": "479225a4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.7368,
      47.46919
     ]
@@ -16409,6 +16049,36 @@
     "name": "Les Mirandoles II",
     "s2": "12ce826c",
     "tests": "bus-15-vehicle-cannes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.91347,
+     48.99259
+    ]
+   },
+   "properties": {
+    "name": "Les Mureaux",
+    "s2": "47e6928c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.91323,
+     48.99193
+    ]
+   },
+   "properties": {
+    "name": "Les Mureaux",
+    "s2": "47e6928c",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -16499,21 +16169,6 @@
     "name": "Lewis & Coury Av",
     "s2": "872ba844",
     "tests": "bus-15-vehicle-phoenix"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.84487,
-     47.63684
-    ]
-   },
-   "properties": {
-    "name": "Liberté Follereau",
-    "s2": "47923c84",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -16746,36 +16401,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.98102,
-     47.61354
-    ]
-   },
-   "properties": {
-    "name": "Lotissement Pegoud",
-    "s2": "4792215c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.00172,
-     47.66419
-    ]
-   },
-   "properties": {
-    "name": "Lotissement Viot",
-    "s2": "4792268c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      18.60816,
      53.02869
     ]
@@ -16926,6 +16551,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.42004,
+     49.1171
+    ]
+   },
+   "properties": {
+    "name": "Luzarches",
+    "s2": "47e646ec",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      7.01659,
      43.56409
     ]
@@ -17009,21 +16649,6 @@
     "name": "Lycée Ledoux",
     "s2": "478d6254",
     "tests": "bus-15-vehicle-besancon"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.8407,
-     47.67788
-    ]
-   },
-   "properties": {
-    "name": "Lycée Quelet",
-    "s2": "47923bac",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -17466,14 +17091,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.96303,
-     47.67912
+     2.3587,
+     48.88081
     ]
    },
    "properties": {
-    "name": "Madeleine",
-    "s2": "479225b4",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Magenta",
+    "s2": "47e66e74",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -17556,21 +17181,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84675,
-     47.6456
-    ]
-   },
-   "properties": {
-    "name": "Maison de Santé",
-    "s2": "47923b7c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      6.97171,
      43.57594
     ]
@@ -17579,6 +17189,36 @@
     "name": "Maison de retraite",
     "s2": "12ce827c",
     "tests": "bus-15-vehicle-cannes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.14467,
+     48.94574
+    ]
+   },
+   "properties": {
+    "name": "Maisons-Laffitte",
+    "s2": "47e66184",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.14432,
+     48.94574
+    ]
+   },
+   "properties": {
+    "name": "Maisons-Laffitte",
+    "s2": "47e66184",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -17609,6 +17249,21 @@
     "name": "Malden",
     "s2": "887881a4",
     "tests": "freight-03-blocks-ras2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.40104,
+     48.29363
+    ]
+   },
+   "properties": {
+    "name": "Malesherbes",
+    "s2": "47e5bdfc",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -17706,6 +17361,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     1.70384,
+     48.9893
+    ]
+   },
+   "properties": {
+    "name": "Mantes-la-Jolie",
+    "s2": "47e6bf04",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.70342,
+     48.98905
+    ]
+   },
+   "properties": {
+    "name": "Mantes-la-Jolie",
+    "s2": "47e6bf04",
+    "tests": "rail-23-crew-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.15977,
      47.33915
     ]
@@ -17781,6 +17466,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.78248,
+     48.8698
+    ]
+   },
+   "properties": {
+    "name": "Marne-la-Vallée - Chessy",
+    "s2": "47e61d1c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -111.97073,
      33.68307
     ]
@@ -17849,6 +17549,21 @@
     "name": "Masham Market Place",
     "s2": "487ea83c",
     "tests": "bus-15-vehicle-east-yorkshire"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.25877,
+     48.72552
+    ]
+   },
+   "properties": {
+    "name": "Massy - Palaiseau",
+    "s2": "47e67824",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -18201,14 +17916,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -79.26991,
-     36.07461
+     2.87331,
+     48.95662
     ]
    },
    "properties": {
-    "name": "Mebane Cone Health Park & Ride",
-    "s2": "89acd68c",
-    "tests": "bus-15-vehicle-greensboro"
+    "name": "Meaux",
+    "s2": "47e8a0fc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.6547,
+     48.52749
+    ]
+   },
+   "properties": {
+    "name": "Melun",
+    "s2": "47e5f084",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -18239,21 +17969,6 @@
     "name": "Menton",
     "s2": "12cdebdc",
     "tests": "rail-15-vehicle-provence, rail-23-crew-provence"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.84205,
-     47.74862
-    ]
-   },
-   "properties": {
-    "name": "Menuiserie",
-    "s2": "479230e4",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -18591,6 +18306,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.64223,
+     48.97575
+    ]
+   },
+   "properties": {
+    "name": "Mitry - Claye",
+    "s2": "47e61784",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -0.55553,
      47.47408
     ]
@@ -18696,6 +18426,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.7432,
+     48.0067
+    ]
+   },
+   "properties": {
+    "name": "Montargis",
+    "s2": "47ef8084",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.03038,
      47.27267
     ]
@@ -18711,21 +18456,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.91774,
-     47.47336
-    ]
-   },
-   "properties": {
-    "name": "Montbouton",
-    "s2": "47921be4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -112.09863,
      33.51948
     ]
@@ -18734,6 +18464,21 @@
     "name": "Montebello/19th Av TC",
     "s2": "872b132c",
     "tests": "bus-15-vehicle-phoenix"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.94254,
+     48.3796
+    ]
+   },
+   "properties": {
+    "name": "Montereau",
+    "s2": "47ef5d4c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -18831,6 +18576,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.19652,
+     49.00774
+    ]
+   },
+   "properties": {
+    "name": "Montigny - Beauchamp",
+    "s2": "47e660b4",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      6.01518,
      47.24927
     ]
@@ -18861,14 +18621,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     7.00427,
-     47.60648
+     2.32282,
+     49.06616
     ]
    },
    "properties": {
-    "name": "Montreux-Château",
-    "s2": "47922114",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Montsoult - Maffliers",
+    "s2": "47e6431c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -18974,21 +18734,6 @@
     "name": "Morrisons",
     "s2": "4878b2ac",
     "tests": "bus-15-vehicle-east-yorkshire"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.93568,
-     47.54925
-    ]
-   },
-   "properties": {
-    "name": "Morvillars Gare",
-    "s2": "479218a4",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -19281,36 +19026,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.91716,
-     47.49221
-    ]
-   },
-   "properties": {
-    "name": "Mésange",
-    "s2": "4792196c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -79.76545,
-     35.63112
-    ]
-   },
-   "properties": {
-    "name": "NC Zoo",
-    "s2": "885367bc",
-    "tests": "bus-15-vehicle-greensboro"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      4.02694,
      49.28457
     ]
@@ -19469,6 +19184,66 @@
     "name": "Nancray - Maisons Comtoises",
     "s2": "478d7f04",
     "tests": "bus-15-vehicle-besancon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.22299,
+     48.89589
+    ]
+   },
+   "properties": {
+    "name": "Nanterre - Préfecture",
+    "s2": "47e664f4",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.21354,
+     48.90113
+    ]
+   },
+   "properties": {
+    "name": "Nanterre Université",
+    "s2": "47e6645c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.21371,
+     48.90078
+    ]
+   },
+   "properties": {
+    "name": "Nanterre Université",
+    "s2": "47e6645c",
+    "tests": "rail-23-crew-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.22657,
+     48.89758
+    ]
+   },
+   "properties": {
+    "name": "Nanterre-La-Folie",
+    "s2": "47e664fc",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -19679,21 +19454,6 @@
     "name": "Nokkatie L",
     "s2": "46857a2c",
     "tests": "bus-15-vehicle-jyvaskyla"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.00523,
-     47.51193
-    ]
-   },
-   "properties": {
-    "name": "Normandie",
-    "s2": "47921fac",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -20264,6 +20024,36 @@
     "name": "Orinda",
     "s2": "80857d2c",
     "tests": "metro-01-riders-station, metro-06-time-line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.48986,
+     49.13841
+    ]
+   },
+   "properties": {
+    "name": "Orry-la-Ville - Coye",
+    "s2": "47e6387c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.18081,
+     48.69751
+    ]
+   },
+   "properties": {
+    "name": "Orsay - Ville",
+    "s2": "47e5d604",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -21336,6 +21126,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.2778,
+     49.14758
+    ]
+   },
+   "properties": {
+    "name": "Persan - Beaumont",
+    "s2": "47e65ae4",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.50372,
      43.68458
     ]
@@ -21561,21 +21366,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84056,
-     47.6165
-    ]
-   },
-   "properties": {
-    "name": "Pierre Engel",
-    "s2": "47923cf4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -3.01402,
      53.83548
     ]
@@ -21674,21 +21464,6 @@
     "name": "Pirey - Cartannaz",
     "s2": "478d617c",
     "tests": "bus-15-vehicle-besancon"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.92555,
-     47.70948
-    ]
-   },
-   "properties": {
-    "name": "Pistolet",
-    "s2": "47922564",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -21831,6 +21606,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     1.94354,
+     48.83193
+    ]
+   },
+   "properties": {
+    "name": "Plaisir - Grignon",
+    "s2": "47e6851c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.96646,
      47.21755
     ]
@@ -21936,6 +21726,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.0408,
+     48.93325
+    ]
+   },
+   "properties": {
+    "name": "Poissy",
+    "s2": "47e68964",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      25.71737,
      62.61362
     ]
@@ -21996,29 +21801,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.97861,
-     47.72948
+     2.37321,
+     48.74835
     ]
    },
    "properties": {
-    "name": "Pont",
-    "s2": "47922f44",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.08232,
-     47.56314
-    ]
-   },
-   "properties": {
-    "name": "Pont Suarcine",
-    "s2": "47918ac4",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Pont de Rungis Aéroport d'Orly",
+    "s2": "47e6743c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -22034,6 +21824,21 @@
     "name": "Pont des Gabres",
     "s2": "12ce81bc",
     "tests": "bus-15-vehicle-cannes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.09579,
+     49.04673
+    ]
+   },
+   "properties": {
+    "name": "Pontoise",
+    "s2": "47e6f56c",
+    "tests": "rail-15-vehicle-paris, rail-23-crew-paris"
    }
   },
   {
@@ -22094,6 +21899,21 @@
     "name": "Port de Commerce",
     "s2": "4816b964",
     "tests": "bus-15-vehicle-brest"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.31594,
+     48.89426
+    ]
+   },
+   "properties": {
+    "name": "Porte de Clichy",
+    "s2": "47e66fac",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -22199,21 +22019,6 @@
     "name": "Portsmouth",
     "s2": "88466014",
     "tests": "freight-06-time-bluefield"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.83153,
-     47.68797
-    ]
-   },
-   "properties": {
-    "name": "Pouchotte",
-    "s2": "47923a4c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -22446,6 +22251,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     3.30233,
+     48.55553
+    ]
+   },
+   "properties": {
+    "name": "Provins",
+    "s2": "47ef31b4",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      18.58347,
      53.03499
     ]
@@ -22469,21 +22289,6 @@
     "name": "Przychodnia",
     "s2": "470334b4",
     "tests": "bus-15-vehicle-torun"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.84946,
-     47.67838
-    ]
-   },
-   "properties": {
-    "name": "Prés d'Aumont",
-    "s2": "47923afc",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -22956,6 +22761,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     1.83221,
+     48.64385
+    ]
+   },
+   "properties": {
+    "name": "Rambouillet",
+    "s2": "47e426bc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.94945,
      47.18744
     ]
@@ -23256,6 +23076,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.28136,
+     48.78024
+    ]
+   },
+   "properties": {
+    "name": "Robinson",
+    "s2": "47e670ac",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -4.49798,
      48.43098
     ]
@@ -23466,21 +23301,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.83682,
-     47.74267
-    ]
-   },
-   "properties": {
-    "name": "Rosemont",
-    "s2": "479230c4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.55403,
      47.44387
     ]
@@ -23489,81 +23309,6 @@
     "name": "Roseraie",
     "s2": "4807d61c",
     "tests": "tram-23-driver-angers"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.96328,
-     47.73527
-    ]
-   },
-   "properties": {
-    "name": "Route d'Etueffont",
-    "s2": "47922f0c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.92627,
-     47.49067
-    ]
-   },
-   "properties": {
-    "name": "Route de Badevel",
-    "s2": "47921944",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.85167,
-     47.55172
-    ]
-   },
-   "properties": {
-    "name": "Route de Montbéliard",
-    "s2": "479217fc",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.11717,
-     47.5087
-    ]
-   },
-   "properties": {
-    "name": "Route de Pfetterhouse",
-    "s2": "4791f48c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.91319,
-     47.66708
-    ]
-   },
-   "properties": {
-    "name": "Route de Vétrigne",
-    "s2": "479224dc",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -23646,59 +23391,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.92885,
-     47.6031
+     2.17237,
+     48.88767
     ]
    },
    "properties": {
-    "name": "Rue de Brebotte",
-    "s2": "479223ac",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.82558,
-     47.70086
-    ]
-   },
-   "properties": {
-    "name": "Rue de Sermamagny",
-    "s2": "47923a14",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.96737,
-     47.54269
-    ]
-   },
-   "properties": {
-    "name": "Rue de la Combatte",
-    "s2": "47921f5c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.04617,
-     47.59234
-    ]
-   },
-   "properties": {
-    "name": "Ruisseau",
-    "s2": "4792208c",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Rueil-Malmaison",
+    "s2": "47e6636c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -23819,36 +23519,6 @@
     "name": "Rydygiera",
     "s2": "471ccb34",
     "tests": "bus-15-vehicle-torun"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.11068,
-     47.50827
-    ]
-   },
-   "properties": {
-    "name": "Réchésy",
-    "s2": "4791f4f4",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.86125,
-     47.63975
-    ]
-   },
-   "properties": {
-    "name": "République",
-    "s2": "47923b5c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -24501,6 +24171,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.09504,
+     48.89875
+    ]
+   },
+   "properties": {
+    "name": "Saint-Germain-en-Laye",
+    "s2": "47e6882c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      1.05948,
      49.42025
     ]
@@ -24509,6 +24194,96 @@
     "name": "Saint-Julien",
     "s2": "47e0de24",
     "tests": "metro-23-driver-rouen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.24289,
+     49.01524
+    ]
+   },
+   "properties": {
+    "name": "Saint-Leu-la-Forêt",
+    "s2": "47e6677c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.14526,
+     48.42749
+    ]
+   },
+   "properties": {
+    "name": "Saint-Martin d'Étampes",
+    "s2": "47e5cbd4",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.0513,
+     48.8671
+    ]
+   },
+   "properties": {
+    "name": "Saint-Nom-la-Bretèche - Forêt de Marly",
+    "s2": "47e68884",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.05091,
+     48.8673
+    ]
+   },
+   "properties": {
+    "name": "Saint-Nom-la-Bretèche - Forêt de Marly",
+    "s2": "47e68884",
+    "tests": "rail-23-crew-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.04462,
+     48.78748
+    ]
+   },
+   "properties": {
+    "name": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux",
+    "s2": "47e686d4",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.07139,
+     48.70273
+    ]
+   },
+   "properties": {
+    "name": "Saint-Rémy-lès-Chevreuse",
+    "s2": "47e6801c",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -24771,6 +24546,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.36869,
+     48.9962
+    ]
+   },
+   "properties": {
+    "name": "Sarcelles - Saint-Brice",
+    "s2": "47e6698c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      29.64604,
      62.63299
     ]
@@ -24914,21 +24704,6 @@
     "name": "Scarborough Hospital Grounds",
     "s2": "487f386c",
     "tests": "bus-15-vehicle-east-yorkshire"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.78142,
-     47.6149
-    ]
-   },
-   "properties": {
-    "name": "Scierie",
-    "s2": "47923e9c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -25161,21 +24936,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84049,
-     47.62958
-    ]
-   },
-   "properties": {
-    "name": "Signoret",
-    "s2": "47923c84",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.38336,
      53.74374
     ]
@@ -25289,21 +25049,6 @@
     "name": "Soucelles Centre",
     "s2": "4808719c",
     "tests": "bus-15-vehicle-angers"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -79.83069,
-     35.67061
-    ]
-   },
-   "properties": {
-    "name": "South Asheboro Park & Ride",
-    "s2": "88536f4c",
-    "tests": "bus-15-vehicle-greensboro"
    }
   },
   {
@@ -25851,6 +25596,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.35044,
+     48.9177
+    ]
+   },
+   "properties": {
+    "name": "Stade de France Saint-Denis",
+    "s2": "47e66ebc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      -2.98587,
      53.81629
     ]
@@ -26151,21 +25911,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.83827,
-     47.64093
-    ]
-   },
-   "properties": {
-    "name": "Ste Thérèse",
-    "s2": "47923b7c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      18.57141,
      52.97888
     ]
@@ -26219,21 +25964,6 @@
     "name": "Streator",
     "s2": "880bf834",
     "tests": "freight-03-blocks-ras2026-large"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.07828,
-     47.56541
-    ]
-   },
-   "properties": {
-    "name": "Suarce",
-    "s2": "47918a94",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -26661,21 +26391,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.83241,
-     47.65292
-    ]
-   },
-   "properties": {
-    "name": "Techn'Hom Cravanche",
-    "s2": "47923b9c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -4.56968,
      48.3603
     ]
@@ -27051,21 +26766,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -80.09165,
-     35.89853
-    ]
-   },
-   "properties": {
-    "name": "Thomasville Park & Ride",
-    "s2": "88530a7c",
-    "tests": "bus-15-vehicle-greensboro"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      5.90222,
      47.17437
     ]
@@ -27216,6 +26916,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.65517,
+     48.83971
+    ]
+   },
+   "properties": {
+    "name": "Torcy",
+    "s2": "47e6054c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      5.8913,
      47.16608
     ]
@@ -27276,6 +26991,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     2.7589,
+     48.73945
+    ]
+   },
+   "properties": {
+    "name": "Tournan",
+    "s2": "47e6010c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.00659,
+     48.77479
+    ]
+   },
+   "properties": {
+    "name": "Trappes",
+    "s2": "47e68154",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      168.62574,
      -45.04531
     ]
@@ -27314,21 +27059,6 @@
     "name": "Trélazé Gare",
     "s2": "480877dc",
     "tests": "bus-15-vehicle-angers"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.94061,
-     47.55799
-    ]
-   },
-   "properties": {
-    "name": "Tuilerie",
-    "s2": "4792220c",
-    "tests": "bus-15-vehicle-belfort"
    }
   },
   {
@@ -27741,14 +27471,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.84169,
-     47.66518
+     2.63771,
+     48.87517
     ]
    },
    "properties": {
-    "name": "Valdoie Mairie",
-    "s2": "47923ba4",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Vaires - Torcy",
+    "s2": "47e61074",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -27809,6 +27539,21 @@
     "name": "Vallejo Ferry Terminal",
     "s2": "80857364",
     "tests": "ferry-15-vehicle-san-francisco"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.20192,
+     49.09094
+    ]
+   },
+   "properties": {
+    "name": "Valmondois",
+    "s2": "47e65ea4",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -27936,21 +27681,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     7.03204,
-     47.68473
-    ]
-   },
-   "properties": {
-    "name": "Vauthiermont",
-    "s2": "4792264c",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.50526,
      47.52656
     ]
@@ -28056,21 +27786,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.82386,
-     47.66915
-    ]
-   },
-   "properties": {
-    "name": "Verboté",
-    "s2": "47923bbc",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      -0.56717,
      47.49246
     ]
@@ -28086,14 +27801,29 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     7.00883,
-     47.6329
+     1.47778,
+     49.09163
     ]
    },
    "properties": {
-    "name": "Vernois",
-    "s2": "479226cc",
-    "tests": "bus-15-vehicle-belfort"
+    "name": "Vernon - Giverny",
+    "s2": "47e6cbdc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.47847,
+     49.09109
+    ]
+   },
+   "properties": {
+    "name": "Vernon - Giverny",
+    "s2": "47e6cbdc",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -28109,6 +27839,66 @@
     "name": "Vers sur Selle",
     "s2": "47e78334",
     "tests": "bus-23-driver-amiens"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.13491,
+     48.79526
+    ]
+   },
+   "properties": {
+    "name": "Versailles Chantiers",
+    "s2": "47e67dcc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.13015,
+     48.79991
+    ]
+   },
+   "properties": {
+    "name": "Versailles Château Rive Gauche",
+    "s2": "47e67dcc",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.13689,
+     48.80949
+    ]
+   },
+   "properties": {
+    "name": "Versailles Rive Droite",
+    "s2": "47e67db4",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.13538,
+     48.81015
+    ]
+   },
+   "properties": {
+    "name": "Versailles Rive Droite",
+    "s2": "47e67dac",
+    "tests": "rail-23-crew-paris"
    }
   },
   {
@@ -28296,21 +28086,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.99086,
-     47.45634
-    ]
-   },
-   "properties": {
-    "name": "Villars le Sec",
-    "s2": "47921dcc",
-    "tests": "bus-15-vehicle-belfort"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      5.82816,
      47.12561
     ]
@@ -28319,6 +28094,36 @@
     "name": "Villars-Saint-Georges - Ecole",
     "s2": "478d42a4",
     "tests": "bus-15-vehicle-besancon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.41625,
+     48.99377
+    ]
+   },
+   "properties": {
+    "name": "Villiers-le-Bel - Gonesse - Arnouville",
+    "s2": "47e66a5c",
+    "tests": "rail-15-vehicle-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.54264,
+     48.82325
+    ]
+   },
+   "properties": {
+    "name": "Villiers-sur-Marne - Le Plessis-Trévise",
+    "s2": "47e60ddc",
+    "tests": "rail-15-vehicle-paris"
    }
   },
   {
@@ -28814,21 +28619,6 @@
     "name": "Willerby Kingston Road",
     "s2": "4878c03c",
     "tests": "bus-15-vehicle-east-yorkshire"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -80.24513,
-     36.09929
-    ]
-   },
-   "properties": {
-    "name": "Winston-Salem Transportation Center (L1)",
-    "s2": "8853ae44",
-    "tests": "bus-15-vehicle-greensboro"
    }
   },
   {
@@ -30111,6 +29901,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.80838,
+     35.71027
+    ]
+   },
+   "properties": {
+    "name": "とうきょうスカイツリー駅前",
+    "s2": "60188ed4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.87941,
+     35.647
+    ]
+   },
+   "properties": {
+    "name": "なぎさニュータウン",
+    "s2": "60187d6c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      136.98706,
      36.86406
     ]
@@ -30134,6 +29954,21 @@
     "name": "みさかえの園",
     "s2": "35403d64",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75096,
+     35.62015
+    ]
+   },
+   "properties": {
+    "name": "りんかい線天王洲アイル駅前",
+    "s2": "60188a6c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30171,6 +30006,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.80296,
+     35.64671
+    ]
+   },
+   "properties": {
+    "name": "キャナルコート３街区前",
+    "s2": "601889bc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.07942,
      36.78229
     ]
@@ -30194,6 +30044,21 @@
     "name": "ココウォーク茂里町",
     "s2": "3515532c",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.87209,
+     35.64337
+    ]
+   },
+   "properties": {
+    "name": "コーシャハイム南葛西",
+    "s2": "60187d44",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30231,6 +30096,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.74765,
+     35.76921
+    ]
+   },
+   "properties": {
+    "name": "ハートアイランド西",
+    "s2": "6018926c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.87381,
      32.78395
     ]
@@ -30246,6 +30126,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.72602,
+     35.71326
+    ]
+   },
+   "properties": {
+    "name": "ホテル椿山荘東京前",
+    "s2": "60188d04",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.87195,
      32.73941
     ]
@@ -30254,6 +30149,51 @@
     "name": "メディカルセンター",
     "s2": "35155314",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75897,
+     35.69243
+    ]
+   },
+   "properties": {
+    "name": "一ツ橋",
+    "s2": "60188c14",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.88188,
+     35.70062
+    ]
+   },
+   "properties": {
+    "name": "一之江橋西詰",
+    "s2": "6018864c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.88352,
+     35.68613
+    ]
+   },
+   "properties": {
+    "name": "一之江駅前",
+    "s2": "601887bc",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30291,6 +30231,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79128,
+     35.7293
+    ]
+   },
+   "properties": {
+    "name": "三ノ輪駅前",
+    "s2": "60188e8c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.87828,
      32.78157
     ]
@@ -30314,6 +30269,21 @@
     "name": "三原団地",
     "s2": "356aac94",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74415,
+     35.68219
+    ]
+   },
+   "properties": {
+    "name": "三宅坂",
+    "s2": "60188c74",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30374,6 +30344,21 @@
     "name": "上後古場",
     "s2": "3540024c",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.20283,
+     35.83698
+    ]
+   },
+   "properties": {
+    "name": "上成木",
+    "s2": "6019301c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30456,14 +30441,59 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.47268,
-     40.59962
+     139.77191,
+     35.70978
     ]
    },
    "properties": {
-    "name": "中央弘前",
-    "s2": "5f9b01ec",
-    "tests": "rail-23-crew-hirosaki"
+    "name": "上野公園",
+    "s2": "60188c24",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77408,
+     35.71124
+    ]
+   },
+   "properties": {
+    "name": "上野公園山下",
+    "s2": "60188e9c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.78809,
+     35.72464
+    ]
+   },
+   "properties": {
+    "name": "下谷警察署前",
+    "s2": "60188e8c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79199,
+     35.69526
+    ]
+   },
+   "properties": {
+    "name": "両国駅前",
+    "s2": "6018894c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30516,6 +30546,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79743,
+     35.60086
+    ]
+   },
+   "properties": {
+    "name": "中央防波堤",
+    "s2": "60186244",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.93068,
      32.85616
     ]
@@ -30561,6 +30606,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.86325,
+     35.65199
+    ]
+   },
+   "properties": {
+    "name": "中左近橋",
+    "s2": "601887fc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.00978,
      32.82356
     ]
@@ -30584,6 +30644,66 @@
     "name": "久山台ニュータウン",
     "s2": "35400264",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75235,
+     35.69544
+    ]
+   },
+   "properties": {
+    "name": "九段下",
+    "s2": "60188c6c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82599,
+     35.69791
+    ]
+   },
+   "properties": {
+    "name": "亀戸駅前",
+    "s2": "601888c4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82594,
+     35.69569
+    ]
+   },
+   "properties": {
+    "name": "亀戸駅通り",
+    "s2": "601888c4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72447,
+     35.62633
+    ]
+   },
+   "properties": {
+    "name": "五反田駅",
+    "s2": "60188afc",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30621,6 +30741,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.86803,
+     35.70232
+    ]
+   },
+   "properties": {
+    "name": "京葉交差点",
+    "s2": "6018863c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.88755,
+     35.68346
+    ]
+   },
+   "properties": {
+    "name": "今井",
+    "s2": "601887a4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.00715,
      32.86198
     ]
@@ -30629,6 +30779,21 @@
     "name": "今村",
     "s2": "354002cc",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.78369,
+     35.67438
+    ]
+   },
+   "properties": {
+    "name": "住友ツインビル前",
+    "s2": "6018896c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30786,6 +30951,111 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.8283,
+     35.71555
+    ]
+   },
+   "properties": {
+    "name": "八広二丁目",
+    "s2": "60188f34",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75432,
+     35.60159
+    ]
+   },
+   "properties": {
+    "name": "八潮公園前",
+    "s2": "601861e4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72963,
+     35.66054
+    ]
+   },
+   "properties": {
+    "name": "六本木ヒルズ",
+    "s2": "60188b74",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.73123,
+     35.66293
+    ]
+   },
+   "properties": {
+    "name": "六本木駅前",
+    "s2": "60188b7c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76173,
+     35.79423
+    ]
+   },
+   "properties": {
+    "name": "加賀団地",
+    "s2": "60189234",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77803,
+     35.65971
+    ]
+   },
+   "properties": {
+    "name": "勝どき駅前",
+    "s2": "6018897c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80457,
+     35.74986
+    ]
+   },
+   "properties": {
+    "name": "北千住駅前",
+    "s2": "60188e4c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.72198,
      32.82749
     ]
@@ -30801,6 +31071,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.73302,
+     35.77384
+    ]
+   },
+   "properties": {
+    "name": "北車庫前",
+    "s2": "60189254",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.83122,
      32.80613
     ]
@@ -30809,6 +31094,66 @@
     "name": "北陽小学校前",
     "s2": "356aad6c",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80388,
+     35.76472
+    ]
+   },
+   "properties": {
+    "name": "千住車庫前",
+    "s2": "60188e34",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7122,
+     35.68049
+    ]
+   },
+   "properties": {
+    "name": "千駄ヶ谷駅前",
+    "s2": "60188c94",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76361,
+     35.72808
+    ]
+   },
+   "properties": {
+    "name": "千駄木三丁目",
+    "s2": "60188dd4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79989,
+     35.73349
+    ]
+   },
+   "properties": {
+    "name": "南千住駅東口",
+    "s2": "60188ef4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30839,6 +31184,36 @@
     "name": "南熊本駅前",
     "s2": "3540f47c",
     "tests": "bus-15-vehicle-kumamoto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.83212,
+     35.67349
+    ]
+   },
+   "properties": {
+    "name": "南砂四丁目住宅",
+    "s2": "6018885c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.83132,
+     35.66922
+    ]
+   },
+   "properties": {
+    "name": "南砂町駅前",
+    "s2": "6018885c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30891,6 +31266,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.77625,
+     35.62837
+    ]
+   },
+   "properties": {
+    "name": "台場二丁目",
+    "s2": "601889f4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.20918,
+     35.80261
+    ]
+   },
+   "properties": {
+    "name": "吉野",
+    "s2": "60192534",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75411,
+     35.72341
+    ]
+   },
+   "properties": {
+    "name": "向丘二丁目",
+    "s2": "60188dcc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.97896,
      32.90321
     ]
@@ -30914,6 +31334,96 @@
     "name": "和具",
     "s2": "6004f984",
     "tests": "ferry-15-vehicle-toba"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.65569,
+     35.68692
+    ]
+   },
+   "properties": {
+    "name": "和田堀橋",
+    "s2": "6018f2fc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74962,
+     35.60906
+    ]
+   },
+   "properties": {
+    "name": "品川シーサイド駅前",
+    "s2": "60188a74",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75308,
+     35.6055
+    ]
+   },
+   "properties": {
+    "name": "品川総合福祉センター前",
+    "s2": "601861e4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74071,
+     35.62254
+    ]
+   },
+   "properties": {
+    "name": "品川車庫前",
+    "s2": "60188a5c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74152,
+     35.62845
+    ]
+   },
+   "properties": {
+    "name": "品川駅港南口",
+    "s2": "60188a5c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.73773,
+     35.62782
+    ]
+   },
+   "properties": {
+    "name": "品川駅高輪口",
+    "s2": "60188a5c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -30996,6 +31506,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.71655,
+     35.6877
+    ]
+   },
+   "properties": {
+    "name": "四谷四丁目",
+    "s2": "60188cec",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.73007,
+     35.68643
+    ]
+   },
+   "properties": {
+    "name": "四谷駅",
+    "s2": "60188c8c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.93693,
      32.76348
     ]
@@ -31004,6 +31544,21 @@
     "name": "団地前",
     "s2": "356aab1c",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.71577,
+     35.70126
+    ]
+   },
+   "properties": {
+    "name": "国立国際医療センター前",
+    "s2": "60188ce4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31071,6 +31626,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79157,
+     35.63363
+    ]
+   },
+   "properties": {
+    "name": "国際展示場駅前",
+    "s2": "601889ec",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.9674,
      32.94038
     ]
@@ -31116,6 +31686,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.65436,
+     35.69236
+    ]
+   },
+   "properties": {
+    "name": "堀ノ内",
+    "s2": "6018f2f4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.72726,
      32.7975
     ]
@@ -31131,6 +31716,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.76751,
+     35.5856
+    ]
+   },
+   "properties": {
+    "name": "大井埠頭バンプール前",
+    "s2": "6018618c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.87201,
      32.79154
     ]
@@ -31139,6 +31739,96 @@
     "name": "大井手",
     "s2": "356aacec",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77321,
+     35.59104
+    ]
+   },
+   "properties": {
+    "name": "大井水産物埠頭前",
+    "s2": "60186224",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.73549,
+     35.60617
+    ]
+   },
+   "properties": {
+    "name": "大井町駅東口",
+    "s2": "60188a7c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74125,
+     35.59357
+    ]
+   },
+   "properties": {
+    "name": "大井競馬場前",
+    "s2": "601861d4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.42665,
+     35.74932
+    ]
+   },
+   "properties": {
+    "name": "大和操車所前",
+    "s2": "6018e0c4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70869,
+     35.76196
+    ]
+   },
+   "properties": {
+    "name": "大和町",
+    "s2": "601892c4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72915,
+     35.73095
+    ]
+   },
+   "properties": {
+    "name": "大塚駅前",
+    "s2": "60188d74",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31236,14 +31926,14 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     140.56723,
-     40.52196
+     139.72359,
+     35.64755
     ]
    },
    "properties": {
-    "name": "大鰐",
-    "s2": "5f9ae29c",
-    "tests": "rail-23-crew-hirosaki"
+    "name": "天現寺橋",
+    "s2": "60188b0c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31304,6 +31994,21 @@
     "name": "宝町",
     "s2": "35155334",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75513,
+     35.76237
+    ]
+   },
+   "properties": {
+    "name": "宮城二丁目",
+    "s2": "6018920c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31491,6 +32196,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.88197,
+     35.73251
+    ]
+   },
+   "properties": {
+    "name": "小岩駅前",
+    "s2": "601885dc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.77702,
      32.80596
     ]
@@ -31521,6 +32241,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.48816,
+     35.73698
+    ]
+   },
+   "properties": {
+    "name": "小平駅前",
+    "s2": "6018e664",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.09274,
      36.72133
     ]
@@ -31529,6 +32264,21 @@
     "name": "小杉駅前",
     "s2": "5ff79b54",
     "tests": "bus-23-driver-toyama"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.69325,
+     35.71026
+    ]
+   },
+   "properties": {
+    "name": "小滝橋車庫前",
+    "s2": "60188d34",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31574,6 +32324,36 @@
     "name": "山の神",
     "s2": "3540f224",
     "tests": "bus-15-vehicle-kumamoto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.73125,
+     35.70781
+    ]
+   },
+   "properties": {
+    "name": "山吹町",
+    "s2": "60188cfc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.29702,
+     35.83269
+    ]
+   },
+   "properties": {
+    "name": "岩井堂",
+    "s2": "60192664",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31641,6 +32421,66 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.73813,
+     35.73406
+    ]
+   },
+   "properties": {
+    "name": "巣鴨駅前",
+    "s2": "60188d9c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.78699,
+     35.6464
+    ]
+   },
+   "properties": {
+    "name": "市場前駅前",
+    "s2": "60188994",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.83984,
+     35.71132
+    ]
+   },
+   "properties": {
+    "name": "平井操車所",
+    "s2": "601888b4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.84179,
+     35.70679
+    ]
+   },
+   "properties": {
+    "name": "平井駅前",
+    "s2": "601888bc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.86433,
      32.77495
     ]
@@ -31649,21 +32489,6 @@
     "name": "平和町",
     "s2": "356aacd4",
     "tests": "bus-15-vehicle-nagasaki"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     140.48572,
-     40.59902
-    ]
-   },
-   "properties": {
-    "name": "弘前",
-    "s2": "5f9b01f4",
-    "tests": "rail-23-crew-hirosaki"
    }
   },
   {
@@ -31709,6 +32534,51 @@
     "name": "御手水(諫早)",
     "s2": "35401b8c",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7349,
+     35.62306
+    ]
+   },
+   "properties": {
+    "name": "御殿山",
+    "s2": "60188a5c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76426,
+     35.7004
+    ]
+   },
+   "properties": {
+    "name": "御茶ノ水駅前",
+    "s2": "60188c1c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70944,
+     35.64698
+    ]
+   },
+   "properties": {
+    "name": "恵比寿駅前",
+    "s2": "60188b44",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31776,6 +32646,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.66057,
+     35.66356
+    ]
+   },
+   "properties": {
+    "name": "新代田駅前",
+    "s2": "6018f314",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82673,
+     35.72823
+    ]
+   },
+   "properties": {
+    "name": "新四ツ木橋",
+    "s2": "60188f3c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.95736,
      32.93313
     ]
@@ -31806,6 +32706,81 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.70528,
+     35.69173
+    ]
+   },
+   "properties": {
+    "name": "新宿伊勢丹前",
+    "s2": "60188cdc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.698,
+     35.69257
+    ]
+   },
+   "properties": {
+    "name": "新宿駅西口",
+    "s2": "60188cd4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.85827,
+     35.71637
+    ]
+   },
+   "properties": {
+    "name": "新小岩駅前",
+    "s2": "60188604",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82651,
+     35.64533
+    ]
+   },
+   "properties": {
+    "name": "新木場駅前（構内）",
+    "s2": "60188824",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82372,
+     35.66019
+    ]
+   },
+   "properties": {
+    "name": "新東京郵便局前",
+    "s2": "6018884c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.19207,
      36.71092
     ]
@@ -31814,6 +32789,21 @@
     "name": "新桜谷町",
     "s2": "5ff79a6c",
     "tests": "bus-23-driver-toyama"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75846,
+     35.66693
+    ]
+   },
+   "properties": {
+    "name": "新橋",
+    "s2": "60188bec",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31851,6 +32841,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.7384,
+     35.77535
+    ]
+   },
+   "properties": {
+    "name": "新田一丁目",
+    "s2": "6018925c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.742,
+     35.77271
+    ]
+   },
+   "properties": {
+    "name": "新田二丁目",
+    "s2": "6018925c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.93254,
      32.81076
     ]
@@ -31881,6 +32901,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.7717,
+     35.7284
+    ]
+   },
+   "properties": {
+    "name": "日暮里駅前",
+    "s2": "60188dd4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.71912,
+     35.71631
+    ]
+   },
+   "properties": {
+    "name": "日本女子大前（豊明小学校前）",
+    "s2": "60188d14",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76051,
+     35.67446
+    ]
+   },
+   "properties": {
+    "name": "日比谷",
+    "s2": "60188bec",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.00323,
      32.88701
     ]
@@ -31889,6 +32954,66 @@
     "name": "日焼(大村)",
     "s2": "35401d14",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.71766,
+     35.65517
+    ]
+   },
+   "properties": {
+    "name": "日赤医療センター前",
+    "s2": "60188b6c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.83924,
+     35.67549
+    ]
+   },
+   "properties": {
+    "name": "旧葛西橋",
+    "s2": "60188864",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72168,
+     35.70863
+    ]
+   },
+   "properties": {
+    "name": "早大正門",
+    "s2": "60188d1c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72086,
+     35.71116
+    ]
+   },
+   "properties": {
+    "name": "早稲田",
+    "s2": "60188d1c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -31941,6 +33066,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.75248,
+     35.70858
+    ]
+   },
+   "properties": {
+    "name": "春日駅前",
+    "s2": "60188c34",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79655,
+     35.65164
+    ]
+   },
+   "properties": {
+    "name": "昭和大学江東豊洲病院前",
+    "s2": "601889bc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.8711,
      32.78932
     ]
@@ -31964,6 +33119,36 @@
     "name": "昭和町（市道）",
     "s2": "3540f23c",
     "tests": "bus-15-vehicle-kumamoto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77336,
+     35.6523
+    ]
+   },
+   "properties": {
+    "name": "晴海五丁目ターミナル",
+    "s2": "6018897c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77319,
+     35.64708
+    ]
+   },
+   "properties": {
+    "name": "晴海埠頭",
+    "s2": "60188984",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32016,6 +33201,66 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79331,
+     35.63864
+    ]
+   },
+   "properties": {
+    "name": "有明ガーデン",
+    "s2": "601889ec",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.78495,
+     35.63522
+    ]
+   },
+   "properties": {
+    "name": "有明一丁目",
+    "s2": "601889ec",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79554,
+     35.64104
+    ]
+   },
+   "properties": {
+    "name": "有明小中学校前",
+    "s2": "601889c4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80579,
+     35.66987
+    ]
+   },
+   "properties": {
+    "name": "木場駅前",
+    "s2": "60188904",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      139.92661,
      35.72282
     ]
@@ -32061,6 +33306,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79629,
+     35.70424
+    ]
+   },
+   "properties": {
+    "name": "本所一丁目",
+    "s2": "60188ecc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80522,
+     35.70876
+    ]
+   },
+   "properties": {
+    "name": "本所吾妻橋",
+    "s2": "60188ed4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.23443,
      36.66409
     ]
@@ -32084,6 +33359,156 @@
     "name": "本野",
     "s2": "35401d1c",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.65124,
+     35.69787
+    ]
+   },
+   "properties": {
+    "name": "杉並車庫前",
+    "s2": "6018f28c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74574,
+     35.65793
+    ]
+   },
+   "properties": {
+    "name": "東京タワー",
+    "s2": "60188bbc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77941,
+     35.62717
+    ]
+   },
+   "properties": {
+    "name": "東京テレポート駅前",
+    "s2": "601889f4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75408,
+     35.70623
+    ]
+   },
+   "properties": {
+    "name": "東京ドームシティ",
+    "s2": "60188c3c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79306,
+     35.63023
+    ]
+   },
+   "properties": {
+    "name": "東京ビッグサイト",
+    "s2": "601889e4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75609,
+     35.6281
+    ]
+   },
+   "properties": {
+    "name": "東京出入国在留管理局前",
+    "s2": "60188a3c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.71974,
+     35.69752
+    ]
+   },
+   "properties": {
+    "name": "東京女子医大前",
+    "s2": "60188ce4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76598,
+     35.77266
+    ]
+   },
+   "properties": {
+    "name": "東京女子医大足立医療センター",
+    "s2": "6018921c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76504,
+     35.68223
+    ]
+   },
+   "properties": {
+    "name": "東京駅丸の内北口",
+    "s2": "60188bfc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76833,
+     35.67984
+    ]
+   },
+   "properties": {
+    "name": "東京駅八重洲口",
+    "s2": "60188bfc",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32121,6 +33546,96 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.83083,
+     35.72189
+    ]
+   },
+   "properties": {
+    "name": "東墨田二丁目",
+    "s2": "60188f3c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.43495,
+     35.73473
+    ]
+   },
+   "properties": {
+    "name": "東大和市駅前",
+    "s2": "6018e124",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8459,
+     35.6901
+    ]
+   },
+   "properties": {
+    "name": "東大島駅前",
+    "s2": "60188884",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76413,
+     35.71325
+    ]
+   },
+   "properties": {
+    "name": "東大構内",
+    "s2": "60188c2c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86779,
+     35.69978
+    ]
+   },
+   "properties": {
+    "name": "東小松川一丁目",
+    "s2": "6018863c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86602,
+     35.72483
+    ]
+   },
+   "properties": {
+    "name": "東新小岩四丁目",
+    "s2": "6018860c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.94853,
      32.76732
     ]
@@ -32151,6 +33666,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.71574,
+     35.72816
+    ]
+   },
+   "properties": {
+    "name": "東池袋一丁目",
+    "s2": "60188d6c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.84299,
+     35.67568
+    ]
+   },
+   "properties": {
+    "name": "東砂五丁目",
+    "s2": "60188864",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.78008,
+     35.69485
+    ]
+   },
+   "properties": {
+    "name": "東神田",
+    "s2": "60188eac",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.94765,
      32.7817
     ]
@@ -32159,6 +33719,66 @@
     "name": "東長崎営業所",
     "s2": "356aaa54",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.81106,
+     35.66747
+    ]
+   },
+   "properties": {
+    "name": "東陽一丁目",
+    "s2": "60188904",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.81094,
+     35.67021
+    ]
+   },
+   "properties": {
+    "name": "東陽三丁目",
+    "s2": "60188904",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.81711,
+     35.66973
+    ]
+   },
+   "properties": {
+    "name": "東陽町駅前",
+    "s2": "601888fc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.27223,
+     35.78965
+    ]
+   },
+   "properties": {
+    "name": "東青梅駅前",
+    "s2": "60192414",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32181,6 +33801,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.87061,
+     35.69647
+    ]
+   },
+   "properties": {
+    "name": "松江",
+    "s2": "60188634",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86622,
+     35.68872
+    ]
+   },
+   "properties": {
+    "name": "松江第一中学校前",
+    "s2": "601887cc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.09383,
      32.81093
     ]
@@ -32189,6 +33839,21 @@
     "name": "柳原",
     "s2": "354004ec",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2594,
+     35.80986
+    ]
+   },
+   "properties": {
+    "name": "柳川",
+    "s2": "6019244c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32279,6 +33944,21 @@
     "name": "横山頭",
     "s2": "35401dd4",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80703,
+     35.72823
+    ]
+   },
+   "properties": {
+    "name": "橋場二丁目",
+    "s2": "60188ee4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32391,6 +34071,126 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.7699,
+     35.78235
+    ]
+   },
+   "properties": {
+    "name": "江北六丁目団地前",
+    "s2": "60189224",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76897,
+     35.77237
+    ]
+   },
+   "properties": {
+    "name": "江北四丁目",
+    "s2": "6018921c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77074,
+     35.77389
+    ]
+   },
+   "properties": {
+    "name": "江北駅前",
+    "s2": "6018921c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75413,
+     35.75748
+    ]
+   },
+   "properties": {
+    "name": "江南中学校前",
+    "s2": "6018920c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.66685,
+     35.72397
+    ]
+   },
+   "properties": {
+    "name": "江古田二丁目",
+    "s2": "6018ed64",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.73115,
+     35.71133
+    ]
+   },
+   "properties": {
+    "name": "江戸川橋",
+    "s2": "60188d04",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86994,
+     35.64599
+    ]
+   },
+   "properties": {
+    "name": "江戸川臨海郵便局前",
+    "s2": "60187d5c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86761,
+     35.66837
+    ]
+   },
+   "properties": {
+    "name": "江戸川車庫前",
+    "s2": "601887ec",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.50871,
      36.8196
     ]
@@ -32399,6 +34199,51 @@
     "name": "池尻",
     "s2": "5ff7b014",
     "tests": "bus-23-driver-toyama"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72111,
+     35.72878
+    ]
+   },
+   "properties": {
+    "name": "池袋サンシャインシティ",
+    "s2": "60188d6c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.71202,
+     35.72909
+    ]
+   },
+   "properties": {
+    "name": "池袋駅東口",
+    "s2": "60188d64",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.28506,
+     35.78459
+    ]
+   },
+   "properties": {
+    "name": "河辺駅北口",
+    "s2": "601926ac",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32451,6 +34296,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79146,
+     35.71031
+    ]
+   },
+   "properties": {
+    "name": "浅草寿町",
+    "s2": "60188ebc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79631,
+     35.71022
+    ]
+   },
+   "properties": {
+    "name": "浅草雷門",
+    "s2": "60188ec4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.87322,
      32.76101
     ]
@@ -32481,6 +34356,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.81648,
+     35.60806
+    ]
+   },
+   "properties": {
+    "name": "海の森水上競技場",
+    "s2": "601862f4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.93891,
      32.92393
     ]
@@ -32489,6 +34379,36 @@
     "name": "消防学校前",
     "s2": "356aa654",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80131,
+     35.64546
+    ]
+   },
+   "properties": {
+    "name": "深川車庫入口",
+    "s2": "601889bc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80253,
+     35.64312
+    ]
+   },
+   "properties": {
+    "name": "深川車庫前",
+    "s2": "601889c4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32541,6 +34461,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.70823,
+     35.65396
+    ]
+   },
+   "properties": {
+    "name": "渋谷車庫前",
+    "s2": "60188b5c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70205,
+     35.65872
+    ]
+   },
+   "properties": {
+    "name": "渋谷駅前",
+    "s2": "60188b5c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75109,
+     35.63151
+    ]
+   },
+   "properties": {
+    "name": "港南四丁目",
+    "s2": "60188a44",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.94303,
      32.74166
     ]
@@ -32549,6 +34514,21 @@
     "name": "潮見町",
     "s2": "356aaad4",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.81714,
+     35.65861
+    ]
+   },
+   "properties": {
+    "name": "潮見駅前",
+    "s2": "6018884c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32609,6 +34589,21 @@
     "name": "猿崎",
     "s2": "35401bb4",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.73723,
+     35.75387
+    ]
+   },
+   "properties": {
+    "name": "王子駅前",
+    "s2": "6018927c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32684,6 +34679,51 @@
     "name": "田崎橋",
     "s2": "3540f4f4",
     "tests": "tram-23-driver-kumamoto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74653,
+     35.64669
+    ]
+   },
+   "properties": {
+    "name": "田町駅前",
+    "s2": "60188bb4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7482,
+     35.64457
+    ]
+   },
+   "properties": {
+    "name": "田町駅東口",
+    "s2": "60188bb4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76021,
+     35.73822
+    ]
+   },
+   "properties": {
+    "name": "田端駅前",
+    "s2": "60188dc4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32781,6 +34821,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.70654,
+     35.72165
+    ]
+   },
+   "properties": {
+    "name": "目白駅前",
+    "s2": "60188d44",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      139.71544,
      35.63363
     ]
@@ -32789,6 +34844,21 @@
     "name": "目黒",
     "s2": "60188b1c",
     "tests": "metro-23-driver-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.71665,
+     35.634
+    ]
+   },
+   "properties": {
+    "name": "目黒駅前",
+    "s2": "60188b1c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32864,6 +34934,21 @@
     "name": "県立大学シーボルト校",
     "s2": "356aac5c",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7574,
+     35.70745
+    ]
+   },
+   "properties": {
+    "name": "真砂坂上",
+    "s2": "60188c3c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -32961,6 +35046,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.74551,
+     35.66364
+    ]
+   },
+   "properties": {
+    "name": "神谷町駅前",
+    "s2": "60188b94",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.51032,
      36.81367
     ]
@@ -32991,6 +35091,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.77369,
+     35.69908
+    ]
+   },
+   "properties": {
+    "name": "秋葉原駅前",
+    "s2": "60188ea4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7356,
+     35.71873
+    ]
+   },
+   "properties": {
+    "name": "窪町小学校",
+    "s2": "60188dac",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.8761,
      32.75509
     ]
@@ -33014,6 +35144,36 @@
     "name": "立神",
     "s2": "351552fc",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79123,
+     35.79442
+    ]
+   },
+   "properties": {
+    "name": "竹の塚駅前",
+    "s2": "60189194",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86558,
+     35.66715
+    ]
+   },
+   "properties": {
+    "name": "第六葛西小学校前",
+    "s2": "601887ec",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33081,6 +35241,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.77158,
+     35.66745
+    ]
+   },
+   "properties": {
+    "name": "築地駅前",
+    "s2": "60188bdc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.904,
+     35.70598
+    ]
+   },
+   "properties": {
+    "name": "篠崎駅前",
+    "s2": "601886fc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.24108,
      36.73363
     ]
@@ -33126,6 +35316,51 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.66487,
+     35.73848
+    ]
+   },
+   "properties": {
+    "name": "練馬車庫前",
+    "s2": "6018ed14",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.65409,
+     35.73858
+    ]
+   },
+   "properties": {
+    "name": "練馬駅",
+    "s2": "6018ed0c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.85901,
+     35.64739
+    ]
+   },
+   "properties": {
+    "name": "臨海車庫前",
+    "s2": "60187d54",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.97801,
      32.75357
     ]
@@ -33134,6 +35369,21 @@
     "name": "臼の浦",
     "s2": "356aaa84",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86428,
+     35.68341
+    ]
+   },
+   "properties": {
+    "name": "船堀駅前",
+    "s2": "601887d4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33156,6 +35406,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.51309,
+     35.72646
+    ]
+   },
+   "properties": {
+    "name": "花小金井駅北口",
+    "s2": "6018e5e4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.83456,
+     35.61953
+    ]
+   },
+   "properties": {
+    "name": "若洲キャンプ場前",
+    "s2": "601862c4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.76219,
      32.77363
     ]
@@ -33164,6 +35444,36 @@
     "name": "若葉小学校前",
     "s2": "3540f24c",
     "tests": "bus-15-vehicle-kumamoto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77578,
+     35.73704
+    ]
+   },
+   "properties": {
+    "name": "荒川四丁目",
+    "s2": "60188e74",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76321,
+     35.7688
+    ]
+   },
+   "properties": {
+    "name": "荒川土手操車所前",
+    "s2": "6018921c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33201,6 +35511,81 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.8062,
+     35.68765
+    ]
+   },
+   "properties": {
+    "name": "菊川駅前",
+    "s2": "60188924",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.84249,
+     35.67215
+    ]
+   },
+   "properties": {
+    "name": "葛西橋",
+    "s2": "60188864",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.85363,
+     35.6506
+    ]
+   },
+   "properties": {
+    "name": "葛西水再生センター前",
+    "s2": "60188804",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.86243,
+     35.64389
+    ]
+   },
+   "properties": {
+    "name": "葛西臨海公園駅前",
+    "s2": "60187d54",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.87271,
+     35.66325
+    ]
+   },
+   "properties": {
+    "name": "葛西駅前",
+    "s2": "601887f4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      137.22767,
      36.74254
     ]
@@ -33224,6 +35609,36 @@
     "name": "藤崎宮前",
     "s2": "3540f404",
     "tests": "rail-23-crew-kumamoto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.24323,
+     35.78983
+    ]
+   },
+   "properties": {
+    "name": "裏宿町",
+    "s2": "601924f4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82647,
+     35.68892
+    ]
+   },
+   "properties": {
+    "name": "西大島駅前",
+    "s2": "601888ec",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33291,6 +35706,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79015,
+     35.77625
+    ]
+   },
+   "properties": {
+    "name": "西新井駅前",
+    "s2": "601891e4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.84988,
      32.73143
     ]
@@ -33299,6 +35729,21 @@
     "name": "西泊",
     "s2": "35155254",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.85918,
+     35.66412
+    ]
+   },
+   "properties": {
+    "name": "西葛西駅前",
+    "s2": "601887e4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33366,6 +35811,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.77028,
+     35.81428
+    ]
+   },
+   "properties": {
+    "name": "見沼代親水公園駅前",
+    "s2": "601893dc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.77966,
      32.81789
     ]
@@ -33419,6 +35879,141 @@
     "name": "諫早駅前",
     "s2": "35401ccc",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75297,
+     35.76348
+    ]
+   },
+   "properties": {
+    "name": "豊島五丁目団地",
+    "s2": "60189214",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79705,
+     35.65377
+    ]
+   },
+   "properties": {
+    "name": "豊洲駅前",
+    "s2": "601889a4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76953,
+     35.65366
+    ]
+   },
+   "properties": {
+    "name": "豊海水産埠頭",
+    "s2": "60188bd4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74001,
+     35.66763
+    ]
+   },
+   "properties": {
+    "name": "赤坂アークヒルズ",
+    "s2": "60188b84",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74427,
+     35.65436
+    ]
+   },
+   "properties": {
+    "name": "赤羽橋駅前",
+    "s2": "60188bbc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72157,
+     35.7791
+    ]
+   },
+   "properties": {
+    "name": "赤羽駅東口",
+    "s2": "6018931c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.80377,
+     35.77539
+    ]
+   },
+   "properties": {
+    "name": "足立区役所",
+    "s2": "601891d4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79557,
+     35.76947
+    ]
+   },
+   "properties": {
+    "name": "足立梅田町",
+    "s2": "60188e24",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79703,
+     35.80402
+    ]
+   },
+   "properties": {
+    "name": "足立清掃工場前",
+    "s2": "601891a4",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33501,6 +36096,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.74682,
+     35.70393
+    ]
+   },
+   "properties": {
+    "name": "都営飯田橋駅前",
+    "s2": "60188c44",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      139.69268,
      35.69061
     ]
@@ -33509,6 +36119,21 @@
     "name": "都庁前",
     "s2": "60188cd4",
     "tests": "metro-23-driver-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74722,
+     35.60741
+    ]
+   },
+   "properties": {
+    "name": "都立産業技術高専品川キャンパス前",
+    "s2": "60188a74",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33561,6 +36186,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.87143,
+     35.76923
+    ]
+   },
+   "properties": {
+    "name": "金町駅前",
+    "s2": "60188574",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.86578,
      32.7601
     ]
@@ -33576,6 +36216,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.81453,
+     35.69589
+    ]
+   },
+   "properties": {
+    "name": "錦糸町駅前",
+    "s2": "601888dc",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      129.87901,
      32.81912
     ]
@@ -33584,6 +36239,21 @@
     "name": "長与駅西口",
     "s2": "356aac14",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.87351,
+     35.6667
+    ]
+   },
+   "properties": {
+    "name": "長島町交差点",
+    "s2": "601887ec",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33756,6 +36426,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.79562,
+     35.67218
+    ]
+   },
+   "properties": {
+    "name": "門前仲町",
+    "s2": "60188914",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.63642,
+     35.70447
+    ]
+   },
+   "properties": {
+    "name": "阿佐ヶ谷駅前",
+    "s2": "6018f274",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.26119,
      32.74152
     ]
@@ -33764,6 +36464,66 @@
     "name": "雲仙",
     "s2": "35400da4",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.72533,
+     35.67298
+    ]
+   },
+   "properties": {
+    "name": "青山一丁目駅前",
+    "s2": "60188c84",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.84385,
+     35.74479
+    ]
+   },
+   "properties": {
+    "name": "青戸車庫前",
+    "s2": "60188f74",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.24986,
+     35.79021
+    ]
+   },
+   "properties": {
+    "name": "青梅車庫",
+    "s2": "6019245c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.25796,
+     35.79017
+    ]
+   },
+   "properties": {
+    "name": "青梅駅前",
+    "s2": "6019246c",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33809,6 +36569,36 @@
     "name": "飽の浦",
     "s2": "351552e4",
     "tests": "bus-15-vehicle-nagasaki"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.75746,
+     35.72991
+    ]
+   },
+   "properties": {
+    "name": "駒込病院前",
+    "s2": "60188dc4",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74715,
+     35.73585
+    ]
+   },
+   "properties": {
+    "name": "駒込駅南口",
+    "s2": "60188d94",
+    "tests": "bus-15-vehicle-tokyo"
    }
   },
   {
@@ -33876,6 +36666,36 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     139.70485,
+     35.71293
+    ]
+   },
+   "properties": {
+    "name": "高田馬場駅前",
+    "s2": "60188d3c",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.77936,
+     35.7224
+    ]
+   },
+   "properties": {
+    "name": "鶯谷駅前",
+    "s2": "60188e84",
+    "tests": "bus-15-vehicle-tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      130.56278,
      31.59653
     ]
@@ -33914,21 +36734,6 @@
     "name": "黒木",
     "s2": "35401f34",
     "tests": "bus-15-vehicle-nagasaki"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     140.59183,
-     40.6482
-    ]
-   },
-   "properties": {
-    "name": "黒石",
-    "s2": "5f9b068c",
-    "tests": "rail-23-crew-hirosaki"
    }
   },
   {

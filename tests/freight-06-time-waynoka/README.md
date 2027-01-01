@@ -98,6 +98,6 @@ For a solver: `python models/write.py freight-06-time-waynoka` writes this test 
 
 [The best stored plan as a picture](../../pictures/freight-06-time-waynoka.png). It shows an answer, so look at it after your own try.
 
-This is a test of planning methods. It is not railroad operating data, and no railroad took part in it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
+The railway network comes from OpenStreetMap. We make no claim that it is accurate or complete. It is for the study of supply chains and planning methods; it is not operating data of any railroad and not for use in operations. This is a test of planning methods. It is not railroad operating data, and no railroad took part in it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

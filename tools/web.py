@@ -51,7 +51,7 @@ def tests():
     for kind, face, c in [(q, face, c) for q, face, mine in pages.families(cat) for c in mine]:
         low = max((x for x in (c["lower_bound_checked"], c["lower_bound_reported"]) if x is not None), default=None)
         word = "open" if c["status"] == "open" else "waits for answers" if c["best"] is None else "solved"
-        out.append({"kind": kind, "face": c["name"] == face, "name": c["name"], "number": c["number"], "question": c["question"], "place": c["place"], "size": c["size"], "group": GROUP[c["cell"][0]], "simple": c["simple"], "best": c["best"], "low": low, "value": c["value"], "status": c["status"], "word": word, "open": word != "solved"})
+        out.append({"kind": kind, "front": pages.FRONT.index(c["name"]) if c["name"] in pages.FRONT else -1, "name": c["name"], "number": c["number"], "question": c["question"], "place": c["place"], "size": c["size"], "group": GROUP[c["cell"][0]], "simple": c["simple"], "best": c["best"], "low": low, "value": c["value"], "status": c["status"], "word": word, "open": word != "solved"})
     return out
 
 

@@ -29,14 +29,12 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | [airport-gates-seattle](../tests/airport-gates-seattle) | 33,000 | 30,055 | highs | 30,055 | 30,055 | solved, anybody can check it |
 | [bus-15-vehicle-angers](../tests/bus-15-vehicle-angers) | 356,000 | 240,735 | highs | 240,735 | 240,735 | solved, anybody can check it |
 | [bus-15-vehicle-annecy](../tests/bus-15-vehicle-annecy) | 224,000 | 114,711 | highs | 114,711 | 114,711 | solved, anybody can check it |
-| [bus-15-vehicle-belfort](../tests/bus-15-vehicle-belfort) | 153,000 | 124,331 | highs | 124,331 | 124,331 | solved, anybody can check it |
 | [bus-15-vehicle-besancon](../tests/bus-15-vehicle-besancon) | 380,000 | 195,333 | highs | 195,333 | 195,333 | solved, anybody can check it |
 | [bus-15-vehicle-blackpool](../tests/bus-15-vehicle-blackpool) | 61,000 | 61,000 | highs | 61,000 | 61,000 | solved, anybody can check it |
 | [bus-15-vehicle-brest](../tests/bus-15-vehicle-brest) | 179,000 | 112,513 | highs | 112,513 | 112,513 | solved, anybody can check it |
 | [bus-15-vehicle-cannes](../tests/bus-15-vehicle-cannes) | 127,000 | 90,559 | highs | 90,559 | 90,559 | solved, anybody can check it |
 | [bus-15-vehicle-dunedin](../tests/bus-15-vehicle-dunedin) | 142,000 | 81,460 | highs | 81,460 | 81,460 | solved, anybody can check it |
 | [bus-15-vehicle-east-yorkshire](../tests/bus-15-vehicle-east-yorkshire) | 182,000 | 172,248 | highs | 172,248 | 172,248 | solved, anybody can check it |
-| [bus-15-vehicle-greensboro](../tests/bus-15-vehicle-greensboro) | 19,000 | 19,000 | highs | 19,000 | 19,000 | solved, anybody can check it |
 | [bus-15-vehicle-jyvaskyla](../tests/bus-15-vehicle-jyvaskyla) | 214,000 | 131,138 | highs | 131,138 | 131,138 | solved, anybody can check it |
 | [bus-15-vehicle-kumamoto](../tests/bus-15-vehicle-kumamoto) | 122,000 | 86,253 | highs | 86,253 | 86,253 | solved, anybody can check it |
 | [bus-15-vehicle-levis](../tests/bus-15-vehicle-levis) | 209,000 | 81,427 | highs | 81,427 | 81,427 | solved, anybody can check it |
@@ -44,6 +42,7 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | [bus-15-vehicle-nagasaki](../tests/bus-15-vehicle-nagasaki) | 352,000 | 168,850 | highs | 168,850 | 168,850 | solved, anybody can check it |
 | [bus-15-vehicle-phoenix](../tests/bus-15-vehicle-phoenix) | 751,000 | 591,462 | highs, scip | 591,462 | 591,462 | solved, anybody can check it |
 | [bus-15-vehicle-reims](../tests/bus-15-vehicle-reims) | 132,000 | 118,181 | highs | 118,181 | 118,181 | solved, anybody can check it |
+| [bus-15-vehicle-tokyo](../tests/bus-15-vehicle-tokyo) | 1,043,000 | 879,610 | highs | 879,610 | 879,610 | solved, anybody can check it |
 | [bus-15-vehicle-torun](../tests/bus-15-vehicle-torun) | 161,000 | 121,453 | highs | 121,453 | 121,453 | solved, anybody can check it |
 | [bus-23-driver-amiens](../tests/bus-23-driver-amiens) | 267 | 205 | crew_days.py | 202 | 202 | open |
 | [bus-23-driver-blackpool](../tests/bus-23-driver-blackpool) | 141 | 110 | crew_days.py | 108 | 108 | open |
@@ -74,13 +73,14 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | [metro-23-driver-rouen](../tests/metro-23-driver-rouen) | 54 | 47 | crew_days.py | 46 | 46 | open |
 | [metro-23-driver-tokyo](../tests/metro-23-driver-tokyo) | 308 | 256 | crew_days.py | 252 | 252 | open |
 | [rail-15-vehicle-eurostar](../tests/rail-15-vehicle-eurostar) | 29,000 | 29,000 | highs | 29,000 | 29,000 | solved, anybody can check it |
+| [rail-15-vehicle-paris](../tests/rail-15-vehicle-paris) | 571,000 | 466,242 | highs | 466,242 | 466,242 | solved, anybody can check it |
 | [rail-15-vehicle-provence](../tests/rail-15-vehicle-provence) | 118,000 | 116,162 | highs | 116,162 | 116,162 | solved, anybody can check it |
 | [rail-15-vehicle-warsaw](../tests/rail-15-vehicle-warsaw) | 12,000 | 12,000 | highs | 12,000 | 12,000 | solved, anybody can check it |
 | [rail-23-crew-boston](../tests/rail-23-crew-boston) | 129 | 98 | crew_days.py | 98 | 98 | solved, anybody can check it |
 | [rail-23-crew-brittany](../tests/rail-23-crew-brittany) | 447 | 293 | crew_days.py | 291 | 291 | open |
 | [rail-23-crew-eurostar](../tests/rail-23-crew-eurostar) | 45 | 38 | crew_days.py | 38 | 38 | solved, anybody can check it |
-| [rail-23-crew-hirosaki](../tests/rail-23-crew-hirosaki) | 14 | 10 | crew_days.py | 10 | 10 | solved, anybody can check it |
 | [rail-23-crew-kumamoto](../tests/rail-23-crew-kumamoto) | 25 | 15 | crew_days.py | 15 | 15 | solved, anybody can check it |
+| [rail-23-crew-paris](../tests/rail-23-crew-paris) | 183 | 119 | crew_days.py | 119 | 119 | solved, anybody can check it |
 | [rail-23-crew-provence](../tests/rail-23-crew-provence) | 218 | 152 | crew_days.py | 150 | 150 | open |
 | [rail-23-crew-warsaw](../tests/rail-23-crew-warsaw) | 27 | 22 | crew_days.py | 22 | 22 | solved, anybody can check it |
 | [road-17-control-apache-rural](../tests/road-17-control-apache-rural) | 12,852 | 9,978 | light_prices.cpp | - | 9,978 | solved, 1 program says so |
@@ -263,14 +263,6 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](bus-15-vehicle-annecy--highs.json) | solver | 114,711 | 0.00% | 114,711 | 2.4 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
-## bus-15-vehicle-belfort
-
-1000 for a vehicle, 1 for a minute of empty driving.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](bus-15-vehicle-belfort--highs.json) | solver | 124,331 | 0.00% | 124,331 | 1.6 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
 ## bus-15-vehicle-besancon
 
 1000 for a vehicle, 1 for a minute of empty driving.
@@ -318,14 +310,6 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](bus-15-vehicle-east-yorkshire--highs.json) | solver | 172,248 | 0.00% | 172,248 | 0.9 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
-## bus-15-vehicle-greensboro
-
-1000 for a vehicle, 1 for a minute of empty driving.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [highs 1.16.1](bus-15-vehicle-greensboro--highs.json) | solver | 19,000 | 0.00% | 19,000 | 0.1 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## bus-15-vehicle-jyvaskyla
 
@@ -383,6 +367,14 @@ All open programs side by side, with the same minute and the same machine: [OPEN
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](bus-15-vehicle-reims--highs.json) | solver | 118,181 | 0.00% | 118,181 | 3.2 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## bus-15-vehicle-tokyo
+
+1000 for a vehicle, 1 for a minute of empty driving.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [highs 1.16.1](bus-15-vehicle-tokyo--highs.json) | solver | 879,610 | 0.00% | 879,610 | 152.0 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## bus-15-vehicle-torun
 
@@ -634,6 +626,14 @@ Drivers.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [highs 1.16.1](rail-15-vehicle-eurostar--highs.json) | solver | 29,000 | 0.00% | 29,000 | 0.1 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
+## rail-15-vehicle-paris
+
+1000 for a vehicle, 1 for a minute of empty driving.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [highs 1.16.1](rail-15-vehicle-paris--highs.json) | solver | 466,242 | 0.00% | 466,242 | 14.1 | 1 | optimal | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
 ## rail-15-vehicle-provence
 
 1000 for a vehicle, 1 for a minute of empty driving.
@@ -675,14 +675,6 @@ Crews.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [crew_days.py 2](rail-23-crew-eurostar--whole-days.json) | exact method | 38 | 0.00% | 38 | 0 | 1 | plan and lower bound meet | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
-## rail-23-crew-hirosaki
-
-Crews.
-
-| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [crew_days.py 2](rail-23-crew-hirosaki--whole-days.json) | exact method | 10 | 0.00% | 10 | 0 | 1 | plan and lower bound meet | 2027-01-01 | Transportation+AI Lab, Arizona State University |
-
 ## rail-23-crew-kumamoto
 
 Crews.
@@ -690,6 +682,14 @@ Crews.
 | Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [crew_days.py 2](rail-23-crew-kumamoto--whole-days.json) | exact method | 15 | 0.00% | 15 | 1 | 1 | plan and lower bound meet | 2027-01-01 | Transportation+AI Lab, Arizona State University |
+
+## rail-23-crew-paris
+
+Crews.
+
+| Program | Kind | Value | Above the best | Lower bound, checked | Seconds | Threads | Ended | Date | By |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [crew_days.py 2](rail-23-crew-paris--whole-days.json) | exact method | 119 | 0.00% | 119 | 327 | 1 | plan and lower bound meet | 2027-01-01 | Transportation+AI Lab, Arizona State University |
 
 ## rail-23-crew-provence
 

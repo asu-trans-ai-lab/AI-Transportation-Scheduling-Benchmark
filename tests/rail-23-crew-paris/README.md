@@ -1,8 +1,8 @@
-# Whole days for the train crews of Kōnan Railway
+# Whole days for the train crews of Transilien lines J and L
 
-*Number 2333031-R23-0-01. Rail, drivers, network; Hirosaki, Japan. Kind of model: choose columns. S2 cells: 弘前 `5f9b01f4`, 黒石 `5f9b068c`, 中央弘前 `5f9b01ec`, 大鰐 `5f9ae29c`*
+*Number 2033303-R23-0-01. Rail, drivers, network; Paris, France. Kind of model: choose columns. S2 cells: Versailles Rive Droite `47e67dac`, Saint-Nom-la-Bretèche - Forêt de Marly `47e68884`, Maisons-Laffitte `47e66184`, Argenteuil `47e66674` and 12 more in `test.json`*
 
-78 trains run on 2027-01-13, a Wednesday. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. Which crew is on which trains, so that as few crews as possible come to work?
+1,059 trains run on 2027-01-13, a Wednesday. A crew takes trains one after the other and ends its day where it began. It may also ride along on a train that another crew runs. Which crew is on which trains, so that as few crews as possible come to work?
 
 ## Rules
 
@@ -21,7 +21,7 @@
 
 ## Tables
 
-**`run.csv`**, 78 rows: the trains of the day
+**`run.csv`**, 1,059 rows: the trains of the day
 
 | Column | Type | Unit | What it says |
 | --- | --- | --- | --- |
@@ -43,10 +43,10 @@ A CSV file with the header `trip_id,crew`, one row for each crew on each train:
 
 **Value (smaller is better):** crews.
 
-`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 14.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 183.
 
 ```bash
-python grade.py rail-23-crew-hirosaki answer.csv
+python grade.py rail-23-crew-paris answer.csv
 ```
 
 ## What is real, what is not
@@ -55,10 +55,11 @@ python grade.py rail-23-crew-hirosaki answer.csv
 - Chosen or made up: 10 minutes between two trains, 45 minutes for signing on and off.
 - Chosen or made up: a crew may begin at any station where a train starts; a railway has fixed home stations.
 - Chosen or made up: one crew for each train; the number of people in it, days off, labor agreements, spare crews and trips by road are left out.
+- Chosen or made up: 8 of the 1067 trains cannot be reached, or not be left again, on a legal day with the trains of this timetable; they are left out. A railway sends the crew by road or with an empty train.
 
 ## Sources and terms
 
-- Timetable (GTFS) of Kōnan Railway, feed jbda-hirosakicity-kounan-tetsudou in the Mobility Database on 1 January 2027; the trips of one day are taken from it. Terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/deed.ja.
+- Timetable (GTFS) of Transilien lines J and L, feed tdg-67595 in the Mobility Database on 1 January 2027; the trips of one day are taken from it. Terms: Open Database License (ODbL) 1.0; the tables here keep this license, https://opendatacommons.org/licenses/odbl/1.0/.
 - Hours of passenger train crews: Code of Federal Regulations, title 49, section 228.405. Used here for every railway, so that the tests can be compared; other countries have other rules. Terms: public law; only the numbers are used.
 
 ## Papers on this question
@@ -67,8 +68,8 @@ python grade.py rail-23-crew-hirosaki answer.csv
 
 ## A picture
 
-[The best stored plan as a picture](../../pictures/rail-23-crew-hirosaki.png). It shows an answer, so look at it after your own try.
+[The best stored plan as a picture](../../pictures/rail-23-crew-paris.png). It shows an answer, so look at it after your own try.
 
-This is a test of planning methods, not advice to Kōnan Railway. The operator took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
+This is a test of planning methods, not advice to Transilien lines J and L. The operator took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

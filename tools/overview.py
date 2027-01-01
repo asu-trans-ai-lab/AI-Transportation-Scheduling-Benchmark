@@ -134,6 +134,44 @@ def structure():
     save(fig, "structure", 200)
 
 
+def apart():
+    """all tests in one picture: how far a quick heuristic is above the best known plan, and the lower bound below it"""
+    quick = {r["test"]: r["value"] for r in table(ROOT / "results/quick_heuristic.csv")}
+    rows = []
+    for question, _, mine in pages.families(catalog["tests"]):
+        dots = [(100 * pages.floor_of(c) / c["best"] - 100, 100 * quick[c["name"]] / c["best"] - 100) for c in mine if c["best"] and pages.floor_of(c) is not None and c["name"] in quick]
+        if dots:
+            rows.append((question.rstrip("?"), dots))
+    rows.sort(key=lambda r: (-max(d[1] for d in r[1]), min(d[0] for d in r[1])))
+    far = 62
+    fig, ax = plt.subplots(figsize=(12.6, 8.6), layout="constrained")
+    ax.axvline(0, color="#0e3d7e", lw=2.4, zorder=2)
+    for y, (question, dots) in enumerate(rows):
+        ax.axhline(y, color="#eef1f4", lw=1, zorder=0)
+        for k, (low, high) in enumerate(sorted(dots, key=lambda d: d[1])):
+            at = y + (0 if len(dots) == 1 else .32 * (2 * k / (len(dots) - 1) - 1))
+            if low < -.05:
+                ax.plot([low, 0], [at, at], color="#1b8a6b", lw=1.3, zorder=3)
+                ax.scatter(low, at, s=34, color="#1b8a6b", lw=0, zorder=4)
+            if high > .05:
+                ax.plot([0, min(high, far)], [at, at], color=ORANGE, lw=1.1, alpha=.55, zorder=3)
+                ax.scatter(min(high, far), at, s=34, color=ORANGE, marker=">" if high > far else "o", lw=0, zorder=4)
+        more = [d[1] for d in dots if d[1] > far]
+        if more:
+            ax.text(far + 1.5, y, f"{min(more):,.0f}%" + (f" to\n{max(more):,.0f}%" if len(more) > 1 else ""), va="center", fontsize=13, color=INK, linespacing=1.05)
+    ax.set_yticks(range(len(rows)), [f"{r[0]}  ({len(r[1])})" for r in rows], color=INK, fontsize=14)
+    ax.set_ylim(len(rows) - .4, -.6)
+    ax.set_xlim(-34, far + 9)
+    ax.set_xticks([-30, -15, 0, 15, 30, 45, 60], ["-30%", "-15%", "best plan", "+15%", "+30%", "+45%", "+60%"])
+    for side in ("left", "bottom"):
+        ax.spines[side].set_visible(False)
+    ax.scatter([], [], s=70, color="#1b8a6b", label="lower bound")
+    ax.plot([], [], color="#0e3d7e", lw=2.4, label="best known plan")
+    ax.scatter([], [], s=70, color=ORANGE, label="heuristic, ten seconds")
+    fig.legend(frameon=False, loc="outside upper center", ncols=3, fontsize=15, columnspacing=2)
+    save(fig, "apart")
+
+
 def bounds():
     """how high the lower bounds reach, one row for each kind of question, one mark for each test"""
     linear = {r["test"]: r["linear_gap_percent"] for r in table(ROOT / "results/passport.csv")}
@@ -183,25 +221,6 @@ def bounds():
     ax.scatter([], [], s=300, marker="|", color="#0e3d7e", lw=2.6, label="best effort so far")
     fig.legend(frameon=False, loc="outside upper center", ncols=3, fontsize=15, columnspacing=2)
     save(fig, "bounds")
-
-
-def wall():
-    """the best plans of all tests side by side, without words and axes"""
-    import tempfile
-    import pictures
-    from PIL import Image
-    names = [c["name"] for _, _, mine in pages.families(catalog["tests"]) for c in mine]
-    wide, tall, gap, across = 170, 96, 10, 11
-    down = -(-len(names) // across)
-    sheet = Image.new("RGB", (across * (wide + gap) - gap, down * (tall + gap) - gap), "white")
-    with tempfile.TemporaryDirectory() as d:
-        pictures.BARE.append(d)
-        for k, n in enumerate(names):
-            pictures.draw(n)
-            sheet.paste(Image.open(Path(d) / f"{n}.png").convert("RGB").resize((wide, tall), Image.LANCZOS), (k % across * (wide + gap), k // across * (tall + gap)))
-        pictures.BARE.clear()
-    sheet.quantize(256, method=Image.Quantize.MAXCOVERAGE, dither=Image.Dither.NONE).save(ROOT / "pictures" / "wall.png", optimize=True)
-    print(f"pictures/wall.png  {len(names)} plans, {(ROOT / 'pictures' / 'wall.png').stat().st_size // 1024} KB")
 
 
 def corners(digits):
@@ -384,7 +403,7 @@ def banner():
     save(fig, "banner")
 
 
-PARTS = {"banner": banner, "wall": wall, "world": world, "structure": structure, "bounds": bounds, "names": names, "grid": grid, "cities": cities}
+PARTS = {"banner": banner, "world": world, "structure": structure, "apart": apart, "bounds": bounds, "names": names, "grid": grid, "cities": cities}
 
 if __name__ == "__main__":
     for part in sys.argv[1:] or PARTS:

@@ -55,20 +55,19 @@ date,number,test,test_version,value,lower_bound_checked,lower_bound_reported,pro
 2027-01-01,2221020-A09-4-01,airport-gates-seattle,0.8.0,30055,30055,30055.0,highs,1.16.1,solver,0.3,1,"Transportation+AI Lab, Arizona State University",,airport-gates-seattle--highs.json
 2027-01-01,21000-T15-6-01,bus-15-vehicle-angers,0.8.0,240735,240735,240735.0,highs,1.16.1,solver,3.5,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-angers--highs.json
 2027-01-01,2033011-T15-5-01,bus-15-vehicle-annecy,0.8.0,114711,114711,114711.0,highs,1.16.1,solver,2.4,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-annecy--highs.json
-2027-01-01,203302-T15-5-01,bus-15-vehicle-belfort,0.8.0,124331,124331,124331.0,highs,1.16.1,solver,1.6,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-belfort--highs.json
 2027-01-01,20330-T15-6-01,bus-15-vehicle-besancon,0.8.0,195333,195333,195333.0,highs,1.16.1,solver,3.9,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-besancon--highs.json
 2027-01-01,2100331-T15-5-01,bus-15-vehicle-blackpool,0.8.0,61000,61000,61000.0,highs,1.16.1,solver,0.3,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-blackpool--highs.json
 2027-01-01,2100023-T15-5-01,bus-15-vehicle-brest,0.8.0,112513,112513,112513.0,highs,1.16.1,solver,1.7,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-brest--highs.json
 2027-01-01,021121-T15-5-01,bus-15-vehicle-cannes,0.8.0,90559,90559,90559.0,highs,1.16.1,solver,2.3,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-cannes--highs.json
 2027-01-01,510-T15-5-01,bus-15-vehicle-dunedin,0.8.0,81460,81460,81460.0,highs,1.16.1,solver,1.0,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-dunedin--highs.json
 2027-01-01,2-T15-5-01,bus-15-vehicle-east-yorkshire,0.8.0,172248,172248,172248.0,highs,1.16.1,solver,0.9,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-east-yorkshire--highs.json
-2027-01-01,410-T15-4-01,bus-15-vehicle-greensboro,0.8.0,19000,19000,19000.0,highs,1.16.1,solver,0.1,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-greensboro--highs.json
 2027-01-01,20310-T15-5-01,bus-15-vehicle-jyvaskyla,0.8.0,131138,131138,131138.0,highs,1.16.1,solver,2.4,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-jyvaskyla--highs.json
 2027-01-01,1222200-T15-5-01,bus-15-vehicle-kumamoto,0.8.0,86253,86253,86253.0,highs,1.16.1,solver,0.7,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-kumamoto--highs.json
 2027-01-01,2121130-T15-5-01,bus-15-vehicle-levis,0.8.0,81427,81427,81427.0,highs,1.16.1,solver,0.6,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-levis--highs.json
 2027-01-01,2033020-T15-5-01,bus-15-vehicle-mulhouse,0.8.0,143596,143596,143596.0,highs,1.16.1,solver,2.1,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-mulhouse--highs.json
 2027-01-01,1222-T15-5-01,bus-15-vehicle-nagasaki,0.8.0,168850,168850,168850.0,highs,1.16.1,solver,3.6,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-nagasaki--highs.json
 2027-01-01,203331-T15-5-01,bus-15-vehicle-reims,0.8.0,118181,118181,118181.0,highs,1.16.1,solver,3.2,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-reims--highs.json
+2027-01-01,3000030-T15-7-01,bus-15-vehicle-tokyo,0.8.0,879610,879610,879610.0,highs,1.16.1,solver,152.0,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-tokyo--highs.json
 2027-01-01,20320-T15-6-01,bus-15-vehicle-torun,0.8.0,121453,121453,121453.0,highs,1.16.1,solver,6.0,1,"Transportation+AI Lab, Arizona State University",,bus-15-vehicle-torun--highs.json
 2027-01-01,2033303-T23-0-01,bus-23-driver-amiens,0.8.0,205,202,202,crew_days.py,2,heuristic,148,1,"Transportation+AI Lab, Arizona State University",,bus-23-driver-amiens--whole-days.json
 2027-01-01,2100331-T23-0-01,bus-23-driver-blackpool,0.8.0,110,108,108,crew_days.py,2,heuristic,97,1,"Transportation+AI Lab, Arizona State University",,bus-23-driver-blackpool--whole-days.json
@@ -92,12 +91,13 @@ date,number,test,test_version,value,lower_bound_checked,lower_bound_reported,pro
 2027-01-01,2033300-T23-0-01,metro-23-driver-rouen,0.8.0,47,46,46,crew_days.py,2,heuristic,81,1,"Transportation+AI Lab, Arizona State University",,metro-23-driver-rouen--whole-days.json
 2027-01-01,3000030-T23-0-01,metro-23-driver-tokyo,0.8.0,256,252,252,crew_days.py,2,heuristic,538,1,"Transportation+AI Lab, Arizona State University",,metro-23-driver-tokyo--whole-days.json
 2027-01-01,2-R15-3-01,rail-15-vehicle-eurostar,0.8.0,29000,29000,29000.0,highs,1.16.1,solver,0.1,1,"Transportation+AI Lab, Arizona State University",,rail-15-vehicle-eurostar--highs.json
+2027-01-01,20333-R15-6-01,rail-15-vehicle-paris,0.8.0,466242,466242,466242.0,highs,1.16.1,solver,14.1,1,"Transportation+AI Lab, Arizona State University",,rail-15-vehicle-paris--highs.json
 2027-01-01,9-R15-4-01,rail-15-vehicle-provence,0.8.0,116162,116162,116162.0,highs,1.16.1,solver,0.5,1,"Transportation+AI Lab, Arizona State University",,rail-15-vehicle-provence--highs.json
 2027-01-01,203203-R15-3-01,rail-15-vehicle-warsaw,0.8.0,12000,12000,12000.0,highs,1.16.1,solver,0.1,1,"Transportation+AI Lab, Arizona State University",,rail-15-vehicle-warsaw--highs.json
 2027-01-01,2-R23-0-01,rail-23-crew-brittany,0.8.0,293,291,291,crew_days.py,2,heuristic,85,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-brittany--whole-days.json
 2027-01-01,2-R23-0-02,rail-23-crew-eurostar,0.8.0,38,38,38,crew_days.py,2,exact method,0,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-eurostar--whole-days.json
-2027-01-01,2333031-R23-0-01,rail-23-crew-hirosaki,0.8.0,10,10,10,crew_days.py,2,exact method,0,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-hirosaki--whole-days.json
 2027-01-01,1222200-R23-0-01,rail-23-crew-kumamoto,0.8.0,15,15,15,crew_days.py,2,exact method,1,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-kumamoto--whole-days.json
+2027-01-01,2033303-R23-0-01,rail-23-crew-paris,0.8.0,119,119,119,crew_days.py,2,exact method,327,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-paris--whole-days.json
 2027-01-01,9-R23-0-01,rail-23-crew-provence,0.8.0,152,150,150,crew_days.py,2,heuristic,24,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-provence--whole-days.json
 2027-01-01,203203-R23-0-01,rail-23-crew-warsaw,0.8.0,22,22,22,crew_days.py,2,exact method,3,1,"Transportation+AI Lab, Arizona State University",,rail-23-crew-warsaw--whole-days.json
 2027-01-01,4032111-C17-5-02,road-17-control-apache-rural,0.8.0,9978,,9978,light_prices.cpp,1,exact method,6,2,"Transportation+AI Lab, Arizona State University",,road-17-control-apache-rural--light-prices.json

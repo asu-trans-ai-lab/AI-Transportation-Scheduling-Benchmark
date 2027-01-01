@@ -51,8 +51,8 @@
 <rect x="504" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T13: metro-13-vehicle-station</title></rect>
 <text x="515.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1+1</text>
 <rect x="530" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T14: open</title></rect>
-<rect x="556" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T15: bus-15-vehicle-angers, bus-15-vehicle-annecy, bus-15-vehicle-belfort, bus-15-vehicle-besancon, bus-15-vehicle-blackpool, bus-15-vehicle-brest, bus-15-vehicle-cannes, bus-15-vehicle-dunedin, bus-15-vehicle-east-yorkshire, bus-15-vehicle-greensboro, bus-15-vehicle-jyvaskyla, bus-15-vehicle-kumamoto, bus-15-vehicle-levis, bus-15-vehicle-mulhouse, bus-15-vehicle-nagasaki, bus-15-vehicle-phoenix, bus-15-vehicle-reims, bus-15-vehicle-torun</title></rect>
-<text x="567.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">18</text>
+<rect x="556" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T15: bus-15-vehicle-angers, bus-15-vehicle-annecy, bus-15-vehicle-besancon, bus-15-vehicle-blackpool, bus-15-vehicle-brest, bus-15-vehicle-cannes, bus-15-vehicle-dunedin, bus-15-vehicle-east-yorkshire, bus-15-vehicle-jyvaskyla, bus-15-vehicle-kumamoto, bus-15-vehicle-levis, bus-15-vehicle-mulhouse, bus-15-vehicle-nagasaki, bus-15-vehicle-phoenix, bus-15-vehicle-reims, bus-15-vehicle-tokyo, bus-15-vehicle-torun</title></rect>
+<text x="567.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">17</text>
 <rect x="582" y="86" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>T16: open</title></rect>
 <rect x="622" y="86" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>T17: metro-17-control-station</title></rect>
 <text x="633.5" y="102" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">1+1</text>
@@ -106,8 +106,8 @@
 <rect x="464" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R12: open</title></rect>
 <rect x="504" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R13: open</title></rect>
 <rect x="530" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R14: open</title></rect>
-<rect x="556" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R15: rail-15-vehicle-eurostar, rail-15-vehicle-provence, rail-15-vehicle-warsaw</title></rect>
-<text x="567.5" y="162" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">3</text>
+<rect x="556" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R15: rail-15-vehicle-eurostar, rail-15-vehicle-paris, rail-15-vehicle-provence, rail-15-vehicle-warsaw</title></rect>
+<text x="567.5" y="162" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">4</text>
 <rect x="582" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R16: open</title></rect>
 <rect x="622" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R17: open</title></rect>
 <rect x="648" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R18: open</title></rect>
@@ -115,7 +115,7 @@
 <rect x="700" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R20: open</title></rect>
 <rect x="740" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R21: open</title></rect>
 <rect x="766" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R22: open</title></rect>
-<rect x="792" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R23: rail-23-crew-boston, rail-23-crew-brittany, rail-23-crew-eurostar, rail-23-crew-hirosaki, rail-23-crew-kumamoto, rail-23-crew-provence, rail-23-crew-warsaw</title></rect>
+<rect x="792" y="146" width="23" height="23" rx="3" fill="#1f5fa8" stroke="#1f5fa8"><title>R23: rail-23-crew-boston, rail-23-crew-brittany, rail-23-crew-eurostar, rail-23-crew-kumamoto, rail-23-crew-paris, rail-23-crew-provence, rail-23-crew-warsaw</title></rect>
 <text x="803.5" y="162" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">7</text>
 <rect x="818" y="146" width="23" height="23" rx="3" fill="#f3f4f6" stroke="#d3d7dd"><title>R24: open</title></rect>
 <text x="0" y="194" font-size="13" >F  freight rail</text>

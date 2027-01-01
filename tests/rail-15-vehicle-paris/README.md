@@ -1,8 +1,8 @@
-# One day of Optymo: how few buses?
+# One day of the RER and Transilien trains of SNCF: how few train sets?
 
-*Number 203302-T15-5-01. Bus, vehicles, network; Belfort, France. Kind of model: path. S2 cells: Lycée Quelet `47923bac`, Prés d'Aumont `47923afc`, Valdoie Mairie `47923ba4`, IUT `47923b7c` and 105 more in `test.json`*
+*Number 20333-R15-6-01. Rail, vehicles, network; Paris, France. Kind of model: path. S2 cells: La Ferté-Milon `47e88e0c`, Château-Thierry `47e8e634`, Crépy-en-Valois `47e8823c`, Orry-la-Ville - Coye `47e6387c` and 87 more in `test.json`*
 
-1,368 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?
+5,019 rail trips run on 2027-01-13, a Wednesday. After a trip the train set waits for the next one, or it goes empty to another place. Which train set runs which trip, so that the day needs as few train sets as possible and little empty running?
 
 ## Rules
 
@@ -17,7 +17,7 @@
 
 ## Tables
 
-**`trip.csv`**, 1,368 rows: the trips of the day
+**`trip.csv`**, 5,019 rows: the trips of the day
 
 | Column | Type | Unit | What it says |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@
 | `start_minute` | whole number | minute | minute of the day, rounded down |
 | `end_minute` | whole number | minute | minute of the day, rounded up |
 
-**`place.csv`**, 109 rows: the terminals
+**`place.csv`**, 91 rows: the terminals
 
 | Column | Type | Unit | What it says |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@
 | `lat` | number | degrees | latitude |
 | `lon` | number | degrees | longitude |
 
-**`empty.csv`**, 10,740 rows: empty runs
+**`empty.csv`**, 2,612 rows: empty runs
 
 | Column | Type | Unit | What it says |
 | --- | --- | --- | --- |
@@ -56,13 +56,13 @@ A CSV file with the header `trip_id,vehicle`, one row for each trip:
 
 **Value (smaller is better):** 1000 for a vehicle, 1 for a minute of empty driving.
 
-`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 153,000.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 571,000.
 
 ```bash
-python grade.py bus-15-vehicle-belfort answer.csv
+python grade.py rail-15-vehicle-paris answer.csv
 ```
 
-For a solver: `python models/write.py bus-15-vehicle-belfort` writes this test as a model file (MPS), `python models/gams_source.py bus-15-vehicle-belfort` as complete GAMS source.
+For a solver: `python models/write.py rail-15-vehicle-paris` writes this test as a model file (MPS), `python models/gams_source.py rail-15-vehicle-paris` as complete GAMS source.
 
 ## What is real, what is not
 
@@ -73,7 +73,7 @@ For a solver: `python models/write.py bus-15-vehicle-belfort` writes this test a
 
 ## Sources and terms
 
-- Timetable (GTFS) of Optymo, feed tdg-79374 in the Mobility Database on 1 January 2027; the trips of one day are taken from it. Terms: Open Database License (ODbL) 1.0; the tables here keep this license, https://opendatacommons.org/licenses/odbl/1.0/.
+- Timetable (GTFS) of the RER and Transilien trains of SNCF, feed tdg-67595 in the Mobility Database on 1 January 2027; the trips of one day are taken from it. Terms: Open Database License (ODbL) 1.0; the tables here keep this license, https://opendatacommons.org/licenses/odbl/1.0/.
 
 ## Papers on this question
 
@@ -81,8 +81,8 @@ For a solver: `python models/write.py bus-15-vehicle-belfort` writes this test a
 
 ## A picture
 
-[The best stored plan as a picture](../../pictures/bus-15-vehicle-belfort.png). It shows an answer, so look at it after your own try.
+[The best stored plan as a picture](../../pictures/rail-15-vehicle-paris.png). It shows an answer, so look at it after your own try.
 
-This is a test of planning methods, not advice to Optymo. The operator took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
+This is a test of planning methods, not advice to the RER and Transilien trains of SNCF. The operator took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

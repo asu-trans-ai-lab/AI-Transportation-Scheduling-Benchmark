@@ -35,18 +35,19 @@ Smaller is better in every test. The *best known* value is what a plan really co
 | `410330-R23-4-01` | [rail-23-crew-boston](../tests/rail-23-crew-boston) | Greater Boston | 558 trains, 27 stations | 129 | 98 | 98 | solved, anybody can check it |
 | `2-R23-0-01` | [rail-23-crew-brittany](../tests/rail-23-crew-brittany) | Brittany, France | 1,263 trains, 73 stations | 447 | 293 | 291 | open |
 | `2-R23-0-02` | [rail-23-crew-eurostar](../tests/rail-23-crew-eurostar) | Western Europe | 89 trains, 5 stations | 45 | 38 | 38 | solved, anybody can check it |
-| `2333031-R23-0-01` | [rail-23-crew-hirosaki](../tests/rail-23-crew-hirosaki) | Hirosaki, Japan | 78 trains, 4 stations | 14 | 10 | 10 | solved, anybody can check it |
 | `1222200-R23-0-01` | [rail-23-crew-kumamoto](../tests/rail-23-crew-kumamoto) | Kumamoto, Japan | 151 trains, 4 stations | 25 | 15 | 15 | solved, anybody can check it |
+| `2033303-R23-0-01` | [rail-23-crew-paris](../tests/rail-23-crew-paris) | Paris, France | 1,059 trains, 16 stations | 183 | 119 | 119 | solved, anybody can check it |
 | `9-R23-0-01` | [rail-23-crew-provence](../tests/rail-23-crew-provence) | Provence, France | 631 trains, 32 stations | 218 | 152 | 150 | open |
 | `203203-R23-0-01` | [rail-23-crew-warsaw](../tests/rail-23-crew-warsaw) | Warsaw, Poland | 190 trains, 3 stations | 27 | 22 | 22 | solved, anybody can check it |
 
 ## How few train sets run the day?
 
-3 tests, 3 closed. Counted: 1000 for a vehicle, 1 for a minute of empty driving.
+4 tests, 4 closed. Counted: 1000 for a vehicle, 1 for a minute of empty driving.
 
 | Number | Test | Place | Size | Example answer | Best known | Lower bound | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `2-R15-3-01` | [rail-15-vehicle-eurostar](../tests/rail-15-vehicle-eurostar) | Western Europe | 99 trips, 7 terminals | 29,000 | 29,000 | 29,000 | solved, anybody can check it |
+| `20333-R15-6-01` | [rail-15-vehicle-paris](../tests/rail-15-vehicle-paris) | Paris, France | 5,019 trips, 91 terminals | 571,000 | 466,242 | 466,242 | solved, anybody can check it |
 | `9-R15-4-01` | [rail-15-vehicle-provence](../tests/rail-15-vehicle-provence) | Provence, France | 661 trips, 38 terminals | 118,000 | 116,162 | 116,162 | solved, anybody can check it |
 | `203203-R15-3-01` | [rail-15-vehicle-warsaw](../tests/rail-15-vehicle-warsaw) | Warsaw, Poland | 190 trips, 3 terminals | 12,000 | 12,000 | 12,000 | solved, anybody can check it |
 
@@ -140,20 +141,18 @@ Smaller is better in every test. The *best known* value is what a plan really co
 
 ## How few buses run the day?
 
-18 tests, 18 closed. Counted: 1000 for a vehicle, 1 for a minute of empty driving.
+17 tests, 17 closed. Counted: 1000 for a vehicle, 1 for a minute of empty driving.
 
 | Number | Test | Place | Size | Example answer | Best known | Lower bound | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `21000-T15-6-01` | [bus-15-vehicle-angers](../tests/bus-15-vehicle-angers) | Angers, France | 1,938 trips, 141 terminals | 356,000 | 240,735 | 240,735 | solved, anybody can check it |
 | `2033011-T15-5-01` | [bus-15-vehicle-annecy](../tests/bus-15-vehicle-annecy) | Annecy, France | 1,834 trips, 45 terminals | 224,000 | 114,711 | 114,711 | solved, anybody can check it |
-| `203302-T15-5-01` | [bus-15-vehicle-belfort](../tests/bus-15-vehicle-belfort) | Belfort, France | 1,368 trips, 109 terminals | 153,000 | 124,331 | 124,331 | solved, anybody can check it |
 | `20330-T15-6-01` | [bus-15-vehicle-besancon](../tests/bus-15-vehicle-besancon) | Besançon, France | 2,063 trips, 157 terminals | 380,000 | 195,333 | 195,333 | solved, anybody can check it |
 | `2100331-T15-5-01` | [bus-15-vehicle-blackpool](../tests/bus-15-vehicle-blackpool) | Blackpool, England | 775 trips, 19 terminals | 61,000 | 61,000 | 61,000 | solved, anybody can check it |
 | `2100023-T15-5-01` | [bus-15-vehicle-brest](../tests/bus-15-vehicle-brest) | Brest, France | 1,488 trips, 73 terminals | 179,000 | 112,513 | 112,513 | solved, anybody can check it |
 | `021121-T15-5-01` | [bus-15-vehicle-cannes](../tests/bus-15-vehicle-cannes) | Cannes, France | 1,705 trips, 56 terminals | 127,000 | 90,559 | 90,559 | solved, anybody can check it |
 | `510-T15-5-01` | [bus-15-vehicle-dunedin](../tests/bus-15-vehicle-dunedin) | Dunedin, New Zealand | 1,463 trips, 43 terminals | 142,000 | 81,460 | 81,460 | solved, anybody can check it |
 | `2-T15-5-01` | [bus-15-vehicle-east-yorkshire](../tests/bus-15-vehicle-east-yorkshire) | Hull and East Yorkshire, England | 1,975 trips, 116 terminals | 182,000 | 172,248 | 172,248 | solved, anybody can check it |
-| `410-T15-4-01` | [bus-15-vehicle-greensboro](../tests/bus-15-vehicle-greensboro) | Greensboro, North Carolina | 245 trips, 11 terminals | 19,000 | 19,000 | 19,000 | solved, anybody can check it |
 | `20310-T15-5-01` | [bus-15-vehicle-jyvaskyla](../tests/bus-15-vehicle-jyvaskyla) | Jyväskylä, Finland | 1,767 trips, 121 terminals | 214,000 | 131,138 | 131,138 | solved, anybody can check it |
 | `1222200-T15-5-01` | [bus-15-vehicle-kumamoto](../tests/bus-15-vehicle-kumamoto) | Kumamoto, Japan | 1,073 trips, 33 terminals | 122,000 | 86,253 | 86,253 | solved, anybody can check it |
 | `2121130-T15-5-01` | [bus-15-vehicle-levis](../tests/bus-15-vehicle-levis) | Lévis, Canada | 806 trips, 69 terminals | 209,000 | 81,427 | 81,427 | solved, anybody can check it |
@@ -161,6 +160,7 @@ Smaller is better in every test. The *best known* value is what a plan really co
 | `1222-T15-5-01` | [bus-15-vehicle-nagasaki](../tests/bus-15-vehicle-nagasaki) | Nagasaki, Japan | 1,608 trips, 126 terminals | 352,000 | 168,850 | 168,850 | solved, anybody can check it |
 | `40-T15-6-01` | [bus-15-vehicle-phoenix](../tests/bus-15-vehicle-phoenix) | Phoenix metropolitan area, Arizona | 7,440 trips, 229 terminals | 751,000 | 591,462 | 591,462 | solved, anybody can check it |
 | `203331-T15-5-01` | [bus-15-vehicle-reims](../tests/bus-15-vehicle-reims) | Reims, France | 2,024 trips, 46 terminals | 132,000 | 118,181 | 118,181 | solved, anybody can check it |
+| `3000030-T15-7-01` | [bus-15-vehicle-tokyo](../tests/bus-15-vehicle-tokyo) | Tokyo, Japan | 15,043 trips, 205 terminals | 1,043,000 | 879,610 | 879,610 | solved, anybody can check it |
 | `20320-T15-6-01` | [bus-15-vehicle-torun](../tests/bus-15-vehicle-torun) | Toruń, Poland | 2,297 trips, 71 terminals | 161,000 | 121,453 | 121,453 | solved, anybody can check it |
 
 ## How few ships run the day?

@@ -1,8 +1,8 @@
-# One day of Piedmont Authority for Regional Transportation: how few buses?
+# One day of Toei Bus: how few buses?
 
-*Number 410-T15-4-01. Bus, vehicles, network; Greensboro, North Carolina. Kind of model: path. S2 cells: Winston-Salem Transportation Center (L1) `8853ae44`, Kernersville Town Hall Park & Ride `885300cc`, Coble Transportation Center (B4) `88530484`, Greensboro Depot (Slip 17) `88531924` and 7 more in `test.json`*
+*Number 3000030-T15-7-01. Bus, vehicles, network; Tokyo, Japan. Kind of model: path. S2 cells: 青戸車庫前 `60188f74`, 青山一丁目駅前 `60188c84`, 赤羽駅東口 `6018931c`, 赤羽橋駅前 `60188bbc` and 201 more in `test.json`*
 
-245 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?
+15,043 bus trips run on 2027-01-13, a Wednesday. After a trip the bus waits for the next one, or it goes empty to another place. Which bus runs which trip, so that the day needs as few buses as possible and little empty running?
 
 ## Rules
 
@@ -17,7 +17,7 @@
 
 ## Tables
 
-**`trip.csv`**, 245 rows: the trips of the day
+**`trip.csv`**, 15,043 rows: the trips of the day
 
 | Column | Type | Unit | What it says |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@
 | `start_minute` | whole number | minute | minute of the day, rounded down |
 | `end_minute` | whole number | minute | minute of the day, rounded up |
 
-**`place.csv`**, 11 rows: the terminals
+**`place.csv`**, 205 rows: the terminals
 
 | Column | Type | Unit | What it says |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@
 | `lat` | number | degrees | latitude |
 | `lon` | number | degrees | longitude |
 
-**`empty.csv`**, 16 rows: empty runs
+**`empty.csv`**, 37,032 rows: empty runs
 
 | Column | Type | Unit | What it says |
 | --- | --- | --- | --- |
@@ -56,13 +56,13 @@ A CSV file with the header `trip_id,vehicle`, one row for each trip:
 
 **Value (smaller is better):** 1000 for a vehicle, 1 for a minute of empty driving.
 
-`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 19,000.
+`simple.csv` is an example. It shows the form of an answer and is no method that anybody uses. Its value is 1,043,000.
 
 ```bash
-python grade.py bus-15-vehicle-greensboro answer.csv
+python grade.py bus-15-vehicle-tokyo answer.csv
 ```
 
-For a solver: `python models/write.py bus-15-vehicle-greensboro` writes this test as a model file (MPS), `python models/gams_source.py bus-15-vehicle-greensboro` as complete GAMS source.
+For a solver: `python models/write.py bus-15-vehicle-tokyo` writes this test as a model file (MPS), `python models/gams_source.py bus-15-vehicle-tokyo` as complete GAMS source.
 
 ## What is real, what is not
 
@@ -73,7 +73,7 @@ For a solver: `python models/write.py bus-15-vehicle-greensboro` writes this tes
 
 ## Sources and terms
 
-- Timetable (GTFS) of Piedmont Authority for Regional Transportation, feed mdb-373 in the Mobility Database on 1 January 2027; the trips of one day are taken from it. Terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
+- Timetable (GTFS) of Toei Bus, feed mdb-3175 in the Mobility Database on 1 January 2027; the trips of one day are taken from it. Terms: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
 
 ## Papers on this question
 
@@ -81,8 +81,8 @@ For a solver: `python models/write.py bus-15-vehicle-greensboro` writes this tes
 
 ## A picture
 
-[The best stored plan as a picture](../../pictures/bus-15-vehicle-greensboro.png). It shows an answer, so look at it after your own try.
+[The best stored plan as a picture](../../pictures/bus-15-vehicle-tokyo.png). It shows an answer, so look at it after your own try.
 
-This is a test of planning methods, not advice to Piedmont Authority for Regional Transportation. The operator took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
+This is a test of planning methods, not advice to Toei Bus. The operator took no part in it and does not endorse it. Everything else in this folder: CC BY 4.0, Transportation+AI Lab, Arizona State University.
 
 This page is written from `test.json`.

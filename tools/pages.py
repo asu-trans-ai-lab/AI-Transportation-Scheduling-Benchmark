@@ -178,7 +178,7 @@ def map_of(tests):
 
 
 # one line for each kind of test: how the names begin, the question, the test whose picture stands for all
-FAMILIES = [("freight-06-time", "Which train waits where on a shared track?", "freight-06-time-clovis"), ("rail-23-crew", "How few crews run the trains and are home again?", "rail-23-crew-boston"), ("rail-15-vehicle", "How few train sets run the day?", "rail-15-vehicle-provence"),
+FAMILIES = [("freight-06-time", "Which train waits where on a shared track?", "freight-06-time-clovis"), ("rail-23-crew", "How few crews run the trains and are home again?", "rail-23-crew-boston"), ("rail-15-vehicle", "How few train sets run the day?", "rail-15-vehicle-paris"),
             ("metro-05-time-station", "Which train goes first into the tunnel?", "metro-05-time-station"), ("metro-06-time-line", "When does each train leave a crowded line?", "metro-06-time-line"), ("metro-17-control-station", "How long to hold a train, so that the gaps are even?", "metro-17-control-station"),
             ("metro-09-track-yard", "Which train sleeps on which track?", "metro-09-track-yard"), ("metro-21-driver-station", "Which driver takes the next train?", "metro-21-driver-station"), ("metro-01-riders-station", "How long is the queue on a platform?", "metro-01-riders-station"),
             ("metro-23-driver-network", "How few drivers, if nobody works longer than ten hours?", "metro-23-driver-network"), ("metro-23-driver tram-23-driver", "How few metro and tram drivers are home again in time?", "metro-23-driver-tokyo"), ("bus-23-driver", "How few bus drivers are home again in time?", "bus-23-driver-amiens"),
@@ -220,13 +220,41 @@ def state(tests):
     return ", ".join(text + ([f"{none} without a bound"] if none else []))
 
 
+# the pictures of the front page: the first nineteen tests, because no two of them look alike
+FRONT = """freight-06-time-clovis metro-06-time-line road-17-control-rural-southern freight-03-blocks-ras2026-large rail-23-crew-boston airport-gates-san-francisco bus-15-vehicle-phoenix metro-23-driver-network metro-05-time-station
+metro-13-vehicle-station metro-09-track-yard metro-17-control-station road-17-control-mill-us60 freight-06-time-waynoka metro-21-driver-station freight-03-blocks-ras2026 freight-06-time-bluefield road-17-control-rural-us60 metro-01-riders-station""".split()
+# where the tests of a kind that has no picture of its own are found
+LIKE = {"rail-23-crew": ("metro-23-driver tram-23-driver", "bus-23-driver"), "bus-15-vehicle": ("rail-15-vehicle", "ferry-15-vehicle")}
+
+
+def front(tests):
+    """-> [(test, how many more of its kind are not on the front page, the section of docs/TESTS.md)], in the order of FRONT"""
+    by, kinds, out, said = {c["name"]: c for c in tests}, families(tests), [], set()
+    of = {c["name"]: (q, mine) for q, _, mine in kinds for c in mine}
+    for n in FRONT:
+        if n not in by:
+            continue
+        question, mine = of[n]
+        more = 0 if question in said else sum(c["name"] not in FRONT for c in mine)
+        said.add(question)
+        out.append((by[n], more, question))
+    return out
+
+
 def gallery(tests):
-    """one picture for each kind of question, three in a row"""
+    """three pictures in a row"""
     cells = []
-    for question, face, mine in families(tests):
-        one = next(c for c in mine if c["name"] == face)
-        where = f"tests/{face}" if len(mine) == 1 else f"docs/TESTS.md#{anchor(question)}"
-        cells.append(f"""<td width="33%" valign="top"><a href="{where}"><img src="pictures/{face}.png" alt="{one['question']} {one['size']}"></a><br><a href="{where}"><b>{question}</b></a><br>{f'{len(mine)} tests' if len(mine) > 1 else '1 test'}<br><sub>{state(mine)}</sub></td>\n""")
+    for c, more, question in front(tests):
+        begin = next((b for b in LIKE if c["name"].startswith(b)), None)
+        links = [(more, question)] if more else []
+        for k in LIKE.get(begin, ()):
+            q, _, mine = next(x for x in families(tests) if x[0] == next(t for b, t, _ in FAMILIES if b == k))
+            links.append((len(mine), q))
+        names = {"How few crews run the trains and are home again?": "train crews", "How few metro and tram drivers are home again in time?": "metro and tram drivers", "How few bus drivers are home again in time?": "bus drivers", "How few train sets run the day?": "train sets", "How few ships run the day?": "ferries", "How few buses run the day?": "buses"}
+        text = ", ".join(f'<a href="docs/TESTS.md#{anchor(q)}">{n} more {names.get(q, "of this kind")}</a>' for n, q in links)
+        low = floor_of(c)
+        value = f"best plan {num(c['best'])}, lower bound {num(low)}" if c["best"] is not None else "no answer yet"
+        cells.append(f"""<td width="33%" valign="top"><a href="tests/{c['name']}"><img src="pictures/{c['name']}.png" alt="{c['question']}"></a><br><a href="tests/{c['name']}"><b>{c['question']}</b></a><br>{c['size']}<br><sub>{value}</sub>{'<br><sub>' + text + '</sub>' if text else ''}</td>\n""")
     return "<table>\n" + "".join("<tr>\n" + "".join(cells[i:i + 3]) + "</tr>\n" for i in range(0, len(cells), 3)) + "</table>\n"
 
 
@@ -258,8 +286,8 @@ def cities():
     for r in sorted(rows, key=lambda r: -r["trips"]):
         if r["kind"] == "bus":
             best.setdefault(r["city"], r)
-    text = f"We have done it for {len(rows)} timetables in {len({r['city'] for r in rows})} places, {sum(r['trips'] for r in rows):,} trips in all. Each time the question is: how few vehicles can run this day? Each time the program finds the fewest and proves it. The largest bus timetable of each place:\n\n"
-    text += grid(("Place", "Operator", "Day", "Trips", "Without empty runs", "Fewest buses, proven"), [(r["city"], r["operator"], r["day"], num(r["trips"]), num(r["simple"]), f"**{num(r['vehicles'])}**") for r in best.values()])
+    text = f"We have done it for {len(rows)} timetables in {len({r['city'] for r in rows})} places, {sum(r['trips'] for r in rows):,} trips in all. Each time the question is: how few vehicles can run this day? Each time the program finds the fewest and proves it. The ten places with the most bus trips:\n\n"
+    text += grid(("Place", "Operator", "Day", "Trips", "Without empty runs", "Fewest buses, proven"), [(r["city"], r["operator"], r["day"], num(r["trips"]), num(r["simple"]), f"**{num(r['vehicles'])}**") for r in list(best.values())[:10]])
     return text + "\n![Trips and fewest vehicles of all timetables, on a log scale](pictures/cities.png)\n\nThe rules are simple: a bus may change lines and drive empty between terminals, and it knows no depot, no charging and no break. So these numbers are a floor and no advice, and they do not say how many buses an operator has. All of them: [results/cities.csv](results/cities.csv). The timetables stay with their owners.\n"
 
 
@@ -402,7 +430,7 @@ def copy(t, name, changes):
 def light(say):
     """everybody gets everything with a plain download: no large files, no Git LFS"""
     for p in ROOT.rglob("*"):
-        if p.is_file() and not {".git", "__pycache__", "out", ".venv"} & set(p.relative_to(ROOT).parts):
+        if p.is_file() and not (p.parent.name == "models" and p.name.endswith((".mps.gz", ".gms", ".part")) and not p.name.startswith(EXAMPLE)) and not {".git", "__pycache__", "out", ".venv"} & set(p.relative_to(ROOT).parts):
             if p.stat().st_size > 5_000_000:
                 say(p.relative_to(ROOT), f"{p.stat().st_size / 1e6:.1f} MB; keep every file below 5 MB")
             elif p.stat().st_size < 1000 and p.read_bytes().startswith(b"version https://git-lfs"):

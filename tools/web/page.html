@@ -122,7 +122,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
 
 <section id="tests"><div class="wrap">
   <h2><span id="count"></span> tests, <span id="kinds"></span> questions</h2>
-  <p>A test is one folder: the question on one page, small tables, and an example of an answer. Every picture is a best plan, drawn from the tables. Choose a question to see its tests, or look for a place.</p>
+  <p>A test is one folder: the question on one page, small tables, and an example of an answer. Every picture is a best plan, drawn from the tables. These nineteen stand for all. Choose one to see it and the others of its kind, or look for a place.</p>
   <input id="find" class="find" type="search" placeholder="Japan, ferry, open, 4001" aria-label="Find tests by place, mode, status or number">
   <p id="found" aria-live="polite" style="color:var(--soft);font-size:16px;margin-top:8px"></p>
   <div class="chips" id="chips" role="group" aria-label="Filter"></div>
@@ -153,7 +153,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 48px;color:var(--soft
 
 <section id="world"><div class="wrap">
   <h2>Where the data are</h2>
-  <p>The tests come from ten countries. Any public timetable in GTFS form becomes a test with one line, and the same program solves it.</p>
+  <p>The tests come from nine countries. Any public timetable in GTFS form becomes a test with one line, and the same program solves it.</p>
   <figure><div class="scroll"><img class="wide" src="pictures/world.png" alt="World map of tests, solved cities and public timetables"></div>
   <figcaption>Small dots: active public timetables with a known place, Mobility Database, 1 January 2027.</figcaption></figure>
   <div id="citypart">
@@ -218,9 +218,8 @@ new ResizeObserver(draw).observe(c);if(matchMedia('(prefers-reduced-motion:reduc
 const groups=['All',...new Set(T.map(t=>t.group))];let pick='All',word='';
 const plain=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function card(t,q,m,tag,open_,go){const b=document.createElement('button');b.className='card';b.innerHTML=`<span class="pic"><img src="pictures/${t.name}.png" alt="" loading="lazy" width="1600" height="900"></span><span class="q"></span><span class="m"></span><span class="tag${open_?' open':''}"></span>`;b.querySelector('.q').textContent=q;b.querySelector('.m').textContent=m;b.querySelector('.tag').textContent=tag;b.onclick=go;return b}
-function say(mine){const n=mine.filter(t=>t.open).length,c=mine.length-n;return mine.length===1?(n?'open':'closed'):!n?`all ${c} closed`:`${c} closed, ${n} open`}
 function show(){const w=plain(word.trim());let out;if(w){out=T.filter(t=>w.split(/\s+/).every(x=>plain([t.name,t.number,t.question,t.kind,t.place,t.size,t.group,t.word].join(' ')).includes(x))).map(t=>card(t,t.place,t.size,t.open?t.word:'closed',t.open,()=>open(t)))}
-else out=kinds.filter(k=>pick==='All'||of(k)[0].group===pick).map(k=>{const mine=of(k),f=mine.find(t=>t.face)||mine[0];return card(f,k,mine.length>1?`${mine.length} tests`:f.place,say(mine),mine.some(t=>t.open),()=>open(f))});
+else{const seen=new Set;out=T.filter(t=>t.front>=0&&(pick==='All'||t.group===pick)).sort((a,b)=>a.front-b.front).map(t=>{const n=seen.has(t.kind)?0:of(t.kind).filter(o=>o.front<0).length;seen.add(t.kind);return card(t,t.question,t.place+' · '+t.size,(t.open?t.word:'closed')+(n?` · ${n} more of this kind`:''),t.open,()=>open(t))})}
 $('cards').replaceChildren(...out);$('found').textContent=w?(out.length?`${out.length} of ${T.length} tests`:'No test fits these words. Try a country, a mode or the beginning of a number, such as 4001.'):''}
 function open(t){$('b-q').textContent=t.kind;$('b-s').textContent=t.place+' · '+t.size+' · number '+t.number;$('b-i').src=`pictures/${t.name}.png`;$('b-i').alt='The best stored plan';$('b-n').innerHTML='';for(const[a,b]of[['best known plan',t.best],['lower bound',t.low],['gap',t.best&&t.low!=null?(100*(t.best-t.low)/t.best).toFixed(1).replace(/^0\.0$/,'0')+'%':null]]){const d=document.createElement('div');d.innerHTML='<b></b><span></span>';d.firstChild.textContent=typeof b==='string'?b:fmt(b);d.lastChild.textContent=a;$('b-n').append(d)}$('b-t').textContent='The value counts '+t.value+'. Smaller is better. Status: '+t.status+'.';$('b-c').textContent=`python grade.py ${t.name} my_answer.csv`;$('b-l').href='https://github.com/asu-trans-ai-lab/SchedulingNet/tree/main/tests/'+t.name;
 const mine=of(t.kind);$('b-m').hidden=mine.length<2;$('b-o').replaceChildren(...mine.map(o=>{const e=document.createElement('option');e.value=o.name;e.textContent=o.place+' · '+o.size;e.selected=o===t;return e}));$('b-o').onchange=e=>open(mine.find(o=>o.name===e.target.value));if(!$('box').open)$('box').showModal()}

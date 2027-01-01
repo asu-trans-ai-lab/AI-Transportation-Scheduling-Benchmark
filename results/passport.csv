@@ -18,14 +18,12 @@ airport-gates-san-francisco,1109,2861,20851,2860,1,0,integer knapsack 67%; set p
 airport-gates-seattle,1634,4951,38398,4950,1,0,integer knapsack 62%; set partitioning 28%; knapsack 10%; precedence 1%,5.0,1000.0,282,1007,0.381,30055.0,0.1,0,1,30055.0,closed
 bus-15-vehicle-angers,3869,118596,235254,116787,0,1809,set packing 50%; mixed binary 48%; set partitioning 1%,1.0,1000.0,1944,1925,0.502,240735.0,1.1,0,1,240735.0,closed
 bus-15-vehicle-annecy,3660,70969,140104,69178,0,1791,set packing 50%; mixed binary 50%,1.0,1000.0,1842,1818,0.503,114711.0,0.9,0,1,114711.0,closed
-bus-15-vehicle-belfort,2733,52091,102814,50819,0,1272,set packing 50%; mixed binary 48%; set partitioning 1%; aggregation 1%,1.0,1000.0,1378,1354,0.504,124331.0,0.4,0,1,124331.0,closed
 bus-15-vehicle-besancon,4120,121475,240887,119541,0,1934,set packing 50%; mixed binary 48%; set partitioning 1%; aggregation 1%,1.0,1000.0,2081,2038,0.505,195333.0,1.8,0,1,195333.0,closed
 bus-15-vehicle-blackpool,1539,13806,26837,13050,0,756,mixed binary 50%; set packing 49%,1.0,1000.0,770,769,0.5,61000.0,0.1,0,1,61000.0,closed
 bus-15-vehicle-brest,2967,61399,121310,59979,0,1420,set packing 50%; mixed binary 49%,1.0,1000.0,1490,1477,0.502,112513.0,0.6,0,1,112513.0,closed
 bus-15-vehicle-cannes,3406,71963,142221,70313,0,1650,set packing 50%; mixed binary 50%,1.0,1000.0,1714,1692,0.503,90559.0,0.9,0,1,90559.0,closed
 bus-15-vehicle-dunedin,2916,36652,71841,35229,0,1423,mixed binary 49%; set packing 49%; aggregation 1%; variable bound 1%,1.0,1000.0,1484,1432,0.509,81460.0,0.4,0,1,81460.0,closed
 bus-15-vehicle-east-yorkshire,3925,30726,59477,28856,0,1870,mixed binary 50%; set packing 48%; variable bound 1%; singleton 1%; aggregation 1%,1.0,1000.0,1968,1953,0.502,172248.0,0.2,0,1,172248.0,closed
-bus-15-vehicle-greensboro,485,1001,1757,767,0,234,mixed binary 48%; set packing 22%; singleton 14%; variable bound 13%; aggregation 2%,1.0,50.0,11,173,0.517,19000.0,0.0,0,1,19000.0,closed
 bus-15-vehicle-jyvaskyla,3516,79402,157037,77738,0,1664,set packing 49%; mixed binary 49%; aggregation 1%; set partitioning 1%,1.0,1000.0,1781,1735,0.506,131138.0,0.9,0,1,131138.0,closed
 bus-15-vehicle-kumamoto,2140,29196,57319,28156,0,1040,mixed binary 50%; set packing 49%; variable bound 1%,1.0,1000.0,1073,1067,0.501,86253.0,0.2,0,1,86253.0,closed
 bus-15-vehicle-levis,1607,22566,44326,21819,0,747,set packing 49%; mixed binary 48%; aggregation 1%; set partitioning 1%,1.0,1000.0,816,789,0.508,81427.0,0.2,0,1,81427.0,closed
@@ -33,6 +31,7 @@ bus-15-vehicle-mulhouse,3374,79176,156664,77579,0,1597,set packing 50%; mixed bi
 bus-15-vehicle-nagasaki,3197,98657,195706,97169,0,1488,set packing 49%; mixed binary 48%; aggregation 2%; set partitioning 1%; singleton 1%,1.0,1000.0,1640,1554,0.514,168850.0,1.1,0,1,168850.0,closed
 bus-15-vehicle-phoenix,14679,130784,254128,123566,0,7218,mixed binary 50%; set packing 47%; variable bound 1%; singleton 1%; aggregation 1%,1.0,1000.0,205,6918,0.524,591462.0,7.4,0,1,,closed
 bus-15-vehicle-reims,4038,67184,132344,65203,0,1981,set packing 50%; mixed binary 50%,1.0,1000.0,2026,2012,0.502,118181.0,0.9,0,1,118181.0,closed
+bus-15-vehicle-tokyo,30044,1780538,3546033,1765691,0,14847,mixed binary 50%; set packing 50%,1.0,1000.0,15023,15018,0.5,879610.0,29.5,0,0,53234.0,time limit
 bus-15-vehicle-torun,4591,116426,230555,114192,0,2234,set packing 50%; mixed binary 49%,1.0,1000.0,2315,2275,0.504,121453.0,2.1,0,1,121453.0,closed
 ferry-15-vehicle-kagoshima,187,371,648,279,0,92,mixed binary 50%; variable bound 49%; aggregation 1%; singleton 1%,1.0,100.0,84,82,0.555,2010.0,0.0,0,1,2010.0,closed
 ferry-15-vehicle-san-francisco,413,1850,3492,1653,0,197,mixed binary 49%; set packing 46%; variable bound 3%; aggregation 1%,1.0,1000.0,197,202,0.507,12124.0,0.0,0,1,12124.0,closed
@@ -53,7 +52,8 @@ metro-17-control-station,964,8167,16253,0,0,8167,mixed binary 100%,1.0,2749.2,1,
 metro-21-driver-station,645,1290,1923,0,0,1290,mixed binary 98%; aggregation 2%,1.0,1.0,12,0,0.855,58.0,0.0,0,0,,closed
 metro-23-driver-network,38478,37220,181585,18610,0,18610,variable bound 93%; mixed binary 3%; set packing 2%; set partitioning 2%,596.0,1.0,696,1833,0.951,99.1918,86.5,14.5,0,,time limit
 rail-15-vehicle-eurostar,178,270,441,178,0,92,mixed binary 51%; singleton 44%; aggregation 5%,1.0,1.0,7,0,0.723,29000.0,0.0,0,1,29000.0,closed
-rail-15-vehicle-provence,1262,2707,4753,2083,0,624,mixed binary 50%; variable bound 26%; set packing 13%; singleton 9%; aggregation 2%,1.0,125.0,22,0,0.836,116162.0,0.1,,1,116162.0,closed
+rail-15-vehicle-paris,9911,141598,278177,136668,0,4930,mixed binary 50%; set packing 45%; variable bound 2%; singleton 2%,1.0,1000.0,89,4673,0.521,466242.0,4.6,0,1,466242.0,closed
+rail-15-vehicle-provence,1262,2707,4753,2083,0,624,mixed binary 50%; variable bound 26%; set packing 13%; singleton 9%; aggregation 2%,1.0,125.0,22,0,0.836,116162.0,0.0,0,1,116162.0,closed
 rail-15-vehicle-warsaw,376,653,1116,466,0,187,mixed binary 50%; singleton 26%; variable bound 24%; aggregation 1%,1.0,83.3,2,0,0.501,12000.0,0.0,0,1,12000.0,closed
 rail-23-crew-boston,558,3870,25558,3870,0,0,set covering 100%,1.0,1.0,2,0,0.445,98.0,0.2,0,808,,time limit
 road-17-control-baseline-i10,4477,7131,80540,3981,0,3150,mixed binary 70%; equation knapsack 30%,3.0,1.0,2,1327,0.34,629.3196,5.0,96.4,102,3956.3645,time limit
@@ -62,6 +62,9 @@ road-17-control-broadway-frontage,4020,6660,84220,3960,0,2700,mixed binary 67%; 
 road-17-control-curry-mcclintock,3564,6192,73826,3942,0,2250,mixed binary 63%; equation knapsack 37%,3.0,1.0,2,1314,0.298,117.3333,2.2,97.6,33,1496.1962,time limit
 road-17-control-elliot-price,4463,7089,113739,3939,0,3150,mixed binary 70%; equation knapsack 29%,3.0,1.0,2,1313,0.341,314.6667,6.3,97.5,0,3442.2002,time limit
 road-17-control-mcclintock-us60,4462,7086,112754,3936,0,3150,mixed binary 70%; equation knapsack 29%,2.0,1.0,2,1312,0.341,334.0,5.4,97.5,0,2980.734,time limit
+road-17-control-mill-5th,7149,15945,370258,10995,0,4950,mixed binary 69%; equation knapsack 31%,1.0,1.0,2,2199,0.333,279.6528,25.6,92.0,0,447.4753,time limit
 road-17-control-mill-us60,4467,7101,100419,3951,0,3150,mixed binary 70%; equation knapsack 29%,2.0,1.0,2,1317,0.341,881.2759,5.0,97.3,34,,time limit
+road-17-control-priest-202,4926,10254,129469,7104,0,3150,mixed binary 64%; equation knapsack 36%,3.0,1.0,2,1776,0.303,261.0,6.1,97.8,2,2709.4938,time limit
+road-17-control-priest-alameda,5800,14600,248972,11000,0,3600,mixed binary 62%; equation knapsack 38%,2.0,1.0,2,2200,0.311,127.1528,49.7,97.4,0,170.822,time limit
 road-17-control-rural-southern,9095,37060,772128,31960,0,5100,mixed binary 56%; equation knapsack 44%,3.0,1.0,2,3995,0.28,,600,,0,,time limit
 road-17-control-rural-us60,1167,1821,24675,981,0,840,mixed binary 71%; equation knapsack 28%; variable bound 1%,3.0,1.0,2,327,0.35,139.0,0.1,97.6,3206,,time limit
